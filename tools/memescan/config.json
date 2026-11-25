@@ -1,0 +1,44 @@
+{
+  "chain": "solana",
+
+  "filters": {
+    "min_liquidity_usd": 15000,
+    "max_liquidity_usd": 0,
+    "min_age_minutes": 15,
+    "max_age_minutes": 2880,
+    "min_volume_h1_usd": 20000,
+    "min_txns_h1": 50,
+    "max_mcap_liq_ratio": 60,
+    "max_vol_liq_ratio": 60,
+    "min_buy_ratio_h1": 0.42,
+    "max_price_change_h24": 2000,
+    "require_socials": false,
+    "quote_whitelist": ["SOL", "WSOL", "USDC", "USDT"]
+  },
+
+  "weights": {
+    "flow": 25,
+    "accel": 20,
+    "liquidity": 15,
+    "age": 15,
+    "float": 15,
+    "momentum": 10
+  },
+
+  "age_peak_min_minutes": 45,
+  "age_peak_max_minutes": 720,
+  "liquidity_target_usd": 250000,
+
+  "discovery": {
+    "use_boosts_top": true,
+    "use_boosts_latest": true,
+    "use_profiles_latest": true,
+    "search_terms": [],
+    "max_tokens": 120
+  },
+
+  "output": {
+    "limit": 20,
+    "min_score": 0
+  }
+}
