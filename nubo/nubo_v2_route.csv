@@ -1,0 +1,310 @@
+Stopp;alt_nr;Name;Region;Ort;Kategorie;Website;Instagram;K;km_ab_Graz
+1;70;Hotel Das Weitzer;Steiermark;Graz;Hotel;weitzer.com;@hotelweitzer;H;0
+2;71;Grand Hotel Wiesler;Steiermark;Graz;Hotel;hotelwiesler.com;@grandhotelwiesler;H;0
+3;72;Schlossberghotel Graz;Steiermark;Graz;Hotel;schlossberghotel.at;@schlossberghotelgraz;H;0
+4;172;Hotel Gollner;Steiermark;Graz;Hotel;hotelgollner.at;@hotelgollner;N;0
+5;217;PILATESNESS Studios;Steiermark;Graz;Pilates;DOMAIN PRUEFEN (via eversports.at);@pilatesness;N;0
+6;240;Boutique Hotel Dom Palais Inzaghi;Steiermark;Graz;Hotel;domhotel.co.at;@boutiquehoteldom;H;0
+7;241;Palais-Hotel Erzherzog Johann;Steiermark;Graz;Hotel;erzherzog-johann.com;@erzherzogjohann;M;0
+8;242;Hotel Daniel Graz;Steiermark;Graz;Hotel;hoteldaniel.com;@hoteldaniel;M;0
+9;243;Augarten Art Hotel;Steiermark;Graz;Hotel;augartenhotel.at;@augartenhotel;M;0
+10;244;Parkhotel Graz;Steiermark;Graz;Hotel;parkhotel-graz.at;@parkhotelgraz;M;0
+11;245;Lendhotel;Steiermark;Graz;Hotel;lendhotel.at;@lendhotel;N;0
+12;301;LILA LOTUS;Steiermark;Graz;Beauty;lilalotus.at;@lilalotus;H;0
+13;302;Maison Sanae;Steiermark;Graz;Beauty;maisonsanae.at;@maisonsanae;N;0
+14;303;care Cosmetics;Steiermark;Graz;Beauty;care-cosmetics.at;@carecosmetics;N;0
+15;304;La Belle Unique Cosmetics;Steiermark;Graz;Beauty;la-belle-unique.at;@labelleunique;M;0
+16;305;Kosmetikstudio Anna Fernbach;Steiermark;Graz;Beauty;kosmetik-annafernbach.at;@kosmetikannafernbach;M;0
+17;306;Mais Lumiere Esthetic;Steiermark;Graz;Beauty;mais-lumiere.at;@maislumiere;M;0
+18;307;Kosmedics;Steiermark;Graz;Beauty;kosmedics-graz.at;@kosmedicsgraz;M;0
+19;308;La Beaute Kosmetik;Steiermark;Graz;Beauty;labeaute-kosmetik.at;@labeautegraz;M;0
+20;309;Alina Institut;Steiermark;Graz;Beauty;alina-institut.at;@alinainstitut;M;0
+21;310;OTBOTE COSMETICS;Steiermark;Graz;Beauty;otbotecosmetics.com;@otbotecosmetics;M;0
+22;311;CosmedicPoint;Steiermark;Graz;Aesthetik;cosmedicpoint.at;@cosmedicpoint;N;0
+23;312;BeautyMed Graz;Steiermark;Graz;Beauty;DOMAIN PRUEFEN;@beautymedgraz;N;0
+24;313;Mado Beauty Salon;Steiermark;Graz;Beauty;DOMAIN PRUEFEN;@madobeauty;N;0
+25;314;Alenas Lashnail Atelier;Steiermark;Graz;Beauty;DOMAIN PRUEFEN;@alenaslashnail;N;0
+26;315;SD Beauty Graz;Steiermark;Graz;Beauty;DOMAIN PRUEFEN (via treatwell);@sdbeautygraz;N;0
+27;316;Beauty-Zone by Mari;Steiermark;Graz;Beauty;beauty-zone.at;@beautyzonebymari;M;0
+28;317;The Lash and Beauty Room;Steiermark;Graz;Beauty;thelashroom.at;@thelashroomgraz;N;0
+29;318;GuelArtistry;Steiermark;Graz;Beauty;gulartistry.at;@gulartistry;M;0
+30;319;City Nail Studio;Steiermark;Graz;Beauty;DOMAIN PRUEFEN;@citynailstudiograz;N;0
+31;320;New You Beauty Lounge;Steiermark;Graz;Beauty;DOMAIN PRUEFEN (via treatwell);@newyoubeautylounge;N;0
+32;321;Kis Beauty Lounge Center West;Steiermark;Graz;Beauty;DOMAIN PRUEFEN (via treatwell);@kisbeautylounge;N;0
+33;322;AVERIE Kosmetikstudio;Steiermark;Graz;Beauty;averie.at;@averie.beauty;N;0
+34;323;Schoenheitsgefuehl;Steiermark;Graz;Beauty;DOMAIN PRUEFEN (Umlaut-Domain);@schoenheitsgefuehl;N;0
+35;324;Parkhotel Graz Kosmetik;Steiermark;Graz;Beauty;parkhotel-graz.at;@parkhotelgraz;M;0
+36;216;PILATES HOME;Steiermark;Graz Altstadt;Pilates;thepilateshome.com;@thepilateshome;M;0
+37;187;Hotel Schloss Seggau;Steiermark;Leibnitz;Hotel;seggau.com;@schlossseggau;M;45
+38;325;Dr Luidold Ordination fuer Aesthetik;Steiermark;Leibnitz;Aesthetik;dr-luidold.at;@drluidold;M;45
+39;171;Weingut Polz;Steiermark;Spielfeld;Weingut;polz.co.at;@weingutpolz;M;60
+40;211;Weingut Tement;Steiermark;Berghausen;Weingut;tement.at;@weinguttement;H;65
+41;218;Weingut Tscheppe;Steiermark;Berghausen;Weingut;weingut-tscheppe.at;@weinguttscheppe;N;65
+42;73;Loisium Wine & Spa Suedsteiermark;Steiermark;Ehrenhausen;Hotel+Spa;loisium.com;@loisium;H;66
+43;210;Weingut Maitz Winzerwohnungen;Steiermark;Ehrenhausen;Weingut+Hotel;weingut-maitz.at;@weingutmaitz;M;66
+44;170;Sattlerhof Weingut & Hotel;Steiermark;Gamlitz;Hotel;sattlerhof.at;@sattlerhof;M;72
+45;213;Weingut Hannes Sabathi;Steiermark;Gamlitz;Weingut;hannessabathi.at;@hannessabathi;M;72
+46;215;Weingut Lackner-Tinnacher;Steiermark;Gamlitz;Weingut;tinnacher.at;@lacknertinnacher;H;72
+47;217;Weingut Skoff Original;Steiermark;Gamlitz;Weingut;skofforiginal.com;@skofforiginal;M;72
+48;212;Weingut Erwin Sabathi;Steiermark;Poessnitz;Weingut;sabathi.com;@erwinsabathi;H;75
+49;214;Weingut Gross;Steiermark;Ratsch an der Weinstrasse;Weingut;gross.at;@weingutgross;H;77
+50;216;Weingut Wohlmuth;Steiermark;Kitzeck im Sausal;Weingut;wohlmuth.at;@weingutwohlmuth;H;90
+51;219;Weingut Jaunegg;Steiermark;Kitzeck im Sausal;Weingut;jaunegg.at;@weingutjaunegg;N;90
+52;220;Weingut Pichler-Schober;Steiermark;Kitzeck im Sausal;Weingut;pichler-schober.at;@pichlerschober;N;90
+53;326;Facelook Institut;Steiermark;Deutschlandsberg;Beauty;facelook.at;@facelook.institut;M;112
+54;360;Street Glamour;Kaernten;St Andrae im Lavanttal;Friseur;DOMAIN PRUEFEN;@streetglamour;M;153
+55;356;THE Bridal SPA;Kaernten;Klagenfurt;Beauty+Spa;bridalspa.at;@thebridalspa;M;210
+56;357;Browista & Co;Kaernten;Klagenfurt;Beauty;DOMAIN PRUEFEN;@browistaandco;N;210
+57;358;Eli Seidl Kosmetik;Kaernten;Klagenfurt;Beauty;DOMAIN PRUEFEN;@eliseidl;N;210
+58;359;Ich Zeit Kosmetikstudio;Kaernten;Klagenfurt;Beauty;DOMAIN PRUEFEN;@ichzeitkosmetik;N;210
+59;80;Vivamayr Maria Woerth;Kaernten;Maria Woerth;Med-Spa;vivamayr.com;@vivamayr;H;226
+60;76;Hotel Schloss Seefels;Kaernten;Poertschach;Hotel+Spa;seefels.at;@schlossseefels;H;228
+61;77;Werzers Hotel Resort;Kaernten;Poertschach;Hotel+Spa;werzers.at;@werzers;H;228
+62;161;Lakes Hotel & Spa;Kaernten;Poertschach;Hotel+Spa;lakes-hotel.com;@lakeshotel;M;228
+63;162;Schloss Leonstain;Kaernten;Poertschach;Hotel;leonstain.at;@schlossleonstain;M;228
+64;81;Original FX Mayr;Kaernten;Dellach am Woerthersee;Med-Spa;originalfxmayr.com;@originalfxmayr;H;231
+65;163;Seehotel Hubertushof;Kaernten;Velden;Hotel;hubertushof.cc;@seehotelhubertushof;N;240
+66;165;Hotel Carinthia Velden;Kaernten;Velden;Hotel;carinthia.at;@hotelcarinthia;N;240
+67;75;Seeschloessl Velden;Kaernten;Velden am Woerthersee;Hotel;seeschloessl.at;@seeschloesslvelden;H;240
+68;355;Beautyderm;Kaernten;Velden am Woerthersee;Beauty;beautyderm.at;@beautyderm;M;240
+69;164;Warmbaderhof;Kaernten;Villach;Hotel+Spa;warmbaderhof.com;@warmbaderhof;M;260
+70;166;Der Daberer Biohotel;Kaernten;Dellach im Gailtal;Hotel+Spa;biohotel-daberer.at;@derdaberer;M;340
+71;132;Haus Hirt;Salzburg;Bad Gastein;Hotel+Spa;haus-hirt.com;@haushirt;H;409
+72;133;Hotel Miramonte;Salzburg;Bad Gastein;Hotel+Spa;hotelmiramonte.com;@hotelmiramonte;H;409
+73;134;The Comodo;Salzburg;Bad Gastein;Hotel+Spa;thecomodo.com;@thecomodo;H;409
+74;135;Alpina Hotel Gastein;Salzburg;Bad Gastein;Hotel;alpina-gastein.com;@alpinagastein;N;409
+75;143;Sendlhofers;Salzburg;Bad Hofgastein;Hotel+Spa;sendlhofers.at;@sendlhofers;M;418
+76;64;Hotel Edelweiss Grossarl;Salzburg;Grossarl;Hotel+Spa;edelweiss-grossarl.com;@edelweissgrossarl;H;433
+77;141;Hotel Nesslerhof;Salzburg;Grossarl;Hotel+Spa;nesslerhof.at;@hotelnesslerhof;M;433
+78;140;Uebergossene Alm Resort;Salzburg;Dienten;Hotel+Spa;uebergossenealm.at;@uebergossenealm;M;462
+79;188;Gradonna Mountain Resort;Tirol;Kals am Grossglockner;Hotel+Spa;gradonna.at;@gradonna;M;530
+80;196;Hotel Theresa;Tirol;Zell im Zillertal;Hotel+Spa;theresa.at;@hoteltheresa;M;616
+81;112;Stock Resort;Tirol;Finkenberg Zillertal;Hotel+Spa;stock.at;@stockresort;H;629
+82;113;Alpin Spa Hotel Tuxerhof;Tirol;Tux;Hotel+Spa;tuxerhof.at;@hoteltuxerhof;M;645
+83;114;Hotel Alpenhof Hintertux;Tirol;Hintertux;Hotel+Spa;alpenhof.at;@hotelalpenhof;N;650
+84;25;Hotel Jagdhof;Tirol;Neustift im Stubaital;Hotel+Spa;hotel-jagdhof.at;@relaischateaux.jagdhof;H;686
+85;110;Top Hotel Hochgurgl;Tirol;Hochgurgl;Hotel+Spa;tophotelhochgurgl.com;@tophotelhochgurgl;M;732
+86;109;Hotel Hochfirst;Tirol;Obergurgl;Hotel+Spa;hochfirst.com;@hotelhochfirst;M;732
+87;111;Hotel Edelweiss & Gurgl;Tirol;Obergurgl;Hotel;edelweiss-gurgl.com;@edelweissgurgl;N;732
+88;30;Das Central Soelden;Tirol;Soelden;Hotel+Spa;central-soelden.at;@dascentralsoelden;H;747
+89;31;Die Krone Soelden;Tirol;Soelden;Hotel;krone-soelden.at;@diekronesoelden;H;747
+90;32;Bergland Design- und Wellnesshotel;Tirol;Soelden;Hotel+Spa;bergland-soelden.at;@berglandsoelden;H;747
+91;33;Aqua Dome Laengenfeld;Tirol;Laengenfeld;Spa;aqua-dome.at;@aquadometirol;H;763
+92;106;Schlosshotel Fiss;Tirol;Fiss;Hotel+Spa;schlosshotel-fiss.com;@schlosshotelfiss;M;799
+93;107;Hotel Cervosa;Tirol;Serfaus;Hotel+Spa;cervosa.com;@hotelcervosa;M;802
+94;108;Loewe & Baer;Tirol;Serfaus;Hotel;loewe-baer.at;@loeweundbaer;M;802
+95;101;Trofana Royal;Tirol;Ischgl;Hotel+Spa;trofana.at;@trofanaroyal;H;835
+96;102;Hotel Yscla;Tirol;Ischgl;Hotel;yscla.at;@hotelyscla;M;835
+97;103;Hotel Madlein;Tirol;Ischgl;Hotel+Spa;madlein.com;@hotelmadlein;M;835
+98;104;Hotel Elisabeth;Tirol;Ischgl;Hotel;hotel-elisabeth.at;@hotelelisabethischgl;M;835
+99;105;Hotel Post Ischgl;Tirol;Ischgl;Hotel;post-ischgl.at;@hotelpostischgl;M;835
+100;199;Hotel Schwarzer Adler Sankt Anton;Tirol;St Anton am Arlberg;Hotel;schwarzeradler.com;@schwarzeradlerstanton;N;853
+101;200;Hotel Mooser St Anton;Tirol;St Anton am Arlberg;Hotel+Spa;hotelmooser.com;@hotelmooser;M;853
+102;195;Hotel Arlberg Stuben;Vorarlberg;Stuben;Hotel;arlberg-stuben.at;@arlbergstuben;N;863
+103;44;Thurnhers Alpenhof;Vorarlberg;Zuers am Arlberg;Hotel+Spa;thurnhers-alpenhof.com;@thurnhersalpenhof;H;869
+104;45;Hotel Zuerserhof;Vorarlberg;Zuers am Arlberg;Hotel+Spa;zuerserhof.at;@zuerserhof;H;869
+105;46;Hotel Rote Wand;Vorarlberg;Lech-Zug;Hotel;rotewand.com;@rotewand;H;875
+106;127;Pfefferkorns Hotel;Vorarlberg;Lech;Hotel;pfefferkorns.net;@pfefferkornshotel;M;877
+107;128;Hotel Auenhof;Vorarlberg;Lech;Hotel;auenhof.at;@hotelauenhof;N;877
+108;194;Hotel Jagdhaus Monzabon;Vorarlberg;Lech;Hotel;monzabon.at;@jagdhausmonzabon;N;877
+109;38;Hotel Almhof Schneider;Vorarlberg;Lech am Arlberg;Hotel;almhof.at;@almhofschneider;H;877
+110;39;Aurelio Lech;Vorarlberg;Lech am Arlberg;Hotel+Spa;aureliolech.com;@aureliolech;H;877
+111;40;Hotel Arlberg Lech;Vorarlberg;Lech am Arlberg;Hotel;arlberghotel.at;@hotelarlberglech;H;877
+112;42;Severins The Alpine Retreat;Vorarlberg;Lech am Arlberg;Hotel+Spa;severins-lech.at;@severins_lech;H;877
+113;47;Gasthof Post Lech;Vorarlberg;Lech am Arlberg;Hotel;postlech.com;@gasthofpostlech;H;877
+114;49;Hotel Krone Lech;Vorarlberg;Lech am Arlberg;Hotel;kronelech.at;@hotelkronelech;H;877
+115;41;Burg Vital Resort Oberlech;Vorarlberg;Oberlech;Hotel+Spa;burgvitalresort.com;@burgvitalresort;H;879
+116;43;Hotel Sonnenburg Oberlech;Vorarlberg;Oberlech;Hotel;sonnenburg.at;@hotelsonnenburg;H;879
+117;48;Hotel Goldener Berg;Vorarlberg;Oberlech;Hotel;goldenerberg.at;@hotelgoldenerberg;H;879
+118;125;Hotel Mohnenfluh;Vorarlberg;Oberlech;Hotel+Spa;mohnenfluh.com;@hotelmohnenfluh;M;879
+119;126;Hotel Montana Oberlech;Vorarlberg;Oberlech;Hotel;montanaoberlech.at;@hotelmontanaoberlech;N;879
+120;372;Maedlfein;Vorarlberg;Koblach;Beauty;DOMAIN PRUEFEN;@maedlfein;M;936
+121;373;Hairzenssache;Vorarlberg;Hard;Friseur;DOMAIN PRUEFEN;@hairzenssache;M;962
+122;129;Hotel Schwaerzler;Vorarlberg;Bregenz;Hotel;hotel-schwaerzler.at;@hotelschwaerzler;N;968
+123;130;Hotel Weisses Kreuz;Vorarlberg;Bregenz;Hotel;hotelweisseskreuz.at;@hotelweisseskreuz;N;968
+124;124;Hotel Hirschen Schwarzenberg;Vorarlberg;Schwarzenberg;Hotel;hirschenschwarzenberg.at;@hirschenschwarzenberg;M;984
+125;119;Hotel Singer Sporthotel;Tirol;Berwang;Hotel+Spa;hotel-singer.at;@hotelsinger;N;1079
+126;37;Hotel Post Lermoos;Tirol;Lermoos;Hotel+Spa;post-lermoos.at;@hotelpostlermoos;H;1090
+127;29;Alpenresort Schwarz;Tirol;Mieming;Hotel+Spa;schwarz.at;@alpenresortschwarz;H;1109
+128;26;Interalpen-Hotel Tyrol;Tirol;Telfs-Buchen;Hotel+Spa;interalpen.com;@interalpenhoteltyrol;H;1129
+129;27;Astoria Resort Seefeld;Tirol;Seefeld;Hotel+Spa;astoria-seefeld.com;@astoriaresort;H;1132
+130;28;Hotel Klosterbraeu Seefeld;Tirol;Seefeld;Hotel+Spa;klosterbraeu.com;@klosterbraeu;H;1132
+131;34;Nala Individuellhotel;Tirol;Innsbruck;Hotel;nala-hotel.at;@nalahotel;H;1155
+132;35;aDLERS Hotel Innsbruck;Tirol;Innsbruck;Hotel;adlers-innsbruck.com;@adlershotel;H;1155
+133;191;Boutiquehotel Schwarzer Adler;Tirol;Innsbruck;Hotel;schwarzeradler-innsbruck.com;@schwarzeradlerinnsbruck;N;1155
+134;192;Hotel Goldener Adler Innsbruck;Tirol;Innsbruck;Hotel;goldeneradler.com;@goldeneradlerinnsbruck;M;1155
+135;193;Grand Hotel Europa Innsbruck;Tirol;Innsbruck;Hotel;grandhoteleuropa.at;@grandhoteleuropa;N;1155
+136;214;FORM Premium Pilates;Tirol;Innsbruck;Pilates;form-studio.at;@form.studio.innsbruck;M;1155
+137;368;Sixtytwo;Tirol;Innsbruck;Beauty;DOMAIN PRUEFEN;@sixtytwo.innsbruck;M;1155
+138;369;Innskin;Tirol;Innsbruck;Beauty;innskin.at;@innskin;M;1155
+139;370;Derma Beauty Institute;Tirol;Innsbruck;Beauty;DOMAIN PRUEFEN;@dermabeautyinstitute;N;1155
+140;213;Myndflow Pilates Studios;Tirol;Innsbruck + Schwaz;Pilates;myndflow-studios.at;@myndflow.studios;M;1155
+141;215;ella Reformer Pilates;Tirol;Innsbruck Innrain;Pilates;DOMAIN PRUEFEN;@ella.reformer;N;1155
+142;36;Schlosshotel Igls;Tirol;Igls;Hotel;schlosshotel-igls.com;@schlosshoteligls;H;1161
+143;90;Park Igls Medical Spa Resort;Tirol;Igls;Med-Spa;park-igls.at;@parkigls;H;1161
+144;123;Sporthotel Igls;Tirol;Igls;Hotel;sporthotel-igls.com;@sporthoteligls;N;1161
+145;89;Lanserhof Lans;Tirol;Lans;Med-Spa;lanserhof.com;@lanserhof;H;1162
+146;118;Hotel Schwarzbrunn;Tirol;Stans;Hotel+Spa;schwarzbrunn.at;@hotelschwarzbrunn;M;1195
+147;371;Coiffeur Team Hohenauer;Tirol;Jenbach;Friseur;DOMAIN PRUEFEN;@teamhohenauer;M;1206
+148;117;Entners am See;Tirol;Pertisau;Hotel+Spa;entners.at;@entnersamsee;M;1215
+149;115;Das Kronthaler;Tirol;Achenkirch;Hotel+Spa;daskronthaler.com;@daskronthaler;H;1228
+150;116;Posthotel Achenkirch;Tirol;Achenkirch;Hotel+Spa;posthotel.at;@posthotelachenkirch;H;1228
+151;367;Atrium Spa;Tirol;Achenkirch;Beauty+Spa;DOMAIN PRUEFEN;@atriumspa;M;1228
+152;197;Das Sieben;Tirol;Bad Haering;Hotel+Spa;dassieben.at;@dassieben;N;1270
+153;122;Hotel Rosengarten Taxacher;Tirol;Kirchberg;Hotel;rosengarten-taxacher.at;@rosengartentaxacher;M;1291
+154;19;Hotel Stanglwirt;Tirol;Going am Wilden Kaiser;Hotel+Spa;stanglwirt.com;@stanglwirt;H;1301
+155;120;Laerchenhof Tirol;Tirol;Erpfendorf;Hotel+Spa;laerchenhof-tirol.at;@laerchenhoftirol;N;1321
+156;20;Hotel Kitzhof Mountain Design Resort;Tirol;Kitzbuehel;Hotel;hotel-kitzhof.com;@hotelkitzhof;H;1343
+157;22;Tennerhof Gourmet & Spa de Charme;Tirol;Kitzbuehel;Hotel;tennerhof.com;@tennerhof;H;1343
+158;23;Hotel Schwarzer Adler Kitzbuehel;Tirol;Kitzbuehel;Hotel;adlerkitz.at;@schwarzeradlerkitzbuehel;H;1343
+159;121;Hotel Kaiserhof Kitzbuehel;Tirol;Kitzbuehel;Hotel+Spa;hotel-kaiserhof.at;@hotelkaiserhofkitzbuehel;M;1343
+160;189;Alpenhotel Kitzbuehel am Schwarzsee;Tirol;Kitzbuehel;Hotel;alpenhotel-kitzbuehel.at;@alpenhotelkitzbuehel;N;1343
+161;190;Hotel Zur Tenne;Tirol;Kitzbuehel;Hotel;hotelzurtenne.com;@hotelzurtenne;M;1343
+162;144;Schloss Mittersill;Salzburg;Mittersill;Hotel;schloss-mittersill.com;@schlossmittersill;M;1370
+163;361;Kosmetik Studio Sarah;Salzburg;Niedernsill;Beauty;DOMAIN PRUEFEN;@kosmetikstudiosarah;M;1387
+164;138;Das Alpenhaus Kaprun;Salzburg;Kaprun;Hotel+Spa;dasalpenhaus.at;@dasalpenhaus;M;1399
+165;139;Tauern Spa Zell am See-Kaprun;Salzburg;Kaprun;Spa;tauernspakaprun.com;@tauernspa;M;1399
+166;62;Hotel Salzburgerhof;Salzburg;Zell am See;Hotel+Spa;salzburgerhof.at;@hotelsalzburgerhof;H;1408
+167;63;Schloss Prielau;Salzburg;Zell am See;Hotel;prielau.at;@schlossprielau;H;1408
+168;59;Forsthofgut;Salzburg;Leogang;Hotel+Spa;forsthofgut.at;@forsthofgut;H;1425
+169;60;Krallerhof;Salzburg;Leogang;Hotel+Spa;krallerhof.com;@krallerhof;H;1425
+170;61;Puradies;Salzburg;Leogang;Hotel+Spa;puradies.com;@puradies;H;1425
+171;136;Mama Thresl;Salzburg;Leogang;Hotel;mamathresl.com;@mamathresl;H;1425
+172;137;Hotel Riederalm;Salzburg;Leogang;Hotel+Spa;riederalm.com;@hotelriederalm;M;1425
+173;145;Hotel Salzburger Hof Leogang;Salzburg;Leogang;Hotel+Spa;salzburgerhof-leogang.at;@salzburgerhofleogang;N;1425
+174;65;Gut Brandlhof;Salzburg;Saalfelden;Hotel+Spa;brandlhof.com;@gutbrandlhof;H;1434
+175;50;Hotel Sacher Salzburg;Salzburg;Salzburg;Hotel;sacher.com;@sacherhotels;H;1492
+176;53;Schloss Leopoldskron;Salzburg;Salzburg;Hotel;schloss-leopoldskron.com;@schlossleopoldskron;H;1492
+177;54;Hotel Schloss Moenchstein;Salzburg;Salzburg;Hotel+Spa;monchstein.at;@schlossmoenchstein;H;1492
+178;55;Hotel Bristol Salzburg;Salzburg;Salzburg;Hotel;bristol-salzburg.at;@hotelbristolsalzburg;H;1492
+179;56;Arthotel Blaue Gans;Salzburg;Salzburg;Hotel;blauegans.at;@blauegans;H;1492
+180;57;Hotel Stein;Salzburg;Salzburg;Hotel;hotelstein.at;@hotelsteinsalzburg;H;1492
+181;183;Biogena;Salzburg;Salzburg;Supplements;biogena.com;@biogena;H;1492
+182;209;Pilates Werkstatt;Salzburg;Salzburg;Pilates;pilates-werkstatt.at;@pilateswerkstatt;M;1492
+183;210;bliss studio salzburg;Salzburg;Salzburg;Pilates+Yoga;blissstudio.at;@blissstudiosalzburg;M;1492
+184;212;Gala Reformer Pilates;Salzburg;Salzburg;Pilates;DOMAIN PRUEFEN (via eversports.at);@galareformerpilates;N;1492
+185;362;Fleur de lis Kosmetikinstitut;Salzburg;Salzburg;Beauty;fleurdelis-salzburg.com;@fleurdelissalzburg;M;1492
+186;363;Beauty Lady Diana;Salzburg;Salzburg;Beauty;beautyladydiana.com;@beautyladydiana;M;1492
+187;364;MOnB Cosmetics;Salzburg;Salzburg;Beauty;monb.at;@monbcosmetics;M;1492
+188;365;Kosmetik Ellis;Salzburg;Salzburg;Beauty;kosmetik-ellis.at;@kosmetikellis;N;1492
+189;366;Mario Krankl Friseurweltmeister;Salzburg;Salzburg;Friseur;DOMAIN PRUEFEN;@mariokrankl;M;1492
+190;211;Nalu Reformer Pilates;Salzburg;Salzburg Helix + Sued;Pilates;nalu-reformer.at;@nalureformer;M;1492
+191;58;Ebners Waldhof am See;Salzburg;Fuschl am See;Hotel+Spa;ebners-waldhof.at;@ebnerswaldhof;H;1519
+192;198;Spa Resort Therme Geinberg;Oberoesterreich;Geinberg;Spa;therme-geinberg.at;@thermegeinberg;M;1586
+193;177;Hotel Das Traunsee;Oberoesterreich;Traunkirchen;Hotel+Spa;dastraunsee.at;@dastraunsee;M;1662
+194;88;Villa Seilern Vital Resort;Oberoesterreich;Bad Ischl;Hotel+Spa;villaseilern.at;@villaseilern;H;1689
+195;351;Exclusiv Beauty Salon;Oberoesterreich;Bad Ischl;Beauty;DOMAIN PRUEFEN;@exclusivbeautysalon;M;1689
+196;68;Vivamayr Altaussee;Steiermark;Altaussee;Med-Spa;vivamayr.com;@vivamayr;H;1707
+197;260;Hotel Seevilla Altaussee;Steiermark;Altaussee;Hotel+Spa;seevilla.at;@hotelseevilla;H;1707
+198;69;Narzissen Vital Resort;Steiermark;Bad Aussee;Spa;narzissen-vital.at;@narzissenvitalresort;H;1712
+199;67;Schloss Pichlarn;Steiermark;Aigen im Ennstal;Hotel+Spa;schlosspichlarn.at;@schlosspichlarn;H;1750
+200;264;Hotel Schloss Thannegg;Steiermark;Groebming;Hotel;schloss-thannegg.at;@schlossthannegg;N;1778
+201;261;Hoeflehner Natur- und Wellnesshotel;Steiermark;Haus im Ennstal;Hotel+Spa;hoeflehner.com;@hoeflehner;H;1792
+202;169;Hotel Pichlmayrgut;Steiermark;Schladming;Hotel+Spa;pichlmayrgut.at;@pichlmayrgut;M;1801
+203;262;noa Schladming;Steiermark;Schladming;Hotel;noa-schladming.at;@noaschladming;N;1801
+204;263;Sporthotel Royer;Steiermark;Schladming;Hotel+Spa;royer.at;@sporthotelroyer;M;1801
+205;142;Das Seekarhaus;Salzburg;Obertauern;Hotel;seekarhaus.at;@seekarhaus;N;1826
+206;78;Hotel Hochschober;Kaernten;Turracher Hoehe;Hotel+Spa;hochschober.com;@hotelhochschober;H;1885
+207;79;Almdorf Seinerzeit;Kaernten;Patergassen;Hotel;almdorf.com;@almdorfseinerzeit;H;1896
+208;329;Hair & Beauty Studio Elisabeth Prutti;Steiermark;Judenburg;Friseur;DOMAIN PRUEFEN;@elisabethprutti;M;1988
+209;265;Schloss Gabelhofen;Steiermark;Fohnsdorf;Hotel;gabelhofen.at;@schlossgabelhofen;M;1993
+210;267;Hotel Steirerschloessl;Steiermark;Zeltweg;Hotel;steirerschloessl.at;@steirerschloessl;M;2000
+211;328;Viktoria Kosmetik;Steiermark;Zeltweg;Beauty;DOMAIN PRUEFEN;@viktoriakosmetik;N;2000
+212;266;GSchloessl Murtal;Steiermark;Grosslobming;Hotel;gschloessl-murtal.com;@gschloesslmurtal;M;2004
+213;327;AL Cosmetic;Steiermark;Leoben;Beauty;DOMAIN PRUEFEN;@alcosmetic;N;2049
+214;330;Kosmetik-Salon Brigitta;Steiermark;Kapfenberg;Beauty;DOMAIN PRUEFEN;@kosmetiksalonbrigitta;N;2071
+215;345;Amanda Kosmetik;Niederoesterreich;St Poelten;Beauty;DOMAIN PRUEFEN;@amandakosmetik;M;2190
+216;87;Schloss Duernstein;Niederoesterreich;Duernstein;Hotel;schloss.at;@schlossduernstein;H;2222
+217;348;Hairrichtn;Niederoesterreich;Wolfpassing;Friseur;DOMAIN PRUEFEN;@hairrichtn;M;2288
+218;180;Lebensquell Bad Zell;Oberoesterreich;Bad Zell;Hotel+Spa;lebensquell-badzell.at;@lebensquellbadzell;N;2346
+219;352;AusZeit Kosmetik;Oberoesterreich;Linz;Beauty;DOMAIN PRUEFEN;@auszeitkosmetik;M;2383
+220;353;Tamara Moestl Kosmetik;Oberoesterreich;Linz;Beauty;DOMAIN PRUEFEN;@tamaramoestl;M;2383
+221;354;Friseur Leitner;Oberoesterreich;Haid;Friseur;DOMAIN PRUEFEN;@friseurleitner;M;2398
+222;179;Hotel Guglwald;Oberoesterreich;Vorderweissenbach;Hotel+Spa;guglwald.at;@hotelguglwald;M;2445
+223;178;Aviva Hotel;Oberoesterreich;St Stefan am Walde;Hotel+Spa;aviva-hotel.at;@avivahotel;M;2453
+224;185;Sonnentor;Niederoesterreich;Sproegnitz;Bio-Lebensmittel;sonnentor.com;@sonnentor;H;2564
+225;86;Loisium Wine & Spa Langenlois;Niederoesterreich;Langenlois;Hotel+Spa;loisium.com;@loisium;H;2611
+226;174;Therme Laa Hotel & Spa;Niederoesterreich;Laa an der Thaya;Spa;therme-laa.at;@thermelaa;M;2691
+227;1;Hotel Sacher Wien;Wien;Wien;Hotel;sacher.com;@sacherhotels;H;2767
+228;7;Hotel Sans Souci Wien;Wien;Wien;Hotel;sanssouci-wien.com;@sanssouciwien;H;2767
+229;8;Grand Ferdinand;Wien;Wien;Hotel;grandferdinand.com;@grandferdinand;H;2767
+230;10;The Amauris Vienna;Wien;Wien;Hotel;theamaurisvienna.com;@theamaurisvienna;H;2767
+231;11;The Guesthouse Vienna;Wien;Wien;Hotel;theguesthouse.at;@theguesthousevienna;H;2767
+232;12;Hotel Altstadt Vienna;Wien;Wien;Hotel;altstadt.at;@altstadtvienna;H;2767
+233;13;Das Triest;Wien;Wien;Hotel;dastriest.at;@hoteldastriest;H;2767
+234;14;The Leo Grand;Wien;Wien;Hotel;theleogrand.com;@theleogrand;H;2767
+235;15;Grand Hotel Wien;Wien;Wien;Hotel;grandhotelwien.com;@grandhotelwien;H;2767
+236;16;Hotel Koenig von Ungarn;Wien;Wien;Hotel;kvu.at;@koenigvonungarn;H;2767
+237;18;Hotel Motto;Wien;Wien;Hotel;hotelmotto.at;@hotelmotto;H;2767
+238;220;Golden Tree Day Spa;Wien;Wien;Spa;vienna.tgt.eu.com;@goldentreespa;N;2767
+239;335;Viktoria Kamann;Wien;Wien;Beauty;DOMAIN PRUEFEN;@viktoriakamann;N;2767
+240;336;Mooi Beauty;Wien;Wien;Beauty;mooibeauty.at;@mooibeauty;N;2767
+241;337;Centella Spa;Wien;Wien;Beauty+Spa;centellaspa.at;@centellaspa;N;2767
+242;342;Ivaylas Beauty & Style;Wien;Wien;Beauty;ibunds.at;@ivaylasbeauty;N;2767
+243;343;The Bangs;Wien;Wien;Friseur;thebangs.at;@thebangs.vienna;M;2767
+244;93;Carola Claudia Staudinger Hair Spa;Wien;Wien 1010;Friseur;carolastaudinger.at;@carolaclaudiastaudinger;M;2767
+245;94;1st Beauty SPA;Wien;Wien 1010;Beauty;firstbeautyspa.at;@1stbeautyspa;N;2767
+246;97;HAIRBYPETER;Wien;Wien 1010;Friseur;hairbypeter.com;@hairbypeter;N;2767
+247;146;Hotel Lamee;Wien;Wien 1010;Hotel;lameehotel.com;@hotellamee;M;2767
+248;147;Hotel Topazz;Wien;Wien 1010;Hotel;lameehotel.com;@hoteltopazz;M;2767
+249;148;Hollmann Beletage;Wien;Wien 1010;Hotel;hollmann-beletage.at;@hollmannbeletage;M;2767
+250;154;Hotel Capricorno;Wien;Wien 1010;Hotel;schick-hotels.com;@schickhotels;N;2767
+251;160;Juvenis;Wien;Wien 1010;Aesthetik;juvenis.at;@juvenis.wien;M;2767
+252;333;Glamour Schoenheitsinstitut;Wien;Wien 1010;Beauty;glamour-institut.at;@glamourschoenheitsinstitut;M;2767
+253;334;b.well Garden;Wien;Wien 1010;Beauty+Spa;bwellgarden.at;@bwellgarden;M;2767
+254;338;4CCC City Cosmetics Culture;Wien;Wien 1010;Beauty;4ccc.at;@4ccc.wien;M;2767
+255;339;DermaHome;Wien;Wien 1010;Beauty;dermahome.at;@dermahome;M;2767
+256;344;Coiffeur Bohac;Wien;Wien 1010;Friseur;bohac.at;@coiffeurbohac;M;2767
+257;95;Individual Beauty;Wien;Wien 1010 + 1170;Beauty;individualbeauty.at;@individualbeauty;N;2767
+258;205;Pilatesbar;Wien;Wien 1010 Franz-Josefs-Kai;Pilates;pilatesbar.at;@pilatesbar.vienna;M;2767
+259;218;Aisawan Boutique Spa;Wien;Wien 1010 Gruenangergasse;Spa;aisawanspa.at;@aisawanspa;M;2767
+260;219;Taiga Spa;Wien;Wien 1010 Helferstorferstrasse;Spa;DOMAIN PRUEFEN;@taigaspa;N;2767
+261;202;MAE Studio Reformer;Wien;Wien 1010 Predigergasse;Pilates;maepilates.at;@maestudio.vienna;M;2767
+262;201;Pilates Boutique Vienna;Wien;Wien 1010 Rauhensteingasse;Pilates;pilatesboutiquevienna.at;@pilatesboutiquevienna;M;2767
+263;91;Beauty Embassy;Wien;Wien 1010 Spiegelgasse;Beauty;beauty-embassy.at;@beautyembassy;M;2767
+264;331;La Princessa Beauty;Wien;Wien 1020;Beauty;laprincessa.at;@laprincessa.beauty;H;2767
+265;207;Vigour Pilates;Wien;Wien 1020 LeopoldQuartier;Pilates;vigourpilates.at;@vigourpilates;M;2767
+266;96;Manju Beauty Vienna;Wien;Wien 1030;Beauty;manjubeautyvienna.at;@manjubeauty;N;2767
+267;204;Pilu Reformer Pilates;Wien;Wien 1040 Rechte Wienzeile;Pilates;pilu.at;@pilu.pilates;M;2767
+268;208;Pilatesfit Wien;Wien;Wien 1040 Schwindgasse;Pilates;DOMAIN PRUEFEN (via eversports.at);@pilatesfitwien;N;2767
+269;92;Saint Charles Hideaway;Wien;Wien 1060;Beauty+Spa;saint-charles.eu;@saintcharlesapothecary;M;2767
+270;149;Boutique Hotel Das Tyrol;Wien;Wien 1060;Hotel;das-tyrol.at;@hoteldastyrol;N;2767
+271;152;Hotel Beethoven Wien;Wien;Wien 1060;Hotel;hotel-beethoven.at;@hotelbeethovenwien;N;2767
+272;186;Saint Charles Apothecary;Wien;Wien 1060;Beauty+Supplements;saint-charles.eu;@saintcharlesapothecary;M;2767
+273;203;Reformer Atelier No1;Wien;Wien 1060 Koenigsegggasse;Pilates;reformeratelierno1.com;@reformeratelierno1;M;2767
+274;151;Hotel Gilbert;Wien;Wien 1070;Hotel;hotelgilbert.at;@hotelgilbert;M;2767
+275;155;Hotel Rathaus Wein & Design;Wien;Wien 1080;Hotel;hotel-rathaus-wien.at;@hotelrathauswien;N;2767
+276;99;KASA Academy;Wien;Wien 1090;Friseur;kasaacademy.at;@kasaacademy;N;2767
+277;150;Hotel Josefine;Wien;Wien 1090;Hotel;hoteljosefine.at;@hoteljosefine;M;2767
+278;341;Beauty Studio Bellissima;Wien;Wien 1090;Beauty;studio-bellissima.at;@studiobellissima;N;2767
+279;340;Luxus Rose Cosmetics;Wien;Wien 1100;Beauty;luxusrose.at;@luxusrose;M;2767
+280;332;Maintain Beauty;Wien;Wien 1120;Beauty;maintainbeauty.at;@maintainbeauty;M;2767
+281;159;Dr Edvin Turkof;Wien;Wien 1180;Aesthetik;turkof.com;@drturkof;N;2767
+282;158;Dr Artur Worseg;Wien;Wien 1190;Aesthetik;worseg.at;@drworseg;M;2767
+283;206;re:flow Studio Daringerhof;Wien;Wien 1190;Pilates;reflowstudio.at;@reflow.studio;M;2767
+284;98;Bundy Bundy;Wien;Wien mehrere Standorte;Friseur;bundybundy.com;@bundybundy;M;2767
+285;347;Aura Beauty Salon;Niederoesterreich;Wampersdorf;Beauty;DOMAIN PRUEFEN;@aurabeautysalon;N;2814
+286;173;Schloss Weikersdorf;Niederoesterreich;Baden;Hotel+Spa;schlossweikersdorf.at;@schlossweikersdorf;M;2836
+287;176;Grand Hotel Sauerhof;Niederoesterreich;Baden;Hotel;sauerhof.at;@grandhotelsauerhof;N;2836
+288;346;Beauty Bar Baden;Niederoesterreich;Baden;Beauty;DOMAIN PRUEFEN;@beautybarbaden;N;2836
+289;181;Vila Vita Pannonia;Burgenland;Pamhagen;Hotel+Spa;vilavitapannonia.at;@vilavitapannonia;M;2919
+290;349;Kosmetik Vital Studio Elke;Burgenland;Wulkaprodersdorf;Beauty;DOMAIN PRUEFEN;@vitalstudioelke;M;2967
+291;350;INTERCOIFFURE HOARSCHOARF;Burgenland;Horitschon;Friseur;hoarschoarf.at;@hoarschoarf;M;3000
+292;182;Das Eisenberg;Burgenland;Deutsch Schuetzen;Hotel;das-eisenberg.at;@daseisenberg;N;3070
+293;257;Thermenhof PuchasPLUS;Steiermark;Loipersdorf;Hotel+Spa;puchasplus.at;@puchasplus;M;3113
+294;258;Das Meister Hotel;Steiermark;Bad Loipersdorf;Hotel;das-meister.com;@dasmeisterhotel;N;3114
+295;252;Weingut Neumeister;Steiermark;Straden;Weingut;neumeister.cc;@weingutneumeister;H;3146
+296;255;Weingut Frauwallner;Steiermark;Straden;Weingut;frauwallner.com;@weingutfrauwallner;M;3146
+297;254;Schloss Kapfenstein Winkler-Hermaden;Steiermark;Kapfenstein;Hotel+Weingut;schloss-kapfenstein.at;@schlosskapfenstein;M;3160
+298;251;Vulcano Schinkenmanufaktur;Steiermark;Auersbach;Manufaktur;vulcano.at;@vulcanoschinken;H;3178
+299;246;Genusshotel Riegersburg;Steiermark;Riegersburg;Hotel;genusshotel-riegersburg.at;@genusshotelriegersburg;H;3186
+300;249;Zotter Schokoladenmanufaktur;Steiermark;Riegersburg;Manufaktur;zotter.at;@zotterschokolade;H;3186
+301;250;Goelles Manufaktur;Steiermark;Riegersburg;Manufaktur;goelles.at;@goellesmanufaktur;H;3186
+302;259;Schloss Obermayerhofen;Steiermark;Sebersdorf;Hotel;schloss-obermayerhofen.com;@schlossobermayerhofen;M;3211
+303;167;Hotel Steirerhof;Steiermark;Bad Waltersdorf;Hotel+Spa;hotelsteirerhof.at;@hotelsteirerhof;M;3215
+304;256;Quellenhotel Heiltherme Bad Waltersdorf;Steiermark;Bad Waltersdorf;Hotel+Spa;heiltherme.at;@heilthermebadwaltersdorf;M;3215
+305;66;Rogner Bad Blumau;Steiermark;Bad Blumau;Spa;blumau.com;@rognerbadblumau;H;3226
+306;83;Hotel & Spa Larimar;Burgenland;Stegersbach;Spa;larimarhotel.at;@hotellarimar;H;3238
+307;84;Reiters Reserve Finest Family;Burgenland;Bad Tatzmannsdorf;Hotel+Spa;reitersreserve.com;@reitersreserve;H;3265
+308;85;Avita Resort;Burgenland;Bad Tatzmannsdorf;Spa;avita.at;@avitaresort;H;3265
+309;184;Ringana;Steiermark;St Johann in der Haide;Beauty+Supplements;ringana.com;@ringana;H;3289
