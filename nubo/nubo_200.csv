@@ -1,0 +1,201 @@
+Nr;Name;Region;Ort;Kategorie;Website;Instagram;Konfidenz
+1;Hotel Sacher Wien;Wien;Wien;Hotel;sacher.com;@sacherhotels;H
+2;Park Hyatt Vienna;Wien;Wien;Hotel;hyatt.com;@parkhyattvienna;H
+3;Hotel Imperial;Wien;Wien;Hotel;imperialvienna.com;@hotelimperialvienna;H
+4;Hotel Bristol Wien;Wien;Wien;Hotel;bristolvienna.com;@hotelbristolvienna;H
+5;Rosewood Vienna;Wien;Wien;Hotel;rosewoodhotels.com;@rosewoodvienna;H
+6;Almanac Palais Vienna;Wien;Wien;Hotel;almanachotels.com;@almanacpalaisvienna;H
+7;Hotel Sans Souci Wien;Wien;Wien;Hotel;sanssouci-wien.com;@sanssouciwien;H
+8;Grand Ferdinand;Wien;Wien;Hotel;grandferdinand.com;@grandferdinand;H
+9;Palais Hansen Kempinski;Wien;Wien;Hotel;kempinski.com;@kempinskivienna;H
+10;The Amauris Vienna;Wien;Wien;Hotel;theamaurisvienna.com;@theamaurisvienna;H
+11;The Guesthouse Vienna;Wien;Wien;Hotel;theguesthouse.at;@theguesthousevienna;H
+12;Hotel Altstadt Vienna;Wien;Wien;Hotel;altstadt.at;@altstadtvienna;H
+13;Das Triest;Wien;Wien;Hotel;dastriest.at;@hoteldastriest;H
+14;The Leo Grand;Wien;Wien;Hotel;theleogrand.com;@theleogrand;H
+15;Grand Hotel Wien;Wien;Wien;Hotel;grandhotelwien.com;@grandhotelwien;H
+16;Hotel Koenig von Ungarn;Wien;Wien;Hotel;kvu.at;@koenigvonungarn;H
+17;Andaz Vienna Am Belvedere;Wien;Wien;Hotel;hyatt.com;@andazvienna;H
+18;Hotel Motto;Wien;Wien;Hotel;hotelmotto.at;@hotelmotto;H
+19;Hotel Stanglwirt;Tirol;Going am Wilden Kaiser;Hotel+Spa;stanglwirt.com;@stanglwirt;H
+20;Hotel Kitzhof Mountain Design Resort;Tirol;Kitzbuehel;Hotel;hotel-kitzhof.com;@hotelkitzhof;H
+21;Grand Tirolia Kitzbuehel;Tirol;Kitzbuehel;Hotel;grandtirolia.com;@grandtirolia;H
+22;Tennerhof Gourmet & Spa de Charme;Tirol;Kitzbuehel;Hotel;tennerhof.com;@tennerhof;H
+23;Hotel Schwarzer Adler Kitzbuehel;Tirol;Kitzbuehel;Hotel;adlerkitz.at;@schwarzeradlerkitzbuehel;H
+24;A-ROSA Kitzbuehel;Tirol;Kitzbuehel;Hotel;a-rosa.de;@arosakitzbuehel;H
+25;Hotel Jagdhof;Tirol;Neustift im Stubaital;Hotel+Spa;hotel-jagdhof.at;@relaischateaux.jagdhof;H
+26;Interalpen-Hotel Tyrol;Tirol;Telfs-Buchen;Hotel+Spa;interalpen.com;@interalpenhoteltyrol;H
+27;Astoria Resort Seefeld;Tirol;Seefeld;Hotel+Spa;astoria-seefeld.com;@astoriaresort;H
+28;Hotel Klosterbraeu Seefeld;Tirol;Seefeld;Hotel+Spa;klosterbraeu.com;@klosterbraeu;H
+29;Alpenresort Schwarz;Tirol;Mieming;Hotel+Spa;schwarz.at;@alpenresortschwarz;H
+30;Das Central Soelden;Tirol;Soelden;Hotel+Spa;central-soelden.at;@dascentralsoelden;H
+31;Die Krone Soelden;Tirol;Soelden;Hotel;krone-soelden.at;@diekronesoelden;H
+32;Bergland Design- und Wellnesshotel;Tirol;Soelden;Hotel+Spa;bergland-soelden.at;@berglandsoelden;H
+33;Aqua Dome Laengenfeld;Tirol;Laengenfeld;Spa;aqua-dome.at;@aquadometirol;H
+34;Nala Individuellhotel;Tirol;Innsbruck;Hotel;nala-hotel.at;@nalahotel;H
+35;aDLERS Hotel Innsbruck;Tirol;Innsbruck;Hotel;adlers-innsbruck.com;@adlershotel;H
+36;Schlosshotel Igls;Tirol;Igls;Hotel;schlosshotel-igls.com;@schlosshoteligls;H
+37;Hotel Post Lermoos;Tirol;Lermoos;Hotel+Spa;post-lermoos.at;@hotelpostlermoos;H
+38;Hotel Almhof Schneider;Vorarlberg;Lech am Arlberg;Hotel;almhof.at;@almhofschneider;H
+39;Aurelio Lech;Vorarlberg;Lech am Arlberg;Hotel+Spa;aureliolech.com;@aureliolech;H
+40;Hotel Arlberg Lech;Vorarlberg;Lech am Arlberg;Hotel;arlberghotel.at;@hotelarlberglech;H
+41;Burg Vital Resort Oberlech;Vorarlberg;Oberlech;Hotel+Spa;burgvitalresort.com;@burgvitalresort;H
+42;Severins The Alpine Retreat;Vorarlberg;Lech am Arlberg;Hotel+Spa;severins-lech.at;@severins_lech;H
+43;Hotel Sonnenburg Oberlech;Vorarlberg;Oberlech;Hotel;sonnenburg.at;@hotelsonnenburg;H
+44;Thurnhers Alpenhof;Vorarlberg;Zuers am Arlberg;Hotel+Spa;thurnhers-alpenhof.com;@thurnhersalpenhof;H
+45;Hotel Zuerserhof;Vorarlberg;Zuers am Arlberg;Hotel+Spa;zuerserhof.at;@zuerserhof;H
+46;Hotel Rote Wand;Vorarlberg;Lech-Zug;Hotel;rotewand.com;@rotewand;H
+47;Gasthof Post Lech;Vorarlberg;Lech am Arlberg;Hotel;postlech.com;@gasthofpostlech;H
+48;Hotel Goldener Berg;Vorarlberg;Oberlech;Hotel;goldenerberg.at;@hotelgoldenerberg;H
+49;Hotel Krone Lech;Vorarlberg;Lech am Arlberg;Hotel;kronelech.at;@hotelkronelech;H
+50;Hotel Sacher Salzburg;Salzburg;Salzburg;Hotel;sacher.com;@sacherhotels;H
+51;Hotel Goldener Hirsch;Salzburg;Salzburg;Hotel;goldenerhirschsalzburg.com;@goldenerhirschsalzburg;H
+52;Schloss Fuschl Resort & Spa;Salzburg;Hof bei Salzburg;Hotel+Spa;schlossfuschlsalzburg.com;@schlossfuschl;H
+53;Schloss Leopoldskron;Salzburg;Salzburg;Hotel;schloss-leopoldskron.com;@schlossleopoldskron;H
+54;Hotel Schloss Moenchstein;Salzburg;Salzburg;Hotel+Spa;monchstein.at;@schlossmoenchstein;H
+55;Hotel Bristol Salzburg;Salzburg;Salzburg;Hotel;bristol-salzburg.at;@hotelbristolsalzburg;H
+56;Arthotel Blaue Gans;Salzburg;Salzburg;Hotel;blauegans.at;@blauegans;H
+57;Hotel Stein;Salzburg;Salzburg;Hotel;hotelstein.at;@hotelsteinsalzburg;H
+58;Ebners Waldhof am See;Salzburg;Fuschl am See;Hotel+Spa;ebners-waldhof.at;@ebnerswaldhof;H
+59;Forsthofgut;Salzburg;Leogang;Hotel+Spa;forsthofgut.at;@forsthofgut;H
+60;Krallerhof;Salzburg;Leogang;Hotel+Spa;krallerhof.com;@krallerhof;H
+61;Puradies;Salzburg;Leogang;Hotel+Spa;puradies.com;@puradies;H
+62;Hotel Salzburgerhof;Salzburg;Zell am See;Hotel+Spa;salzburgerhof.at;@hotelsalzburgerhof;H
+63;Schloss Prielau;Salzburg;Zell am See;Hotel;prielau.at;@schlossprielau;H
+64;Hotel Edelweiss Grossarl;Salzburg;Grossarl;Hotel+Spa;edelweiss-grossarl.com;@edelweissgrossarl;H
+65;Gut Brandlhof;Salzburg;Saalfelden;Hotel+Spa;brandlhof.com;@gutbrandlhof;H
+66;Rogner Bad Blumau;Steiermark;Bad Blumau;Spa;blumau.com;@rognerbadblumau;H
+67;Schloss Pichlarn;Steiermark;Aigen im Ennstal;Hotel+Spa;schlosspichlarn.at;@schlosspichlarn;H
+68;Vivamayr Altaussee;Steiermark;Altaussee;Med-Spa;vivamayr.com;@vivamayr;H
+69;Narzissen Vital Resort;Steiermark;Bad Aussee;Spa;narzissen-vital.at;@narzissenvitalresort;H
+70;Hotel Das Weitzer;Steiermark;Graz;Hotel;weitzer.com;@hotelweitzer;H
+71;Grand Hotel Wiesler;Steiermark;Graz;Hotel;hotelwiesler.com;@grandhotelwiesler;H
+72;Schlossberghotel Graz;Steiermark;Graz;Hotel;schlossberghotel.at;@schlossberghotelgraz;H
+73;Loisium Wine & Spa Suedsteiermark;Steiermark;Ehrenhausen;Hotel+Spa;loisium.com;@loisium;H
+74;Falkensteiner Schlosshotel Velden;Kaernten;Velden am Woerthersee;Hotel+Spa;falkensteiner.com;@schlosshotelvelden;H
+75;Seeschloessl Velden;Kaernten;Velden am Woerthersee;Hotel;seeschloessl.at;@seeschloesslvelden;H
+76;Hotel Schloss Seefels;Kaernten;Poertschach;Hotel+Spa;seefels.at;@schlossseefels;H
+77;Werzers Hotel Resort;Kaernten;Poertschach;Hotel+Spa;werzers.at;@werzers;H
+78;Hotel Hochschober;Kaernten;Turracher Hoehe;Hotel+Spa;hochschober.com;@hotelhochschober;H
+79;Almdorf Seinerzeit;Kaernten;Patergassen;Hotel;almdorf.com;@almdorfseinerzeit;H
+80;Vivamayr Maria Woerth;Kaernten;Maria Woerth;Med-Spa;vivamayr.com;@vivamayr;H
+81;Original FX Mayr;Kaernten;Dellach am Woerthersee;Med-Spa;originalfxmayr.com;@originalfxmayr;H
+82;St Martins Therme & Lodge;Burgenland;Frauenkirchen;Spa;stmartins.at;@stmartinstherme;H
+83;Hotel & Spa Larimar;Burgenland;Stegersbach;Spa;larimarhotel.at;@hotellarimar;H
+84;Reiters Reserve Finest Family;Burgenland;Bad Tatzmannsdorf;Hotel+Spa;reitersreserve.com;@reitersreserve;H
+85;Avita Resort;Burgenland;Bad Tatzmannsdorf;Spa;avita.at;@avitaresort;H
+86;Loisium Wine & Spa Langenlois;Niederoesterreich;Langenlois;Hotel+Spa;loisium.com;@loisium;H
+87;Schloss Duernstein;Niederoesterreich;Duernstein;Hotel;schloss.at;@schlossduernstein;H
+88;Villa Seilern Vital Resort;Oberoesterreich;Bad Ischl;Hotel+Spa;villaseilern.at;@villaseilern;H
+89;Lanserhof Lans;Tirol;Lans;Med-Spa;lanserhof.com;@lanserhof;H
+90;Park Igls Medical Spa Resort;Tirol;Igls;Med-Spa;park-igls.at;@parkigls;H
+91;Beauty Embassy;Wien;Wien 1010 Spiegelgasse;Beauty;beauty-embassy.at;@beautyembassy;M
+92;Saint Charles Hideaway;Wien;Wien 1060;Beauty+Spa;saint-charles.eu;@saintcharlesapothecary;M
+93;Carola Claudia Staudinger Hair Spa;Wien;Wien 1010;Friseur;carolastaudinger.at;@carolaclaudiastaudinger;M
+94;1st Beauty SPA;Wien;Wien 1010;Beauty;firstbeautyspa.at;@1stbeautyspa;N
+95;Individual Beauty;Wien;Wien 1010 + 1170;Beauty;individualbeauty.at;@individualbeauty;N
+96;Manju Beauty Vienna;Wien;Wien 1030;Beauty;manjubeautyvienna.at;@manjubeauty;N
+97;HAIRBYPETER;Wien;Wien 1010;Friseur;hairbypeter.com;@hairbypeter;N
+98;Bundy Bundy;Wien;Wien mehrere Standorte;Friseur;bundybundy.com;@bundybundy;M
+99;KASA Academy;Wien;Wien 1090;Friseur;kasaacademy.at;@kasaacademy;N
+100;BABOR Beauty Spa Wien;Wien;Wien;Beauty;babor.com;@baborofficial;N
+101;Trofana Royal;Tirol;Ischgl;Hotel+Spa;trofana.at;@trofanaroyal;H
+102;Hotel Yscla;Tirol;Ischgl;Hotel;yscla.at;@hotelyscla;M
+103;Hotel Madlein;Tirol;Ischgl;Hotel+Spa;madlein.com;@hotelmadlein;M
+104;Hotel Elisabeth;Tirol;Ischgl;Hotel;hotel-elisabeth.at;@hotelelisabethischgl;M
+105;Hotel Post Ischgl;Tirol;Ischgl;Hotel;post-ischgl.at;@hotelpostischgl;M
+106;Schlosshotel Fiss;Tirol;Fiss;Hotel+Spa;schlosshotel-fiss.com;@schlosshotelfiss;M
+107;Hotel Cervosa;Tirol;Serfaus;Hotel+Spa;cervosa.com;@hotelcervosa;M
+108;Loewe & Baer;Tirol;Serfaus;Hotel;loewe-baer.at;@loeweundbaer;M
+109;Hotel Hochfirst;Tirol;Obergurgl;Hotel+Spa;hochfirst.com;@hotelhochfirst;M
+110;Top Hotel Hochgurgl;Tirol;Hochgurgl;Hotel+Spa;tophotelhochgurgl.com;@tophotelhochgurgl;M
+111;Hotel Edelweiss & Gurgl;Tirol;Obergurgl;Hotel;edelweiss-gurgl.com;@edelweissgurgl;N
+112;Stock Resort;Tirol;Finkenberg Zillertal;Hotel+Spa;stock.at;@stockresort;H
+113;Alpin Spa Hotel Tuxerhof;Tirol;Tux;Hotel+Spa;tuxerhof.at;@hoteltuxerhof;M
+114;Hotel Alpenhof Hintertux;Tirol;Hintertux;Hotel+Spa;alpenhof.at;@hotelalpenhof;N
+115;Das Kronthaler;Tirol;Achenkirch;Hotel+Spa;daskronthaler.com;@daskronthaler;H
+116;Posthotel Achenkirch;Tirol;Achenkirch;Hotel+Spa;posthotel.at;@posthotelachenkirch;H
+117;Entners am See;Tirol;Pertisau;Hotel+Spa;entners.at;@entnersamsee;M
+118;Hotel Schwarzbrunn;Tirol;Stans;Hotel+Spa;schwarzbrunn.at;@hotelschwarzbrunn;M
+119;Hotel Singer Sporthotel;Tirol;Berwang;Hotel+Spa;hotel-singer.at;@hotelsinger;N
+120;Laerchenhof Tirol;Tirol;Erpfendorf;Hotel+Spa;laerchenhof-tirol.at;@laerchenhoftirol;N
+121;Hotel Kaiserhof Kitzbuehel;Tirol;Kitzbuehel;Hotel+Spa;hotel-kaiserhof.at;@hotelkaiserhofkitzbuehel;M
+122;Hotel Rosengarten Taxacher;Tirol;Kirchberg;Hotel;rosengarten-taxacher.at;@rosengartentaxacher;M
+123;Sporthotel Igls;Tirol;Igls;Hotel;sporthotel-igls.com;@sporthoteligls;N
+124;Hotel Hirschen Schwarzenberg;Vorarlberg;Schwarzenberg;Hotel;hirschenschwarzenberg.at;@hirschenschwarzenberg;M
+125;Hotel Mohnenfluh;Vorarlberg;Oberlech;Hotel+Spa;mohnenfluh.com;@hotelmohnenfluh;M
+126;Hotel Montana Oberlech;Vorarlberg;Oberlech;Hotel;montanaoberlech.at;@hotelmontanaoberlech;N
+127;Pfefferkorns Hotel;Vorarlberg;Lech;Hotel;pfefferkorns.net;@pfefferkornshotel;M
+128;Hotel Auenhof;Vorarlberg;Lech;Hotel;auenhof.at;@hotelauenhof;N
+129;Hotel Schwaerzler;Vorarlberg;Bregenz;Hotel;hotel-schwaerzler.at;@hotelschwaerzler;N
+130;Hotel Weisses Kreuz;Vorarlberg;Bregenz;Hotel;hotelweisseskreuz.at;@hotelweisseskreuz;N
+131;Travel Charme Ifen Hotel;Vorarlberg;Hirschegg Kleinwalsertal;Hotel+Spa;travelcharme.com;@travelcharmehotels;M
+132;Haus Hirt;Salzburg;Bad Gastein;Hotel+Spa;haus-hirt.com;@haushirt;H
+133;Hotel Miramonte;Salzburg;Bad Gastein;Hotel+Spa;hotelmiramonte.com;@hotelmiramonte;H
+134;The Comodo;Salzburg;Bad Gastein;Hotel+Spa;thecomodo.com;@thecomodo;H
+135;Alpina Hotel Gastein;Salzburg;Bad Gastein;Hotel;alpina-gastein.com;@alpinagastein;N
+136;Mama Thresl;Salzburg;Leogang;Hotel;mamathresl.com;@mamathresl;H
+137;Hotel Riederalm;Salzburg;Leogang;Hotel+Spa;riederalm.com;@hotelriederalm;M
+138;Das Alpenhaus Kaprun;Salzburg;Kaprun;Hotel+Spa;dasalpenhaus.at;@dasalpenhaus;M
+139;Tauern Spa Zell am See-Kaprun;Salzburg;Kaprun;Spa;tauernspakaprun.com;@tauernspa;M
+140;Uebergossene Alm Resort;Salzburg;Dienten;Hotel+Spa;uebergossenealm.at;@uebergossenealm;M
+141;Hotel Nesslerhof;Salzburg;Grossarl;Hotel+Spa;nesslerhof.at;@hotelnesslerhof;M
+142;Das Seekarhaus;Salzburg;Obertauern;Hotel;seekarhaus.at;@seekarhaus;N
+143;Sendlhofers;Salzburg;Bad Hofgastein;Hotel+Spa;sendlhofers.at;@sendlhofers;M
+144;Schloss Mittersill;Salzburg;Mittersill;Hotel;schloss-mittersill.com;@schlossmittersill;M
+145;Hotel Salzburger Hof Leogang;Salzburg;Leogang;Hotel+Spa;salzburgerhof-leogang.at;@salzburgerhofleogang;N
+146;Hotel Lamee;Wien;Wien 1010;Hotel;lameehotel.com;@hotellamee;M
+147;Hotel Topazz;Wien;Wien 1010;Hotel;lameehotel.com;@hoteltopazz;M
+148;Hollmann Beletage;Wien;Wien 1010;Hotel;hollmann-beletage.at;@hollmannbeletage;M
+149;Boutique Hotel Das Tyrol;Wien;Wien 1060;Hotel;das-tyrol.at;@hoteldastyrol;N
+150;Hotel Josefine;Wien;Wien 1090;Hotel;hoteljosefine.at;@hoteljosefine;M
+151;Hotel Gilbert;Wien;Wien 1070;Hotel;hotelgilbert.at;@hotelgilbert;M
+152;Hotel Beethoven Wien;Wien;Wien 1060;Hotel;hotel-beethoven.at;@hotelbeethovenwien;N
+153;Ruby Lissi;Wien;Wien 1010;Hotel;ruby-hotels.com;@rubyhotels;M
+154;Hotel Capricorno;Wien;Wien 1010;Hotel;schick-hotels.com;@schickhotels;N
+155;Hotel Rathaus Wein & Design;Wien;Wien 1080;Hotel;hotel-rathaus-wien.at;@hotelrathauswien;N
+156;Max Brown 7th District;Wien;Wien 1070;Hotel;maxbrownhotels.com;@maxbrownhotels;M
+157;Therme Wien;Wien;Wien 1100;Spa;thermewien.at;@thermewien;H
+158;Dr Artur Worseg;Wien;Wien 1190;Aesthetik;worseg.at;@drworseg;M
+159;Dr Edvin Turkof;Wien;Wien 1180;Aesthetik;turkof.com;@drturkof;N
+160;Juvenis;Wien;Wien 1010;Aesthetik;juvenis.at;@juvenis.wien;M
+161;Lakes Hotel & Spa;Kaernten;Poertschach;Hotel+Spa;lakes-hotel.com;@lakeshotel;M
+162;Schloss Leonstain;Kaernten;Poertschach;Hotel;leonstain.at;@schlossleonstain;M
+163;Seehotel Hubertushof;Kaernten;Velden;Hotel;hubertushof.cc;@seehotelhubertushof;N
+164;Warmbaderhof;Kaernten;Villach;Hotel+Spa;warmbaderhof.com;@warmbaderhof;M
+165;Hotel Carinthia Velden;Kaernten;Velden;Hotel;carinthia.at;@hotelcarinthia;N
+166;Der Daberer Biohotel;Kaernten;Dellach im Gailtal;Hotel+Spa;biohotel-daberer.at;@derdaberer;M
+167;Hotel Steirerhof;Steiermark;Bad Waltersdorf;Hotel+Spa;hotelsteirerhof.at;@hotelsteirerhof;M
+168;Falkensteiner Therme Bad Waltersdorf;Steiermark;Bad Waltersdorf;Spa;falkensteiner.com;@falkensteiner;M
+169;Hotel Pichlmayrgut;Steiermark;Schladming;Hotel+Spa;pichlmayrgut.at;@pichlmayrgut;M
+170;Sattlerhof Weingut & Hotel;Steiermark;Gamlitz;Hotel;sattlerhof.at;@sattlerhof;M
+171;Weingut Polz;Steiermark;Spielfeld;Weingut;polz.co.at;@weingutpolz;M
+172;Hotel Gollner;Steiermark;Graz;Hotel;hotelgollner.at;@hotelgollner;N
+173;Schloss Weikersdorf;Niederoesterreich;Baden;Hotel+Spa;schlossweikersdorf.at;@schlossweikersdorf;M
+174;Therme Laa Hotel & Spa;Niederoesterreich;Laa an der Thaya;Spa;therme-laa.at;@thermelaa;M
+175;Steigenberger Hotel & Spa Krems;Niederoesterreich;Krems;Hotel+Spa;hrewards.com;@steigenbergerhotels;M
+176;Grand Hotel Sauerhof;Niederoesterreich;Baden;Hotel;sauerhof.at;@grandhotelsauerhof;N
+177;Hotel Das Traunsee;Oberoesterreich;Traunkirchen;Hotel+Spa;dastraunsee.at;@dastraunsee;M
+178;Aviva Hotel;Oberoesterreich;St Stefan am Walde;Hotel+Spa;aviva-hotel.at;@avivahotel;M
+179;Hotel Guglwald;Oberoesterreich;Vorderweissenbach;Hotel+Spa;guglwald.at;@hotelguglwald;M
+180;Lebensquell Bad Zell;Oberoesterreich;Bad Zell;Hotel+Spa;lebensquell-badzell.at;@lebensquellbadzell;N
+181;Vila Vita Pannonia;Burgenland;Pamhagen;Hotel+Spa;vilavitapannonia.at;@vilavitapannonia;M
+182;Das Eisenberg;Burgenland;Deutsch Schuetzen;Hotel;das-eisenberg.at;@daseisenberg;N
+183;Biogena;Salzburg;Salzburg;Supplements;biogena.com;@biogena;H
+184;Ringana;Steiermark;St Johann in der Haide;Beauty+Supplements;ringana.com;@ringana;H
+185;Sonnentor;Niederoesterreich;Sproegnitz;Bio-Lebensmittel;sonnentor.com;@sonnentor;H
+186;Saint Charles Apothecary;Wien;Wien 1060;Beauty+Supplements;saint-charles.eu;@saintcharlesapothecary;M
+187;Hotel Schloss Seggau;Steiermark;Leibnitz;Hotel;seggau.com;@schlossseggau;M
+188;Gradonna Mountain Resort;Tirol;Kals am Grossglockner;Hotel+Spa;gradonna.at;@gradonna;M
+189;Alpenhotel Kitzbuehel am Schwarzsee;Tirol;Kitzbuehel;Hotel;alpenhotel-kitzbuehel.at;@alpenhotelkitzbuehel;N
+190;Hotel Zur Tenne;Tirol;Kitzbuehel;Hotel;hotelzurtenne.com;@hotelzurtenne;M
+191;Boutiquehotel Schwarzer Adler;Tirol;Innsbruck;Hotel;schwarzeradler-innsbruck.com;@schwarzeradlerinnsbruck;N
+192;Hotel Goldener Adler Innsbruck;Tirol;Innsbruck;Hotel;goldeneradler.com;@goldeneradlerinnsbruck;M
+193;Grand Hotel Europa Innsbruck;Tirol;Innsbruck;Hotel;grandhoteleuropa.at;@grandhoteleuropa;N
+194;Hotel Jagdhaus Monzabon;Vorarlberg;Lech;Hotel;monzabon.at;@jagdhausmonzabon;N
+195;Hotel Arlberg Stuben;Vorarlberg;Stuben;Hotel;arlberg-stuben.at;@arlbergstuben;N
+196;Hotel Theresa;Tirol;Zell im Zillertal;Hotel+Spa;theresa.at;@hoteltheresa;M
+197;Das Sieben;Tirol;Bad Haering;Hotel+Spa;dassieben.at;@dassieben;N
+198;Spa Resort Therme Geinberg;Oberoesterreich;Geinberg;Spa;therme-geinberg.at;@thermegeinberg;M
+199;Hotel Schwarzer Adler Sankt Anton;Tirol;St Anton am Arlberg;Hotel;schwarzeradler.com;@schwarzeradlerstanton;N
+200;Hotel Mooser St Anton;Tirol;St Anton am Arlberg;Hotel+Spa;hotelmooser.com;@hotelmooser;M
