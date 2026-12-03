@@ -1,0 +1,101 @@
+Nr;Name;Gruppe;Bedeutung/Wurzel;Status
+1;Zirbel;Alpin AT;Zirbelkiefer - der Duft jeder Luxus-Alpensuite;A
+2;Zirbo;Alpin AT;Zirbe, Nubo-Klangfamilie;A
+3;Arvenis;Alpin AT;Arve (Zirbe), latinisiert;A
+4;Arvio;Alpin AT;Arve, weicher Auslaut;A
+5;Gentia;Alpin AT;Gentiana - der Enzian;A
+6;Enzio;Alpin AT;Enzian, maennlich-kurz;A
+7;Steira;Alpin AT;Steiermark, waermer als Styria;A
+8;Steiga;Alpin AT;Steig, Aufstieg;A
+9;Larixa;Alpin AT;Larix - die Laerche;A
+10;Alpis;Alpin AT;Alpen, Genitivform;A
+11;Alpio;Alpin AT;Alpen, Nubo-Klang;B
+12;Firna;Alpin AT;Firn - verdichteter Hochgebirgsschnee;A
+13;Zinna;Alpin AT;Zinne - Gipfelzacke;A
+14;Hoamat;Alpin AT;Heimat im Dialekt - maximal oesterreichisch;A
+15;Edelen;Alpin AT;edel, veredeln;A
+16;Almis;Alpin AT;Alm;A
+17;Monta;Alpin AT;mons - Berg;B
+18;Lodena;Alpin AT;Loden - Stoff des oesterr. Adels;A
+19;Nuvara;Wolke;nubes/nuvola - direkte Nubo-Schwester;A
+20;Nuvelo;Wolke;nuvola, weich;A
+21;Nuvio;Wolke;Nubo-Kontraktion;A
+22;Nubela;Wolke;nebula - Nebel;A
+23;Cirro;Wolke;Cirrus - hoechste Wolkenschicht;A
+24;Cumulo;Wolke;Cumulus, auch cumulare = anhaeufen;A
+25;Etera;Wolke;aether - Himmelsluft;A
+26;Levia;Wolke;levis - leicht;A
+27;Volara;Wolke;volare - fliegen;A
+28;Velara;Zugang;velare - verhuellen, Diskretion;A
+29;Anelo;Zugang;anello - der Ring, geschlossener Kreis;A
+30;Limena;Zugang;limen - die Schwelle;A
+31;Varco;Zugang;varco - Durchgang;A
+32;Soglia;Zugang;soglia - Schwelle;A
+33;Insegna;Zugang;insegna - Zeichen, Hauszeichen;A
+34;Enclava;Zugang;Enklave - abgeschlossener Raum;A
+35;Orvio;Zugang;Kunstwort, offener Klang;B
+36;Vertia;Zugang;vertex - Scheitelpunkt;A
+37;Aurelo;Licht;aureus - golden;A
+38;Aurata;Licht;aurata - die Verguldete;A
+39;Aurio;Licht;aurum - Gold;A
+40;Albio;Licht;albus - weiss, klar;A
+41;Solin;Licht;sol - Sonne;A
+42;Lucera;Licht;lucere - leuchten;A
+43;Doreo;Licht;dorato - verguldet;A
+44;Sereno;Licht;sereno - heiter, klar;A
+45;Vespro;Licht;Vesper - die goldene Stunde;A
+46;Faveo;Licht;favere - gewogen sein, beguenstigen;A
+47;Nitida;Licht;nitidus - glaenzend, gepflegt;A
+48;Oriso;Licht;oriri - aufgehen;A
+49;Ospia;Gastlichkeit;ospite - der Gast;A
+50;Ospito;Gastlichkeit;ospitare - bewirten;A
+51;Hospea;Gastlichkeit;hospes - Gast und Gastgeber zugleich;A
+52;Accolo;Gastlichkeit;accogliere - aufnehmen;A
+53;Convia;Gastlichkeit;convivium - das Gastmahl;A
+54;Veniva;Gastlichkeit;benvenuto - willkommen;A
+55;Fidera;Gastlichkeit;fides - Vertrauen;A
+56;Sodalo;Gastlichkeit;sodalis - Gefaehrte im Bund;A
+57;Casala;Gastlichkeit;casa - das Haus;A
+58;Villara;Gastlichkeit;villa;A
+59;Herda;Gastlichkeit;Herd - der Mittelpunkt des Hauses;A
+60;Serlio;Gastlichkeit;Kunstwort, serenitas-Anklang;A
+61;Ombria;Gastlichkeit;ombra - Schatten, Kuehle;A
+62;Curato;Auswahl;curare - kuratieren;A
+63;Eletta;Auswahl;eletta - die Auserwaehlte;A
+64;Eletto;Auswahl;eletto - auserwaehlt;A
+65;Scelta;Auswahl;scelta - die Wahl;A
+66;Pregia;Auswahl;pregio - Wert, Kostbarkeit;A
+67;Raro;Auswahl;rarus - selten;A
+68;Merita;Auswahl;meritum - das Verdienst;A
+69;Lecta;Auswahl;lecta - ausgelesen;A
+70;Luvera;Auswahl;Kunstwort, lux-Anklang;A
+71;Siora;Klang;venez. siora - die Dame;A
+72;Tavio;Klang;Kunstwort, offen und kurz;A
+73;Elvora;Klang;Kunstwort, weiblich-elegant;A
+74;Orova;Klang;oro - Gold, slawischer Auslaut;A
+75;Ravella;Klang;Kunstwort, Ravello-Anklang;A
+76;Mirello;Klang;mirare - bewundern;A
+77;Lunara;Klang;luna - Mond;A
+78;Serano;Klang;sera - der Abend;A
+79;Carvo;Klang;Kunstwort, hart-elegant;A
+80;Nerio;Klang;roem. Goettin der Tapferkeit;B
+81;Alvio;Klang;Kunstwort, weich;B
+82;Kalvio;Klang;Kunstwort;A
+83;Nelvio;Klang;Kunstwort;A
+84;Elvio;Klang;ital. Vorname, Sonne;B
+85;Ivora;Klang;ivoire - Elfenbein;A
+86;Lervia;Klang;Kunstwort;A
+87;Salvio;Klang;salvus - heil, unversehrt;B
+88;Torvia;Klang;Kunstwort;A
+89;Amoria;Klang;amor;A
+90;Esvia;Klang;Kunstwort;A
+91;Fenora;Klang;Kunstwort;A
+92;Galvia;Klang;Kunstwort;A
+93;Isora;Klang;isola - die Insel;A
+94;Lavira;Klang;Kunstwort;A
+95;Novira;Klang;novus - neu;A
+96;Savira;Klang;sapere - wissen, Geschmack haben;A
+97;Urvia;Klang;Kunstwort;A
+98;Sorvia;Klang;Kunstwort;A
+99;Talvia;Klang;Kunstwort;B
+100;Oselo;Klang;Kunstwort, weich;A
