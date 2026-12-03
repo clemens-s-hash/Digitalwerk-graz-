@@ -1,13 +1,7 @@
 Nr;Name;Region;Ort;Kategorie;Website;Instagram;Konfidenz
 1;Hotel Sacher Wien;Wien;Wien;Hotel;sacher.com;@sacherhotels;H
-2;Park Hyatt Vienna;Wien;Wien;Hotel;hyatt.com;@parkhyattvienna;H
-3;Hotel Imperial;Wien;Wien;Hotel;imperialvienna.com;@hotelimperialvienna;H
-4;Hotel Bristol Wien;Wien;Wien;Hotel;bristolvienna.com;@hotelbristolvienna;H
-5;Rosewood Vienna;Wien;Wien;Hotel;rosewoodhotels.com;@rosewoodvienna;H
-6;Almanac Palais Vienna;Wien;Wien;Hotel;almanachotels.com;@almanacpalaisvienna;H
 7;Hotel Sans Souci Wien;Wien;Wien;Hotel;sanssouci-wien.com;@sanssouciwien;H
 8;Grand Ferdinand;Wien;Wien;Hotel;grandferdinand.com;@grandferdinand;H
-9;Palais Hansen Kempinski;Wien;Wien;Hotel;kempinski.com;@kempinskivienna;H
 10;The Amauris Vienna;Wien;Wien;Hotel;theamaurisvienna.com;@theamaurisvienna;H
 11;The Guesthouse Vienna;Wien;Wien;Hotel;theguesthouse.at;@theguesthousevienna;H
 12;Hotel Altstadt Vienna;Wien;Wien;Hotel;altstadt.at;@altstadtvienna;H
@@ -15,14 +9,11 @@ Nr;Name;Region;Ort;Kategorie;Website;Instagram;Konfidenz
 14;The Leo Grand;Wien;Wien;Hotel;theleogrand.com;@theleogrand;H
 15;Grand Hotel Wien;Wien;Wien;Hotel;grandhotelwien.com;@grandhotelwien;H
 16;Hotel Koenig von Ungarn;Wien;Wien;Hotel;kvu.at;@koenigvonungarn;H
-17;Andaz Vienna Am Belvedere;Wien;Wien;Hotel;hyatt.com;@andazvienna;H
 18;Hotel Motto;Wien;Wien;Hotel;hotelmotto.at;@hotelmotto;H
 19;Hotel Stanglwirt;Tirol;Going am Wilden Kaiser;Hotel+Spa;stanglwirt.com;@stanglwirt;H
 20;Hotel Kitzhof Mountain Design Resort;Tirol;Kitzbuehel;Hotel;hotel-kitzhof.com;@hotelkitzhof;H
-21;Grand Tirolia Kitzbuehel;Tirol;Kitzbuehel;Hotel;grandtirolia.com;@grandtirolia;H
 22;Tennerhof Gourmet & Spa de Charme;Tirol;Kitzbuehel;Hotel;tennerhof.com;@tennerhof;H
 23;Hotel Schwarzer Adler Kitzbuehel;Tirol;Kitzbuehel;Hotel;adlerkitz.at;@schwarzeradlerkitzbuehel;H
-24;A-ROSA Kitzbuehel;Tirol;Kitzbuehel;Hotel;a-rosa.de;@arosakitzbuehel;H
 25;Hotel Jagdhof;Tirol;Neustift im Stubaital;Hotel+Spa;hotel-jagdhof.at;@relaischateaux.jagdhof;H
 26;Interalpen-Hotel Tyrol;Tirol;Telfs-Buchen;Hotel+Spa;interalpen.com;@interalpenhoteltyrol;H
 27;Astoria Resort Seefeld;Tirol;Seefeld;Hotel+Spa;astoria-seefeld.com;@astoriaresort;H
@@ -49,8 +40,6 @@ Nr;Name;Region;Ort;Kategorie;Website;Instagram;Konfidenz
 48;Hotel Goldener Berg;Vorarlberg;Oberlech;Hotel;goldenerberg.at;@hotelgoldenerberg;H
 49;Hotel Krone Lech;Vorarlberg;Lech am Arlberg;Hotel;kronelech.at;@hotelkronelech;H
 50;Hotel Sacher Salzburg;Salzburg;Salzburg;Hotel;sacher.com;@sacherhotels;H
-51;Hotel Goldener Hirsch;Salzburg;Salzburg;Hotel;goldenerhirschsalzburg.com;@goldenerhirschsalzburg;H
-52;Schloss Fuschl Resort & Spa;Salzburg;Hof bei Salzburg;Hotel+Spa;schlossfuschlsalzburg.com;@schlossfuschl;H
 53;Schloss Leopoldskron;Salzburg;Salzburg;Hotel;schloss-leopoldskron.com;@schlossleopoldskron;H
 54;Hotel Schloss Moenchstein;Salzburg;Salzburg;Hotel+Spa;monchstein.at;@schlossmoenchstein;H
 55;Hotel Bristol Salzburg;Salzburg;Salzburg;Hotel;bristol-salzburg.at;@hotelbristolsalzburg;H
@@ -72,7 +61,6 @@ Nr;Name;Region;Ort;Kategorie;Website;Instagram;Konfidenz
 71;Grand Hotel Wiesler;Steiermark;Graz;Hotel;hotelwiesler.com;@grandhotelwiesler;H
 72;Schlossberghotel Graz;Steiermark;Graz;Hotel;schlossberghotel.at;@schlossberghotelgraz;H
 73;Loisium Wine & Spa Suedsteiermark;Steiermark;Ehrenhausen;Hotel+Spa;loisium.com;@loisium;H
-74;Falkensteiner Schlosshotel Velden;Kaernten;Velden am Woerthersee;Hotel+Spa;falkensteiner.com;@schlosshotelvelden;H
 75;Seeschloessl Velden;Kaernten;Velden am Woerthersee;Hotel;seeschloessl.at;@seeschloesslvelden;H
 76;Hotel Schloss Seefels;Kaernten;Poertschach;Hotel+Spa;seefels.at;@schlossseefels;H
 77;Werzers Hotel Resort;Kaernten;Poertschach;Hotel+Spa;werzers.at;@werzers;H
@@ -80,7 +68,6 @@ Nr;Name;Region;Ort;Kategorie;Website;Instagram;Konfidenz
 79;Almdorf Seinerzeit;Kaernten;Patergassen;Hotel;almdorf.com;@almdorfseinerzeit;H
 80;Vivamayr Maria Woerth;Kaernten;Maria Woerth;Med-Spa;vivamayr.com;@vivamayr;H
 81;Original FX Mayr;Kaernten;Dellach am Woerthersee;Med-Spa;originalfxmayr.com;@originalfxmayr;H
-82;St Martins Therme & Lodge;Burgenland;Frauenkirchen;Spa;stmartins.at;@stmartinstherme;H
 83;Hotel & Spa Larimar;Burgenland;Stegersbach;Spa;larimarhotel.at;@hotellarimar;H
 84;Reiters Reserve Finest Family;Burgenland;Bad Tatzmannsdorf;Hotel+Spa;reitersreserve.com;@reitersreserve;H
 85;Avita Resort;Burgenland;Bad Tatzmannsdorf;Spa;avita.at;@avitaresort;H
@@ -98,7 +85,6 @@ Nr;Name;Region;Ort;Kategorie;Website;Instagram;Konfidenz
 97;HAIRBYPETER;Wien;Wien 1010;Friseur;hairbypeter.com;@hairbypeter;N
 98;Bundy Bundy;Wien;Wien mehrere Standorte;Friseur;bundybundy.com;@bundybundy;M
 99;KASA Academy;Wien;Wien 1090;Friseur;kasaacademy.at;@kasaacademy;N
-100;BABOR Beauty Spa Wien;Wien;Wien;Beauty;babor.com;@baborofficial;N
 101;Trofana Royal;Tirol;Ischgl;Hotel+Spa;trofana.at;@trofanaroyal;H
 102;Hotel Yscla;Tirol;Ischgl;Hotel;yscla.at;@hotelyscla;M
 103;Hotel Madlein;Tirol;Ischgl;Hotel+Spa;madlein.com;@hotelmadlein;M
@@ -129,7 +115,6 @@ Nr;Name;Region;Ort;Kategorie;Website;Instagram;Konfidenz
 128;Hotel Auenhof;Vorarlberg;Lech;Hotel;auenhof.at;@hotelauenhof;N
 129;Hotel Schwaerzler;Vorarlberg;Bregenz;Hotel;hotel-schwaerzler.at;@hotelschwaerzler;N
 130;Hotel Weisses Kreuz;Vorarlberg;Bregenz;Hotel;hotelweisseskreuz.at;@hotelweisseskreuz;N
-131;Travel Charme Ifen Hotel;Vorarlberg;Hirschegg Kleinwalsertal;Hotel+Spa;travelcharme.com;@travelcharmehotels;M
 132;Haus Hirt;Salzburg;Bad Gastein;Hotel+Spa;haus-hirt.com;@haushirt;H
 133;Hotel Miramonte;Salzburg;Bad Gastein;Hotel+Spa;hotelmiramonte.com;@hotelmiramonte;H
 134;The Comodo;Salzburg;Bad Gastein;Hotel+Spa;thecomodo.com;@thecomodo;H
@@ -151,11 +136,8 @@ Nr;Name;Region;Ort;Kategorie;Website;Instagram;Konfidenz
 150;Hotel Josefine;Wien;Wien 1090;Hotel;hoteljosefine.at;@hoteljosefine;M
 151;Hotel Gilbert;Wien;Wien 1070;Hotel;hotelgilbert.at;@hotelgilbert;M
 152;Hotel Beethoven Wien;Wien;Wien 1060;Hotel;hotel-beethoven.at;@hotelbeethovenwien;N
-153;Ruby Lissi;Wien;Wien 1010;Hotel;ruby-hotels.com;@rubyhotels;M
 154;Hotel Capricorno;Wien;Wien 1010;Hotel;schick-hotels.com;@schickhotels;N
 155;Hotel Rathaus Wein & Design;Wien;Wien 1080;Hotel;hotel-rathaus-wien.at;@hotelrathauswien;N
-156;Max Brown 7th District;Wien;Wien 1070;Hotel;maxbrownhotels.com;@maxbrownhotels;M
-157;Therme Wien;Wien;Wien 1100;Spa;thermewien.at;@thermewien;H
 158;Dr Artur Worseg;Wien;Wien 1190;Aesthetik;worseg.at;@drworseg;M
 159;Dr Edvin Turkof;Wien;Wien 1180;Aesthetik;turkof.com;@drturkof;N
 160;Juvenis;Wien;Wien 1010;Aesthetik;juvenis.at;@juvenis.wien;M
@@ -166,14 +148,12 @@ Nr;Name;Region;Ort;Kategorie;Website;Instagram;Konfidenz
 165;Hotel Carinthia Velden;Kaernten;Velden;Hotel;carinthia.at;@hotelcarinthia;N
 166;Der Daberer Biohotel;Kaernten;Dellach im Gailtal;Hotel+Spa;biohotel-daberer.at;@derdaberer;M
 167;Hotel Steirerhof;Steiermark;Bad Waltersdorf;Hotel+Spa;hotelsteirerhof.at;@hotelsteirerhof;M
-168;Falkensteiner Therme Bad Waltersdorf;Steiermark;Bad Waltersdorf;Spa;falkensteiner.com;@falkensteiner;M
 169;Hotel Pichlmayrgut;Steiermark;Schladming;Hotel+Spa;pichlmayrgut.at;@pichlmayrgut;M
 170;Sattlerhof Weingut & Hotel;Steiermark;Gamlitz;Hotel;sattlerhof.at;@sattlerhof;M
 171;Weingut Polz;Steiermark;Spielfeld;Weingut;polz.co.at;@weingutpolz;M
 172;Hotel Gollner;Steiermark;Graz;Hotel;hotelgollner.at;@hotelgollner;N
 173;Schloss Weikersdorf;Niederoesterreich;Baden;Hotel+Spa;schlossweikersdorf.at;@schlossweikersdorf;M
 174;Therme Laa Hotel & Spa;Niederoesterreich;Laa an der Thaya;Spa;therme-laa.at;@thermelaa;M
-175;Steigenberger Hotel & Spa Krems;Niederoesterreich;Krems;Hotel+Spa;hrewards.com;@steigenbergerhotels;M
 176;Grand Hotel Sauerhof;Niederoesterreich;Baden;Hotel;sauerhof.at;@grandhotelsauerhof;N
 177;Hotel Das Traunsee;Oberoesterreich;Traunkirchen;Hotel+Spa;dastraunsee.at;@dastraunsee;M
 178;Aviva Hotel;Oberoesterreich;St Stefan am Walde;Hotel+Spa;aviva-hotel.at;@avivahotel;M
@@ -199,3 +179,23 @@ Nr;Name;Region;Ort;Kategorie;Website;Instagram;Konfidenz
 198;Spa Resort Therme Geinberg;Oberoesterreich;Geinberg;Spa;therme-geinberg.at;@thermegeinberg;M
 199;Hotel Schwarzer Adler Sankt Anton;Tirol;St Anton am Arlberg;Hotel;schwarzeradler.com;@schwarzeradlerstanton;N
 200;Hotel Mooser St Anton;Tirol;St Anton am Arlberg;Hotel+Spa;hotelmooser.com;@hotelmooser;M
+201;Pilates Boutique Vienna;Wien;Wien 1010 Rauhensteingasse;Pilates;pilatesboutiquevienna.at;@pilatesboutiquevienna;M
+202;MAE Studio Reformer;Wien;Wien 1010 Predigergasse;Pilates;maepilates.at;@maestudio.vienna;M
+203;Reformer Atelier No1;Wien;Wien 1060 Koenigsegggasse;Pilates;reformeratelierno1.com;@reformeratelierno1;M
+204;Pilu Reformer Pilates;Wien;Wien 1040 Rechte Wienzeile;Pilates;pilu.at;@pilu.pilates;M
+205;Pilatesbar;Wien;Wien 1010 Franz-Josefs-Kai;Pilates;pilatesbar.at;@pilatesbar.vienna;M
+206;re:flow Studio Daringerhof;Wien;Wien 1190;Pilates;reflowstudio.at;@reflow.studio;M
+207;Vigour Pilates;Wien;Wien 1020 LeopoldQuartier;Pilates;vigourpilates.at;@vigourpilates;M
+208;Pilatesfit Wien;Wien;Wien 1040 Schwindgasse;Pilates;DOMAIN PRUEFEN (via eversports.at);@pilatesfitwien;N
+209;Pilates Werkstatt;Salzburg;Salzburg;Pilates;pilates-werkstatt.at;@pilateswerkstatt;M
+210;bliss studio salzburg;Salzburg;Salzburg;Pilates+Yoga;blissstudio.at;@blissstudiosalzburg;M
+211;Nalu Reformer Pilates;Salzburg;Salzburg Helix + Sued;Pilates;nalu-reformer.at;@nalureformer;M
+212;Gala Reformer Pilates;Salzburg;Salzburg;Pilates;DOMAIN PRUEFEN (via eversports.at);@galareformerpilates;N
+213;Myndflow Pilates Studios;Tirol;Innsbruck + Schwaz;Pilates;myndflow-studios.at;@myndflow.studios;M
+214;FORM Premium Pilates;Tirol;Innsbruck;Pilates;form-studio.at;@form.studio.innsbruck;M
+215;ella Reformer Pilates;Tirol;Innsbruck Innrain;Pilates;DOMAIN PRUEFEN;@ella.reformer;N
+216;PILATES HOME;Steiermark;Graz Altstadt;Pilates;thepilateshome.com;@thepilateshome;M
+217;PILATESNESS Studios;Steiermark;Graz;Pilates;DOMAIN PRUEFEN (via eversports.at);@pilatesness;N
+218;Aisawan Boutique Spa;Wien;Wien 1010 Gruenangergasse;Spa;aisawanspa.at;@aisawanspa;M
+219;Taiga Spa;Wien;Wien 1010 Helferstorferstrasse;Spa;DOMAIN PRUEFEN;@taigaspa;N
+220;Golden Tree Day Spa;Wien;Wien;Spa;vienna.tgt.eu.com;@goldentreespa;N
