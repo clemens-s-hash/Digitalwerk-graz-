@@ -1,0 +1,526 @@
+id;Name;Region;Ort;Kategorie;Website;Instagram;K;Status
+M70;Hotel Das Weitzer;Steiermark;Graz;Hotel;weitzer.com;@hotelweitzer;H;OK_USER
+M71;Grand Hotel Wiesler;Steiermark;Graz;Hotel;hotelwiesler.com;@grandhotelwiesler;H;OK_USER
+M72;Schlossberghotel Graz;Steiermark;Graz;Hotel;schlossberghotel.at;@schlossberghotelgraz;H;OK_USER
+M172;Hotel Gollner;Steiermark;Graz;Hotel;hotelgollner.at;@hotelgollner;N;OK_USER
+M217;PILATESNESS Studios;Steiermark;Graz;Pilates;;@pilatesness;N;OK_USER
+M241;Palais-Hotel Erzherzog Johann;Steiermark;Graz;Hotel;erzherzog-johann.com;@erzherzogjohann;M;OK_USER
+M242;Hotel Daniel Graz;Steiermark;Graz;Hotel;hoteldaniel.com;@hoteldaniel;M;OK_USER
+M243;Augarten Art Hotel;Steiermark;Graz;Hotel;augartenhotel.at;@augartenhotel;M;OK_USER
+M244;Parkhotel Graz;Steiermark;Graz;Hotel;parkhotel-graz.at;@parkhotelgraz;M;OK_USER
+M301;LILA LOTUS;Steiermark;Graz;Beauty;lilalotus.at;@lilalotus;H;OK_USER
+M302;Maison Sanae;Steiermark;Graz;Beauty;maison-sanae.at;@maisonsanae;H;OK_USER
+M303;care Cosmetics;Steiermark;Graz;Beauty;care-cosmetics.at;@carecosmetics;N;OK_USER
+M304;La Belle Unique Cosmetics;Steiermark;Graz;Beauty;la-belle-unique.at;@labelleunique;M;OK_USER
+M305;Kosmetikstudio Anna Fernbach;Steiermark;Graz;Beauty;kosmetik-annafernbach.at;@kosmetikannafernbach;M;OK_USER
+M306;Mais Lumiere Esthetic;Steiermark;Graz;Beauty;mais-lumiere.at;@maislumiere;M;OK_USER
+M307;Kosmedics;Steiermark;Graz;Beauty;kosmedics-graz.at;@kosmedicsgraz;M;OK_USER
+M308;La Beaute Kosmetik;Steiermark;Graz;Beauty;labeaute-kosmetik.at;@labeautegraz;M;OK_USER
+M309;Alina Institut;Steiermark;Graz;Beauty;alina-institut.at;@alinainstitut;M;OK_USER
+M310;OTBOTE COSMETICS;Steiermark;Graz;Beauty;otbotecosmetics.com;@otbotecosmetics;M;OK_USER
+M311;CosmedicPoint;Steiermark;Graz;Aesthetik;cosmedicpoint.at;@cosmedicpoint;N;OK_USER
+M312;BeautyMed Graz;Steiermark;Graz;Beauty;ganzschoengesund.info;@beautymedgraz;H;OK_USER
+M315;SD Beauty Graz;Steiermark;Graz;Beauty;sd-beauty.at;@sdbeautygraz;H;OK_USER
+M316;Beauty-Zone by Mari;Steiermark;Graz;Beauty;beauty-zone.at;@beautyzonebymari;M;OK_USER
+M324;Parkhotel Graz Kosmetik;Steiermark;Graz;Beauty;parkhotel-graz.at;@parkhotelgraz;M;OK_USER
+M387;Kai 36 Hotel zwischen Fels und Fluss;Steiermark;Graz;Hotel;kai36.at;@kai36graz;M;OK_USER
+M388;Hautarchitekt Kosmetikinstitut;Steiermark;Graz;Beauty;hautarchitekt.at;;N;OK_USER
+M389;Alchemy Skin Lounge;Steiermark;Graz;Beauty;;;N;OK_USER
+M391;Dr Arco Aesthetik Klinik;Steiermark;Graz;Aesthetik;dr-arco.at;;M;OK_USER
+M392;Hairgott Gina Aichbauer;Steiermark;Graz;Friseur;hairgott.cc;@hairgott;H;OK_USER
+M393;Intercoiffeur Mayer;Steiermark;Graz;Friseur;intercoiffeur-mayer.at;;M;OK_USER
+M460;SPOON Pilates;Steiermark;Graz;Pilates;spoonpilates.at;;N;OK_USER
+M461;SWEET SPOT Reformer;Steiermark;Graz;Pilates;;;N;OK_USER
+M462;Dr Thomas Rappl Plastische Chirurgie;Steiermark;Graz;Aesthetik;dr-rappl.at;;M;OK_USER
+M485;Saranda Ogradnig Medical Skincare & Laser;Steiermark;Graz;Beauty;;;N;OK_USER
+M486;MA-RA Medical Aesthetic Research Academy;Steiermark;Graz;Aesthetik;;;N;OK_USER
+M525;AM House of Beauty;Steiermark;Graz;Beauty;am-houseofbeauty.at;;H;OK_USER
+M562;Holistic Skin Health;Steiermark;Graz;Beauty;holisticskinhealth.at;;H;OK_USER
+M216;PILATES HOME;Steiermark;Graz Altstadt;Pilates;thepilateshome.com;@thepilateshome;M;OK_USER
+M250;Goelles Manufaktur;Steiermark;Riegersburg;Manufaktur;goelles.at;@goellesmanufaktur;H;PRUEFEN
+M254;Schloss Kapfenstein Winkler-Hermaden;Steiermark;Kapfenstein;Hotel+Weingut;schloss-kapfenstein.at;@schlosskapfenstein;M;PRUEFEN
+M252;Weingut Neumeister;Steiermark;Straden;Weingut;neumeister.cc;@weingutneumeister;H;PRUEFEN
+M255;Weingut Frauwallner;Steiermark;Straden;Weingut;frauwallner.com;@weingutfrauwallner;M;PRUEFEN
+M386;Hotel im Park;Steiermark;Bad Radkersburg;Hotel+Spa;hotel-im-park.at;;M;PRUEFEN
+M171;Weingut Polz;Steiermark;Spielfeld;Weingut;polz.co.at;@weingutpolz;M;PRUEFEN
+M73;Loisium Wine & Spa Suedsteiermark;Steiermark;Ehrenhausen;Hotel+Spa;loisium.com;@loisium;H;PRUEFEN
+M210;Weingut Maitz Winzerwohnungen;Steiermark;Ehrenhausen;Weingut+Hotel;weingut-maitz.at;@weingutmaitz;M;PRUEFEN
+M211;Weingut Tement;Steiermark;Berghausen;Weingut;tement.at;@weinguttement;H;PRUEFEN
+M218;Weingut Tscheppe;Steiermark;Berghausen;Weingut;weingut-tscheppe.at;@weinguttscheppe;N;PRUEFEN
+M170;Sattlerhof Weingut & Hotel;Steiermark;Gamlitz;Hotel;sattlerhof.at;@sattlerhof;M;PRUEFEN
+M213;Weingut Hannes Sabathi;Steiermark;Gamlitz;Weingut;hannessabathi.at;@hannessabathi;M;PRUEFEN
+M215;Weingut Lackner-Tinnacher;Steiermark;Gamlitz;Weingut;tinnacher.at;@lacknertinnacher;H;PRUEFEN
+M217b;Weingut Skoff Original;Steiermark;Gamlitz;Weingut;skofforiginal.com;@skofforiginal;M;PRUEFEN
+M380;Mahorko Weingut & Suiten;Steiermark;Glanz an der Weinstrasse;Hotel+Weingut;mahorko.at;;N;PRUEFEN
+M379;Wurzenberg Panoramalodges;Steiermark;Leutschach;Hotel;wurzenberg.at;@wurzenberg;M;PRUEFEN
+M488;Landgut am Poessnitzberg;Steiermark;Leutschach;Hotel+Weingut;poessnitzberg.at;;M;PRUEFEN
+M214;Weingut Gross;Steiermark;Ratsch an der Weinstrasse;Weingut;gross.at;@weingutgross;H;PRUEFEN
+M381;Ratscher Landhaus;Steiermark;Ratsch an der Weinstrasse;Hotel+Spa;ratscher-landhaus.at;@ratscherlandhaus;H;PRUEFEN
+M212;Weingut Erwin Sabathi;Steiermark;Poessnitz;Weingut;sabathi.com;@erwinsabathi;H;PRUEFEN
+M325;Dr Luidold Ordination fuer Aesthetik;Steiermark;Leibnitz;Aesthetik;dr-luidold.at;@drluidold;M;PRUEFEN
+M536;Weingartenhotel Harkamp;Steiermark;St Nikolai im Sausal;Hotel+Weingut;harkamp.at;@weingut_harkamp;H;PRUEFEN
+M216b;Weingut Wohlmuth;Steiermark;Kitzeck im Sausal;Weingut;wohlmuth.at;@weingutwohlmuth;H;PRUEFEN
+M219;Weingut Jaunegg;Steiermark;Kitzeck im Sausal;Weingut;jaunegg.at;@weingutjaunegg;N;PRUEFEN
+M220;Weingut Pichler-Schober;Steiermark;Kitzeck im Sausal;Weingut;pichler-schober.at;@pichlerschober;N;PRUEFEN
+M505;Das Kappel wein.gut.hotel;Steiermark;Kitzeck im Sausal;Hotel+Spa;daskappel.at;@daskappel;H;PRUEFEN
+M456;Omnimed Klagenfurt Aesthetik;Kaernten;Klagenfurt;Aesthetik;omnimed.at;;N;PRUEFEN
+M447;Aenea Lake Retreat;Kaernten;Reifnitz;Hotel;aenea.at;@aenea_woerthersee;H;PRUEFEN
+M80;Vivamayr Maria Woerth;Kaernten;Maria Woerth;Med-Spa;vivamayr.com;@vivamayr;H;PRUEFEN
+M449;Hotel Linde Maria Woerth;Kaernten;Maria Woerth;Hotel;hotel-linde.at;;N;PRUEFEN
+M76;Hotel Schloss Seefels;Kaernten;Poertschach;Hotel+Spa;seefels.at;@schlossseefels;H;PRUEFEN
+M77;Werzers Hotel Resort;Kaernten;Poertschach;Hotel+Spa;werzers.at;@werzers;H;PRUEFEN
+M396;Seehotel Dr Jilly;Kaernten;Poertschach;Hotel;jilly.at;;M;PRUEFEN
+M399;Balance Das 4 Elemente Spa & Golf Hotel;Kaernten;Poertschach;Hotel+Spa;balancehotel.at;;N;PRUEFEN
+M81;Original FX Mayr;Kaernten;Dellach am Woerthersee;Med-Spa;original-mayr.com;@originalfxmayr;H;PRUEFEN
+M448;Seehotel Europa;Kaernten;Velden;Hotel+Spa;seehotel-europa.at;@seehoteleuropa;M;PRUEFEN
+M556;Werzer's Hotel Velden;Kaernten;Velden;Hotel;werzers.at;@werzers;H;PRUEFEN
+M75;Seeschloessl Velden;Kaernten;Velden am Woerthersee;Hotel;seeschloessl.at;@seeschloesslvelden;H;PRUEFEN
+M355;Beautyderm;Kaernten;Velden am Woerthersee;Beauty;beautyderm.at;@beautyderm;M;PRUEFEN
+M445;Inselhotel Faakersee;Kaernten;Faak am See;Hotel+Spa;inselhotel.at;;N;PRUEFEN
+M444;Wellness- & Geniesserhotel Karnerhof;Kaernten;Egg am Faaker See;Hotel+Spa;karnerhof.com;@karnerhof;H;PRUEFEN
+M164;Warmbaderhof;Kaernten;Villach;Hotel+Spa;warmbaderhof.com;@warmbaderhof;M;PRUEFEN
+M537;Mountain Resort Feuerberg;Kaernten;Bodensdorf Gerlitzen;Hotel+Spa;feuerberg.at;@feuerberg_mountain_resort;H;PRUEFEN
+M78;Hotel Hochschober;Kaernten;Turracher Hoehe;Hotel+Spa;hochschober.com;@hotelhochschober;H;PRUEFEN
+M487;Romantik Seehotel Jaegerwirt;Steiermark;Turracher Hoehe;Hotel+Spa;seehotel-jaegerwirt.at;@seehoteljaegerwirt;H;PRUEFEN
+M394;Das Ronacher Therme & Spa Resort;Kaernten;Bad Kleinkirchheim;Hotel+Spa;ronacher.com;@dasronacher;H;PRUEFEN
+M395;Thermenwelt Hotel Pulverer;Kaernten;Bad Kleinkirchheim;Hotel+Spa;pulverer.at;@thermenwelthotelpulverer;H;PRUEFEN
+M450;Gut Trattlerhof & Chalets;Kaernten;Bad Kleinkirchheim;Hotel+Spa;trattlerhof.at;@guttrattlerhof;H;PRUEFEN
+M451;Hotel Praegant;Kaernten;Bad Kleinkirchheim;Hotel+Spa;praegant.at;@hotelpraegant;M;PRUEFEN
+M568;Ortners Eschenhof;Kaernten;Bad Kleinkirchheim;Hotel+Spa;eschenhof.at;;M;PRUEFEN
+M560;Romantik SPA Hotel Seefischer;Kaernten;Doebriach;Hotel+Spa;seefischer.at;;M;PRUEFEN
+M400;Seeglueck Hotel Forelle;Kaernten;Millstatt;Hotel+Spa;hotel-forelle.at;@seeglueckhotelforelle;M;PRUEFEN
+M402;Villa Postillion am See;Kaernten;Millstatt;Hotel;villa-postillion.at;;N;PRUEFEN
+M561;Hotel See-Villa;Kaernten;Millstatt;Hotel;see-villa.eu;;N;PRUEFEN
+M401;Kollers Hotel;Kaernten;Seeboden;Hotel+Spa;kollers.at;@kollershotel;H;PRUEFEN
+M512;Das Moerisch;Kaernten;Seeboden;Hotel+Spa;moerisch.at;@dasmoerisch;M;PRUEFEN
+M511;Strandhotel am Weissensee;Kaernten;Weissensee;Hotel+Spa;strandhotel-weissensee.at;;N;PRUEFEN
+M166;Der Daberer Biohotel;Kaernten;Dellach im Gailtal;Hotel+Spa;biohotel-daberer.at;@derdaberer;M;PRUEFEN
+M538;Almwellness Resort Tuffbad;Kaernten;St Lorenzen im Lesachtal;Hotel+Spa;tuffbad.at;@tuffbad;M;PRUEFEN
+M188;Gradonna Mountain Resort;Tirol;Kals am Grossglockner;Hotel+Spa;gradonna.at;@gradonna;M;PRUEFEN
+M196;Hotel Theresa;Tirol;Zell im Zillertal;Hotel+Spa;theresa.at;@hoteltheresa;M;PRUEFEN
+M112;Stock Resort;Tirol;Finkenberg Zillertal;Hotel+Spa;stock.at;@stockresort;H;PRUEFEN
+M114;Hotel Alpenhof Hintertux;Tirol;Hintertux;Hotel+Spa;alpenhof.at;@hotelalpenhof;N;PRUEFEN
+M25;Hotel Jagdhof;Tirol;Neustift im Stubaital;Hotel+Spa;hotel-jagdhof.at;@relaischateaux.jagdhof;H;PRUEFEN
+M110;Top Hotel Hochgurgl;Tirol;Hochgurgl;Hotel+Spa;tophotelhochgurgl.com;@tophotelhochgurgl;M;PRUEFEN
+M109;Hotel Hochfirst;Tirol;Obergurgl;Hotel+Spa;hochfirst.com;@hotelhochfirst;M;PRUEFEN
+M111;Hotel Edelweiss & Gurgl;Tirol;Obergurgl;Hotel;edelweiss-gurgl.com;@edelweissgurgl;N;PRUEFEN
+M30;Das Central Soelden;Tirol;Soelden;Hotel+Spa;central-soelden.at;@dascentralsoelden;H;PRUEFEN
+M32;Bergland Design- und Wellnesshotel;Tirol;Soelden;Hotel+Spa;bergland-soelden.at;@berglandsoelden;H;PRUEFEN
+M33;Aqua Dome Laengenfeld;Tirol;Laengenfeld;Spa;aqua-dome.at;@aquadometirol;H;PRUEFEN
+M106;Schlosshotel Fiss;Tirol;Fiss;Hotel+Spa;schlosshotel-fiss.com;@schlosshotelfiss;M;PRUEFEN
+M107;Hotel Cervosa;Tirol;Serfaus;Hotel+Spa;cervosa.com;@hotelcervosa;M;PRUEFEN
+M101;Trofana Royal;Tirol;Ischgl;Hotel+Spa;trofana.at;@trofanaroyal;H;PRUEFEN
+M102;Hotel Yscla;Tirol;Ischgl;Hotel;yscla.at;@hotelyscla;M;PRUEFEN
+M103;Hotel Madlein;Tirol;Ischgl;Hotel+Spa;madlein.com;@hotelmadlein;M;PRUEFEN
+M104;Hotel Elisabeth;Tirol;Ischgl;Hotel;hotel-elisabeth.at;@hotelelisabethischgl;M;PRUEFEN
+M105;Hotel Post Ischgl;Tirol;Ischgl;Hotel;post-ischgl.at;@hotelpostischgl;M;PRUEFEN
+M199;Hotel Schwarzer Adler Sankt Anton;Tirol;St Anton am Arlberg;Hotel;schwarzeradler.com;@schwarzeradlerstanton;N;PRUEFEN
+M200;Hotel Mooser St Anton;Tirol;St Anton am Arlberg;Hotel+Spa;hotelmooser.com;@hotelmooser;M;PRUEFEN
+M44;Thurnhers Alpenhof;Vorarlberg;Zuers am Arlberg;Hotel+Spa;thurnhers-alpenhof.com;@thurnhersalpenhof;H;PRUEFEN
+M45;Hotel Zuerserhof;Vorarlberg;Zuers am Arlberg;Hotel+Spa;zuerserhof.at;@zuerserhof;H;PRUEFEN
+M46;Hotel Rote Wand;Vorarlberg;Lech-Zug;Hotel;rotewand.com;@rotewand;H;PRUEFEN
+M127;Pfefferkorns Hotel;Vorarlberg;Lech;Hotel;pfefferkorns.net;@pfefferkornshotel;M;PRUEFEN
+M194;Hotel Jagdhaus Monzabon;Vorarlberg;Lech;Hotel;monzabon.at;@jagdhausmonzabon;N;PRUEFEN
+M38;Hotel Almhof Schneider;Vorarlberg;Lech am Arlberg;Hotel;almhof.at;@almhofschneider;H;PRUEFEN
+M39;Aurelio Lech;Vorarlberg;Lech am Arlberg;Hotel+Spa;aureliolech.com;@aureliolech;H;PRUEFEN
+M40;Hotel Arlberg Lech;Vorarlberg;Lech am Arlberg;Hotel;arlberghotel.at;@hotelarlberglech;H;PRUEFEN
+M42;Severins The Alpine Retreat;Vorarlberg;Lech am Arlberg;Hotel+Spa;severins-lech.at;@severins_lech;H;PRUEFEN
+M47;Gasthof Post Lech;Vorarlberg;Lech am Arlberg;Hotel;postlech.com;@gasthofpostlech;H;PRUEFEN
+M49;Hotel Krone Lech;Vorarlberg;Lech am Arlberg;Hotel;kronelech.at;@hotelkronelech;H;PRUEFEN
+M41;Burg Vital Resort Oberlech;Vorarlberg;Oberlech;Hotel+Spa;burgvitalresort.com;@burgvitalresort;H;PRUEFEN
+M48;Hotel Goldener Berg;Vorarlberg;Oberlech;Hotel;goldenerberg.at;@hotelgoldenerberg;H;PRUEFEN
+M125;Hotel Mohnenfluh;Vorarlberg;Oberlech;Hotel+Spa;mohnenfluh.com;@hotelmohnenfluh;M;PRUEFEN
+M126;Hotel Montana Oberlech;Vorarlberg;Oberlech;Hotel;montanaoberlech.at;@hotelmontanaoberlech;N;PRUEFEN
+M119;Hotel Singer Sporthotel;Tirol;Berwang;Hotel+Spa;hotel-singer.at;@hotelsinger;N;PRUEFEN
+M37;Hotel Post Lermoos;Tirol;Lermoos;Hotel+Spa;post-lermoos.at;@hotelpostlermoos;H;PRUEFEN
+M26;Interalpen-Hotel Tyrol;Tirol;Telfs-Buchen;Hotel+Spa;interalpen.com;@interalpenhoteltyrol;H;PRUEFEN
+M27;Astoria Resort Seefeld;Tirol;Seefeld;Hotel+Spa;astoria-seefeld.com;@astoriaresort;H;PRUEFEN
+M28;Hotel Klosterbraeu Seefeld;Tirol;Seefeld;Hotel+Spa;klosterbraeu.com;@klosterbraeu;H;PRUEFEN
+M191;Boutiquehotel Schwarzer Adler;Tirol;Innsbruck;Hotel;schwarzeradler-innsbruck.com;@schwarzeradlerinnsbruck;N;PRUEFEN
+M214b;FORM Premium Pilates;Tirol;Innsbruck;Pilates;form-studio.at;@form.studio.innsbruck;M;PRUEFEN
+M369;Innskin;Tirol;Innsbruck;Beauty;innskin.at;@innskin;M;PRUEFEN
+M213b;Myndflow Pilates Studios;Tirol;Innsbruck + Schwaz;Pilates;myndflow-studios.at;@myndflow.studios;M;PRUEFEN
+M90;Park Igls Medical Spa Resort;Tirol;Igls;Med-Spa;park-igls.at;@parkigls;H;PRUEFEN
+M89;Lanserhof Lans;Tirol;Lans;Med-Spa;lanserhof.com;@lanserhof;H;PRUEFEN
+M118;Hotel Schwarzbrunn;Tirol;Stans;Hotel+Spa;schwarzbrunn.at;@hotelschwarzbrunn;M;PRUEFEN
+M117;Entners am See;Tirol;Pertisau;Hotel+Spa;entners.at;@entnersamsee;M;PRUEFEN
+M115;Das Kronthaler;Tirol;Achenkirch;Hotel+Spa;daskronthaler.com;@daskronthaler;H;PRUEFEN
+M116;Posthotel Achenkirch;Tirol;Achenkirch;Hotel+Spa;posthotel.at;@posthotelachenkirch;H;PRUEFEN
+M197;Das Sieben;Tirol;Bad Haering;Hotel+Spa;dassieben.at;@dassieben;N;PRUEFEN
+M19;Hotel Stanglwirt;Tirol;Going am Wilden Kaiser;Hotel+Spa;stanglwirt.com;@stanglwirt;H;PRUEFEN
+M120;Laerchenhof Tirol;Tirol;Erpfendorf;Hotel+Spa;laerchenhof-tirol.at;@laerchenhoftirol;N;PRUEFEN
+M20;Hotel Kitzhof Mountain Design Resort;Tirol;Kitzbuehel;Hotel;hotel-kitzhof.com;@hotelkitzhof;H;PRUEFEN
+M22;Tennerhof Gourmet & Spa de Charme;Tirol;Kitzbuehel;Hotel;tennerhof.com;@tennerhof;H;PRUEFEN
+M23;Hotel Schwarzer Adler Kitzbuehel;Tirol;Kitzbuehel;Hotel;adlerkitz.at;@schwarzeradlerkitzbuehel;H;PRUEFEN
+M121;Hotel Kaiserhof Kitzbuehel;Tirol;Kitzbuehel;Hotel+Spa;hotel-kaiserhof.at;@hotelkaiserhofkitzbuehel;M;PRUEFEN
+M189;Alpenhotel Kitzbuehel am Schwarzsee;Tirol;Kitzbuehel;Hotel;alpenhotel-kitzbuehel.at;@alpenhotelkitzbuehel;N;PRUEFEN
+M429;Hotel Alpine Palace;Salzburg;Hinterglemm;Hotel+Spa;hotel-alpine-palace.com;@alpinepalace;H;PRUEFEN
+M479;Wiesergut;Salzburg;Hinterglemm;Hotel+Spa;wiesergut.com;@wiesergut;H;PRUEFEN
+M527;Hotel Kendler;Salzburg;Saalbach;Hotel+Spa;kendler.at;@hotelkendler;M;PRUEFEN
+M144;Schloss Mittersill;Salzburg;Mittersill;Hotel;schloss-mittersill.com;@schlossmittersill;M;PRUEFEN
+M139;Tauern Spa Zell am See-Kaprun;Salzburg;Kaprun;Spa;tauernspakaprun.com;@tauernspa;M;PRUEFEN
+M62;Hotel Salzburgerhof;Salzburg;Zell am See;Hotel+Spa;salzburgerhof.at;@hotelsalzburgerhof;H;PRUEFEN
+M63;Schloss Prielau;Salzburg;Zell am See;Hotel;prielau.at;@schlossprielau;H;PRUEFEN
+M432;Haidvogl Mavida Zell am See;Salzburg;Zell am See;Hotel+Spa;mavida.at;@mavida_zellamsee;M;PRUEFEN
+M59;Forsthofgut;Salzburg;Leogang;Hotel+Spa;forsthofgut.at;@forsthofgut;H;PRUEFEN
+M60;Krallerhof;Salzburg;Leogang;Hotel+Spa;krallerhof.com;@krallerhof;H;PRUEFEN
+M61;Puradies;Salzburg;Leogang;Hotel+Spa;puradies.com;@puradies;H;PRUEFEN
+M145;Hotel Salzburger Hof Leogang;Salzburg;Leogang;Hotel+Spa;salzburgerhof-leogang.at;@salzburgerhofleogang;N;PRUEFEN
+M477;Priesteregg Premium Eco Resort;Salzburg;Leogang;Hotel;priesteregg.at;@priesteregg;H;PRUEFEN
+M65;Gut Brandlhof;Salzburg;Saalfelden;Hotel+Spa;brandlhof.com;@gutbrandlhof;H;PRUEFEN
+M475;Hotel Der Seehof Goldegg;Salzburg;Goldegg;Hotel;derseehof.at;;M;PRUEFEN
+M141;Hotel Nesslerhof;Salzburg;Grossarl;Hotel+Spa;nesslerhof.at;@hotelnesslerhof;M;PRUEFEN
+M143;Sendlhofers;Salzburg;Bad Hofgastein;Hotel+Spa;sendlhofers.com;@sendlhofers;M;PRUEFEN
+M421;Hotel Norica;Salzburg;Bad Hofgastein;Hotel+Spa;hotel-norica.at;@hotelnorica;M;PRUEFEN
+M422;Das Goldberg;Salzburg;Bad Hofgastein;Hotel+Spa;dasgoldberg.at;@dasgoldberg;H;PRUEFEN
+M132;Haus Hirt;Salzburg;Bad Gastein;Hotel+Spa;haus-hirt.com;@haushirt;H;PRUEFEN
+M133;Hotel Miramonte;Salzburg;Bad Gastein;Hotel+Spa;hotelmiramonte.com;@hotelmiramonte;H;PRUEFEN
+M134;The Comodo;Salzburg;Bad Gastein;Hotel+Spa;thecomodo.com;@thecomodo;H;PRUEFEN
+M476;Wellnesshotel Luerzerhof;Salzburg;Untertauern;Hotel+Spa;luerzerhof.at;@luerzerhof;H;PRUEFEN
+M480;Hotel Schneider Obertauern;Salzburg;Obertauern;Hotel+Spa;hotel-schneider.at;;M;PRUEFEN
+M481;Superior Hotel Panorama Obertauern;Salzburg;Obertauern;Hotel;panorama-obertauern.at;;N;PRUEFEN
+M483;Hotel Enzian Obertauern;Salzburg;Obertauern;Hotel+Spa;hotel-enzian.at;;N;PRUEFEN
+M262;noa Schladming;Steiermark;Schladming;Hotel;noa-schladming.com;@noaschladming;N;PRUEFEN
+M557;Alpine Boutique Hotel wollee;Steiermark;Schladming;Hotel;wollee.at;;N;PRUEFEN
+M377;Hotel Roesslhof;Steiermark;Ramsau am Dachstein;Hotel+Spa;roesslhof.at;;M;PRUEFEN
+M261;Hoeflehner Natur- und Wellnesshotel;Steiermark;Haus im Ennstal;Hotel+Spa;hoeflehner.com;@hoeflehner;H;PRUEFEN
+M267;Hotel Steirerschloessl;Steiermark;Zeltweg;Hotel;steirerschloessl.at;@steirerschloessl;M;PRUEFEN
+M266;GSchloessl Murtal;Steiermark;Grosslobming;Hotel;tauroa.at;@gschloesslmurtal;M;PRUEFEN
+M265;Schloss Gabelhofen;Steiermark;Fohnsdorf;Hotel;gabelhofen.at;@schlossgabelhofen;M;PRUEFEN
+M67;Schloss Pichlarn;Steiermark;Aigen im Ennstal;Hotel+Spa;schlosspichlarn.at;@schlosspichlarn;H;PRUEFEN
+M378;Seehotel Grundlsee;Steiermark;Grundlsee;Hotel;seehotel-grundlsee.at;@seehotelgrundlsee;H;PRUEFEN
+M177;Hotel Das Traunsee;Oberoesterreich;Traunkirchen;Hotel+Spa;dastraunsee.at;@dastraunsee;M;PRUEFEN
+M534;Iris Porsche Hotel;Oberoesterreich;Mondsee;Hotel;irisporsche.at;@irisporschehotel;M;PRUEFEN
+M58;Ebners Waldhof am See;Salzburg;Fuschl am See;Hotel+Spa;ebners-waldhof.at;@ebnerswaldhof;H;PRUEFEN
+M535;Romantik Hotel Im Weissen Roessl;Oberoesterreich;St Wolfgang;Hotel+Spa;weissesroessl.at;@weissesroessl;H;PRUEFEN
+M88;Villa Seilern Vital Resort;Oberoesterreich;Bad Ischl;Hotel+Spa;villaseilern.at;@villaseilern;H;PRUEFEN
+M68;Vivamayr Altaussee;Steiermark;Altaussee;Med-Spa;vivamayr.com;@vivamayr;H;PRUEFEN
+M260;Hotel Seevilla Altaussee;Steiermark;Altaussee;Hotel+Spa;seevilla.at;@hotelseevilla;H;PRUEFEN
+M384;Die Wasnerin G'sund & Natur Hotel;Steiermark;Bad Aussee;Hotel+Spa;diewasnerin.at;@diewasnerin;H;PRUEFEN
+M523;SPA Hotel Erzherzog Johann;Steiermark;Bad Aussee;Hotel+Spa;erzherzogjohann.at;@spahotelerzherzogjohann;M;PRUEFEN
+M550;Geniesserhotel Hubertus Johanna Maier;Salzburg;Filzmoos;Hotel;hotelhubertus.at;@johannamaier_hubertus;M;PRUEFEN
+M428;Alpines Lifestyle Hotel Tannenhof;Salzburg;St Johann im Pongau;Hotel+Spa;hotel-tannenhof.at;@tannenhof_stjohann;N;PRUEFEN
+M474;Hotel Friesacher;Salzburg;Anif;Hotel+Spa;hotelfriesacher.com;@hotelfriesacher;M;PRUEFEN
+M50;Hotel Sacher Salzburg;Salzburg;Salzburg;Hotel;sacher.com;@sacherhotels;H;PRUEFEN
+M53;Schloss Leopoldskron;Salzburg;Salzburg;Hotel;schloss-leopoldskron.com;@schlossleopoldskron;H;PRUEFEN
+M54;Hotel Schloss Moenchstein;Salzburg;Salzburg;Hotel+Spa;monchstein.at;@schlossmoenchstein;H;PRUEFEN
+M55;Hotel Bristol Salzburg;Salzburg;Salzburg;Hotel;bristol-salzburg.at;@hotelbristolsalzburg;H;PRUEFEN
+M56;Arthotel Blaue Gans;Salzburg;Salzburg;Hotel;blauegans.at;@blauegans;H;PRUEFEN
+M57;Hotel Stein;Salzburg;Salzburg;Hotel;hotelstein.at;@hotelsteinsalzburg;H;PRUEFEN
+M210b;bliss studio salzburg;Salzburg;Salzburg;Pilates+Yoga;blissstudio.at;@blissstudiosalzburg;M;PRUEFEN
+M366;Mario Krankl Friseurweltmeister;Salzburg;Salzburg;Friseur;mariokrankl.com;@mariokrankl;H;PRUEFEN
+M417;Small Luxury Hotel Goldgasse;Salzburg;Salzburg;Hotel;hotelgoldgasse.at;@hotelgoldgasse;H;PRUEFEN
+M433;Moderno Coiffeur;Salzburg;Salzburg;Friseur;moderno-coiffeur.at;;N;PRUEFEN
+M435;HENO Coiffeur;Salzburg;Salzburg;Friseur;heno.at;;N;PRUEFEN
+M438;Dr Josef Thurner Aesthetische Chirurgie;Salzburg;Salzburg;Aesthetik;dr-thurner.at;;M;PRUEFEN
+M489;Bondi Studios Pilates;Salzburg;Salzburg;Pilates;bondi-studios.com;@bondistudios;M;PRUEFEN
+M490;STUDIO SIX Pilates;Salzburg;Salzburg;Pilates;studio-six.at;;N;PRUEFEN
+M510;IMLAUER Hotel Pitter;Salzburg;Salzburg;Hotel;imlauer.com;@imlauerhotels;M;PRUEFEN
+M516;Imperial Beauty & Health;Salzburg;Salzburg;Beauty;imperialbeauty.at;;H;PRUEFEN
+M517;Febeyz Kosmetikinstitut;Salzburg;Salzburg;Beauty;febeyz.at;;N;PRUEFEN
+M532;Hotel Auersperg;Salzburg;Salzburg;Hotel;auersperg.at;@hotelauersperg;M;PRUEFEN
+M564;Sturmayr Coiffeure;Salzburg;Salzburg;Friseur;sturmayr.at;;M;PRUEFEN
+M424;Romantik Hotel Die Gersberg Alm;Salzburg;Salzburg Gersberg;Hotel+Spa;gersbergalm.at;;M;PRUEFEN
+M423;Romantik Hotel Gmachl;Salzburg;Elixhausen;Hotel+Spa;gmachl.com;@romantikhotelgmachl;H;PRUEFEN
+M198;Spa Resort Therme Geinberg;Oberoesterreich;Geinberg;Spa;therme-geinberg.at;@thermegeinberg;M;PRUEFEN
+M179;Hotel Guglwald;Oberoesterreich;Vorderweissenbach;Hotel+Spa;guglwald.at;@hotelguglwald;M;PRUEFEN
+M180;Lebensquell Bad Zell;Oberoesterreich;Bad Zell;Hotel+Spa;lebensquell-badzell.at;@lebensquellbadzell;N;PRUEFEN
+M87;Schloss Duernstein;Niederoesterreich;Duernstein;Hotel;schloss.at;@schlossduernstein;H;PRUEFEN
+M86;Loisium Wine & Spa Langenlois;Niederoesterreich;Langenlois;Hotel+Spa;loisium.com;@loisium;H;PRUEFEN
+M174;Therme Laa Hotel & Spa;Niederoesterreich;Laa an der Thaya;Spa;therme-laa.at;@thermelaa;M;PRUEFEN
+M1;Hotel Sacher Wien;Wien;Wien;Hotel;sacher.com;@sacherhotels;H;PRUEFEN
+M7;Hotel Sans Souci Wien;Wien;Wien;Hotel;sanssouci-wien.com;@sanssouciwien;H;PRUEFEN
+M8;Grand Ferdinand;Wien;Wien;Hotel;grandferdinand.com;@grandferdinand;H;PRUEFEN
+M10;The Amauris Vienna;Wien;Wien;Hotel;theamauris.com;@theamaurisvienna;H;PRUEFEN
+M11;The Guesthouse Vienna;Wien;Wien;Hotel;theguesthouse.at;@theguesthousevienna;H;PRUEFEN
+M12;Hotel Altstadt Vienna;Wien;Wien;Hotel;altstadt.at;@altstadtvienna;H;PRUEFEN
+M14;The Leo Grand;Wien;Wien;Hotel;theleogrand.com;@theleogrand;H;PRUEFEN
+M15;Grand Hotel Wien;Wien;Wien;Hotel;grandhotelwien.com;@grandhotelwien;H;PRUEFEN
+M16;Hotel Koenig von Ungarn;Wien;Wien;Hotel;kvu.at;@koenigvonungarn;H;PRUEFEN
+M18;Hotel Motto;Wien;Wien;Hotel;hotelmotto.at;@hotelmotto;H;PRUEFEN
+M336;Mooi Beauty;Wien;Wien;Beauty;mooi-beauty.at;@mooibeauty;N;PRUEFEN
+M343;The Bangs;Wien;Wien;Friseur;thebangs.at;@thebangs.vienna;M;PRUEFEN
+M413;Hoaschneida Stefan Joham;Wien;Wien;Friseur;hoaschneida.at;;N;PRUEFEN
+M469;one of a kind Salon;Wien;Wien;Friseur;oneofakind.at;;N;PRUEFEN
+M94;1st Beauty SPA;Wien;Wien 1010;Beauty;firstbeautyspa.at;@1stbeautyspa;N;PRUEFEN
+M97;HAIRBYPETER;Wien;Wien 1010;Friseur;hairbypeter.com;@hairbypeter;N;PRUEFEN
+M146;Topazz & Lamée Hotels;Wien;Wien 1010;Hotel;lameehotel.com;@hotellamee;M;PRUEFEN
+M148;Hollmann Beletage;Wien;Wien 1010;Hotel;hollmann-beletage.at;@hollmannbeletage;M;PRUEFEN
+M334;b.well Garden;Wien;Wien 1010;Beauty+Spa;bwellgarden.com;@bwellgarden;M;PRUEFEN
+M339;DermaHome;Wien;Wien 1010;Beauty;dermahome.at;@dermahome;M;PRUEFEN
+M344;Coiffeur Bohac;Wien;Wien 1010;Friseur;bohac.at;@coiffeurbohac;M;PRUEFEN
+M405;Palais Coburg Residenz;Wien;Wien 1010;Hotel;palais-coburg.com;@palaiscoburg;H;PRUEFEN
+M407;Dermacare Morzinplatz;Wien;Wien 1010;Aesthetik;dermacare.at;;M;PRUEFEN
+M408;Kuzbari Zentrum fuer Aesthetische Medizin;Wien;Wien 1010;Aesthetik;kuzbari.at;@kuzbari;H;PRUEFEN
+M409;AGOPIAN Haute Coiffure;Wien;Wien 1010;Friseur;agopian.at;;M;PRUEFEN
+M410;Intercoiffeur Strassl Exklusiv;Wien;Wien 1010;Friseur;strassl.at;;N;PRUEFEN
+M411;Ossig Hairstyle & Beauty;Wien;Wien 1010;Friseur;ossig.at;;M;PRUEFEN
+M412;Intercoiffure Wallmeier;Wien;Wien 1010;Friseur;wallmeier.at;;M;PRUEFEN
+M415;Panfili Beauty Lounge;Wien;Wien 1010;Beauty;panfili.at;;N;PRUEFEN
+M466;Boutique Hotel Am Stephansplatz;Wien;Wien 1010;Hotel;hotelamstephansplatz.at;@hotelamstephansplatz;H;PRUEFEN
+M467;Hotel Kaiserin Elisabeth;Wien;Wien 1010;Hotel;kaiserinelisabeth.at;;M;PRUEFEN
+M468;Hotel Ambassador;Wien;Wien 1010;Hotel;ambassador.at;@hotelambassadorvienna;M;PRUEFEN
+M500;Hotel Mailberger Hof;Wien;Wien 1010;Hotel;mailbergerhof.at;;M;PRUEFEN
+M508;Dr Eva Wegrostek Aesthetische Medizin;Wien;Wien 1010;Aesthetik;wegrostek.info;;N;PRUEFEN
+M519;Skinbar Vienna;Wien;Wien 1010;Beauty;skinbar.at;;N;PRUEFEN
+M521;Friseur Fontaine de Jouvence;Wien;Wien 1010;Friseur;fontainedejouvence.at;;N;PRUEFEN
+M544;JUNE Dynamic Reformer;Wien;Wien 1010;Pilates;wearejune.at;;N;PRUEFEN
+M205;Pilatesbar;Wien;Wien 1010 Franz-Josefs-Kai;Pilates;pilatesbar.at;@pilatesbar.vienna;M;PRUEFEN
+M218b;Aisawan Boutique Spa;Wien;Wien 1010 Gruenangergasse;Spa;aisawanspa.at;@aisawanspa;M;PRUEFEN
+M219b;Taiga Spa;Wien;Wien 1010 Helferstorferstrasse;Spa;taiga-spa.at;@taigaspa;N;PRUEFEN
+M202;MAE Studio Reformer;Wien;Wien 1010 Predigergasse;Pilates;maepilates.at;@maestudio.vienna;M;PRUEFEN
+M201;Pilates Boutique Vienna;Wien;Wien 1010 Rauhensteingasse;Pilates;pilatesboutiquevienna.at;@pilatesboutiquevienna;M;PRUEFEN
+M91;Beauty Embassy;Wien;Wien 1010 Spiegelgasse;Beauty;beauty-embassy.at;@beautyembassy;M;PRUEFEN
+M331;La Princessa Beauty;Wien;Wien 1020;Beauty;laprincessa.at;@laprincessa.beauty;H;PRUEFEN
+M522;Mon Corps Luxury Hamam;Wien;Wien 1020;Spa;mon-corps.at;;N;PRUEFEN
+M207;Vigour Pilates;Wien;Wien 1020 LeopoldQuartier;Pilates;vigourpilates.at;@vigourpilates;M;PRUEFEN
+M496;Hotel Daniel Vienna;Wien;Wien 1030;Hotel;hoteldaniel.com;@hoteldaniel;H;PRUEFEN
+M497;Hotel Kaiserhof Wien;Wien;Wien 1040;Hotel+Spa;hotel-kaiserhof.at;@hotelkaiserhofwien;H;PRUEFEN
+M204;Pilu Reformer Pilates;Wien;Wien 1040 Rechte Wienzeile;Pilates;pilu.at;@pilu.pilates;M;PRUEFEN
+M92;Saint Charles Hideaway;Wien;Wien 1060;Beauty+Spa;saint-charles.eu;@saintcharlesapothecary;M;PRUEFEN
+M149;Boutique Hotel Das Tyrol;Wien;Wien 1060;Hotel;das-tyrol.at;@hoteldastyrol;N;PRUEFEN
+M186;Saint Charles Apothecary;Wien;Wien 1060;Beauty+Supplements;saint-charles.eu;@saintcharlesapothecary;M;PRUEFEN
+M566;Aux Gazelles;Wien;Wien 1060;Spa+Beauty;auxgazelles.at;;H;PRUEFEN
+M203;Reformer Atelier No1;Wien;Wien 1060 Koenigsegggasse;Pilates;reformeratelierno1.com;@reformeratelierno1;M;PRUEFEN
+M151;Hotel Gilbert;Wien;Wien 1070;Hotel;hotel-gilbert.at;@hotelgilbert;M;PRUEFEN
+M464;Maite Reformation;Wien;Wien 1070;Pilates;maite-reformation.com;;N;PRUEFEN
+M545;Train and Tone;Wien;Wien 1070;Pilates;trainandtone.at;;N;PRUEFEN
+M155;Hotel Rathaus Wein & Design;Wien;Wien 1080;Hotel;hotel-rathaus-wien.at;@hotelrathauswien;N;PRUEFEN
+M99;KASA Academy;Wien;Wien 1090;Friseur;kasaacademy.at;@kasaacademy;N;PRUEFEN
+M492;Dr Koemuercue Fercan Plastische Chirurgie;Wien;Wien 1130;Aesthetik;plastische-chirurgie-wien.at;;N;PRUEFEN
+M159;Dr Edvin Turkof;Wien;Wien 1180;Aesthetik;turkof.at;@drturkof;N;PRUEFEN
+M158;Dr Artur Worseg;Wien;Wien 1190;Aesthetik;worseg.at;@drworseg;M;PRUEFEN
+M206;re:flow Studio Daringerhof;Wien;Wien 1190;Pilates;reflowstudio.at;@reflow.studio;M;PRUEFEN
+M181;Vila Vita Pannonia;Burgenland;Pamhagen;Hotel+Spa;vilavitapannonia.at;@vilavitapannonia;M;PRUEFEN
+M85;Avita Resort;Burgenland;Bad Tatzmannsdorf;Spa;avita.at;@avitaresort;H;PRUEFEN
+M83;Hotel & Spa Larimar;Burgenland;Stegersbach;Spa;larimarhotel.at;@hotellarimar;H;PRUEFEN
+M258;Das Meister Hotel;Steiermark;Bad Loipersdorf;Hotel;das-meister.com;@dasmeisterhotel;N;PRUEFEN
+M66;Rogner Bad Blumau;Steiermark;Bad Blumau;Spa;blumau.com;@rognerbadblumau;H;PRUEFEN
+M167;Hotel Steirerhof;Steiermark;Bad Waltersdorf;Hotel+Spa;hotelsteirerhof.at;@hotelsteirerhof;M;PRUEFEN
+M374;Spa Resort Styria;Steiermark;Bad Waltersdorf;Hotel+Spa;spa-resort-styria.at;;M;PRUEFEN
+M471;Ayurveda Resort Mandira;Steiermark;Bad Waltersdorf;Hotel+Spa;mandira-ayurveda.at;@mandira_ayurveda;M;PRUEFEN
+M259;Schloss Obermayerhofen;Steiermark;Sebersdorf;Hotel;obermayerhofen.at;@schlossobermayerhofen;M;PRUEFEN
+M383;Retter Bio-Natur-Resort;Steiermark;Poellauberg;Hotel+Spa;retter.at;@retter_bio_natur_resort;H;PRUEFEN
+M553;Posthotel Der Thaller;Steiermark;Anger;Hotel;thaller.at;;M;PRUEFEN
+M382;Almwellness Hotel Pierer;Steiermark;Fladnitz an der Teichalm;Hotel+Spa;pierer.at;@almwellnesshotelpierer;H;PRUEFEN
+S0;Dr. med. Sara Abayev;Wien;Wien 1060;Aesthetik;abayev-aesthetics.at;;H;NEU
+S1;Dr.med. Natalia Adamskaya;Wien;Wien 1010;Aesthetik;adamskaya.at;;H;NEU
+S3;Dr.med. Werner Arthofer;Kaernten;Klagenfurt;Aesthetik;dr-arthofer.at;;H;NEU
+S4;Dr. Giovanni Bartellas;Wien;Wien 1090;Aesthetik;bartellas.at;;H;NEU
+S5;Dr.med. Rudolf Bartsch;Wien;Wien 1190;Aesthetik;theaesthetics.at;;H;NEU
+S7;Dr.med. Harald Beck;Wien;Wien 1010;Aesthetik;doktorbeck.at;;H;NEU
+S8;Priv. Doz. Dr. Konstantin Bergmeister, PhD;Wien;Wien 1090;Aesthetik;drbergmeister.at;;H;NEU
+S11;Dr.med. Jörg Dabernig;Salzburg;Salzburg;Aesthetik;drdabernig.com;;H;NEU
+S13;Dr.med. Peter Durnig;Kaernten;Klagenfurt;Aesthetik;durnig.at;;H;NEU
+S14;Priv.-Doz. Dr.med. Florian Ensat;Steiermark;Graz;Aesthetik;dr-ensat.at;;H;NEU
+S16;Priv.-Doz. Dr. Alexandra Fochtmann-Frana;Wien;Wien 1010;Aesthetik;juvenile.at;;H;NEU
+S18;Dr.med. Stefan Gärner;Wien;Wien 1180;Aesthetik;drgaerner.at;;H;NEU
+S19;Dr.med. Barbara Gebhard;Wien;Wien 1010;Aesthetik;drgebhard.at;;H;NEU
+S20;Dr. med. Leonhard Gmelch;Wien;Wien 1090;Aesthetik;leogmelch.at;;H;NEU
+S22;OA Dr. med. Martin Grohmann;Steiermark;Laßnitzhöhe;Aesthetik;drgrohmann.at;;H;NEU
+S23;Dr.med. Sabine Gruber;Salzburg;Salzburg;Aesthetik;dr-sabinegruber.at;;H;NEU
+S24;Dr. Claudia Gschnitzer;Wien;Wien 1090;Aesthetik;dr-gschnitzer.com;;H;NEU
+S25;Univ. Doz.Dr.med. Franz Haas;Steiermark;Graz;Aesthetik;haasplast.at;;H;NEU
+S26;Priv.-Doz. Dr. Stefan Hacker, FEBOPRAS;Wien;Wien 1080;Aesthetik;dr-hacker.at;;H;NEU
+S28;Dr.med. Markus Handle;Wien;Wien 1060;Aesthetik;purecell.ch;;H;NEU
+S32;Ordination Dr. Philipp & Dr. Nina Hüttinger;Wien;Wien 1010;Aesthetik;huettinger.at;;H;NEU
+S40;Radetzky Villa – Dr. Heike Klepetko;Wien;Wien 1190;Aesthetik;radetzky-villa.com;;H;NEU
+S41;Dr.med. Jörg Knabl;Wien;Wien 1010;Aesthetik;drknabl.at;;H;NEU
+S43;Dr. Tatiana Komenko;Wien;Wien 1010;Aesthetik;drkomenko.at;;H;NEU
+S44;Dr. Alexander Kozlowski, MBA;Wien;Wien 1010;Aesthetik;kozlowski.at;;H;NEU
+S45;Dr.med. Harald Kubiena;Wien;Wien 1190;Aesthetik;drkubiena.at;;H;NEU
+S46;Dr. med. Peter Mallinger;Kaernten;Wolfsberg;Aesthetik;doc-mallinger.com;;H;NEU
+S47;Priv.-Doz. Dr. med. Johannes Matiasek;Steiermark;Schladming;Aesthetik;drmatiasek.at;;H;NEU
+S48;Dr.med. Maria Michaelidou;Wien;Wien 1130;Aesthetik;entdecke-schoenheit.at;;H;NEU
+S49;Moser Milani – Dr. Veith Moser & Dr. Shirin Milani;Wien;Wien 1010;Aesthetik;medspa.cc;;H;NEU
+S52;Dr.med. Univ.Doz. Greta Nehrer;Wien;Wien 1090;Aesthetik;nehrer.com;;H;NEU
+S58;Prim. Univ. Prof. Dr. Matthias Rab FEBOPRAS;Kaernten;Klagenfurt;Aesthetik;rab-plast.at;;H;NEU
+S59;Dr.med. Roland Resch;Wien;Wien 1190;Aesthetik;drresch.at;;H;NEU
+S66;Univ.-Prof.Dr.med. Erwin Scharnagl;Steiermark;Graz;Aesthetik;scharnagl.co.at;;H;NEU
+S67;Univ.-Prof. Mag. Dr. Dr. med. Kurt Alexander Schicho;Kaernten;Spittal an der Drau;Aesthetik;schicho-medical.at;;H;NEU
+S69;Priv.Doz. Dr.med. Heinrich Schubert;Salzburg;Salzburg;Aesthetik;doz-schubert.at;;H;NEU
+S70;Dr. Bernd Schuster;Salzburg;Salzburg;Aesthetik;lookgood.at;;H;NEU
+S72;Dr.med. Alexander Siegl;Wien;Wien 1090;Aesthetik;drsiegl.at;;H;NEU
+S75;Assoc.-Prof. Priv.-Doz. Dr. med. Chieh-Han Tzou, MBA;Wien;Wien 1060;Aesthetik;tzoumedical.com;;H;NEU
+S76;Dr.med. Gerhard Waniek;Steiermark;Graz;Aesthetik;fettabsaugung-graz.com;;H;NEU
+S78;OA Priv.-Doz. Dr. med. univ. Maximilian Zaussinger, PhD;Wien;Wien 1010;Aesthetik;tf-plasticsurgery.at;;H;NEU
+S79;Univ.Doz.Dr.med. Barbara Zink;Kaernten;Klagenfurt;Aesthetik;drzink.at;;H;NEU
+C1;Sweet Treat Vienna;Wien;Wien 1010;Beauty;sweettreat.at;;H;NEU
+C2;The Fringe;Wien;Wien 1070;Friseur;thefringe.at;;H;NEU
+C5;Ich bin Friseur;Wien;Wien 1010;Friseur;ichbin.co.at;;H;NEU
+C7;N°11 Salon;Wien;Wien 1010;Friseur;no11.at;;H;NEU
+C9;Bertram K;Wien;Wien 1070;Friseur;bertramk.com;;H;NEU
+C12;VYDEN Salon;Wien;Wien 1060;Friseur;vydensalon.com;;H;NEU
+C13;le friseur;Wien;Wien 1090;Friseur;lefriseur.at;;H;NEU
+C14;Daniel Doujak;Wien;Wien 1020;Friseur;danieldoujak.com;;H;NEU
+C15;Sven König;Wien;Wien 1010;Friseur;sven-koenig.com;;H;NEU
+C20;Aura Social Club;Wien;Wien 1010;Pilates;aurasocialclub.com;;H;NEU
+C21;Shofah Spa;Wien;Wien 1090;Spa;shofah.at;;H;NEU
+C24;I am now;Wien;Wien 1010;Beauty;iamnow.at;;H;NEU
+W2;Alpin Resort Sacher;Tirol;Seefeld;Hotel+Spa;seefeld.sacher.com;;H;NEU
+W3;Hotel MalisGarten;Tirol;Zell am Ziller;Hotel+Spa;malisgarten.at;;H;NEU
+W4;Schlosshotel Ischgl;Tirol;Ischgl;Hotel+Spa;schlosshotel-ischgl.com;;H;NEU
+W5;Wellnessresidenz Schalber;Tirol;Serfaus;Hotel+Spa;schalber.com;;H;NEU
+W7;Hotel Reiter’s Supreme;Burgenland;Bad Tatzmannsdorf;Hotel+Spa;supremehotel.at;;H;NEU
+W9;Cinderella Spa & Resort;Salzburg;Obertauern;Hotel+Spa;cinderella-obertauern.at;;H;NEU
+W11;Bergblick Hotel & Spa;Tirol;Graen;Hotel+Spa;hotelbergblick.at;;H;NEU
+W12;Das Posthotel;Tirol;Zell am Ziller;Hotel+Spa;dasposthotel.at;;H;NEU
+W13;Der Böglerhof;Tirol;Alpbach;Hotel+Spa;boeglerhof.at;;H;NEU
+W14;Dolomitengolf Resort;Tirol;Lavant;Hotel+Spa;dolomitengolf-resort.com;;H;NEU
+W15;Elizabeth Arthotel;Tirol;Ischgl;Hotel+Spa;elizabeth.at;;H;NEU
+W17;Grandhotel Lienz;Tirol;Lienz;Hotel+Spa;grandhotel-lienz.com;;H;NEU
+W21;Jungbrunn – Der Gutzeitort;Tirol;Tannheim;Hotel+Spa;jungbrunn.at;;H;NEU
+W22;Hotel Panorama Royal;Tirol;Bad Haering;Hotel+Spa;panorama-royal.at;;H;NEU
+W23;Hotel Riml – Das Resort;Tirol;Obergurgl;Hotel+Spa;hotel-riml.com;;H;NEU
+W24;Hotel Weißes Rössl;Tirol;Kitzbuehel;Hotel+Spa;roesslkitz.at;;H;NEU
+W25;Hotel Zhero;Tirol;Kappl;Hotel+Spa;zherohotelischgl.com;;H;NEU
+W26;Kitzbühel Lodge;Tirol;Kitzbuehel;Hotel+Spa;kitzbuehel-lodge.cc;;H;NEU
+W27;Naturhotel Waldklause;Tirol;Unterlaengenfeld;Hotel+Spa;waldklause.at;;H;NEU
+W28;Schlosshotel Kitzbühel;Tirol;Kitzbuehel;Hotel+Spa;schlosshotel-kitzbuehel.com;;H;NEU
+W30;Sport- & Genusshotel Silvretta;Tirol;Ischgl;Hotel+Spa;sporthotel-silvretta.at;;H;NEU
+W33;Sporthotel Lorünser;Vorarlberg;Zuers am Arlberg;Hotel+Spa;lorunser.com;;H;NEU
+W34;Hotel Galantha Eisenstadt;Burgenland;Eisenstadt;Hotel+Spa;hotelgalantha.at;;H;NEU
+W40;Scheiblhofer THE RESORT;Burgenland;Andau;Hotel+Spa;theresort.at;;H;NEU
+W42;Das KATSCHBERG;Kaernten;Rennweg;Hotel+Spa;das-katschberg.at;;H;NEU
+W45;"Hotel ""Die Forelle""";Kaernten;Weissensee;Hotel+Spa;dieforelle.at;;H;NEU
+W47;Hotel & Spa Wulfenia;Kaernten;Hermagor;Hotel+Spa;hotelwulfenia.at;;H;NEU
+W52;Relax Resort Kothmühle;Niederoesterreich;Neuhofen an der Ybbs;Hotel+Spa;kothmuehle.at;;H;NEU
+W55;Hotel Schlosspark Mauerbach;Niederoesterreich;Mauerbach;Hotel+Spa;schlosspark.at;;H;NEU
+W56;Hotel Therme & Spa Linsberg Asia;Niederoesterreich;Bad Erlach;Hotel+Spa;linsbergasia.at;;H;NEU
+W58;CORTISEN am See;Oberoesterreich;St Wolfgang;Hotel+Spa;cortisen.at;;H;NEU
+W64;Hotel Eichingerbauer;Oberoesterreich;Mondsee;Hotel+Spa;eichingerbauer.at;;H;NEU
+W66;Hotel Grand Elisabeth;Oberoesterreich;Bad Ischl;Hotel+Spa;grand-elisabeth.at;;H;NEU
+W69;Hotel Winzer;Oberoesterreich;St Georgen im Attergau;Hotel+Spa;hotel-winzer.at;;H;NEU
+W72;Seehotel Grüner Baum;Oberoesterreich;Hallstatt;Hotel+Spa;gruenerbaum.cc;;H;NEU
+W73;Seehotel Stadler;Oberoesterreich;Unterach am Attersee;Hotel+Spa;seegasthof-stadler.at;;H;NEU
+W74;Seevilla Wolfgangsee;Oberoesterreich;St Wolfgang;Hotel+Spa;seevilla-wolfgangsee.at;;H;NEU
+W76;ALMGUT Mountain Wellness Hotel;Salzburg;St Margarethen im Lungau;Hotel+Spa;almgut.at;;H;NEU
+W77;Alpenhotel Römerhof;Salzburg;Obertauern;Hotel+Spa;roemerhof.at;;H;NEU
+W85;Das Kohlmayr;Salzburg;Obertauern;Hotel+Spa;daskohlmayr.at;;H;NEU
+W86;Das Rivus Boutique Hotel;Salzburg;Leogang;Hotel+Spa;rivus.at;;H;NEU
+W87;Das Zwölferhaus;Salzburg;Saalbach-Hinterglemm;Hotel+Spa;daszwoelferhaus.at;;H;NEU
+W94;Hotel Alpen-Karawanserai;Salzburg;Hinterglemm;Hotel+Spa;alpen-karawanserai.at;;H;NEU
+W103;Hotel Gassner;Salzburg;Neukirchen am Grossvenediger;Hotel+Spa;hotel-gassner.at;;H;NEU
+W108;Hotel Jufenalm;Salzburg;Maria Alm;Hotel+Spa;jufenalm.at;;H;NEU
+W116;Holzhotel Forsthofalm;Salzburg;Leogang;Hotel+Spa;forsthofalm.com;;H;NEU
+W122;Seehotel Brandauer's Villen;Salzburg;Strobl am Wolfgangsee;Hotel+Spa;brandauers.info;;H;NEU
+W134;Hotel Grüne Au (Adults only);Steiermark;Winzendorf;Hotel+Spa;gruene-au.at;;H;NEU
+W142;Das Karwendel Achensee;Tirol;Pertisau;Hotel+Spa;karwendel-achensee.com;;H;NEU
+W143;Das ZillergrundRock – Luxury Mountain Resort;Tirol;Mayrhofen;Hotel+Spa;zillergrund.at;;H;NEU
+W144;Die Alpbacherin Boutiquehotel;Tirol;Alpbach;Hotel+Spa;die-alpbacherin.com;;H;NEU
+W145;Der Bichlhof;Tirol;Kitzbuehel;Hotel+Spa;bichlhof.at;;H;NEU
+W146;Gourmet & Genießerhotel Minglers Sportalm;Tirol;Kirchberg in Tirol;Hotel+Spa;hotel-sportalm.at;;H;NEU
+W149;Alpeiner Nature Resort;Tirol;Neustift im Stubaital;Hotel+Spa;alpeiner.at;;H;NEU
+W154;Hotel Alpina Deluxe;Tirol;Obergurgl;Hotel+Spa;hotelalpina.com;;H;NEU
+W158;Hotel Arlmont;Tirol;St Anton am Arlberg;Hotel+Spa;arlmont.at;;H;NEU
+W159;Hotel Arpuria;Tirol;St Anton am Arlberg;Hotel+Spa;arpuria.com;;H;NEU
+W166;Hotel Chesa Monte;Tirol;Fiss;Hotel+Spa;chesa-monte.com;;H;NEU
+W175;Hotel Der Engel;Tirol;Graen;Hotel+Spa;engel-tirol.com;;H;NEU
+W176;Hotel Fliana;Tirol;Ischgl;Hotel+Spa;fliana.com;;H;NEU
+W185;Hotel Held;Tirol;Fuegen;Hotel+Spa;held.at;;H;NEU
+W187;Hotel Jagdschlössl;Tirol;Kirchdorf in Tirol;Hotel+Spa;jagdschloessl.at;;H;NEU
+W193;Hotel Liebe Sonne;Tirol;Soelden;Hotel+Spa;liebesonne.at;;H;NEU
+W199;Hotel Mohr Life Resort;Tirol;Lermoos;Hotel+Spa;mohr-life-resort.at;;H;NEU
+W203;Hotel Outside;Tirol;Matrei in Osttirol;Hotel+Spa;hotel-outside.at;;H;NEU
+W204;Hotel Peternhof;Tirol;Koessen;Hotel+Spa;peternhof.com;;H;NEU
+W209;Regina Hotel & Suites;Tirol;Soelden;Hotel+Spa;regina-hotelsuites.at;;H;NEU
+W210;Hotel Residenz Juffing;Tirol;Thiersee;Hotel+Spa;juffing.at;;H;NEU
+W214;Hotel Salnerhof;Tirol;Ischgl;Hotel+Spa;salnerhof.at;;H;NEU
+W219;Hotel Seespitz;Tirol;Ischgl;Hotel+Spa;seespitz-ischgl.com;;H;NEU
+W226;Hotel Tirolerhof;Tirol;Tux;Hotel+Spa;tirolerhof-tux.at;;H;NEU
+W228;Hotel Ullrhaus;Tirol;St Anton am Arlberg;Hotel+Spa;ullrhaus.at;;H;NEU
+W236;Naudererhof Alpin Art und Spa Hotel;Tirol;Nauders;Hotel+Spa;naudererhof.at;;H;NEU
+W238;Parkhotel Tristachersee;Tirol;Tristach;Hotel+Spa;parkhotel-tristachersee.at;;H;NEU
+W241;Sportresidenz Zillertal;Tirol;Uderns;Hotel+Spa;sportresidenz.at;;H;NEU
+W247;Zillertalerhof Alpine Hideaway;Tirol;Mayrhofen;Hotel+Spa;zillertalerhof.at;;H;NEU
+W251;Alpenhotel Montafon;Vorarlberg;Schruns;Hotel+Spa;alpenhotel-montafon.net;;H;NEU
+W259;Hotel Angela;Vorarlberg;Lech am Arlberg;Hotel+Spa;hotel-angela.at;;H;NEU
+W260;Hotel Auriga;Vorarlberg;Lech am Arlberg;Hotel+Spa;hotel-auriga.com;;H;NEU
+W261;Hotel Austria Lech;Vorarlberg;Lech am Arlberg;Hotel+Spa;hotelaustria.com;;H;NEU
+W265;Hotel Die Wälderin;Vorarlberg;Mellau;Hotel+Spa;diewaelderin.at;;H;NEU
+W267;Hotel Gams;Vorarlberg;Bezau;Hotel+Spa;hotel-gams.at;;H;NEU
+W271;Hotel Sonne Mellau;Vorarlberg;Mellau;Hotel+Spa;sonnemellau.com;;H;NEU
+W276;Seehotel am Kaiserstrand;Vorarlberg;Lochau;Hotel+Spa;kaiserstrand.at;;H;NEU
+W278;Das Naturhotel CHESA VALISA;Vorarlberg;Hirschegg;Hotel+Spa;naturhotel.at;;H;NEU
+H3;MF Ästhetik am Kohlmarkt;Wien;Wien 1010;Beauty;kosmetikamkohlmarkt.at;;H;NEU
+H7;Secret De Femme;Wien;Wien 1010;Beauty;secretdefemme.at;;H;NEU
+H16;Nägele & Strubell Kosmetiksalon Wien;Wien;Wien 1190;Beauty;naegelestrubell.at;;H;NEU
+H22;zeitlos schön;Wien;Wien 1070;Beauty;zeitlos-schoen.eu;;H;NEU
+H24;Konzept Schönheit – med. Kosmetikinstitut;Wien;Wien 1180;Beauty;konzeptschoenheit.at;;H;NEU
+H38;be aesthetic;Wien;Wien 1010;Beauty;be-aesthetic.at;;H;NEU
+H100;Trendloft Kosmetik;Wien;Wien 1190;Beauty;trendloft-kosmetik.at;;H;NEU
+H119;Laser Ästhetik Wien;Wien;Wien 1090;Aesthetik;laser-aesthetik.at;;H;NEU
+H127;Kosmetik Kalser & Jansohn;Wien;Wien 1090;Beauty;kosmetik-kalser-jansohn-wien.at;;H;NEU
+H130;SkinConcept Beauty;Wien;Wien 1130;Beauty;skinconcept.at;;H;NEU
+H138;Vitalité Esthetics;Wien;Wien 1010;Beauty;v-esthetics.at;;H;NEU
+H139;Afacial Skinbar;Wien;Wien 1030;Beauty;afacial.at;;H;NEU
+H153;Face to Face Cosmetics;Wien;Wien 1010;Beauty;facetoface-cosmetics.com;;H;NEU
+H154;Time of Ease Cosmetic;Wien;Wien 1010;Beauty;timeofease.at;;H;NEU
+H166;Laila Beauty House;Wien;Wien 1010;Beauty;lailabeautyhouse.at;;H;NEU
+H171;N1 Beauty;Wien;Wien 1010;Beauty;n1beauty.salon;;H;NEU
+H172;Medicare Wien – Aureus Kosmetik;Wien;Wien 1010;Med-Spa;medicare-wien.at;;H;NEU
+H182;Kosmetik Julia Moser-Schöber;Wien;Wien 1030;Beauty;kosmetikmoser.at;;H;NEU
+H195;Urania Beauty;Wien;Wien 1010;Beauty;urania-beauty.at;;H;NEU
+H215;Royal Beauty & Aesthetics;Wien;Wien 1010;Beauty;royalbeauty-vienna.com;;H;NEU
+H218;VD Aesthetic;Wien;Wien 1010;Beauty;vdaesthetic.at;;H;NEU
+H227;MaiSpa Boutique-Spa;Wien;Wien 1010;Spa;maispa.at;;H;NEU
+H245;Theuermann Wien;Wien;Wien 1010;Friseur;theuermann-wien.at;;H;NEU
+H252;Zur schneidenden Riesin;Wien;Wien 1010;Friseur;zur-schneidenden-riesin.at;;H;NEU
+H274;SK Hairlounge;Wien;Wien 1130;Friseur;sk-hairlounge.com;;H;NEU
+H314;BUNDY New Luxury Hair;Wien;Wien 1030;Friseur;bundy.at;;H;NEU
+H322;Hairclub Oliver Maly;Wien;Wien 1010;Friseur;hairclub.wien;;H;NEU
+H335;Uler Private Hairdressing;Wien;Wien 1010;Friseur;ulerhairdressing.at;;H;NEU
+H338;Friseur Barbara Dvorak (Great Lengths);Wien;Wien 1090;Friseur;barbaradvorak.at;;H;NEU
+H339;Pixie Salon;Wien;Wien 1030;Friseur;pixiesalon.at;;H;NEU
+H383;Die Wiener Friseure;Wien;Wien 1010;Friseur;diewienerfriseure.at;;H;NEU
+H414;Kastor & Pollux;Wien;Wien 1010;Friseur;kastorundpollux.com;;H;NEU
+H434;Hairdreams Couture Salon;Wien;Wien 1030;Friseur;hairdreamscouture.at;;H;NEU
+H436;your choice hairstyling (Palais Schlick);Wien;Wien 1090;Friseur;yourchoice-vienna.at;;H;NEU
+H411;kopfart Aveda Friseure;Wien;Wien 1060;Friseur;kopfart.at;;H;NEU
+H446;Kirsten Kunze Hairsalon;Wien;Wien 1010;Friseur;kirstenkunze.at;;H;NEU
+H456;Katrin Koch Hairdesign;Wien;Wien 1010;Friseur;katrinkoch.at;;H;NEU
+H463;Ben Shabtai Hair Stylist;Wien;Wien 1080;Friseur;ben.co.at;;H;NEU
+H474;Sandra Halasz Hair Make-Up Care;Wien;Wien 1070;Friseur;sandrahalasz.at;;H;NEU
+G2;Parfumerie Dr. Ebner – Kosmetik;Steiermark;Graz;Beauty;kosmetik-ebner.at;;H;NEU
+G8;Nägele & Strubell Kosmetiksalon Graz;Steiermark;Graz;Beauty;naegelestrubell.at;;H;NEU
+G18;Ursula Diechler Kosmetik;Steiermark;Graz;Beauty;ursula-diechler.at;;H;NEU
+G28;TAOTAO Beauty & Massage;Steiermark;Graz;Beauty;taotao-beauty.at;;H;NEU
+G31;TSL The Skin Lab;Steiermark;Graz;Beauty;tsl-theskinlab.com;;H;NEU
+G34;Pure Beauty Graz;Steiermark;Graz;Beauty;pure-beauty.at;;H;NEU
+G38;Beauty Boutique by Karla;Steiermark;Graz;Beauty;beautyboutiquebykarla.at;;H;NEU
+G43;freshSpa Graz;Steiermark;Graz;Beauty+Spa;freshspa.at;;H;NEU
+G66;Salon Fell;Steiermark;Graz;Friseur;fell-salon.com;;H;NEU
+G88;NobleStyle – Stefan Taucher;Steiermark;Graz;Friseur;noblestyle.at;;H;NEU
+G99;Bernadette Weglehner Haarsalon;Steiermark;Graz;Friseur;bernadette-weglehner.at;;H;NEU
+G100;Ginger Hairstyling;Steiermark;Graz;Friseur;ginger.at;;H;NEU
+G111;Priv.-Doz. Dr. Bernd Leinweber (Dermatologie);Steiermark;Graz;Aesthetik;dr-leinweber.at;;H;NEU
+G129;Dr. Caroline Schaunig (Dermatologie);Steiermark;Graz;Aesthetik;dr-schaunig.at;;H;NEU
+I1;Coiffure Bramo;Wien;Wien 1010;Friseur;bramo.at;;H;NEU
+I3;Intercoiffure Steinmetz-Bundy;Wien;Wien 1010;Friseur;steinmetz-bundy.at;;H;NEU
+I4;Intercoiffure Katharina Strassl;Wien;Wien 1040;Friseur;katharina-strassl.com;;H;NEU
+I5;Intercoiffure Eder;Salzburg;Salzburg;Friseur;friseureder.at;;H;NEU
+I8;Intercoiffure Welle;Kaernten;Klagenfurt;Friseur;welle.co.at;;H;NEU
+I9;Intercoiffure Unistyle;Kaernten;Klagenfurt;Friseur;unistyle.at;;H;NEU
+I10;Intercoiffure Inmann;Oberoesterreich;Linz;Friseur;inmann.at;;H;NEU
+I11;Edinger Salon;Oberoesterreich;Linz;Friseur;edinger.salon;;H;NEU
+I12;Gregory John Salon;Oberoesterreich;Traunkirchen;Friseur;gregoryjohn.at;;H;NEU
+I13;Tino Intercoiffeur;Niederoesterreich;Perchtoldsdorf;Friseur;tino-intercoiffeur.at;;H;NEU
+I16;Intercoiffure Sprenger;Vorarlberg;Schruns;Friseur;sprenger.at;;H;NEU
+SB8;Nägele & Strubell Kosmetiksalon Salzburg;Salzburg;Salzburg;Beauty;naegelestrubell.at;;H;NEU
+SB37;Real Beauty Salzburg;Salzburg;Salzburg;Beauty;realbeautyhealth.at;;H;NEU
+SB38;Belle Fleur Cosmetics;Salzburg;Salzburg;Beauty;bellefleur.at;;H;NEU
+SB44;Le Salon – Culture de Beauté;Salzburg;Salzburg;Beauty;le-salon.at;;H;NEU
+SB56;The Most Beautiful Kosmetikstudio;Salzburg;Salzburg;Beauty;themostbeautiful-kosmetikstudio.com;;H;NEU
+SB57;Institut Dr. Ulrike Lanner – Dermatologie & Kosmetik;Salzburg;Wals-Siezenheim;Aesthetik;institut-lanner.at;;H;NEU
+SB63;Velvet Aesthetics – Luxury Skin & Hair Spa;Salzburg;Salzburg;Beauty+Spa;velvet-aesthetics.at;;H;NEU
+SB118;Tina Maier Hair;Salzburg;Salzburg;Friseur;tinamhair.at;;H;NEU
+SB123;Hairdesign Ludwig Kaufmann;Salzburg;Salzburg;Friseur;hairdesignkaufmann.at;;H;NEU
+SB129;Helmut Gundolf – Art of Hair;Salzburg;Salzburg;Friseur;artofhair.at;;H;NEU
+SB144;derma-point – Dr. Michael Sigmund;Salzburg;Salzburg;Aesthetik;derma-point.at;;H;NEU
+SB139;Die Hautärzte Salzburg;Salzburg;Salzburg;Aesthetik;diehautaerzte.co.at;;H;NEU
+K2;Institut Fercher;Kaernten;Klagenfurt;Beauty;institut-fercher.at;;H;NEU
+K41;Lanique Aesthetics;Kaernten;Velden am Woerthersee;Beauty;lanique.at;;H;NEU
+K65;Schweigreiter Friseure;Kaernten;Klagenfurt;Friseur;schweigreiter-friseure.at;;H;NEU
+K84;Intercoiffeur Martina Glaser;Kaernten;Klagenfurt;Friseur;martina-glaser.at;;H;NEU
+K86;Kuss & Kuss Frisuren;Kaernten;Klagenfurt;Friseur;kuss-friseure.at;;H;NEU
+K94;Dr. Elke Janig – Dermatologie & Ästhetik;Kaernten;Klagenfurt;Aesthetik;janig-derma.at;;H;NEU
