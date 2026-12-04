@@ -1,0 +1,53 @@
+Nr;Name;Buchstaben;Zeile;Woerter;Status;Anmerkung
+1;Sila;4;Silence is luxury, always.;4;A;Suche ohne Treffer
+2;Nalo;4;Never apologise, live opulently.;4;A;Suche ohne Treffer
+3;Luvi;4;Luxury, unhurried, very intimate.;4;A;Suche ohne Treffer
+4;Neli;4;Nothing exquisite lacks intention.;4;B;aehnlich Nelia Cosmeticos (ES, Markeninhaber)
+5;Nemi;4;Never envy, merely indulge.;4;B;"Nemi Hotel Mailand (Einzelhotel); Lago di Nemi"
+6;Lavi;4;Luxury always values intimacy.;4;A;Suche ohne Treffer
+7;Elio;4;Enjoy life in opulence.;4;B;"Elio Motors (US, Auto); Vorname"
+8;Lino;4;Luxury is never ordinary.;4;B;Gattungswort: ital. Leinen / Linoleum
+9;Vela;4;Velvet evenings, linen afternoons.;4;B;"Gattungswort: ital. Segel; Sternbild"
+10;Melo;4;Mornings: espresso, linen, oysters.;4;B;klanglich nahe Melia Hotels
+11;Selia;5;Savour every luxury in abundance.;5;A;Suche ohne Treffer
+12;Nuvia;5;Never underestimate very idle afternoons.;5;B;NUVIA, Nukleartechnik-Firma (FR) - andere Branche
+13;Solea;5;Spend only lavishly, enjoy always.;5;B;Solea Dentallaser (US) - andere Branche
+14;Amelo;5;Always make every luxury ours.;5;A;Suche ohne Treffer
+15;Aleno;5;A life enjoyed, never ordinary.;5;A;Suche ohne Treffer
+16;Lisea;5;Luxury is slowness, enjoyed always.;5;B;LISEA, Bahnkonzession Tours-Bordeaux (FR) - andere Branche
+17;Rilea;5;Rest is luxury, earned always.;5;A;Suche ohne Treffer
+18;Nalea;5;Nothing about luxury ever apologises.;5;A;Suche ohne Treffer
+19;Melio;5;Moments, endlessly lingering, in opulence.;5;B;klanglich nahe Melia Hotels
+20;Lunea;5;Luxury: unhurried, never explained, always.;5;A;Suche ohne Treffer
+21;Velia;5;Velvet evenings, linen in August.;5;A;Suche ohne Treffer
+22;Maelo;5;Money adores elegant, leisurely owners.;5;A;Suche ohne Treffer
+23;Fiora;5;Finery is only rarely announced.;5;A;Suche ohne Treffer
+24;Rosea;5;Rare objects, slowly, endlessly admired.;5;A;Suche ohne Treffer
+25;Nuela;5;"Never under-spend; enjoy life abundantly.";5;B;aehnlich NUELE Haarpflege
+26;Inara;5;Indulgence never asks, rarely apologises.;5;B;Inara, UK-Lifestyle-/Loungewear-Label
+27;Eluna;5;Elegance lives under no announcement.;5;A;Suche ohne Treffer
+28;Isela;5;Indulgence suits every lovely afternoon.;5;A;Suche ohne Treffer
+29;Leora;5;Luxury: effortless, only rarely announced.;5;A;Suche ohne Treffer
+30;Aniva;5;A night in Venice, always.;5;A;Suche ohne Treffer
+31;Ravia;5;Rest, art, Venice, in August.;5;A;Suche ohne Treffer
+32;Vialo;5;Venice in autumn, lazily observed.;5;A;Suche ohne Treffer
+33;Iluna;5;"Indulge lavishly; utter no apology.";5;A;Suche ohne Treffer
+34;Aluna;5;A long, unhurried night abroad.;5;B;aehnlich Alua Hotels & Resorts
+35;Senia;5;Silk, evenings, Nice, in April.;5;B;Senia Hotel, Paros (Einzelhotel)
+36;Ovela;5;Only velvet, every lazy afternoon.;5;B;aehnlich Olivela (Luxus-Onlinehandel)
+37;Nisea;5;Nights in Saint-Tropez, endlessly amused.;5;A;Suche ohne Treffer
+38;Lovia;5;Linen, oysters, villas in Amalfi.;5;B;LOVIA, US-Bekleidungsmarken (Klasse 25)
+39;Somia;5;Slow, opulent mornings in Antibes.;5;A;Suche ohne Treffer
+40;Liano;5;Linger in Ascona, nothing owed.;5;A;Suche ohne Treffer
+41;Evara;5;Every visit, a rare affair.;5;B;aehnlich Avara (Luxusresorts China)
+42;Seluna;6;Slow evenings, linen, unhurried nights abroad.;6;A;Suche ohne Treffer
+43;Melora;6;Money enjoyed lavishly, only rarely advertised.;6;A;Suche ohne Treffer
+44;Saluna;6;Summer afternoons linger under Nice's azure.;6;A;Suche ohne Treffer
+45;Neliah;6;Nothing elegant lives in a hurry.;6;B;aehnlich Nelia Cosmeticos (ES)
+46;Molia;5;Mornings of linen in Anacapri.;5;A;Suche ohne Treffer
+47;Lusia;5;Linger until sunset in Alassio.;5;A;Suche ohne Treffer
+48;Avina;5;Always very indulgent, never apologetic.;5;A;Suche ohne Treffer
+49;Senoa;5;Starlit evenings, nights on Antigua.;5;A;Suche ohne Treffer
+50;Rovia;5;Rooftops, oysters, Venice in April.;5;A;Suche ohne Treffer
+# Aussortiert (in eigener Branche belegt): Selo (Selo Group, Luxusresorts), Alira (~ Alila, Hyatt), Milea (~ Melia), Sorela (~ Sorele Cosmetics), Delia (Delia Cosmetics), Elavi (~ Eliva Day-Spa), Ilena (~ ELE|NA Spa)
+# Tasal: kein exakter Treffer, aber klanggleich mit TASSAL (AU, Lachs/Seafood, Marken in US/CA/AU) - andere Branche, Status B
