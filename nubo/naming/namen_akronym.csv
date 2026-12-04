@@ -49,5 +49,56 @@ Nr;Name;Buchstaben;Zeile;Woerter;Status;Anmerkung
 48;Avina;5;Always very indulgent, never apologetic.;5;A;Suche ohne Treffer
 49;Senoa;5;Starlit evenings, nights on Antigua.;5;A;Suche ohne Treffer
 50;Rovia;5;Rooftops, oysters, Venice in April.;5;A;Suche ohne Treffer
-# Aussortiert (in eigener Branche belegt): Selo (Selo Group, Luxusresorts), Alira (~ Alila, Hyatt), Milea (~ Melia), Sorela (~ Sorele Cosmetics), Delia (Delia Cosmetics), Elavi (~ Eliva Day-Spa), Ilena (~ ELE|NA Spa)
-# Tasal: kein exakter Treffer, aber klanggleich mit TASSAL (AU, Lachs/Seafood, Marken in US/CA/AU) - andere Branche, Status B
+51;Mela;4;More elegance, less announcement.;4;B;klanglich nahe Melia Hotels
+52;Saro;4;Silk and rare objects.;4;A;Suche ohne Treffer
+53;Liva;4;Luxury is very attentive.;4;A;Suche ohne Treffer
+54;Ilio;4;Indulgence lives in opulence.;4;A;Suche ohne Treffer
+55;Nura;4;Nights under Riviera azure.;4;B;Barcelo Nura, 5-Sterne-Hotel Menorca
+56;Alea;4;A life, effortlessly abundant.;4;A;lat. Wuerfel (alea iacta est)
+57;Vali;4;Velvet, art, linen, indulgence.;4;A;Suche ohne Treffer
+58;Rena;4;Rest, every night, abroad.;4;A;Suche ohne Treffer
+59;Siel;4;Silence is elegance, lived.;4;A;Suche ohne Treffer
+60;Rila;4;Rare is luxury, always.;4;B;"Rila Hotel Borovets (BG); Rila-Gebirge"
+61;Lova;4;Linen, oysters, Venice, always.;4;A;Suche ohne Treffer
+62;Avel;4;Always value every luxury.;4;A;Suche ohne Treffer
+63;Melu;4;More elegance, less urgency.;4;B;klanglich nahe Melia Hotels
+64;Iria;4;Idle Riviera, in August.;4;A;Suche ohne Treffer
+65;Asel;4;A slow, elegant life.;4;A;Suche ohne Treffer
+66;Evia;4;Every visit, indulgently arranged.;4;B;griech. Insel Euboea
+67;Liro;4;Linger in Rome, often.;4;A;Suche ohne Treffer
+68;Lior;4;Linger in our rooms.;4;A;Suche ohne Treffer
+69;Valo;4;Velvet afternoons, linen, oysters.;4;A;Suche ohne Treffer
+70;Eira;4;Every indulgence, rarely announced.;4;A;Suche ohne Treffer
+71;Enia;4;Every night, in abundance.;4;A;Suche ohne Treffer
+72;Ilma;4;Indulgence lives more abundantly.;4;A;Suche ohne Treffer
+73;Selu;4;Spend elegantly, linger unhurried.;4;A;Suche ohne Treffer
+74;Iloa;4;Idle lunches on Antiparos.;4;A;Suche ohne Treffer
+75;Sali;4;Slow afternoons, linen, indulgence.;4;B;aehnlich SALA Resorts & Spas
+76;Nael;4;Nights at elegant lodges.;4;A;Suche ohne Treffer
+77;Isel;4;Indulge slowly, enjoy lavishly.;4;A;Gletscherfluss in Osttirol
+78;Amio;4;Always more, in opulence.;4;A;Suche ohne Treffer
+79;Elia;4;Elegance lives in attention.;4;B;aehnlich Aelia Spa (Auberge, Florenz)
+80;Alio;4;Always linger in opulence.;4;A;Suche ohne Treffer
+81;Olva;4;Only linen, velvet, afternoons.;4;A;Suche ohne Treffer
+82;Lesa;4;Linger, enjoy, savour always.;4;A;Suche ohne Treffer
+83;Eila;4;Evenings in Lech, always.;4;A;Lech am Arlberg im Satz
+84;Velu;4;Velvet evenings, linen, unhurried.;4;A;Suche ohne Treffer
+85;Erla;4;Every room, lovingly arranged.;4;A;Suche ohne Treffer
+86;Seri;4;Silk, evenings, Riviera, indulgence.;4;A;Suche ohne Treffer
+87;Sevi;4;Spend evenings very indulgently.;4;A;Suche ohne Treffer
+88;Liel;4;Luxury is elegance, lived.;4;A;Suche ohne Treffer
+89;Emel;4;Elegance means effortless living.;4;A;Suche ohne Treffer
+90;Arel;4;A rare, elegant life.;4;A;Suche ohne Treffer
+91;Sael;4;Silk and elegant linen.;4;A;Suche ohne Treffer
+92;Malea;5;Moments at leisure, enjoyed abroad.;5;A;Suche ohne Treffer
+93;Selea;5;Silence, elegance, linen, every afternoon.;5;A;Suche ohne Treffer
+94;Oriel;5;Only rare indulgence, endlessly lovely.;5;A;"engl. Erker; Oriel College Oxford"
+95;Avela;5;A velvet evening, lovingly arranged.;5;A;Suche ohne Treffer
+96;Lavia;5;Long afternoons, villas in Amalfi.;5;A;Suche ohne Treffer
+97;Venia;5;Velvet evenings, nights in Arosa.;5;A;Suche ohne Treffer
+98;Mael;4;Moments, always elegantly lived.;4;A;Suche ohne Treffer
+99;Salu;4;Spend afternoons lazily, unhurried.;4;A;Suche ohne Treffer
+100;Neva;4;Nights entirely velvet, always.;4;A;Fluss in St. Petersburg
+# Aussortiert Runde 1 (eigene Branche belegt): Selo (Selo Group, Luxusresorts), Alira (~ Alila, Hyatt), Milea (~ Melia), Sorela (~ Sorele Cosmetics), Delia (Delia Cosmetics), Elavi (~ Eliva Day-Spa), Ilena (~ ELE|NA Spa)
+# Aussortiert Runde 2: Nilo (Nilo Spa Design), Elva (~ Eliva Day-Spa), Elina (~ ELE|NA Spa)
+# Tasal: kein exakter Treffer, aber klanggleich mit TASSAL (AU, Seafood) - andere Branche, Status B
