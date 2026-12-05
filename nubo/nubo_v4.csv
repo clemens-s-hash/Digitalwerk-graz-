@@ -234,6 +234,7 @@ M8;Grand Ferdinand;Wien;Wien;Hotel;grandferdinand.com;@grandferdinand;H;PRUEFEN
 M10;The Amauris Vienna;Wien;Wien;Hotel;theamauris.com;@theamaurisvienna;H;PRUEFEN
 M11;The Guesthouse Vienna;Wien;Wien;Hotel;theguesthouse.at;@theguesthousevienna;H;PRUEFEN
 M12;Hotel Altstadt Vienna;Wien;Wien;Hotel;altstadt.at;@altstadtvienna;H;PRUEFEN
+M13;Das Triest;Wien;Wien;Hotel;dastriest.at;@hoteldastriest;H;PRUEFEN
 M14;The Leo Grand;Wien;Wien;Hotel;theleogrand.com;@theleogrand;H;PRUEFEN
 M15;Grand Hotel Wien;Wien;Wien;Hotel;grandhotelwien.com;@grandhotelwien;H;PRUEFEN
 M16;Hotel Koenig von Ungarn;Wien;Wien;Hotel;kvu.at;@koenigvonungarn;H;PRUEFEN
@@ -283,7 +284,7 @@ M186;Saint Charles Apothecary;Wien;Wien 1060;Beauty+Supplements;saint-charles.eu
 M566;Aux Gazelles;Wien;Wien 1060;Spa+Beauty;auxgazelles.at;;H;PRUEFEN
 M203;Reformer Atelier No1;Wien;Wien 1060 Koenigsegggasse;Pilates;reformeratelierno1.com;@reformeratelierno1;M;PRUEFEN
 M151;Hotel Gilbert;Wien;Wien 1070;Hotel;hotel-gilbert.at;@hotelgilbert;M;PRUEFEN
-M464;Maite Reformation;Wien;Wien 1070;Pilates;maite-reformation.com;;N;PRUEFEN
+M464;Domain gehoert einer Werbeagentur;Wien;Wien 1070;Pilates;maite-reformation.com;;N;PRUEFEN
 M545;Train and Tone;Wien;Wien 1070;Pilates;trainandtone.at;;N;PRUEFEN
 M155;Hotel Rathaus Wein & Design;Wien;Wien 1080;Hotel;hotel-rathaus-wien.at;@hotelrathauswien;N;PRUEFEN
 M99;KASA Academy;Wien;Wien 1090;Friseur;kasaacademy.at;@kasaacademy;N;PRUEFEN
@@ -295,6 +296,7 @@ M181;Vila Vita Pannonia;Burgenland;Pamhagen;Hotel+Spa;vilavitapannonia.at;@vilav
 M85;Avita Resort;Burgenland;Bad Tatzmannsdorf;Spa;avita.at;@avitaresort;H;PRUEFEN
 M83;Hotel & Spa Larimar;Burgenland;Stegersbach;Spa;larimarhotel.at;@hotellarimar;H;PRUEFEN
 M258;Das Meister Hotel;Steiermark;Bad Loipersdorf;Hotel;das-meister.com;@dasmeisterhotel;N;PRUEFEN
+M375;Falkensteiner Hotel Loipersdorf (ehem. Sonnreich);Steiermark;Bad Loipersdorf;Hotel+Spa;falkensteiner.com/hotel-loipersdorf;;M;PRUEFEN
 M66;Rogner Bad Blumau;Steiermark;Bad Blumau;Spa;blumau.com;@rognerbadblumau;H;PRUEFEN
 M167;Hotel Steirerhof;Steiermark;Bad Waltersdorf;Hotel+Spa;hotelsteirerhof.at;@hotelsteirerhof;M;PRUEFEN
 M374;Spa Resort Styria;Steiermark;Bad Waltersdorf;Hotel+Spa;spa-resort-styria.at;;M;PRUEFEN
@@ -524,3 +526,24 @@ K65;Schweigreiter Friseure;Kaernten;Klagenfurt;Friseur;schweigreiter-friseure.at
 K84;Intercoiffeur Martina Glaser;Kaernten;Klagenfurt;Friseur;martina-glaser.at;;H;NEU
 K86;Kuss & Kuss Frisuren;Kaernten;Klagenfurt;Friseur;kuss-friseure.at;;H;NEU
 K94;Dr. Elke Janig – Dermatologie & Ästhetik;Kaernten;Klagenfurt;Aesthetik;janig-derma.at;;H;NEU
+X1;Park Hyatt Vienna;Wien;Wien 1010;Hotel;hyatt.com/park-hyatt/en-US/vieph-park-hyatt-vienna;;H;NEU
+X2;The Ritz-Carlton, Vienna;Wien;Wien 1010;Hotel;ritzcarlton.com/en/hotels/vierz-the-ritz-carlton-vienna;;H;NEU
+X3;Hotel Imperial – The Luxury Collection;Wien;Wien 1010;Hotel;marriott.com/en-us/hotels/vieil-hotel-imperial-a-luxury-collection-hotel-vienna;;H;NEU
+X4;Vienna Marriott Hotel;Wien;Wien 1010;Hotel;marriott.com/en-us/hotels/vieat-vienna-marriott-hotel;;H;NEU
+X5;Le Méridien Vienna;Wien;Wien 1010;Hotel;marriott.com/en-us/hotels/viemd-le-meridien-vienna;;H;NEU
+X6;Imperial Riding School – Autograph Collection;Wien;Wien 1030;Hotel;marriott.com/en-us/hotels/vieir-imperial-riding-school-autograph-collection;;H;NEU
+X7;Hotel Savoyen Vienna;Wien;Wien 1030;Hotel;marriott.com/en-us/hotels/viesi-hotel-savoyen-vienna;;H;NEU
+X8;Radisson Blu Style Hotel Vienna;Wien;Wien 1010;Hotel;radissonhotels.com/en-us/hotels/radisson-blu-vienna;;H;NEU
+X9;Hotel Goldener Hirsch – The Luxury Collection;Salzburg;Salzburg;Hotel;marriott.com/en-us/hotels/szglc-hotel-goldener-hirsch-a-luxury-collection-hotel-salzburg;;H;NEU
+X10;Sheraton Grand Salzburg;Salzburg;Salzburg;Hotel;marriott.com/en-us/hotels/szgsi-sheraton-grand-salzburg;;H;NEU
+X11;Radisson Blu Hotel Altstadt Salzburg;Salzburg;Salzburg;Hotel;radissonhotels.com/en-us/hotels/radisson-blu-salzburg-altstadt;;H;NEU
+X12;Arabella Jagdhof Resort am Fuschlsee – Tribute Portfolio;Salzburg;Hof bei Salzburg;Hotel+Spa;marriott.com/en-us/hotels/szgjf-arabella-jagdhof-resort-am-fuschlsee-a-tribute-portfolio-hotel;;H;NEU
+X13;Kempinski Hotel Das Tirol;Tirol;Jochberg;Hotel+Spa;dastirol-kitzbuehel.com;;H;NEU
+X14;Falkensteiner Schlosshotel Velden;Kaernten;Velden am Woerthersee;Hotel+Spa;falkensteiner.com/schlosshotel-velden;;H;NEU
+X15;Falkensteiner Balance Resort Stegersbach;Burgenland;Stegersbach;Hotel+Spa;falkensteiner.com/de/hotel/stegersbach;;H;NEU
+X16;Falkensteiner Hotel & Spa Carinzia (Nassfeld);Kaernten;Hermagor;Hotel+Spa;falkensteiner.com/de/hotel/carinzia;;H;NEU
+X17;Falkensteiner Hotel Bad Leonfelden;Oberoesterreich;Bad Leonfelden;Hotel+Spa;falkensteiner.com/de/hotel/bad-leonfelden;;H;NEU
+X18;Falkensteiner Hotel Schladming;Steiermark;Schladming;Hotel+Spa;falkensteiner.com/de/hotel/schladming;;H;NEU
+X19;Carpe Solem Kaprun (ALPS Resorts);Salzburg;Kaprun;Hotel+Spa;alps-resorts.com/urlaubsresorts/details/carpe-solem-kaprun;;H;NEU
+X20;Saalbach Suites (ALPS Resorts);Salzburg;Saalbach;Hotel+Spa;alps-resorts.com/urlaubsresorts/details/saalbach-suites;;H;NEU
+X21;Bergresort Westendorf (ALPS Resorts);Tirol;Westendorf;Hotel+Spa;alps-resorts.com/urlaubsresorts/details/berg-golf-resort-westendorf;;H;NEU
