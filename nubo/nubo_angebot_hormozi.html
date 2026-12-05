@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>nubo health – Ein Angebot, zu dem niemand Nein sagen kann</title>
+<style>
+@page {
+  size: A4;
+  margin: 16mm 16mm 17mm 16mm;
+  @bottom-left { content: "nubo health · Angebots-Strategie nach „$100M Offers“"; font: 7.4pt Inter, sans-serif; color: #9a9187; }
+  @bottom-right { content: "Seite " counter(page) " von " counter(pages); font: 7.4pt Inter, sans-serif; color: #9a9187; }
+}
+@page :first {
+  margin: 0;
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+}
+:root {
+  --ink:#24211d; --muted:#6f675d; --soft:#958c80;
+  --line:#e7dfd2; --trav:#f6f1e8; --trav2:#ece3d4; --sand:#b08a58; --sandd:#80633b;
+  --onyx:#1f1c19; --sage:#eef3ec; --sageb:#86a083; --saged:#45603f;
+  --stone:#f3f2ef; --stoneb:#bdb7ad; --note:#fbf5e8; --noteb:#d6b273;
+}
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font-family: Inter, "DejaVu Sans", sans-serif; font-size: 9.5pt; line-height: 1.5; color: var(--ink); }
+p { margin: 0 0 5pt; }
+p:last-child { margin-bottom: 0; }
+ul, ol { margin: 0; padding-left: 14pt; }
+li { margin: 0 0 3pt; }
+li:last-child { margin-bottom: 0; }
+li::marker { color: var(--sand); }
+b, strong { font-weight: 600; }
+h1, h2, h3 { font-family: "Bitstream Charter", Georgia, serif; color: var(--onyx); margin: 0; font-weight: 700; }
+a { color: inherit; text-decoration: none; }
+.ph { background: #f3e6cf; border-radius: 3px; padding: 0 0.8mm; }
+.muted { color: var(--muted); }
+
+/* ---------- Cover ---------- */
+.cover { width: 210mm; height: 296.5mm; overflow: hidden; background: #f1eadf; padding: 24mm 20mm 17mm; display: flex; flex-direction: column; }
+.cover .brand { font: 600 10pt Inter, sans-serif; letter-spacing: .3em; text-transform: uppercase; color: var(--sandd); }
+.cover .rule { width: 38mm; height: 1.3pt; background: var(--sand); margin: 9mm 0 11mm; }
+.cover h1 { font-size: 35pt; line-height: 1.08; letter-spacing: -.01em; max-width: 160mm; }
+.cover .sub { font-size: 12.5pt; line-height: 1.5; color: #4b443c; margin-top: 8mm; max-width: 155mm; }
+.toc { margin-top: auto; background: #fff; border: 1px solid var(--trav2); border-radius: 10px; padding: 6mm 8mm 5mm; }
+.toc .cap { font: 600 7.8pt Inter, sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--soft); margin-bottom: 2mm; }
+.toc a { display: flex; align-items: baseline; gap: 2mm; font-size: 10.4pt; padding: 2mm 0; border-bottom: 1px solid var(--trav); }
+.toc a:last-child { border-bottom: 0; }
+.toc .n { width: 7mm; font-weight: 600; color: var(--sandd); }
+.toc .dots { flex: 1; border-bottom: 1px dotted #cdbfa8; position: relative; top: -1mm; }
+.toc .pg { min-width: 7mm; text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+.cover .foot { margin-top: 6mm; font-size: 8.2pt; color: var(--muted); }
+
+/* ---------- Sections ---------- */
+.section { break-before: page; }
+.kicker { font: 600 7.8pt Inter, sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--sandd); margin-bottom: 1.5mm; }
+h2 { font-size: 21pt; line-height: 1.15; margin-bottom: 3mm; }
+.lead { font-size: 10.4pt; color: #4f483f; margin-bottom: 6mm; max-width: 165mm; }
+h3.sub { font-size: 13pt; margin: 6mm 0 3mm; break-after: avoid; }
+
+/* Kapitel 1 */
+.big { font-family: "Bitstream Charter", Georgia, serif; font-size: 17pt; line-height: 1.3; color: var(--onyx); border-left: 3pt solid var(--sand); padding: 1mm 0 1mm 5mm; margin: 3mm 0 6mm; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+.trio .c { background: var(--trav); border-radius: 8px; padding: 4mm 4.5mm; }
+.h4 { font: 600 7.8pt Inter, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--sandd); margin: 0 0 2mm; }
+.offers { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.offer { border-radius: 10px; padding: 5mm 5.5mm; }
+.offer.studio { background: var(--onyx); color: #efe9df; }
+.offer.member { background: var(--trav2); }
+.offer .ot { font-family: "Bitstream Charter", Georgia, serif; font-size: 13.5pt; font-weight: 700; margin: 0 0 3mm; }
+.offer.studio .ot { color: #fff; }
+.offer ul { list-style: none; padding-left: 0; }
+.offer li { position: relative; padding-left: 5mm; margin-bottom: 2.2mm; }
+.offer li::before { content: "✓"; position: absolute; left: 0; color: var(--sand); font-weight: 700; }
+.top3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+.top3 .c { border: 1px solid var(--line); border-radius: 8px; padding: 4mm; }
+.top3 .no { font: 700 19pt "Bitstream Charter", Georgia, serif; color: var(--sand); line-height: 1; }
+.top3 b { display: block; margin: 2mm 0 1mm; }
+
+/* Kapitel 2 */
+.flow { display: grid; grid-template-columns: 1fr 5mm 1fr 5mm 1fr 5mm 1fr; margin: 0 0 2mm; }
+.flow .s { background: var(--trav); border-radius: 8px; padding: 3.5mm; font-size: 8.8pt; }
+.flow .s b { display: block; font-size: 9.2pt; margin-bottom: 1mm; color: var(--onyx); }
+.flow .ar { display: flex; align-items: center; justify-content: center; color: var(--sand); font-weight: 700; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+
+/* Tabellen */
+table.t { width: 100%; border-collapse: collapse; font-size: 8.9pt; margin: 0 0 4mm; }
+table.t th { background: var(--trav2); text-align: left; font-weight: 600; padding: 2mm 2.6mm; color: var(--onyx); }
+table.t th:first-child { border-top-left-radius: 6px; }
+table.t th:last-child { border-top-right-radius: 6px; }
+table.t td { padding: 2mm 2.6mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.t tr { break-inside: avoid; }
+table.t td.k { font-weight: 600; }
+table.t .arrow { color: var(--sand); font-weight: 700; padding: 0 .8mm; }
+
+/* Werkzeuge & Vorschläge */
+.item { margin: 0 0 6mm; }
+.head { display: flex; align-items: center; gap: 3.5mm; background: var(--trav); border-radius: 8px; padding: 2.8mm 4mm; margin-bottom: 3mm; break-after: avoid; break-inside: avoid; }
+.badge { flex: 0 0 auto; width: 9.5mm; height: 9.5mm; border-radius: 50%; display: flex; align-items: center; justify-content: center; font: 700 8.6pt Inter, sans-serif; color: #fff; background: var(--sand); }
+.prop .badge { background: var(--onyx); }
+.head h3 { font-size: 13.2pt; line-height: 1.2; }
+.head .meta { margin-left: auto; padding-left: 3mm; font-size: 7.8pt; color: var(--muted); text-align: right; }
+.idea { font-size: 9.8pt; margin: 0 0 3mm; break-inside: avoid; }
+.lbl { display: block; width: fit-content; break-after: avoid; font: 600 6.9pt Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase; border-radius: 4px; padding: .5mm 1.8mm; margin-bottom: 1.8mm; color: #fff; }
+.lbl.s { background: var(--onyx); }
+.lbl.m { background: var(--sand); }
+.lbl.a { background: var(--sandd); }
+.lbl.w { background: var(--saged); }
+.lbl.k { background: #7c766d; }
+.lbl.n { background: var(--noteb); color: #3b2e17; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin-bottom: 3mm; break-inside: avoid; }
+.col { border: 1px solid var(--line); border-radius: 8px; padding: 3mm 3.5mm; }
+.box { border-radius: 8px; padding: 3mm 4mm; margin-bottom: 3mm; break-inside: avoid; }
+.box.what { border: 1px solid var(--line); }
+.box.what, .box.why { break-inside: auto; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.box li { break-inside: avoid; }
+.box.why { background: var(--sage); border-left: 3pt solid var(--sageb); }
+.box.cost { background: var(--stone); border-left: 3pt solid var(--stoneb); }
+.box.note { background: var(--note); border-left: 3pt solid var(--noteb); }
+.box.tip { background: var(--trav); }
+.formula { font-family: "Bitstream Charter", Georgia, serif; font-size: 12.5pt; background: #fff; border: 1px solid var(--trav2); border-radius: 8px; padding: 4mm; margin: 0 0 3mm; display: flex; align-items: center; justify-content: center; gap: 4mm; break-inside: avoid; }
+.frac { display: inline-flex; flex-direction: column; align-items: center; }
+.frac span:first-child { border-bottom: 1.2pt solid var(--ink); padding: 0 3mm 1.2mm; }
+.frac span:last-child { padding: 1.2mm 3mm 0; }
+.steps { counter-reset: st; list-style: none; padding-left: 0; }
+.steps li { counter-increment: st; position: relative; padding-left: 7mm; margin-bottom: 2mm; }
+.steps li::before { content: counter(st); position: absolute; left: 0; top: .2mm; width: 4.6mm; height: 4.6mm; border-radius: 50%; background: var(--sand); color: #fff; font: 700 7.4pt Inter, sans-serif; display: flex; align-items: center; justify-content: center; }
+
+/* Texte */
+.q { background: #fcfbf8; border: 1px solid var(--line); border-left: 3pt solid var(--sand); border-radius: 8px; padding: 4mm 5mm; margin: 0 0 4mm; font-size: 9.3pt; break-inside: avoid; }
+.q .subj { font-weight: 600; margin-bottom: 2.5mm; }
+.q ul { margin: 1mm 0 2.5mm; }
+.hint { font-size: 8.3pt; color: var(--muted); margin: 0 0 3mm; }
+h3.t3 { font-size: 11.5pt; margin: 5mm 0 2mm; break-after: avoid; }
+h3.t3 .nr { color: var(--sandd); }
+
+/* Kapitel 6 */
+.lever { display: grid; grid-template-columns: 9mm 1fr; gap: 3mm; border-bottom: 1px solid var(--line); padding: 2.2mm 0; break-inside: avoid; }
+.lever .no { font: 700 17pt "Bitstream Charter", Georgia, serif; color: var(--sand); line-height: 1.1; }
+.lever b { display: block; font-size: 10pt; margin-bottom: 1mm; }
+.total td { font-weight: 700; background: var(--trav); }
+
+/* Kapitel 8 */
+.qa { border: 1px solid var(--line); border-radius: 8px; padding: 3.2mm 4mm; margin-bottom: 3mm; break-inside: avoid; display: grid; grid-template-columns: 8mm 1fr; gap: 2mm; }
+.qa .no { font: 700 13pt "Bitstream Charter", Georgia, serif; color: var(--sand); line-height: 1.2; }
+.qa .line { border-bottom: 1px dotted #cbbfae; height: 7mm; margin-top: 1mm; }
+.qa .line + .line { height: 6mm; }
+
+/* Anhang */
+dl.gl { display: grid; grid-template-columns: 42mm 1fr; gap: 0; margin: 0 0 4mm; font-size: 9pt; }
+dl.gl dt, dl.gl dd { margin: 0; padding: 2mm 2mm; border-bottom: 1px solid var(--line); }
+dl.gl dt { font-weight: 600; }
+</style>
+</head>
+<body>
+
+<!-- ===================== DECKBLATT ===================== -->
+<section class="cover">
+  <div class="brand">nubo health</div>
+  <div class="rule"></div>
+  <h1>Ein Angebot, zu dem niemand Nein sagen kann</h1>
+  <p class="sub">Die 10 besten Werkzeuge aus Alex Hormozis Buch „$100M Offers“ – angewendet auf nubo. Für Studios und für Mitglieder. Mit 10 konkreten Vorschlägen und fertigen Texten, einfach erklärt.</p>
+  <nav class="toc">
+    <div class="cap">Das steht drin</div>
+    <a href="#s1"><span class="n">1</span><span>Auf einen Blick</span><span class="dots"></span><span class="pg" id="p1">–</span></a>
+    <a href="#s2"><span class="n">2</span><span>So funktioniert nubo heute – und was bremst</span><span class="dots"></span><span class="pg" id="p2">–</span></a>
+    <a href="#s3"><span class="n">3</span><span>Die 10 Werkzeuge aus dem Buch</span><span class="dots"></span><span class="pg" id="p3">–</span></a>
+    <a href="#s4"><span class="n">4</span><span>Die 10 Vorschläge – mit Begründung</span><span class="dots"></span><span class="pg" id="p4">–</span></a>
+    <a href="#s5"><span class="n">5</span><span>Fertige Texte zum Verwenden</span><span class="dots"></span><span class="pg" id="p5">–</span></a>
+    <a href="#s6"><span class="n">6</span><span>Der Weg zur Milliarde</span><span class="dots"></span><span class="pg" id="p6">–</span></a>
+    <a href="#s7"><span class="n">7</span><span>Rechtliche Leitplanken</span><span class="dots"></span><span class="pg" id="p7">–</span></a>
+    <a href="#s8"><span class="n">8</span><span>Offene Fragen an dich</span><span class="dots"></span><span class="pg" id="p8">–</span></a>
+    <a href="#s9"><span class="n">A</span><span>Anhang: deine Notizen, kleines Wörterbuch, Grundlage</span><span class="dots"></span><span class="pg" id="p9">–</span></a>
+  </nav>
+  <div class="foot">Stand: 5. Dezember 2026 · Grundlage: das Buch „$100M Offers“ (S. 25–154) und der Plattform-Plan für den Launch vom 3. Dezember 2026</div>
+</section>
+
+<!-- ===================== 1 AUF EINEN BLICK ===================== -->
+<section class="section" id="s1">
+  <div class="kicker">Kapitel 1</div>
+  <h2>Auf einen Blick</h2>
+  <div class="big">nubo hat schon das stärkste Geschäftsmodell aus dem Buch – verkauft es aber wie das schwächste.</div>
+  <div class="trio">
+    <div class="c"><div class="h4">Das Modell</div><p>nubo bündelt die Kaufkraft vieler Mitglieder. So bekommen Mitglieder Vorteile, die eine Einzelne nie bekäme – und die Studios zahlen dafür Provision. Hormozi nennt das die stärkste Art von Bonus (S. 119–122).</p></div>
+    <div class="c"><div class="h4">Das Problem</div><p>Im Plan wirkt nubo wie eine Punkte-App mit 1 % zurück. Das ist austauschbar: Mitglieder erzählen niemandem davon, und Studios sehen vor allem Kosten.</p></div>
+    <div class="c"><div class="h4">Die Lösung</div><p>Für Mitglieder wird nubo ein ausgewählter Club der besten Adressen. Für Studios wird nubo ein Weg zu neuen Stammgästen – ohne Risiko.</p></div>
+  </div>
+
+  <h3 class="sub">Die zwei neuen Angebote</h3>
+  <div class="offers">
+    <div class="offer studio">
+      <div class="ot">Für Studios</div>
+      <ul>
+        <li>Keine Fixkosten, keine Einrichtungsgebühr, jederzeit kündbar</li>
+        <li>0 % auf eigene Stammgäste, bis nubo 10 neue Gäste gebracht hat</li>
+        <li>Wer schon vor nubo da war, kostet nie 12 %</li>
+        <li>Bucht ein angemeldeter Gast woanders, verdient das Studio mit</li>
+        <li>nubo richtet alles in 15 Minuten vor Ort ein</li>
+        <li>Höchstens 3 Studios pro Bereich und Bezirk</li>
+      </ul>
+    </div>
+    <div class="offer member">
+      <div class="ot">Für Mitglieder</div>
+      <ul>
+        <li>Gratis Mitglied im Club der besten Adressen der Stadt</li>
+        <li>Willkommens-Upgrade beim ersten Besuch in jedem Studio</li>
+        <li>10 % zurück beim zweiten Besuch</li>
+        <li>10 € Guthaben, wenn der erste Besuch enttäuscht</li>
+        <li>Stufen mit echten Vorteilen ab dem ersten Tag</li>
+        <li>Seide und Noir für alle, die mehr wollen</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="sub">Wenn ihr nur drei Dinge umsetzt</h3>
+  <div class="top3">
+    <div class="c"><div class="no">1</div><b>Erst liefern, dann kassieren (V2)</b>Nimmt Studios das Risiko und macht sie zu eurem günstigsten Weg zu neuen Mitgliedern.</div>
+    <div class="c"><div class="no">2</div><b>Einstieg für Mitglieder (V7)</b>Macht den ersten Besuch spürbar und belohnt das Wiederkommen – genau damit verdient nubo.</div>
+    <div class="c"><div class="no">3</div><b>Gründungsplätze (V6)</b>Echte Knappheit bringt Studios dazu, sich schnell zu entscheiden.</div>
+  </div>
+</section>
+
+<!-- ===================== 2 HEUTE & BREMSEN ===================== -->
+<section class="section" id="s2">
+  <div class="kicker">Kapitel 2</div>
+  <h2>So funktioniert nubo heute – und was bremst</h2>
+  <p class="lead">Der Plan ist technisch sauber durchdacht. Beim Angebot gibt es aber acht Stellen, an denen Studios oder Mitglieder Nein sagen werden.</p>
+
+  <h3 class="sub">Der Ablauf laut Plan</h3>
+  <div class="flow">
+    <div class="s"><b>1. Bezahlen</b>Das Mitglied zahlt ganz normal im Studio.</div>
+    <div class="ar">→</div>
+    <div class="s"><b>2. Scannen</b>Das Studio scannt den Code des Mitglieds.</div>
+    <div class="ar">→</div>
+    <div class="s"><b>3. Bestätigen</b>Das Mitglied bestätigt am Handy. Die Punkte sind sofort da.</div>
+    <div class="ar">→</div>
+    <div class="s"><b>4. Provision</b>Das Studio zahlt 3 % für eigene Stammgäste und 12 % für neue Gäste (12 Monate lang).</div>
+  </div>
+
+  <h3 class="sub">Acht Bremsen</h3>
+  <table class="t">
+    <tr><th style="width:21%">Thema</th><th style="width:42%">Heute im Plan</th><th>Warum das bremst</th></tr>
+    <tr><td class="k">Vorteil für Mitglieder</td><td>1 Punkt je Euro = 1 % zurück (Gründungsphase 2 %), 2 € Willkommen, 1 € Entdecker</td><td>Austauschbar – davon erzählt niemand seinen Freundinnen</td></tr>
+    <tr><td class="k">Erste Belohnung</td><td>Einlösen erst ab 5 €</td><td>Kommt erst nach 150–300 € Umsatz</td></tr>
+    <tr><td class="k">Stufen</td><td>Vorteile „kommt bald“</td><td>Was erst „bald“ kommt, ist heute nichts wert</td></tr>
+    <tr><td class="k">Seide</td><td>19 € im Monat für 1 Punkt je Euro mehr</td><td>Lohnt sich erst ab 1.900 € Ausgaben im Monat</td></tr>
+    <tr><td class="k">Stammgäste</td><td>3 % ab dem ersten Tag</td><td>„Ich zahle für Kund:innen, die ich schon habe“ – Einwand Nr. 1</td></tr>
+    <tr><td class="k">Zuordnung</td><td>Wer sich über Website, Werbung, Empfehlung oder ein anderes Studio anmeldet, ist überall sonst „neuer Gast“ (Plan 5.2)</td><td>Eine langjährige Kundin kostet plötzlich 12 % – das gibt Streit</td></tr>
+    <tr><td class="k">Aufwand</td><td>10 Schritte zur Einrichtung, Karte vorab, Marketing-Pool 6 × 350 € = 2.100 € Bindung</td><td>Arbeit und Risiko, bevor das erste Ergebnis da ist</td></tr>
+    <tr><td class="k">Positionierung</td><td>„Nägel“ als Launch-Bereich</td><td>Passt nicht zur Premium-Auswahl der Partnerliste</td></tr>
+  </table>
+
+  <div class="grid2">
+    <div class="box cost"><span class="lbl k">Rechenbeispiel Seide</span><p>Seide kostet 19 € im Monat und bringt 1 Punkt je Euro mehr, also 1 %. Damit sich das lohnt, müsste man 1.900 € im Monat bei Partnern ausgeben. Das tut kaum jemand.</p></div>
+    <div class="box cost"><span class="lbl k">Rechenbeispiel erste Belohnung</span><p>Einlösen geht ab 500 Punkten (5 €). Nach 200 Willkommenspunkten fehlen noch 300 Punkte – das sind 300 € Umsatz, in der Gründungsphase 150 €.</p></div>
+  </div>
+</section>
+
+<!-- ===================== 3 WERKZEUGE ===================== -->
+<section class="section" id="s3">
+  <div class="kicker">Kapitel 3</div>
+  <h2>Die 10 Werkzeuge aus dem Buch</h2>
+  <p class="lead">Jedes Werkzeug kurz erklärt: zuerst die Idee, dann wie ihr es bei Studios und bei Mitgliedern nutzt. Seitenzahlen beziehen sich auf das Buch, „V1“ bis „V10“ auf die Vorschläge in Kapitel 4.</p>
+
+  <div class="item">
+    <div class="head"><span class="badge">W1</span><h3>Der richtige Markt</h3><span class="meta">„Starving Crowd“ · S. 31–40</span></div>
+    <p class="idea"><b>Die Idee:</b> Der Markt ist wichtiger als das Angebot. Wählt eine Zielgruppe mit echtem Bedarf, genug Geld, guter Erreichbarkeit und Wachstum – und bleibt dann dabei („pick then commit“, von dir unterstrichen).</p>
+    <div class="cols">
+      <div class="col"><span class="lbl s">Für Studios</span><p>Inhabergeführte Premium-Studios mit vielen Stammgästen, die von Instagram und Empfehlungen leben. Eure Partnerliste mit 548 Betrieben ist genau diese Gruppe.</p></div>
+      <div class="col"><span class="lbl m">Für Mitglieder</span><p>Zum Beispiel Frauen zwischen 28 und 55 mit hoher Kaufkraft in guten Bezirken: in Wien etwa der 1., 4.–9., 13., 18. und 19. Bezirk, in Graz Innere Stadt, Geidorf und St. Leonhard.</p></div>
+    </div>
+    <div class="box tip"><span class="lbl n">Tipp</span><p>Hormozi empfiehlt Gruppen, die schon „versammelt“ sind (S. 34, von dir unterstrichen). Die Stammgäste jedes Studios sind so eine Gruppe. Studios sind deshalb euer günstigster Weg zu neuen Mitgliedern (→ V2, V4).</p></div>
+  </div>
+
+  <div class="item">
+    <div class="head"><span class="badge">W2</span><h3>Unvergleichbar statt austauschbar</h3><span class="meta">„Grand Slam Offer“ · S. 25–30</span></div>
+    <p class="idea"><b>Die Idee:</b> Kann man ein Angebot mit nichts vergleichen, entscheidet niemand mehr nach dem Preis. Das bringt mehr Antworten, mehr Abschlüsse und höhere Preise – bei gleicher Leistung.</p>
+    <div class="cols">
+      <div class="col"><span class="lbl s">Für Studios</span><p>Nicht „Punkte-App gegen Provision“, sondern: „Neue Stammgäste – du zahlst nur für Ergebnisse, mit Garantie.“ Das Agentur-Beispiel auf S. 28 ist die Vorlage (→ V2, Text 5.1).</p></div>
+      <div class="col"><span class="lbl m">Für Mitglieder</span><p>Nicht „1 % zurück“, sondern: „Der Club der besten Adressen deiner Stadt – überall Stammgast.“ (→ V1)</p></div>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="head"><span class="badge">W3</span><h3>Die Wert-Formel</h3><span class="meta">„Value Equation“ · S. 54–67</span></div>
+    <div class="formula"><span>Wert&nbsp;=</span><span class="frac"><span>Traumergebnis × Sicherheit, dass es klappt</span><span>Wartezeit × Aufwand</span></span></div>
+    <p class="idea"><b>Die Idee:</b> Ein Angebot wird wertvoller, wenn das Ergebnis größer und sicherer wird – und wenn Wartezeit und Aufwand gegen null gehen. Die besten Firmen arbeiten vor allem am unteren Teil (von dir markiert).</p>
+    <div class="box note"><span class="lbl n">Deine Notiz, S. 60</span><p>„Eher zu beachten bei viel Konkurrenz.“ Genau euer Fall: Treatwell, Google, Instagram und Rabattportale erfüllen denselben Wunsch. Gewinnen wird, wer bei Sicherheit, Zeit und Aufwand klar vorne liegt.</p></div>
+    <table class="t">
+      <tr><th style="width:17%"></th><th>Studios: heute <span class="arrow">→</span> neu</th><th>Mitglieder: heute <span class="arrow">→</span> neu</th></tr>
+      <tr><td class="k">Traumergebnis</td><td>Punkte-Programm <span class="arrow">→</span> volle Kalender mit Stammgästen</td><td>1 % zurück <span class="arrow">→</span> überall Stammgast in den besten Adressen</td></tr>
+      <tr><td class="k">Sicherheit</td><td>keine Belege <span class="arrow">→</span> Garantien und Monatsreport</td><td>unbekannte Studios <span class="arrow">→</span> handverlesen, echte Bewertungen, Garantie</td></tr>
+      <tr><td class="k">Wartezeit</td><td>erster Gast „irgendwann“ <span class="arrow">→</span> Start-Welle mit Creator-Besuch</td><td>erste Belohnung nach 150–300 € <span class="arrow">→</span> Upgrade beim ersten Besuch</td></tr>
+      <tr><td class="k">Aufwand</td><td>10 Schritte, Karte, 3 % ab Tag 1 <span class="arrow">→</span> nubo richtet ein, 0 % bis geliefert</td><td>schon gering <span class="arrow">→</span> zusätzlich Karte im Wallet</td></tr>
+    </table>
+    <div class="box tip"><span class="lbl n">Zwei Tricks aus dem Kapitel</span><p><b>Wahrnehmung ist Wirklichkeit:</b> Ein Zähler „Du hast schon 84 € an Vorteilen bekommen“ macht Wert sichtbar. <b>Schnell schlägt gratis:</b> Vorrang bei freien Terminen ist mehr wert als ein paar Punkte.</p></div>
+  </div>
+
+  <div class="item">
+    <div class="head"><span class="badge">W4</span><h3>Verkauf das Ergebnis – und den Status</h3><span class="meta">S. 58–60, 75</span></div>
+    <p class="idea"><b>Die Idee:</b> Niemand kauft Punkte. Menschen kaufen ein Gefühl – und wie andere sie sehen: „Verkauf den Urlaub, nicht den Flug.“ Deine Markierungen bei „Plastic Surgery“ und der Status-Geschichte zeigen genau das.</p>
+    <div class="cols">
+      <div class="col"><span class="lbl s">Für Studios</span><p>„Dein Kalender ist voll mit Gästen, die wiederkommen und den vollen Preis zahlen.“ Dazu Status fürs Studio: die Plaketten „Gründungspartner“ und „Handverlesen von nubo“.</p></div>
+      <div class="col"><span class="lbl m">Für Mitglieder</span><p>„Deine Freundinnen werden fragen, wo du hingehst.“ Dazu sichtbare Stufen, eine Karte im Wallet und eine Begrüßung mit Stufe an der Kassa (→ V8).</p></div>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="head"><span class="badge">W5</span><h3>Verlange, was es wert ist</h3><span class="meta">Preis &amp; Extras · S. 41–52, 116–118</span></div>
+    <p class="idea"><b>Die Idee:</b> Der Zweitbilligste zu sein, bringt nichts. Ein hoher Preis sorgt für mehr Einsatz und bessere Ergebnisse. Statt den Preis zu senken, gibt man lieber mehr dazu.</p>
+    <div class="cols">
+      <div class="col"><span class="lbl s">Für Studios</span><p>Die Provision nicht senken, sondern das Ergebnis garantieren und Extras dazugeben (→ V2, V6).</p></div>
+      <div class="col"><span class="lbl m">Für Mitglieder</span><p>Seide über ein Paket an Vorteilen verkaufen, nicht über Punkte. Darüber eine sehr teure Stufe (Noir), neben der Seide günstig wirkt (→ V9).</p></div>
+    </div>
+    <div class="grid2">
+      <div class="box note"><span class="lbl n">Deine Notiz, S. 48</span><p>„3K“ – direkt beim Kreislauf hoher Preise. Ich habe es als Noir für rund 3.000 € im Jahr gelesen (siehe Frage 1).</p></div>
+      <div class="box tip"><span class="lbl n">Im Plan</span><p>Der „Nachlass für rund drei Monate“ bei Seide ist ein Rabatt. Besser ist ein Gründungspreis für immer.</p></div>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="head"><span class="badge">W6</span><h3>Der Bauplan für ein starkes Angebot</h3><span class="meta">S. 74–93</span></div>
+    <div class="idea"><b>Die Idee in vier Schritten:</b>
+      <ol class="steps" style="margin-top:2mm">
+        <li>Alle Probleme der Kund:innen aufschreiben – vor, während und nach dem Kauf.</li>
+        <li>Für jedes Problem eine Lösung finden. Ein einziges offenes Problem reicht, damit jemand nicht kauft.</li>
+        <li>Den Lieferweg wählen: selbst machen lassen, gemeinsam oder „wir machen es für dich“.</li>
+        <li>Streichen, was viel kostet und wenig bringt.</li>
+      </ol>
+    </div>
+    <div class="box tip"><span class="lbl n">Das Mantra</span><p>„Create flow. Monetize flow. Then add friction.“ – Erst Nachfrage schaffen, dann Geld verdienen, dann Hürden einbauen.</p></div>
+    <table class="t">
+      <tr><th style="width:12%">Wer</th><th style="width:38%">Problem</th><th style="width:38%">Lösung</th><th>→</th></tr>
+      <tr><td class="k">Studio</td><td>„Ich zahle für Kund:innen, die ich schon habe.“</td><td>0 % bis geliefert, Bestandskunden-Schutz</td><td>V2, V3</td></tr>
+      <tr><td class="k">Studio</td><td>„Meine Kund:innen wandern zur Konkurrenz.“</td><td>höchstens 3 pro Bereich und Bezirk, 2 % Netzwerk-Provision</td><td>V4, V6</td></tr>
+      <tr><td class="k">Studio</td><td>„Rabattportale bringen nur Schnäppchenjäger.“</td><td>Belohnung fürs Wiederkommen statt Rabatt</td><td>V7</td></tr>
+      <tr><td class="k">Studio</td><td>„Keine Zeit für Einrichtung und Marketing.“</td><td>nubo richtet ein, fertige Saison-Aktionen</td><td>V2, V10</td></tr>
+      <tr><td class="k">Studio</td><td>„Leere Termine.“</td><td>Last-Minute-Vorrang und Randzeit-Preise für Seide</td><td>V9</td></tr>
+      <tr><td class="k">Studio</td><td>„Was, wenn es nichts bringt?“</td><td>Gäste-Garantie, Monatsreport</td><td>V5</td></tr>
+      <tr><td class="k">Mitglied</td><td>„Welches Studio ist wirklich gut?“</td><td>handverlesen, Bewertungen nur nach echten Besuchen, Garantie</td><td>V1, V7</td></tr>
+      <tr><td class="k">Mitglied</td><td>„Die Belohnung ist zu klein und kommt zu spät.“</td><td>Upgrade beim 1. Besuch, 10 % beim 2. Besuch</td><td>V7</td></tr>
+      <tr><td class="k">Mitglied</td><td>„Nirgends werde ich wie ein Stammgast behandelt.“</td><td>sichtbare Stufen mit echten Vorteilen</td><td>V8</td></tr>
+      <tr><td class="k">Mitglied</td><td>„Es ist nie ein Termin frei.“</td><td>Last-Minute-Vorrang, Termin-Garantie bei Noir</td><td>V9</td></tr>
+    </table>
+    <div class="box note"><span class="lbl n">Deine Notiz, S. 71</span><p>Deine Ziegel-Übung („Haus, Weg, Unterlage …, Deko“): Ein Ding kann viele Aufgaben haben. Bei nubo ist ein Scan gleichzeitig Punkte-Buchung, Status-Moment an der Kassa, Anlass für eine Bewertung und Zahl für den Studio-Report.</p></div>
+  </div>
+
+  <div class="item">
+    <div class="head"><span class="badge">W7</span><h3>Vorteile von Partnern</h3><span class="meta">„Advanced Bonuses“ · S. 119–122</span></div>
+    <p class="idea"><b>Die Idee:</b> Andere Betriebe geben deinen Kund:innen Vorteile, weil sie dafür neue Kund:innen bekommen. Du verhandelst mit der Kaufkraft aller – „a deal they could never get for themselves“ (von dir markiert).</p>
+    <div class="cols">
+      <div class="col"><span class="lbl s">Für Studios</span><p>„Dein Willkommens-Upgrade ist Werbung, die fast nichts kostet und Gäste bringt, die wiederkommen.“</p></div>
+      <div class="col"><span class="lbl m">Für Mitglieder</span><p>„Vorteile, die du allein nie bekommst.“ Fast jeder Vorteil sollte von Partnern kommen – Upgrades, Randzeit-Preise, Hotel-Spa-Tage – und nicht aus nubos Kasse.</p></div>
+    </div>
+    <div class="box tip"><span class="lbl n">Das ist euer Geschäftsmodell</span><p>Und es geht auch umgekehrt: nubo wird zum Bonus in Angeboten anderer – bei Hotels, Arbeitgebern oder Premium-Kreditkarten. So kommen Mitglieder fast ohne Werbekosten (→ Kapitel 6).</p></div>
+  </div>
+
+  <div class="item">
+    <div class="head"><span class="badge">W8</span><h3>Knappheit und Dringlichkeit</h3><span class="meta">S. 96–115</span></div>
+    <p class="idea"><b>Die Idee:</b> Menschen wollen, was knapp ist, und entscheiden, wenn eine Frist läuft. Dazu das „Hormozi-Gesetz“: Je länger Menschen auf etwas warten, desto mehr sind sie bereit zu geben. Wichtig: nur echte Grenzen und echte Fristen.</p>
+    <div class="cols">
+      <div class="col"><span class="lbl s">Für Studios</span><p>25 Gründungsplätze je Stadt, höchstens 3 Studios pro Bereich und Bezirk, ein öffentlicher Zähler, Start in Wellen. Wer geht, verliert den Gründungsstatus für immer (→ V6).</p></div>
+      <div class="col"><span class="lbl m">Für Mitglieder</span><p>Erst Warteliste für Seide, dann Öffnung in Gruppen mit festen Plätzen. Gründungspreis nur für die ersten 1.000 je Stadt, Noir nur auf Einladung (→ V9).</p></div>
+    </div>
+    <div class="box tip"><span class="lbl n">Tipp</span><p>Jeden Monat eine Saison-Aktion mit Frist – laut Hormozi die Nr.-1-Strategie für lokale Betriebe (→ V10). Und Wartelisten (Plan 7.1) mit echtem Zähler zeigen: „<span class="ph">[2.340]</span> Wienerinnen warten.“</p></div>
+  </div>
+
+  <div class="item">
+    <div class="head"><span class="badge">W9</span><h3>Garantien</h3><span class="meta">S. 124–137</span></div>
+    <p class="idea"><b>Die Idee:</b> Die größte Angst beim Kauf ist das Risiko. Eine gute Garantie nimmt es weg – im Buch steigt die Abschlussrate dadurch auf das Zwei- bis Vierfache.</p>
+    <div class="formula">„Wenn du X nicht in Y erreichst, dann Z.“</div>
+    <p class="idea">Die Bedingungen sind genau die Schritte, die zum Erfolg führen. Am stärksten ist Bezahlung nur bei Ergebnis – laut Hormozi „THE most desirable setup“.</p>
+    <div class="cols">
+      <div class="col"><span class="lbl s">Für Studios</span><p>Erst-liefern-dann-kassieren-Garantie, Bestandskunden-Schutz, Gäste-Garantie (→ V2, V3, V5).</p></div>
+      <div class="col"><span class="lbl m">Für Mitglieder</span><p>Wohlfühl-Garantie beim ersten Besuch, Lohnt-sich-Garantie bei Seide (→ V7, V9).</p></div>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="head"><span class="badge">W10</span><h3>Gute Namen und Abwechslung</h3><span class="meta">„MAGIC“ · S. 138–146</span></div>
+    <p class="idea"><b>Die Idee:</b> Ein guter Name verkauft mit. Lokale Angebote nutzen sich schnell ab – deshalb regelmäßig den Namen wechseln und den Kern behalten. Beim Wechseln zuerst Bild und Text ändern, ganz zuletzt den Preis.</p>
+    <table class="t">
+      <tr><th style="width:9%"></th><th style="width:43%">Bedeutung</th><th>Beispiel</th></tr>
+      <tr><td class="k">M</td><td>Magnetischer Grund</td><td>Gratis, Neujahr, Gründungsphase</td></tr>
+      <tr><td class="k">A</td><td>Avatar: die Zielgruppe nennen – so lokal wie möglich</td><td>Josefstädter, Grazerinnen</td></tr>
+      <tr><td class="k">G</td><td>Gewünschtes Ziel</td><td>Glow, entspannt, Stammgast</td></tr>
+      <tr><td class="k">I</td><td>Intervall: der Zeitraum</td><td>in 30 Tagen, bis 31. Jänner</td></tr>
+      <tr><td class="k">C</td><td>Container-Wort: das Format</td><td>Pass, Woche, Reset, Sprint, Programm</td></tr>
+    </table>
+    <div class="cols">
+      <div class="col"><span class="lbl s">Für Studios</span><ul><li>„Voll-gebucht-Programm für Grazer Kosmetikstudios: 10 neue Stammgäste in 60 Tagen“</li><li>„Gratis-Start für Wiener Massagestudios: erst Gäste, dann Provision“</li></ul></div>
+      <div class="col"><span class="lbl m">Für Mitglieder</span><ul><li>„Gratis Josefstädter Glow-Pass: 3 Studios in 30 Tagen“</li><li>„Neujahrs-Reset für Grazerinnen: doppelte Punkte bis 31. Jänner“</li><li>„Döblinger Verwöhnwoche“</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 4 VORSCHLÄGE ===================== -->
+<section class="section" id="s4">
+  <div class="kicker">Kapitel 4</div>
+  <h2>Die 10 Vorschläge – mit Begründung</h2>
+  <p class="lead">Jeder Vorschlag hat drei Teile: Was ändern wir? Warum ist das besser? Was kostet es? Rechts oben steht, welcher Teil des Plans betroffen ist.</p>
+
+  <div class="item prop">
+    <div class="head"><span class="badge">V1</span><h3>Club statt Punkte-App</h3><span class="meta">betrifft: Website, App-Texte, Plan Abschnitt 1</span></div>
+    <div class="box what"><span class="lbl a">Was ändern wir?</span><ul>
+      <li>Neuer Leitsatz: „nubo – die besten Adressen deiner Stadt. Überall Stammgast.“</li>
+      <li>Die Punkte bleiben, stehen aber nicht mehr vorne. Vorne stehen Auswahl, Status und Vorteile.</li>
+      <li>Die Auswahl sichtbar machen: „<span class="ph">[X]</span> Studios geprüft, <span class="ph">[Y]</span> aufgenommen“ – nur mit echten Zahlen.</li>
+      <li>Nur Premium-Studios aufnehmen, auch bei Nägeln (siehe Frage 2).</li>
+    </ul></div>
+    <div class="box why"><span class="lbl w">Warum ist das besser?</span><ul>
+      <li>Einen Club kann man mit keiner Bonuskarte vergleichen. Wer nicht vergleichen kann, entscheidet nach Wert statt nach Preis.</li>
+      <li>Exklusivität erzeugt Nachfrage: „People want things only a select few have access to“ (dein Highlight, S. 96–102).</li>
+      <li>Der Leitsatz stimmt wirklich, weil die Auswahl mit der Partnerliste schon gemacht ist.</li>
+    </ul></div>
+    <div class="box cost"><span class="lbl k">Was kostet es?</span><p>Praktisch nichts – nur Texte und Design.</p></div>
+  </div>
+
+  <div class="item prop">
+    <div class="head"><span class="badge">V2</span><h3>Erst liefern, dann kassieren</h3><span class="meta">betrifft: Plan 6.2, 6.7, 8.3<br>deine Notiz S. 28</span></div>
+    <div class="box what"><span class="lbl a">Was ändern wir?</span><ul>
+      <li>Keine Fixkosten, keine Einrichtungsgebühr, jederzeit kündbar.</li>
+      <li>Auf eigene Stammgäste zahlt das Studio 0 %, bis nubo 10 neue Gäste gebracht hat. Danach 3 %.</li>
+      <li>12 % nur für echte Neukund:innen über nubo, 12 Monate lang (siehe V3).</li>
+      <li>Die Karte braucht es erst, wenn der erste Betrag fällig ist.</li>
+      <li>nubo richtet vor Ort in 15 Minuten ein: Profil, Fotos, Leistungen, Aufsteller, Testscan. Das Studio macht nur Konto, Firmendaten und Zustimmung.</li>
+      <li>Gratis dazu: Kassa-Satz, Skript fürs Wiederbuchen, drei getestete Einstiegsangebote, Monatsreport.</li>
+      <li>Vergleich fürs Gespräch: „Eine Stempelkarte, bei der jede 10. Behandlung gratis ist, kostet rund 10 %. nubo kostet 3 % und bringt neue Gäste.“</li>
+    </ul></div>
+    <div class="box why"><span class="lbl w">Warum ist das besser?</span><ul>
+      <li>Es beantwortet den häufigsten Einwand, bevor er kommt: „Ich zahle für Kund:innen, die ich schon habe.“</li>
+      <li>„Du zahlst nur, wenn es wirkt“ nennt Hormozi das attraktivste Modell überhaupt (S. 135–137). Sein eigenes Programm für Fitnessstudios startete genau so: null Risiko für den Kunden, Geld erst danach (S. 82–84).</li>
+      <li>Solange 0 % gilt, melden Studios möglichst viele Stammgäste an. Das ist euer Mitgliederwachstum.</li>
+    </ul></div>
+    <div class="box cost"><span class="lbl k">Was kostet es?</span><p>Bis zum 10. neuen Gast verzichtet nubo auf die 3 % und zahlt trotzdem die Punkte. Beispiel: 30 angemeldete Stammgäste × 80 € im Monat = 2.400 € Umsatz. nubo verzichtet auf 72 € Provision und zahlt 48 € Punkte (Gründungsphase) – zusammen 120 € im Monat. Dafür kommen 30 neue Mitglieder, also 4 € pro Mitglied. Bedingungen: Aufsteller sichtbar, jeder Einkauf wird gescannt.</p></div>
+  </div>
+
+  <div class="item prop">
+    <div class="head"><span class="badge">V3</span><h3>Bestandskunden-Schutz</h3><span class="meta">betrifft: Plan 5.2, 8.3</span></div>
+    <div class="box what"><span class="lbl a">Was ändern wir?</span><ul>
+      <li>Neue Regel: Wer schon vor nubo Kund:in im Studio war, kostet nie 12 % – egal, wo die Anmeldung passiert ist.</li>
+      <li>Beim Start gleicht nubo die Kundenliste des Studios verschlüsselt ab.</li>
+      <li>In den ersten 90 Tagen kann die Kassa beim Scan „Kenne ich schon“ tippen.</li>
+      <li>Zur Kontrolle fragt die App das Mitglied bei der Bestätigung: „Warst du vor nubo schon hier?“ Widersprüche landen auf der Prüfliste (Plan 7.2).</li>
+    </ul></div>
+    <div class="box why"><span class="lbl w">Warum ist das besser?</span><ul>
+      <li>Heute zahlt ein Studio 12 % für eine Kundin, die seit Jahren kommt – nur weil sie sich über Instagram angemeldet hat. Das zerstört Vertrauen und führt zu Streit und Kündigungen.</li>
+      <li>Hormozis Rat: die größte Angst finden und in eine Garantie verwandeln (S. 135–137).</li>
+      <li>Eine Garantie mit Namen ist ein Verkaufsargument, das sonst niemand hat.</li>
+    </ul></div>
+    <div class="box cost"><span class="lbl k">Was kostet es?</span><p>Etwas weniger Umsatz zu 12 % – der wäre ohnehin unfair. Der Abgleich läuft nur verschlüsselt (gehasht) und mit Auftragsverarbeitungsvertrag (DSGVO).</p></div>
+  </div>
+
+  <div class="item prop">
+    <div class="head"><span class="badge">V4</span><h3>Netzwerk-Provision: Studios verdienen mit</h3><span class="meta">betrifft: neue Regel in Plan 8.3</span></div>
+    <div class="box what"><span class="lbl a">Was ändern wir?</span><ul>
+      <li>Wer ein Mitglied über den eigenen QR-Code anmeldet, bekommt 2 % von dem, was dieses Mitglied als neuer Gast bei anderen nubo-Studios ausgibt – in seinen ersten 12 Monaten dort. Das zahlt nubo aus seinen 12 %.</li>
+      <li>Im Dashboard heißt es „Netzwerk-Guthaben“ und wird mit der eigenen Provision verrechnet.</li>
+      <li>Technisch einfach: Der Plan speichert das Anmelde-Studio schon (Plan 5.1, Schritt 6).</li>
+    </ul></div>
+    <div class="box why"><span class="lbl w">Warum ist das besser?</span><ul>
+      <li>Aus der Angst „meine Kund:innen lösen ihr Guthaben bei der Konkurrenz ein“ wird Einkommen.</li>
+      <li>Jedes Studio wirbt aktiv für nubo. So wächst das Netz mit jedem neuen Partner – das ist der Netzwerkeffekt, den ein Milliardenunternehmen braucht.</li>
+      <li>Hormozi verhandelt Provisionen für sich selbst (S. 119–122). Hier zahlt ihr sie an eure Partner, damit sie für euch werben.</li>
+    </ul></div>
+    <div class="box cost"><span class="lbl k">Rechenbeispiel</span><p>Ein neuer Gast zahlt 100 € bei Studio B. B zahlt 12 € Provision: 2 € gehen an Studio A, 2 € als Punkte an das Mitglied, nubo behält 8 €. Ein Studio mit 200 angemeldeten Kund:innen, die je 40 € im Monat woanders ausgeben, bekommt 160 € im Monat.</p></div>
+  </div>
+
+  <div class="item prop">
+    <div class="head"><span class="badge">V5</span><h3>Marketing-Pool mit Gäste-Garantie</h3><span class="meta">betrifft: Plan 6.8<br>deine Notiz S. 28</span></div>
+    <div class="box what"><span class="lbl a">Was ändern wir?</span><ul>
+      <li>Der Pool bleibt bei 350 € im Monat, aber mit Garantie: „Mindestens <span class="ph">[10]</span> neue nubo-Gäste in den ersten 60 Tagen. Sonst ist der nächste Monat gratis – und wir arbeiten weiter, bis sie da sind.“</li>
+      <li>Die Zahl legt ihr erst fest, wenn ihr wisst, was ihr liefern könnt (Frage 3).</li>
+      <li>Bedingungen: Creator-Termin binnen 14 Tagen möglich, Willkommens-Upgrade aktiv, Aufsteller sichtbar, jeder Einkauf gescannt.</li>
+      <li>Die Garantie gibt es bei Vorauszahlung für 6 Monate. Monatlich zahlen geht auch – dann ohne Garantie.</li>
+      <li>Report jeden Monat statt jedes Quartal, mit der Zeile „Kosten pro neuem Gast“.</li>
+    </ul></div>
+    <div class="box why"><span class="lbl w">Warum ist das besser?</span><ul>
+      <li>2.100 € ohne Ergebnisversprechen sind für ein kleines Studio ein echtes Risiko. Die Garantie dreht das um.</li>
+      <li>Es ist fast wörtlich das Agentur-Angebot von S. 28, das du „nahezu 1:1“ nutzen wolltest.</li>
+      <li>„Wir arbeiten weiter, bis es klappt“ ist Hormozis Lieblingsgarantie (S. 131–134). Sie kostet wenig, weil Mehrarbeit günstig ist und kaum jemand sie braucht, wenn die Bedingungen erfüllt sind.</li>
+      <li>Die Vorauszahlung bringt Geld für den Launch (S. 124–130).</li>
+    </ul></div>
+    <div class="box cost"><span class="lbl k">Risiko</span><p>Wird die Zahl verfehlt, kostet das einen Gratismonat und mehr Inhalte. Darum die Zahl vorsichtig wählen.</p></div>
+  </div>
+
+  <div class="item prop">
+    <div class="head"><span class="badge">V6</span><h3>Gründungsplätze mit echter Knappheit</h3><span class="meta">betrifft: Plan 6.2, 7.1</span></div>
+    <div class="box what"><span class="lbl a">Was ändern wir?</span><ul>
+      <li>25 Gründungsplätze je Stadt (wie im Plan). Dazu in der Gründungsphase höchstens 3 Studios pro Bereich und Bezirk.</li>
+      <li>Ein öffentlicher, echter Zähler: „Wien 7., Massage: 2 von 3 Plätzen vergeben.“</li>
+      <li>Gründungs-Paket statt Rabatt: Konditionen für immer festgeschrieben (auch falls spätere Partner einmal mehr zahlen, z. B. 15 %), Plakette „Gründungspartner“, bevorzugte Platzierung, erster Creator-Besuch gratis.</li>
+      <li>Wer kündigt, verliert den Gründungsstatus für immer.</li>
+      <li>Start in Wellen mit festem Datum: „Welle 1 startet am <span class="ph">[Datum]</span>.“</li>
+    </ul></div>
+    <div class="box why"><span class="lbl w">Warum ist das besser?</span><ul>
+      <li>Die Angst, etwas zu verlieren, wirkt stärker als die Aussicht auf Gewinn. Und die Knappheit ist echt, weil ihr auswählt (S. 103–110).</li>
+      <li>Der Bezirks-Schutz löst den Einwand „Dann ist meine Konkurrenz auch dabei“.</li>
+      <li>Als Erste:r im Bezirk auf einer neuen Plattform zu sein, ist eine Chance, die abläuft (S. 111–115).</li>
+      <li>„Der Preis steigt – jetzt einsteigen“ ist ehrlich, sobald ihr die Erhöhung wirklich beschließt.</li>
+    </ul></div>
+    <div class="box cost"><span class="lbl k">Was kostet es?</span><p>Keine direkten Kosten. Zähler und spätere Preise müssen aber stimmen (UWG, siehe Kapitel 7).</p></div>
+  </div>
+
+  <div class="item prop">
+    <div class="head"><span class="badge">V7</span><h3>Einstieg für Mitglieder</h3><span class="meta">betrifft: Plan 8.1</span></div>
+    <div class="box what"><span class="lbl a">Was ändern wir?</span><ul>
+      <li><b>Willkommens-Ritual:</b> Beim ersten Besuch in jedem nubo-Studio gibt es ein kleines Upgrade vom Studio – z. B. 10 Minuten extra, eine Kopfhautmassage oder eine LED-Maske. Es ersetzt den Entdecker-Bonus von 1 €.</li>
+      <li><b>Wiederkommen-Bonus:</b> Wer innerhalb von 60 Tagen ein zweites Mal ins selbe neue Studio kommt, bekommt auf diesen Besuch insgesamt 10 % in Punkten (höchstens 15 €). Das zahlt nubo aus den 12 %.</li>
+      <li><b>Wohlfühl-Garantie:</b> War der erste Besuch nicht gut, gibt es 10 € Guthaben für ein anderes nubo-Studio. Einmal pro Studio, höchstens zweimal im Jahr, mit kurzer Bewertung.</li>
+    </ul></div>
+    <div class="box why"><span class="lbl w">Warum ist das besser?</span><ul>
+      <li>Das erste Erlebnis ist sofort spürbar – statt 1–2 € auf einem Konto (schneller Erfolg, S. 62–67).</li>
+      <li>Belohnt wird das Wiederkommen. Genau das wollen Studios, und genau damit verdient nubo. So seid ihr das Gegenteil eines Rabattportals.</li>
+      <li>Die Garantie macht den ersten Besuch sicher – laut deiner Notiz auf S. 60 entscheidet das bei viel Konkurrenz.</li>
+      <li>Nebenbei ist sie eure Qualitätskontrolle: Studios mit vielen Garantiefällen fliegen raus.</li>
+    </ul></div>
+    <div class="box cost"><span class="lbl k">Rechenbeispiel</span><p>Zweiter Besuch 120 €: Das Studio zahlt 14,40 € Provision, 12 € davon gehen als Punkte ans Mitglied. Ab dem dritten Besuch bleiben nubo rund 10 %. Die Kennzahl „Wie viele neue Gäste kommen ein zweites Mal?“ (Plan 6.10) wird zur wichtigsten Zahl für Studios.</p></div>
+  </div>
+
+  <div class="item prop">
+    <div class="head"><span class="badge">V8</span><h3>Stufen mit echten Vorteilen ab Tag 1</h3><span class="meta">betrifft: Entscheidung 2, Plan 8.2</span></div>
+    <div class="box what"><span class="lbl a">Was ändern wir?</span><ul>
+      <li>Jede Stufe bekommt zum Start zwei, drei echte Vorteile. Die Kosten tragen die Studios (Angebotsart „Vorteil nach Stufe“). Zum Beispiel:
+        <ul>
+          <li><b>Travertin:</b> ein Upgrade pro Quartal, eine Geburtstags-Überraschung</li>
+          <li><b>Marmor:</b> Vorrang bei Last-Minute-Terminen, Einladungen zu Events</li>
+          <li><b>Onyx:</b> Termin binnen 72 Stunden bei Top-Partnern, ein Hotel-Spa-Tag im Jahr</li>
+        </ul>
+      </li>
+      <li>Status sichtbar machen: Stufenfarbe auf dem Code-Screen, Karte im Apple- oder Google-Wallet, ein Begrüßungssatz für die Kassa (die Stufe sieht die Kassa laut Plan 6.3 schon). Für Onyx eine echte Karte in Stein- oder Metall-Optik.</li>
+      <li>Ein Zähler in der App: „Du hast mit nubo schon 84 € an Vorteilen bekommen.“</li>
+    </ul></div>
+    <div class="box why"><span class="lbl w">Warum ist das besser?</span><ul>
+      <li>„Kommt bald“ ist heute nichts wert.</li>
+      <li>Status entsteht im Blick der anderen: Die Freundin sieht die Karte, das Team begrüßt mit Stufe (S. 58–60).</li>
+      <li>Der Zähler macht unsichtbaren Wert sichtbar. So bleiben Mitglieder länger.</li>
+    </ul></div>
+    <div class="box cost"><span class="lbl k">Was kostet es?</span><p>Wenig. Für Studios sind freie Termine und 10 Minuten Extra-Zeit günstig.</p></div>
+  </div>
+
+  <div class="item prop">
+    <div class="head"><span class="badge">V9</span><h3>Seide als Vorteils-Paket, dazu Noir</h3><span class="meta">betrifft: Entscheidung 3, Plan 5.8, 8.1</span></div>
+    <div class="box what"><span class="lbl a">Was ändern wir?</span><ul>
+      <li>Seide wird ein Paket, jeder Vorteil mit echtem Preisschild:
+        <ul>
+          <li>jeden Monat ein Upgrade in einem Partnerstudio nach Wahl (Wert ca. 20–30 €)</li>
+          <li>Randzeit-Preise: 10–20 % auf freie Termine zu ruhigen Zeiten – so füllen Studios leere Termine</li>
+          <li>doppelte Punkte</li>
+          <li>Last-Minute-Termine 24 Stunden vor allen anderen</li>
+          <li>ein Hotel-Spa-Tag pro Quartal, mit Partnerhotels aus der Liste zu verhandeln (Hyatt, Ritz-Carlton, Marriott …)</li>
+          <li>Seide-Abende, bezahlt aus dem Marketing-Pool</li>
+          <li><b>Lohnt-sich-Garantie:</b> Waren die Vorteile in einem Quartal weniger wert als der Beitrag, gibt es die Differenz als Guthaben.</li>
+        </ul>
+      </li>
+      <li>Preis 29 € im Monat. Wer auf der Warteliste steht, zahlt 19 € für immer, solange die Mitgliedschaft läuft – nur die ersten 1.000 je Stadt. Das ersetzt den „Nachlass für rund drei Monate“.</li>
+      <li>Öffnung in Gruppen: „Seide öffnet am <span class="ph">[Datum]</span> für <span class="ph">[500]</span> Plätze.“ Ist eine Gruppe voll, sagt ihr das laut.</li>
+      <li><b>Noir</b> (deine „3K“?): rund 3.000 € im Jahr, nur auf Einladung, höchstens 100 je Stadt. Mit persönlicher Concierge per WhatsApp (Antwort in 15 Minuten), Termin-Garantie binnen 48 Stunden bei Top-Partnern, Onyx-Status überall und privaten Events.</li>
+    </ul></div>
+    <div class="box why"><span class="lbl w">Warum ist das besser?</span><ul>
+      <li>Heute lohnt sich Seide erst ab 1.900 € Ausgaben im Monat – rechnerisch kauft das niemand. Das Paket macht den Wert größer als den Preis, und die meisten Vorteile zahlen Partner.</li>
+      <li>Ein Drei-Monats-Rabatt lädt im vierten Monat zur Kündigung ein. Ein Gründungspreis für immer ist ein Grund zu bleiben.</li>
+      <li>Noir hebt den Maßstab: Neben 3.000 € wirken 29 € klein. Und der hohe Preis zeigt, dass hier etwas völlig anderes geboten wird (S. 50, von dir unterstrichen).</li>
+    </ul></div>
+    <div class="box cost"><span class="lbl k">Risiko</span><p>Werte nur mit echten Partnerpreisen angeben. Die Guthaben-Garantie vergrößert die offenen Punkte. Sieht die E-Geld-Prüfung das kritisch, gilt stattdessen: „nächstes Quartal gratis“.</p></div>
+  </div>
+
+  <div class="item prop">
+    <div class="head"><span class="badge">V10</span><h3>Saison-Kalender mit guten Namen</h3><span class="meta">betrifft: Marketing, Plan Abschnitt 13</span></div>
+    <div class="box what"><span class="lbl a">Was ändern wir?</span><ul>
+      <li>Jeden Monat eine Aktion mit Frist. Der Kern bleibt gleich (z. B. doppelte Punkte + Willkommens-Upgrade), nur Name und Verpackung wechseln – wo möglich pro Bezirk.</li>
+      <li>Studios machen per Klick mit (Punkte-Aktion aus Plan 6.6: 1 Cent je Extra-Punkt).</li>
+      <li>Pro Aktion 2–3 Namen testen, der beste bleibt (S. 143–146). Den fertigen Kalender findest du in Text 5.9.</li>
+    </ul></div>
+    <div class="box why"><span class="lbl w">Warum ist das besser?</span><ul>
+      <li>Hormozi nennt das seine Nr.-1-Strategie für lokale Betriebe (S. 111–115).</li>
+      <li>Fristen bringen Entscheidungen: Laut Buch fallen 50–60 % der Verkäufe in die letzten vier Stunden einer Aktion.</li>
+      <li>Lokale Angebote nutzen sich schnell ab. Neue Namen halten die Nachfrage frisch, ohne Preis oder Kern zu ändern.</li>
+    </ul></div>
+    <div class="box cost"><span class="lbl k">Was kostet es?</span><p>Die Extra-Punkte tragen die Studios.</p></div>
+  </div>
+</section>
+
+<!-- ===================== 5 TEXTE ===================== -->
+<section class="section" id="s5">
+  <div class="kicker">Kapitel 5</div>
+  <h2>Fertige Texte zum Verwenden</h2>
+  <p class="lead">Alles, was in <span class="ph">[Klammern]</span> steht, füllt ihr mit echten Angaben. Die Texte für Studios sind per „Sie“ geschrieben, die für Mitglieder per „du“.</p>
+
+  <h3 class="t3"><span class="nr">5.1</span> Mail oder DM an Studios</h3>
+  <p class="hint">Nahezu 1:1 nach dem Agentur-Beispiel auf S. 28. Als Wert tragt ihr ein, was ihr dafür sonst verlangen würdet.</p>
+  <div class="q">
+    <div class="subj">Betreff: Neue Stammgäste für <span class="ph">[Studio]</span> – Sie zahlen nur, wenn sie wirklich kommen</div>
+    <p>Liebe <span class="ph">[Vorname]</span>,</p>
+    <p>wir bauen mit nubo den Club der besten Beauty- und Wellness-Adressen in <span class="ph">[Stadt]</span> – handverlesen und mit nur 25 Gründungsplätzen. <span class="ph">[Studio]</span> steht auf unserer Liste, weil <span class="ph">[ehrlicher, konkreter Grund]</span>.</p>
+    <p><b>Unser Angebot:</b></p>
+    <ul>
+      <li>Keine Fixkosten, keine Einrichtungsgebühr, jederzeit kündbar.</li>
+      <li>Wir bringen Ihnen neue Gäste aus unserem Club. Sie zahlen nur, wenn sie wirklich bei Ihnen waren und bezahlt haben.</li>
+      <li>Auf Ihre Stammgäste zahlen Sie 0 %, bis wir Ihnen die ersten 10 neuen Gäste gebracht haben. <i>(Erst-liefern-dann-kassieren-Garantie)</i></li>
+      <li>Wer schon vor nubo bei Ihnen war, kostet Sie nie die Neukunden-Provision. <i>(Bestandskunden-Schutz)</i></li>
+      <li>Bucht ein Gast, den Sie angemeldet haben, bei anderen Partnern, verdienen Sie mit.</li>
+    </ul>
+    <p><b>Als Gründungspartner bekommen Sie gratis dazu:</b></p>
+    <ul>
+      <li>Einrichtung in 15 Minuten bei Ihnen: Profil, Fotos, Leistungen, Aufsteller (Wert <span class="ph">[ ]</span> €)</li>
+      <li>das nubo-Playbook mit Kassa-Satz, Wiederbuchungs-Skript und drei getesteten Einstiegsangeboten (Wert <span class="ph">[ ]</span> €)</li>
+      <li>Ihren ersten Creator-Besuch mit Video für Instagram (Wert <span class="ph">[ ]</span> €)</li>
+      <li>einen Monatsreport: neue Gäste, wiederkehrende Gäste, Umsatz über nubo</li>
+      <li>Ihre Konditionen – für immer festgeschrieben</li>
+    </ul>
+    <p>In der Gründungsphase nehmen wir pro Bereich und Bezirk höchstens 3 Studios auf. In <span class="ph">[Bezirk]</span> sind für <span class="ph">[Bereich]</span> noch <span class="ph">[X]</span> Plätze frei. Die erste Welle startet am <span class="ph">[Datum]</span>.</p>
+    <p>Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.</p>
+    <p>Darf ich es Ihnen in 15 Minuten vor Ort zeigen? <span class="ph">[2 Terminvorschläge]</span></p>
+    <p><span class="ph">[Name]</span> · nubo health</p>
+  </div>
+
+  <h3 class="t3"><span class="nr">5.2</span> Im Gespräch</h3>
+  <div class="q"><div class="subj">Abschluss-Satz</div><p>„Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt. Sollen wir starten?“</p></div>
+  <p class="hint">Nach dem Ja die Extras zeigen. Bei einem Nein das Extra anbieten, das zum Einwand passt, und fragen: „Fair?“ (S. 116–118)</p>
+  <table class="t">
+    <tr><th style="width:36%">Einwand</th><th>Antwort</th></tr>
+    <tr><td>„3 % auf meine eigenen Kundinnen?“</td><td>„0 %, bis wir Ihnen 10 neue Gäste gebracht haben, danach 3 %. Eine Stempelkarte kostet Sie rund 10 %.“</td></tr>
+    <tr><td>„Dann gehen meine Kundinnen zur Konkurrenz.“</td><td>„In Ihrem Bezirk nehmen wir höchstens 3 Studios Ihres Bereichs auf. Und bucht Ihr Gast woanders, verdienen Sie mit.“</td></tr>
+    <tr><td>„Ich habe keine Zeit.“</td><td>„Wir richten alles in 15 Minuten ein. Ihr Team scannt nur einen Code.“</td></tr>
+    <tr><td>„Rabattportale bringen nur Schnäppchenjäger.“</td><td>„Wir belohnen nicht den Rabatt, sondern das Wiederkommen.“</td></tr>
+  </table>
+
+  <h3 class="t3"><span class="nr">5.3</span> Marketing-Pool anbieten</h3>
+  <div class="q"><p>„Wenn Sie schneller voll werden wollen: unser Marketing-Pool für 350 € im Monat. Wir garantieren mindestens <span class="ph">[10]</span> neue nubo-Gäste in den ersten 60 Tagen. Sonst ist der nächste Monat gratis – und wir arbeiten weiter, bis sie da sind. Die Garantie gilt, wenn Sie 6 Monate im Voraus zahlen.“</p></div>
+
+  <h3 class="t3"><span class="nr">5.4</span> Startseite für Mitglieder</h3>
+  <div class="q">
+    <p><b>Überschrift:</b> „Die besten Adressen von <span class="ph">[Wien]</span>. Handverlesen. Und überall Stammgast.“</p>
+    <p><b>Unterzeile:</b> „Beim ersten Besuch in jedem nubo-Studio wartet ein Willkommens-Upgrade. Beim zweiten bekommst du 10 % zurück. Und wenn's nicht passt, gibt's 10 € Guthaben – unsere Wohlfühl-Garantie.“</p>
+    <p><b>Button:</b> „Gratis Mitglied werden“</p>
+    <p><b>Darunter, nur mit echten Zahlen:</b> „<span class="ph">[N]</span> handverlesene Studios · <span class="ph">[N]</span> Mitglieder in <span class="ph">[Wien]</span>“</p>
+  </div>
+
+  <div class="grid2">
+    <div>
+      <h3 class="t3"><span class="nr">5.5</span> Aufsteller an der Kassa</h3>
+      <div class="q"><p>„Schon bei nubo? In 30 Sekunden Mitglied: Punkte auf den heutigen Besuch, 200 Willkommenspunkte und ein Willkommens-Upgrade in <span class="ph">[N]</span> weiteren Top-Studios.“</p></div>
+    </div>
+    <div>
+      <h3 class="t3"><span class="nr">5.6</span> Satz fürs Kassa-Team</h3>
+      <div class="q"><p>„Sind Sie schon bei nubo? Dann bekommen Sie auf den heutigen Besuch Punkte und in <span class="ph">[N]</span> anderen Top-Studios ein Willkommens-Upgrade. Einfach hier scannen, dauert 30 Sekunden.“</p></div>
+    </div>
+  </div>
+
+  <h3 class="t3"><span class="nr">5.7</span> Seide-Seite</h3>
+  <div class="q">
+    <div class="subj">Seide – mehr, als du zahlst.</div>
+    <ul>
+      <li>jeden Monat ein Upgrade in einem Partnerstudio deiner Wahl (Wert ca. <span class="ph">[25]</span> €)</li>
+      <li>Randzeit-Preise bei ausgewählten Partnern (10–20 %)</li>
+      <li>doppelte Punkte auf alles</li>
+      <li>freie Last-Minute-Termine 24 Stunden vor allen anderen</li>
+      <li>ein Hotel-Spa-Tag pro Quartal (Wert ab <span class="ph">[ ]</span> €)</li>
+      <li>Seide-Abende mit unseren Partnern</li>
+      <li>Lohnt-sich-Garantie: Waren deine Vorteile weniger wert als dein Beitrag, schreiben wir dir die Differenz gut.</li>
+    </ul>
+    <p>Gesamtwert über <span class="ph">[X]</span> € im Monat – für 29 €.<br><b>Gründungsgruppe:</b> 19 € für immer, nur für die ersten 1.000 in <span class="ph">[Wien]</span>. Noch <span class="ph">[N]</span> Plätze.</p>
+  </div>
+
+  <h3 class="t3"><span class="nr">5.8</span> Die Garantien mit Namen</h3>
+  <table class="t">
+    <tr><th style="width:32%">Name</th><th style="width:18%">Für wen</th><th>Was sie verspricht</th></tr>
+    <tr><td class="k">Erst-liefern-dann-kassieren-Garantie</td><td>Studios</td><td>0 % auf Stammgäste, bis nubo 10 neue Gäste gebracht hat</td></tr>
+    <tr><td class="k">Bestandskunden-Schutz</td><td>Studios</td><td>Wer schon vor nubo da war, kostet nie 12 %</td></tr>
+    <tr><td class="k">Gäste-Garantie</td><td>Studios im Pool</td><td><span class="ph">[10]</span> neue Gäste in 60 Tagen – sonst Gratismonat und Weiterarbeit</td></tr>
+    <tr><td class="k">Wohlfühl-Garantie</td><td>Mitglieder</td><td>10 € Guthaben, wenn der erste Besuch enttäuscht</td></tr>
+    <tr><td class="k">Lohnt-sich-Garantie</td><td>Seide</td><td>Differenz als Guthaben, wenn die Vorteile weniger wert waren als der Beitrag</td></tr>
+  </table>
+
+  <h3 class="t3"><span class="nr">5.9</span> Saison-Kalender</h3>
+  <div class="grid2">
+    <table class="t">
+      <tr><th style="width:30%">Monat</th><th>Aktion</th></tr>
+      <tr><td class="k">Jänner</td><td>Neujahrs-Reset: 3 Rituale bis 31. Jänner</td></tr>
+      <tr><td class="k">Februar</td><td>Valentins-Verwöhnwoche</td></tr>
+      <tr><td class="k">März</td><td>Frühlings-Glow-Pass</td></tr>
+      <tr><td class="k">April</td><td>Oster-Auszeit</td></tr>
+      <tr><td class="k">Mai</td><td>Muttertags-Verwöhn-Pass</td></tr>
+      <tr><td class="k">Juni</td><td>Sommer-Ready-Sprint: 4 Wochen, 4 Rituale</td></tr>
+    </table>
+    <table class="t">
+      <tr><th style="width:30%">Monat</th><th>Aktion</th></tr>
+      <tr><td class="k">Juli</td><td>Sommer-Glow-Wochen</td></tr>
+      <tr><td class="k">August</td><td>Stadt-Urlaub: Auszeit statt Anreise</td></tr>
+      <tr><td class="k">September</td><td>Herbst-Reset</td></tr>
+      <tr><td class="k">Oktober</td><td>Detox-Oktober</td></tr>
+      <tr><td class="k">November</td><td>Self-Care-November</td></tr>
+      <tr><td class="k">Dezember</td><td>Advent-Kalender: 24 Türchen, 24 Partner-Vorteile</td></tr>
+    </table>
+  </div>
+
+</section>
+
+<!-- ===================== 6 MILLIARDE ===================== -->
+<section class="section" id="s6">
+  <div class="kicker">Kapitel 6</div>
+  <h2>Der Weg zur Milliarde</h2>
+  <p class="lead">Eine Milliarde entsteht nicht durch ein gutes Angebot allein, sondern durch ein Netz, das von selbst wächst. Fünf Hebel:</p>
+
+  <div class="lever"><div class="no">1</div><div><b>Dichte vor Fläche</b><p>Der Plan öffnet in den ersten drei Monaten Linz, Salzburg, Innsbruck und Klagenfurt. Besser: eine neue Stadt erst, wenn die aktuelle Zielwerte erreicht – zum Beispiel 40 % der Mitglieder buchen jeden Monat, jedes Studio bekommt 8 oder mehr neue Gäste im Monat, und 35 % der neuen Gäste kommen wieder. Die Werte legt ihr fest.</p><p><b style="display:inline">Warum:</b> Netzwerke wirken lokal. In einer halb gefüllten Stadt erlebt niemand den Wert. Hormozi: erst die Nische gewinnen, dann erweitern (S. 37–40).</p></div></div>
+  <div class="lever"><div class="no">2</div><div><b>Netzwerk-Provision (V4)</b><p>Jedes Studio bringt Mitglieder mit, und jedes Mitglied macht das Netz für Studios wertvoller. So wächst nubo mit jedem Partner schneller.</p></div></div>
+  <div class="lever"><div class="no">3</div><div><b>nubo als Bonus bei anderen</b><p>Ein Seide-Probemonat für Hotelgäste, Seide als Vorteil für Mitarbeitende von Arbeitgebern, Noir zu Premium-Kreditkarten oder Luxuswohnungen. So kommen Mitglieder fast ohne Werbekosten.</p></div></div>
+  <div class="lever"><div class="no">4</div><div><b>Neue Bereiche, wenn der Kern läuft</b><p>Hotels und Day-Spas, Tages-Retreats, Marken (Produkte gegen Punkte), Longevity, Praxen (nur mit Pauschalen, siehe Kapitel 7) und Retreats im Ausland.</p></div></div>
+  <div class="lever"><div class="no">5</div><div><b>Später Software</b><p>Eine Buchungslösung für Studios (im Plan schon angedacht), Gutscheine (brauchen eine E-Geld-Lösung) und Vergleichszahlen für Studios.</p></div></div>
+
+  <h3 class="sub">Wie groß kann das werden?</h3>
+  <p class="hint">Eine Illustration der Größenordnung, keine Prognose – und ehrgeizig: Dafür braucht es grob 10.000 Partner in rund 30 Städten.</p>
+  <table class="t">
+    <tr><th style="width:20%">Baustein</th><th>Annahme</th><th style="width:19%;text-align:right">Umsatz im Jahr</th></tr>
+    <tr><td class="k">Provision</td><td>1,5 Mio. aktive Mitglieder (DACH und Osteuropa) × 70 € im Monat bei Partnern × 5 % netto (Mischung aus 12 % und 3 %, abzüglich Punkte)</td><td style="text-align:right">≈ 63 Mio. €</td></tr>
+    <tr><td class="k">Seide</td><td>10 % davon × 29 € × 12 Monate</td><td style="text-align:right">≈ 52 Mio. €</td></tr>
+    <tr><td class="k">Noir</td><td>3.000 Mitglieder × 3.000 €</td><td style="text-align:right">≈ 9 Mio. €</td></tr>
+    <tr><td class="k">Marketing-Pool</td><td>1.500 Studios × 350 € × 12 Monate</td><td style="text-align:right">≈ 6 Mio. €</td></tr>
+    <tr class="total"><td>Umsatz gesamt</td><td></td><td style="text-align:right">≈ 130 Mio. €</td></tr>
+    <tr class="total"><td>Bewertung</td><td>grobe Faustregel: 7- bis 10-mal Umsatz für wachsende Plattformen mit Abo-Anteil</td><td style="text-align:right">≈ 0,9–1,3 Mrd. €</td></tr>
+  </table>
+</section>
+
+<!-- ===================== 7 RECHT ===================== -->
+<section class="section" id="s7">
+  <div class="kicker">Kapitel 7</div>
+  <h2>Rechtliche Leitplanken</h2>
+  <p class="lead">Alles aus dem Buch ist drin – mit einer Grenze, die Hormozi selbst zieht („honest scarcity“): Knappheit und Fristen müssen echt sein. Das schützt auch die Premium-Marke.</p>
+  <table class="t">
+    <tr><th style="width:20%">Thema</th><th style="width:42%">Was gilt</th><th>Was ihr tut</th></tr>
+    <tr><td class="k">Knappheit und Fristen</td><td>UWG Anhang Z 7: Falsche Aussagen wie „nur noch kurz verfügbar“ sind in Österreich immer verboten.</td><td>Zähler live, Fristen und Gruppen echt</td></tr>
+    <tr><td class="k">Werte bei Extras</td><td>Falsche Wertangaben sind irreführend.</td><td>Nur echte Preise angeben</td></tr>
+    <tr><td class="k">Ärzt:innen und ästhetische Medizin („Praxen“)</td><td>ÄrzteG § 53: keine Provision für Zuweisungen, Werbung eingeschränkt. Für ästhetische Behandlungen das ÄsthOpG prüfen. AMG § 51: keine Werbung für Botox &amp; Co. gegenüber Laien.</td><td>Später nur Pauschalen, keine Provision pro Patient:in und keine Netzwerk-Provision</td></tr>
+    <tr><td class="k">Punkte und Guthaben</td><td>E-Geld-Frage (im Plan schon offen). Guthaben-Garantien und bezahlte Mitgliedschaften machen sie wichtiger.</td><td>Vor dem Launch prüfen lassen</td></tr>
+    <tr><td class="k">Gewinnspiele</td><td>Glücksspielrecht</td><td>Immer ohne Kaufpflicht</td></tr>
+    <tr><td class="k">Kundenlisten</td><td>DSGVO</td><td>Nur verschlüsselt (gehasht) abgleichen, mit Auftragsverarbeitungsvertrag</td></tr>
+  </table>
+  <div class="box note"><p>Bitte vor dem Launch einmal von einer Kanzlei für Wettbewerbs- und Zahlungsrecht prüfen lassen. Dieses Dokument ersetzt keine Rechtsberatung.</p></div>
+</section>
+
+<!-- ===================== 8 FRAGEN ===================== -->
+<section class="section" id="s8">
+  <div class="kicker">Kapitel 8</div>
+  <h2>Offene Fragen an dich</h2>
+  <p class="lead">Deine Antworten entscheiden über die genauen Zahlen in den Vorschlägen. Platz für Notizen ist gleich dabei.</p>
+  <div class="qa"><div class="no">1</div><div><b>„3K“ auf S. 48:</b> Was meintest du damit? Ich habe es als Noir für rund 3.000 € im Jahr gelesen.<div class="line"></div></div></div>
+  <div class="qa"><div class="no">2</div><div><b>Nägel:</b> Nur Premium-Nagelstudios – oder ganz raus, wie bei der Auswahl der Partnerliste?<div class="line"></div></div></div>
+  <div class="qa"><div class="no">3</div><div><b>Mitglieder zum Start:</b> Wie viele erwartet ihr pro Stadt? Davon hängt ab, ob ihr 5, 10 oder 20 neue Gäste garantieren könnt.<div class="line"></div></div></div>
+  <div class="qa"><div class="no">4</div><div><b>Budget:</b> Wie viel steht in den ersten 6 Monaten für Punkte, Garantien und Creator bereit?<div class="line"></div></div></div>
+  <div class="qa"><div class="no">5</div><div><b>Reihenfolge:</b> Erst Graz dicht machen und dann Wien – oder beide gleichzeitig?<div class="line"></div></div></div>
+  <div class="qa"><div class="no">6</div><div><b>Seide:</b> Waren 19 € mit nur 1 Punkt je Euro mehr eine bewusste Entscheidung? Passen 29 € mit Gründungspreis 19 €?<div class="line"></div></div></div>
+  <div class="qa"><div class="no">7</div><div><b>Vertrieb:</b> Gehst du persönlich in die Studios, oder läuft es über Mail und DM? Persönlich wirkt der Satz „Im besten Fall … im schlechtesten Fall …“ am stärksten.<div class="line"></div></div></div>
+  <div class="qa"><div class="no">8</div><div><b>Ansprache:</b> „du“ oder „Sie“ gegenüber Studios? Die Texte in Kapitel 5 sind per „Sie“ geschrieben.<div class="line"></div></div></div>
+</section>
+
+<!-- ===================== ANHANG ===================== -->
+<section class="section" id="s9">
+  <div class="kicker">Anhang</div>
+  <h2>Deine Notizen, kleines Wörterbuch, Grundlage</h2>
+
+  <h3 class="sub">Deine Notizen im Buch – und wo sie stecken</h3>
+  <table class="t">
+    <tr><th style="width:9%">Seite</th><th style="width:52%">Deine Notiz</th><th>Umgesetzt in</th></tr>
+    <tr><td class="k">28</td><td>„Nahezu 1:1 in Verkaufstext umwandeln und an Firmen senden“ – neben dem Agentur-Angebot</td><td>V2, V5, Text 5.1</td></tr>
+    <tr><td class="k">48</td><td>„3K“ – beim Kreislauf hoher Preise</td><td>W5, V9 (Noir), Frage 1</td></tr>
+    <tr><td class="k">60</td><td>„Eher zu beachten bei viel Konkurrenz“</td><td>W3, V7</td></tr>
+    <tr><td class="k">71</td><td>„Haus, Weg, Unterlage …, Deko“ – bei der Ziegel-Übung</td><td>W6</td></tr>
+  </table>
+
+  <h3 class="sub">Kleines Wörterbuch</h3>
+  <dl class="gl">
+    <dt>Austauschbar („Commodity“)</dt><dd>Ein Angebot, das man leicht mit anderen vergleichen kann. Dann entscheidet nur der Preis.</dd>
+    <dt>Grand Slam Offer</dt><dd>Ein Angebot, das so gut ist, dass man es mit nichts vergleichen kann.</dd>
+    <dt>Wert-Formel</dt><dd>Traumergebnis × Sicherheit, geteilt durch Wartezeit × Aufwand.</dd>
+    <dt>Vorteile von Partnern</dt><dd>Partner geben deinen Kund:innen etwas, weil sie dafür neue Kund:innen bekommen.</dd>
+    <dt>Stammgast (im Plan)</dt><dd>Mitglied, das sich über den QR-Code dieses Studios angemeldet hat. Das Studio zahlt 3 %.</dd>
+    <dt>Neuer Gast (im Plan)</dt><dd>Alle anderen Mitglieder. Das Studio zahlt 12 % in den ersten 12 Monaten.</dd>
+    <dt>Netzwerk-Provision</dt><dd>2 % für das Studio, das ein Mitglied angemeldet hat, wenn dieses woanders als neuer Gast bucht.</dd>
+    <dt>Leinen, Seide, Noir</dt><dd>Gratis-Mitgliedschaft, bezahlte Mitgliedschaft und Mitgliedschaft auf Einladung.</dd>
+    <dt>Sand bis Onyx</dt><dd>Die vier Stufen nach gesammelten Punkten pro Quartal: Sand, Travertin, Marmor, Onyx.</dd>
+    <dt>Gruppe mit festen Plätzen</dt><dd>Eine Öffnung mit begrenzter Zahl an Plätzen und festem Starttermin (im Buch „Kohorte“).</dd>
+  </dl>
+
+  <h3 class="sub">Grundlage</h3>
+  <p>Gelesen wurden das Buch „$100M Offers“ von Alex Hormozi (S. 25–154 aus deinen 121 Fotos; nicht in den Fotos waren S. 1–24, 72, 80–81, 94–95 und 148–149) und der Plattform-Plan für den Launch vom 3. Dezember 2026 (32 Seiten). Seitenangaben wie „S. 28“ beziehen sich auf das Buch, Nummern wie „Plan 8.3“ auf die Abschnitte des Plans.</p>
+</section>
+
+</body>
+</html>
