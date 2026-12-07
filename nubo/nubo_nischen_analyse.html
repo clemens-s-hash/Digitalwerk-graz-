@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>nubo health – Nischen und Partner</title>
+<style>
+@page {
+  size: A4;
+  margin: 14mm 15mm 15mm 15mm;
+  @bottom-left { content: "nubo health · Nischen- und Partner-Analyse"; font: 7.4pt Inter, sans-serif; color: #9a9187; }
+  @bottom-right { content: "Seite " counter(page) " von " counter(pages); font: 7.4pt Inter, sans-serif; color: #9a9187; }
+}
+:root {
+  --ink:#24211d; --muted:#6f675d; --soft:#958c80;
+  --line:#e7dfd2; --trav:#f6f1e8; --trav2:#ece3d4; --sand:#b08a58; --sandd:#80633b;
+  --onyx:#1f1c19; --sage:#eef3ec; --sageb:#86a083; --saged:#45603f; --stone:#f3f2ef;
+  --h1:#f4ecdf; --h2:#e8d6b8; --h3:#d6b98e; --h4:#a8834f; --h5:#7f6239;
+}
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font-family: Inter, "DejaVu Sans", sans-serif; font-size: 9pt; line-height: 1.42; color: var(--ink); }
+p { margin: 0; }
+b { font-weight: 600; }
+h1, h2, h3 { font-family: "Bitstream Charter", Georgia, serif; color: var(--onyx); margin: 0; font-weight: 700; }
+.kicker { font: 600 7.6pt Inter, sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--sandd); margin-bottom: 1.4mm; }
+h1 { font-size: 23pt; line-height: 1.1; margin-bottom: 2mm; }
+.lead { font-size: 9.8pt; color: #4f483f; margin: 0 0 4mm; max-width: 175mm; }
+h2 { font-size: 14pt; margin: 0 0 2.4mm; break-after: avoid; }
+.sec { break-before: page; }
+
+/* Kennzahlen */
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 0 0 4.5mm; }
+.tile { background: var(--trav); border-radius: 8px; padding: 2.6mm 3.4mm; }
+.tile .l { font-size: 7.8pt; color: var(--muted); }
+.tile .v { font: 700 17pt "Bitstream Charter", Georgia, serif; color: var(--onyx); line-height: 1.15; }
+.tile .s { font-size: 7.8pt; color: var(--muted); }
+
+/* Kernaussagen */
+.keys { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4mm 4mm; margin: 0 0 5mm; }
+.key { border-left: 3pt solid var(--sand); padding: .6mm 0 .6mm 3.2mm; }
+.key b { display: block; color: var(--onyx); font-size: 9.4pt; margin-bottom: .5mm; }
+.key p { font-size: 8.7pt; color: #3d3730; }
+
+/* Matrix */
+table.mx { width: 100%; border-collapse: separate; border-spacing: 2px; font-size: 8.6pt; margin: 0 0 1.6mm; }
+table.mx th { font-weight: 600; font-size: 7.6pt; color: var(--muted); text-align: center; padding: 1mm .5mm; }
+table.mx th.nm, table.mx td.nm { text-align: left; }
+table.mx td { text-align: center; padding: 1.25mm .5mm; border-radius: 3px; font-variant-numeric: tabular-nums; }
+table.mx td.nm { padding-left: 1mm; font-weight: 500; white-space: nowrap; }
+table.mx tr.grp td { text-align: left; padding: 2.4mm 1mm .8mm; font-size: 8pt; color: var(--muted); border-bottom: 1px solid var(--line); border-radius: 0; }
+table.mx tr.grp td b { color: var(--sandd); text-transform: uppercase; letter-spacing: .1em; font-size: 7.4pt; margin-right: 1mm; }
+table.mx tr.grp .gs { float: right; color: var(--muted); }
+.hc { font-weight: 600; }
+.h0 { color: #c9c1b5; font-weight: 400; }
+.h1 { background: var(--h1); } .h2 { background: var(--h2); } .h3 { background: var(--h3); }
+.h4 { background: var(--h4); color: #fff; } .h5 { background: var(--h5); color: #fff; }
+table.mx td.tot { width: 30mm; text-align: left; position: relative; padding-left: 1mm; white-space: nowrap; }
+table.mx th.tot { text-align: left; padding-left: 1mm; }
+.bar { display: inline-block; height: 2.6mm; background: var(--sand); border-radius: 0 4px 4px 0; vertical-align: -.35mm; max-width: 21mm; }
+.tv { font-weight: 600; margin-left: 1.2mm; }
+table.mx tr.sum td { font-weight: 600; border-top: 1px solid var(--line); border-radius: 0; color: var(--onyx); }
+.scale { display: flex; align-items: center; gap: 1.4mm; font-size: 7.6pt; color: var(--muted); margin: 0 0 1mm; }
+.scale i { display: inline-block; width: 7mm; height: 3mm; border-radius: 2px; }
+.note { font-size: 7.6pt; color: var(--muted); }
+
+/* Nischen-Tabelle */
+table.nt { width: 100%; border-collapse: collapse; font-size: 8.5pt; }
+table.nt th { text-align: left; font-size: 7.6pt; font-weight: 600; color: var(--muted); padding: 1.4mm 2mm; border-bottom: 1.2pt solid var(--sand); }
+table.nt td { padding: 2.1mm 2mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.nt tr { break-inside: avoid; }
+table.nt tr.grp td { background: var(--trav); font-size: 7.4pt; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--sandd); padding: 1.3mm 2mm; border-bottom: 0; }
+.nn { font-weight: 600; color: var(--onyx); font-size: 9pt; }
+.nmeta { display: block; color: var(--muted); font-size: 7.8pt; margin-top: .6mm; line-height: 1.35; }
+.k2 { display: block; }
+.k2 + .k2 { margin-top: .9mm; }
+.k2 b { color: var(--sandd); font-size: 7.4pt; letter-spacing: .08em; text-transform: uppercase; margin-right: 1mm; }
+.ex { color: #4f483f; font-size: 8pt; }
+.law { display: block; margin-top: .9mm; font-size: 7.8pt; color: #7a4b2a; }
+
+/* Deals */
+.deals { display: grid; grid-template-columns: 1fr 1fr; gap: 2.6mm 3.5mm; margin: 0 0 4.5mm; }
+.deal { border: 1px solid var(--line); border-radius: 8px; padding: 2.6mm 3.4mm; break-inside: avoid; }
+.deal .dt { font: 700 10.8pt "Bitstream Charter", Georgia, serif; color: var(--onyx); }
+.deal .dn { font-size: 7.6pt; font-weight: 600; letter-spacing: .06em; color: var(--sandd); margin: .4mm 0 1.2mm; }
+.deal p { font-size: 8.5pt; color: #3d3730; }
+.deal p + p { margin-top: .9mm; }
+.deal .w { color: var(--saged); font-weight: 600; }
+.cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.box { background: var(--trav); border-radius: 8px; padding: 3mm 3.8mm; break-inside: avoid; }
+.box h3 { font-size: 11pt; margin-bottom: 1.6mm; }
+.box ul { margin: 0; padding-left: 4mm; }
+.box li { font-size: 8.5pt; margin-bottom: 1.1mm; }
+.box li:last-child { margin-bottom: 0; }
+.box li::marker { color: var(--sand); }
+.box ol { margin: 0; padding-left: 4.4mm; }
+.box ol li::marker { color: var(--sandd); font-weight: 700; }
+.box.dark { background: var(--onyx); color: #efe9df; }
+.box.dark h3 { color: #fff; }
+.box.dark li { color: #e9e2d6; }
+.box.dark b { color: #fff; }
+.sub { font-size: 8.3pt; color: var(--muted); margin: -1.2mm 0 3mm; }
+</style>
+</head>
+<body>
+
+<div class="kicker">nubo health · Analyse der Partnerliste</div>
+<h1>Nischen &amp; Partner</h1>
+<p class="lead">Welche Nischen wir haben, wie sie zusammenspielen und welche Deals über Nischen hinweg funktionieren. Grundlage: Partnerliste v4 mit 548 Betrieben, Stand 7. Dezember 2026.</p>
+
+<div class="tiles">
+  <div class="tile"><div class="l">Partner in der Liste</div><div class="v">548</div><div class="s">in 9 Bundesländern</div></div>
+  <div class="tile"><div class="l">Nischen</div><div class="v">9</div><div class="s">in 3 Rollen</div></div>
+  <div class="tile"><div class="l">Häuser in Hotelgruppen</div><div class="v">31</div><div class="s">aus 10 Gruppen, z. B. Marriott, Weitzer</div></div>
+  <div class="tile"><div class="l">Website geprüft</div><div class="v">365</div><div class="s">120 plausibel, 63 vor Kontakt prüfen</div></div>
+</div>
+
+<h2>Das Wichtigste in Kürze</h2>
+<div class="keys">
+  <div class="key"><b>Drei Rollen im Netz</b><p>Frequenz-Nischen (Friseur, Beauty, Pilates) bringen regelmäßige Besuche und Punkte. High-Ticket-Nischen (Ästhetik, Hotels, Resorts, Medical Retreats) bringen die großen Beträge. Erlebnis-Nischen (Day-Spa, Genuss) verbinden beides in Paketen.</p></div>
+  <div class="key"><b>Die Strategie dahinter</b><p>In der Frequenz sammeln, in der Stufe aufsteigen, im High-Ticket einlösen. Wer oft zum Friseur und zur Kosmetik geht, erreicht Marmor oder Onyx – und genau diese Gäste wollen Hotels, Resorts und Ärzt:innen.</p></div>
+  <div class="key"><b>Wien ist am dichtesten, Graz hat Lücken</b><p>Wien hat 121 Stadt-Partner und 30 Hotels. Graz hat 47 Stadt-Partner, aber nur 6 Friseure, 4 Pilates-Studios und 1 Day-Spa.</p></div>
+  <div class="key"><b>Die Berge sind das Ziel, kein eigenes Netz</b><p>Außerhalb der Städte (Tirol, Vorarlberg, Salzburg-Land, Kärnten ohne Klagenfurt) sind 191 von 199 Partnern Hotels, Resorts oder Retreats. Gesammelt wird in der Stadt, eingelöst in den Bergen.</p></div>
+</div>
+
+<h2>Wo welche Nische stark ist</h2>
+<div class="scale">Anzahl Partner: <i style="background:var(--h1)"></i>1–5 <i style="background:var(--h2)"></i>6–15 <i style="background:var(--h3)"></i>16–30 <i style="background:var(--h4)"></i>31–60 <i style="background:var(--h5)"></i>über 60</div>
+<table class="mx"><thead><tr><th class="nm">Nische</th><th>Wien</th><th>Steiermark</th><th>Salzburg</th><th>Kärnten</th><th>Tirol</th><th>Vorarlberg</th><th>Übrige</th><th class="tot">Gesamt</th></tr></thead><tbody><tr class="grp"><td colspan="9"><b>Frequenz</b> · regelmäßige Besuche, sammeln Punkte <span class="gs">149 Partner</span></td></tr><tr><td class="nm">Friseur</td><td class="hc h4">39</td><td class="hc h2">6</td><td class="hc h2">8</td><td class="hc h1">5</td><td class="hc h0">–</td><td class="hc h1">1</td><td class="hc h1">4</td><td class="tot"><span class="bar" style="width:31.5%"></span><span class="tv">63</span></td></tr><tr><td class="nm">Beauty & Kosmetik</td><td class="hc h3">29</td><td class="hc h3">26</td><td class="hc h2">7</td><td class="hc h1">3</td><td class="hc h1">1</td><td class="hc h0">–</td><td class="hc h0">–</td><td class="tot"><span class="bar" style="width:33.0%"></span><span class="tv">66</span></td></tr><tr><td class="nm">Pilates & Yoga</td><td class="hc h2">11</td><td class="hc h1">4</td><td class="hc h1">3</td><td class="hc h0">–</td><td class="hc h1">2</td><td class="hc h0">–</td><td class="hc h0">–</td><td class="tot"><span class="bar" style="width:10.0%"></span><span class="tv">20</span></td></tr><tr class="grp"><td colspan="9"><b>High-Ticket</b> · hohe Beträge, Ziel fürs Einlösen <span class="gs">363 Partner</span></td></tr><tr><td class="nm">Ästhetik (Ärzt:innen & Kliniken)</td><td class="hc h4">34</td><td class="hc h2">13</td><td class="hc h2">8</td><td class="hc h2">8</td><td class="hc h0">–</td><td class="hc h0">–</td><td class="hc h0">–</td><td class="tot"><span class="bar" style="width:31.5%"></span><span class="tv">63</span></td></tr><tr><td class="nm">Hotels</td><td class="hc h3">30</td><td class="hc h3">20</td><td class="hc h3">17</td><td class="hc h2">7</td><td class="hc h2">10</td><td class="hc h2">9</td><td class="hc h1">2</td><td class="tot"><span class="bar" style="width:47.5%"></span><span class="tv">95</span></td></tr><tr><td class="nm">Spa- & Wellnessresorts</td><td class="hc h1">1</td><td class="hc h3">19</td><td class="hc h4">40</td><td class="hc h3">26</td><td class="hc h5">76</td><td class="hc h3">16</td><td class="hc h3">22</td><td class="tot"><span class="bar" style="width:100.0%"></span><span class="tv">200</span></td></tr><tr><td class="nm">Medical Retreats (Mayr, Lanserhof)</td><td class="hc h0">–</td><td class="hc h1">1</td><td class="hc h0">–</td><td class="hc h1">2</td><td class="hc h1">2</td><td class="hc h0">–</td><td class="hc h0">–</td><td class="tot"><span class="bar" style="width:2.5%"></span><span class="tv">5</span></td></tr><tr class="grp"><td colspan="9"><b>Erlebnis</b> · Ausflüge und Pakete <span class="gs">36 Partner</span></td></tr><tr><td class="nm">Day-Spa & Thermen</td><td class="hc h2">8</td><td class="hc h1">2</td><td class="hc h1">2</td><td class="hc h0">–</td><td class="hc h1">1</td><td class="hc h0">–</td><td class="hc h1">4</td><td class="tot"><span class="bar" style="width:8.5%"></span><span class="tv">17</span></td></tr><tr><td class="nm">Genuss: Weingüter & Manufaktur</td><td class="hc h0">–</td><td class="hc h3">19</td><td class="hc h0">–</td><td class="hc h0">–</td><td class="hc h0">–</td><td class="hc h0">–</td><td class="hc h0">–</td><td class="tot"><span class="bar" style="width:9.5%"></span><span class="tv">19</span></td></tr><tr class="sum"><td class="nm">Summe</td><td>152</td><td>110</td><td>85</td><td>51</td><td>92</td><td>26</td><td>32</td><td class="tot"><span class="tv">548</span></td></tr></tbody></table>
+<p class="note">Übrige = Oberösterreich, Niederösterreich, Burgenland. Steiermark enthält Graz. Medical Retreats sind aus „Med-Spa“ herausgelöst, weil sie eigene High-Ticket-Kunden haben.</p>
+
+<section class="sec">
+<h2>Die Nischen im Detail</h2>
+<p class="sub">Je Nische: wie oft Mitglieder kommen, womit wir den Partner überzeugen und welches Angebot Mitglieder bekommen. Beträge sind grobe Richtwerte.</p>
+<table class="nt">
+<thead><tr><th style="width:31%">Nische</th><th>Strategie-Baustein</th><th style="width:25%">Beispiele aus der Liste</th></tr></thead>
+<tbody>
+<tr class="grp"><td colspan="3">Frequenz · sammeln Punkte</td></tr>
+<tr><td><span class="nn">Friseur · 63</span><span class="nmeta">Wien 39 · Salzburg 8 · Graz 6<br>alle 4–8 Wochen · ca. 80–250 €</span></td>
+<td><span class="k2"><b>Pitch</b>Neue Stammkundinnen ohne Fixkosten. Jedes Mitglied, das er anmeldet, bringt ihm 2 % Netzwerk-Provision, wenn es als neuer Gast bei anderen Partnern bucht.</span><span class="k2"><b>Angebot</b>Willkommens-Upgrade wie Pflege-Treatment oder Kopfmassage statt Rabatt.</span></td>
+<td class="ex">Hairgott Gina Aichbauer, Intercoiffeur Mayer (Graz) · Daniel Doujak, Sven König (Wien)</td></tr>
+<tr><td><span class="nn">Beauty &amp; Kosmetik · 66</span><span class="nmeta">Wien 29 · Graz 26 · Salzburg 7<br>alle 4–6 Wochen · ca. 90–200 €</span></td>
+<td><span class="k2"><b>Pitch</b>Leere Termine füllen und Erstkundinnen zum zweiten Besuch bringen.</span><span class="k2"><b>Angebot</b>Upgrade beim ersten Besuch (z. B. LED-Maske), doppelte Punkte beim zweiten.</span></td>
+<td class="ex">LILA LOTUS, Maison Sanae, Holistic Skin Health (Graz)</td></tr>
+<tr><td><span class="nn">Pilates &amp; Yoga · 20</span><span class="nmeta">Wien 11 · Graz 4 · Salzburg 3<br>jede Woche · ca. 30–45 € je Stunde</span></td>
+<td><span class="k2"><b>Pitch</b>Probestunden-Gäste aus dem Beauty-Netz, die bleiben. Die Zielgruppe ist fast dieselbe.</span><span class="k2"><b>Angebot</b>Punkte für jede Stunde (Pilot im Plan), Probestunde als Einstieg ins Netz.</span></td>
+<td class="ex">PILATES HOME, SWEET SPOT Reformer (Graz) · Aura Social Club (Wien)</td></tr>
+<tr class="grp"><td colspan="3">High-Ticket · bringen die großen Beträge</td></tr>
+<tr><td><span class="nn">Ästhetik · 63</span><span class="nmeta">Wien 34 · Graz 10 · Salzburg und Kärnten je 8<br>alle 3–6 Monate · ab ca. 300 €, OPs mehrere Tausend&nbsp;€</span></td>
+<td><span class="k2"><b>Pitch</b>Nur zahlungskräftige Patient:innen: Profil nur für hohe Stufen sichtbar.</span><span class="k2"><b>Angebot</b>Nachsorge-Paket mit Kosmetik-Partnern.</span><span class="law">Recht: keine Provision je Patient:in (Ärztegesetz), nur Pauschale. Keine Werbung für Botox an Laien.</span></td>
+<td class="ex">Dr. Arco Aesthetik Klinik, Dr. Thomas Rappl (Graz)</td></tr>
+<tr><td><span class="nn">Hotels · 95</span><span class="nmeta">Wien 30 · Steiermark 20 · Salzburg 17<br>ein paar Nächte im Jahr · ca. 150–600 € je Nacht</span></td>
+<td><span class="k2"><b>Pitch</b>Freie Nächte mit High-Ticket-Gästen füllen statt billig verkaufen (siehe Hotel-Skript).</span><span class="k2"><b>Angebot</b>Bonus statt Rabatt, z. B. Massage oder Upgrade. Hotelgäste werden Mitglieder.</span></td>
+<td class="ex">Hotel Das Weitzer, Grand Hotel Wiesler (Graz) · Park Hyatt, The Ritz-Carlton (Wien)</td></tr>
+<tr><td><span class="nn">Spa- &amp; Wellnessresorts · 200</span><span class="nmeta">Tirol 76 · Salzburg 40 · Kärnten 26<br>1–3 Aufenthalte im Jahr · ca. 300–1.000 € je Nacht</span></td>
+<td><span class="k2"><b>Pitch</b>Die Nebensaison mit Gästen ab Marmor oder Onyx füllen.</span><span class="k2"><b>Angebot</b>Punkte aus der Stadt im Resort einlösen, Kontingente nur für hohe Stufen.</span></td>
+<td class="ex">Schlosshotel Ischgl, Der Böglerhof, Reiter’s Supreme, Kempinski Das Tirol</td></tr>
+<tr><td><span class="nn">Medical Retreats · 5</span><span class="nmeta">Kärnten 2 · Tirol 2 · Steiermark 1<br>etwa einmal im Jahr · mehrere Tausend&nbsp;€ je Kur</span></td>
+<td><span class="k2"><b>Pitch</b>Gezielt die zahlungskräftigsten Mitglieder (Onyx, Noir).</span><span class="k2"><b>Angebot</b>Exklusive Kontingente für Noir, Erstgespräch als Upgrade.</span></td>
+<td class="ex">Lanserhof Lans, Vivamayr Maria Wörth, Park Igls</td></tr>
+<tr class="grp"><td colspan="3">Erlebnis · verbinden die Nischen</td></tr>
+<tr><td><span class="nn">Day-Spa &amp; Thermen · 17</span><span class="nmeta">Wien 8 · sonst verteilt<br>alle paar Monate · ca. 50–250 €</span></td>
+<td><span class="k2"><b>Pitch</b>Ruhige Wochentage füllen.</span><span class="k2"><b>Angebot</b>Bonus zu Randzeiten, fester Teil der Pakete auf der nächsten Seite.</span></td>
+<td class="ex">MaiSpa, Shofah Spa (Wien) · freshSpa Graz · Rogner Bad Blumau</td></tr>
+<tr><td><span class="nn">Genuss · 19</span><span class="nmeta">alle in der Steiermark, vor allem Südsteiermark<br>Ausflüge · ca. 20–300 €</span></td>
+<td><span class="k2"><b>Pitch</b>Zahlungskräftige Besucher aus Graz, auch unter der Woche.</span><span class="k2"><b>Angebot</b>Erlebnisse gegen Punkte: Verkostung, Nacht im Weingartenhotel.</span></td>
+<td class="ex">Weingut Tement, Lackner-Tinnacher, Gölles Manufaktur</td></tr>
+</tbody></table>
+</section>
+
+<section class="sec">
+<h2>Deals über Nischen hinweg</h2>
+<p class="sub">Jeder Deal verbindet mehrere Nischen: Ein Partner bringt seine Kundinnen zum nächsten. Genau das kann keine einzelne Nische allein.</p>
+<div class="deals">
+  <div class="deal"><div class="dt">Concierge-Liste</div><div class="dn">HOTELS × ALLE STADT-NISCHEN</div>
+    <p>Hotelgäste melden sich beim Check-in an und bekommen in Studios der Umgebung ein Willkommens-Upgrade.</p>
+    <p><span class="w">Warum:</span> Das Hotel verdient 2 % mit, die Studios bekommen kaufkräftige Neukunden. Sofort machbar in Wien (30 Hotels, 121 Studios) und Graz (9 Hotels, 47 Studios).</p></div>
+  <div class="deal"><div class="dt">Glow-Wochenende</div><div class="dn">HOTEL × BEAUTY × FRISEUR</div>
+    <p>Eine Nacht im Stadthotel, dazu Gesichtsbehandlung und Styling bei Partnern ums Eck – Bonus statt Rabatt.</p>
+    <p><span class="w">Warum:</span> Hotels füllen Wochenenden mit Gästen aus der Stadt, Studios bekommen Hotelgäste.</p></div>
+  <div class="deal"><div class="dt">Ball-Ready</div><div class="dn">FRISEUR × BEAUTY × DAY-SPA × HOTEL</div>
+    <p>Zur Wiener Ballsaison (Jänner, Februar): Haare, Make-up, Spa-Vorbereitung und Suite in einem Paket.</p>
+    <p><span class="w">Warum:</span> Ein großer Anlass, vier Partner verdienen, Mitglieder steigen in der Stufe.</p></div>
+  <div class="deal"><div class="dt">Reset-Programm</div><div class="dn">PILATES × DAY-SPA × BEAUTY</div>
+    <p>Im Jänner vier Wochen lang: jede Woche Pilates, dazu ein Spa-Tag und eine Gesichtsbehandlung, doppelte Punkte.</p>
+    <p><span class="w">Warum:</span> Die Frequenz-Nische führt Mitglieder in die höherpreisigen Nischen.</p></div>
+  <div class="deal"><div class="dt">Before &amp; After</div><div class="dn">ÄSTHETIK × BEAUTY × DAY-SPA</div>
+    <p>Nach dem Termin in der Praxis die passende Pflege im Partnerstudio.</p>
+    <p><span class="w">Warum:</span> Hochpreis-Kundinnen bleiben im Netz. Ärzt:innen nur mit Pauschale, ohne Provision je Patient:in.</p></div>
+  <div class="deal"><div class="dt">Genuss &amp; Spa</div><div class="dn">WEINGUT × RESORT · SÜDSTEIERMARK</div>
+    <p>Verkostung, Spa-Tag und Nacht im Weingartenhotel, rund eine Stunde von Graz.</p>
+    <p><span class="w">Warum:</span> Nur in der Steiermark möglich. Weingüter und Resorts teilen sich zahlungskräftige Gäste, auch unter der Woche.</p></div>
+  <div class="deal"><div class="dt">Alpen-Auszeit</div><div class="dn">RESORTS × ALLE STADT-NISCHEN</div>
+    <p>In der Stadt sammeln, im Resort einlösen. Kontingente im Frühling und Herbst nur für Marmor und Onyx.</p>
+    <p><span class="w">Warum:</span> Resorts füllen die Nebensaison mit High-Ticket-Gästen, Mitglieder haben ein großes Ziel zum Sammeln.</p></div>
+  <div class="deal"><div class="dt">Stadt-Entdecker-Pass</div><div class="dn">ALLE STADT-NISCHEN</div>
+    <p>Drei verschiedene Nischen in 30 Tagen, dafür ein Upgrade beim nächsten Besuch.</p>
+    <p><span class="w">Warum:</span> Jede Nische schickt ihre Kundinnen zu den anderen. Das ist der Netzwerk-Effekt.</p></div>
+</div>
+
+<div class="cols2">
+  <div class="box"><h3>Partner über die Liste hinaus</h3><ul>
+    <li><b>Hotelgruppen:</b> 31 Häuser der Liste gehören zu 10 Gruppen: Marriott 7, Falkensteiner 6, Weitzer 5, ALPS Resorts 3, je 2 Radisson, Sacher, Loisium, Vivamayr, je 1 Hyatt, Kempinski. Ein Gespräch für mehrere Häuser.</li>
+    <li><b>Arbeitgeber:</b> Seide als Benefit für Mitarbeitende. Bringt Mitglieder in alle Nischen.</li>
+    <li><b>Premium-Kreditkarten und Banken:</b> Noir als Kartenvorteil.</li>
+    <li><b>Luxus-Wohnprojekte:</b> nubo als Concierge-Leistung für Bewohner:innen.</li>
+    <li><b>Marken:</b> Produkte gegen Punkte, im Plan schon angekündigt. Gölles wäre ein erster Genuss-Partner.</li>
+  </ul></div>
+  <div class="box dark"><h3>Lücken und nächste Schritte</h3><ol>
+    <li><b>Massage-Studios fehlen</b> als eigene Nische, obwohl Massagen zum Kern gehören. Ebenfalls noch nicht drin: Nägel (Entscheidung offen), Brows &amp; Lashes, Barber, Longevity und Physio.</li>
+    <li><b>Graz zuerst dicht machen:</b> Friseure (6), Pilates (4) und Day-Spas (1) auffüllen.</li>
+    <li><b>Drei Pilot-Deals:</b> Glow-Wochenende in Graz, Genuss &amp; Spa in der Südsteiermark, Concierge-Liste mit den 5 Weitzer-Hotels in Graz und Wien.</li>
+    <li><b>Pro Nische ein Skript</b> wie beim Hotel – das Hotel-Skript ist fertig.</li>
+    <li><b>Liste nachprüfen:</b> 63 Betriebe sind unsicher. Bei Pilates ist nur 1 von 20 voll geprüft.</li>
+  </ol></div>
+</div>
+</section>
+
+</body>
+</html>
