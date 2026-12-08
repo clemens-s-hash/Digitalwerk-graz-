@@ -1,0 +1,1099 @@
+Stopp;Etappe;Etappenname;id;Name;Region;Ort;Adresse;Kategorie;Website;Instagram;K;Status;Quelle;Hinweis;km_ab_Graz
+1;1;Graz;M70;Hotel Das Weitzer;Steiermark;Graz;;Hotel;weitzer.com;@hotelweitzer;H;OK_USER;v4;;0
+2;1;Graz;M71;Grand Hotel Wiesler;Steiermark;Graz;;Hotel;hotelwiesler.com;@grandhotelwiesler;H;OK_USER;v4;;0
+3;1;Graz;M72;Schlossberghotel Graz;Steiermark;Graz;;Hotel;schlossberghotel.at;@schlossberghotelgraz;H;OK_USER;v4;;0
+4;1;Graz;M172;Hotel Gollner;Steiermark;Graz;;Hotel;hotelgollner.at;@hotelgollner;N;OK_USER;v4;;0
+5;1;Graz;M217;PILATESNESS Studios;Steiermark;Graz;;Pilates;;@pilatesness;N;OK_USER;v4;;0
+6;1;Graz;M241;Palais-Hotel Erzherzog Johann;Steiermark;Graz;;Hotel;erzherzog-johann.com;@erzherzogjohann;M;OK_USER;v4;;0
+7;1;Graz;M242;Hotel Daniel Graz;Steiermark;Graz;;Hotel;hoteldaniel.com;@hoteldaniel;M;OK_USER;v4;;0
+8;1;Graz;M243;Augarten Art Hotel;Steiermark;Graz;;Hotel;augartenhotel.at;@augartenhotel;M;OK_USER;v4;;0
+9;1;Graz;M244;Parkhotel Graz;Steiermark;Graz;;Hotel;parkhotel-graz.at;@parkhotelgraz;M;OK_USER;v4;;0
+10;1;Graz;M301;LILA LOTUS;Steiermark;Graz;;Beauty;lilalotus.at;@lilalotus;H;OK_USER;v4;;0
+11;1;Graz;M302;Maison Sanae;Steiermark;Graz;;Beauty;maison-sanae.at;@maisonsanae;H;OK_USER;v4;;0
+12;1;Graz;M303;care Cosmetics;Steiermark;Graz;;Beauty;care-cosmetics.at;@carecosmetics;N;OK_USER;v4;;0
+13;1;Graz;M304;La Belle Unique Cosmetics;Steiermark;Graz;;Beauty;la-belle-unique.at;@labelleunique;M;OK_USER;v4;;0
+14;1;Graz;M305;Kosmetikstudio Anna Fernbach;Steiermark;Graz;;Beauty;kosmetik-annafernbach.at;@kosmetikannafernbach;M;OK_USER;v4;;0
+15;1;Graz;M306;Mais Lumiere Esthetic;Steiermark;Graz;;Beauty;mais-lumiere.at;@maislumiere;M;OK_USER;v4;;0
+16;1;Graz;M307;Kosmedics;Steiermark;Graz;;Beauty;kosmedics-graz.at;@kosmedicsgraz;M;OK_USER;v4;;0
+17;1;Graz;M308;La Beaute Kosmetik;Steiermark;Graz;;Beauty;labeaute-kosmetik.at;@labeautegraz;M;OK_USER;v4;;0
+18;1;Graz;M309;Alina Institut;Steiermark;Graz;;Beauty;alina-institut.at;@alinainstitut;M;OK_USER;v4;;0
+19;1;Graz;M310;OTBOTE COSMETICS;Steiermark;Graz;;Beauty;otbotecosmetics.com;@otbotecosmetics;M;OK_USER;v4;;0
+20;1;Graz;M311;CosmedicPoint;Steiermark;Graz;;Aesthetik;cosmedicpoint.at;@cosmedicpoint;N;OK_USER;v4;;0
+21;1;Graz;M312;BeautyMed Graz;Steiermark;Graz;;Beauty;ganzschoengesund.info;@beautymedgraz;H;OK_USER;v4;;0
+22;1;Graz;M315;SD Beauty Graz;Steiermark;Graz;;Beauty;sd-beauty.at;@sdbeautygraz;H;OK_USER;v4;;0
+23;1;Graz;M316;Beauty-Zone by Mari;Steiermark;Graz;;Beauty;beauty-zone.at;@beautyzonebymari;M;OK_USER;v4;;0
+24;1;Graz;M324;Parkhotel Graz Kosmetik;Steiermark;Graz;;Beauty;parkhotel-graz.at;@parkhotelgraz;M;OK_USER;v4;;0
+25;1;Graz;M387;Kai 36 Hotel zwischen Fels und Fluss;Steiermark;Graz;;Hotel;kai36.at;@kai36graz;M;OK_USER;v4;;0
+26;1;Graz;M388;Hautarchitekt Kosmetikinstitut;Steiermark;Graz;;Beauty;hautarchitekt.at;;N;OK_USER;v4;;0
+27;1;Graz;M389;Alchemy Skin Lounge;Steiermark;Graz;;Beauty;;;N;OK_USER;v4;;0
+28;1;Graz;M391;Dr Arco Aesthetik Klinik;Steiermark;Graz;;Aesthetik;dr-arco.at;;M;OK_USER;v4;;0
+29;1;Graz;M392;Hairgott Gina Aichbauer;Steiermark;Graz;;Friseur;hairgott.cc;@hairgott;H;OK_USER;v4;;0
+30;1;Graz;M393;Intercoiffeur Mayer;Steiermark;Graz;;Friseur;intercoiffeur-mayer.at;;M;OK_USER;v4;;0
+31;1;Graz;M460;SPOON Pilates;Steiermark;Graz;;Pilates;spoonpilates.at;;N;OK_USER;v4;;0
+32;1;Graz;M461;SWEET SPOT Reformer;Steiermark;Graz;;Pilates;;;N;OK_USER;v4;;0
+33;1;Graz;M462;Dr Thomas Rappl Plastische Chirurgie;Steiermark;Graz;;Aesthetik;dr-rappl.at;;M;OK_USER;v4;;0
+34;1;Graz;M485;Saranda Ogradnig Medical Skincare & Laser;Steiermark;Graz;;Beauty;;;N;OK_USER;v4;;0
+35;1;Graz;M486;MA-RA Medical Aesthetic Research Academy;Steiermark;Graz;;Aesthetik;;;N;OK_USER;v4;;0
+36;1;Graz;M525;AM House of Beauty;Steiermark;Graz;;Beauty;am-houseofbeauty.at;;H;OK_USER;v4;;0
+37;1;Graz;M562;Holistic Skin Health;Steiermark;Graz;;Beauty;holisticskinhealth.at;;H;OK_USER;v4;;0
+38;1;Graz;M216;PILATES HOME;Steiermark;Graz Altstadt;;Pilates;thepilateshome.com;@thepilateshome;M;OK_USER;v4;;0
+39;1;Graz;G43;freshSpa Graz;Steiermark;Graz;;Beauty+Spa;freshspa.at;;H;NEU;v4;;0
+40;1;Graz;G38;Beauty Boutique by Karla;Steiermark;Graz;;Beauty;beautyboutiquebykarla.at;;H;NEU;v4;;0
+41;1;Graz;G8;Nägele & Strubell Kosmetiksalon Graz;Steiermark;Graz;;Beauty;naegelestrubell.at;;H;NEU;v4;;0
+42;1;Graz;G2;Parfumerie Dr. Ebner – Kosmetik;Steiermark;Graz;;Beauty;kosmetik-ebner.at;;H;NEU;v4;;0
+43;1;Graz;G34;Pure Beauty Graz;Steiermark;Graz;;Beauty;pure-beauty.at;;H;NEU;v4;;0
+44;1;Graz;G28;TAOTAO Beauty & Massage;Steiermark;Graz;;Beauty;taotao-beauty.at;;H;NEU;v4;;0
+45;1;Graz;G31;TSL The Skin Lab;Steiermark;Graz;;Beauty;tsl-theskinlab.com;;H;NEU;v4;;0
+46;1;Graz;G18;Ursula Diechler Kosmetik;Steiermark;Graz;;Beauty;ursula-diechler.at;;H;NEU;v4;;0
+47;1;Graz;G129;Dr. Caroline Schaunig (Dermatologie);Steiermark;Graz;;Aesthetik;dr-schaunig.at;;H;NEU;v4;;0
+48;1;Graz;S76;Dr.med. Gerhard Waniek;Steiermark;Graz;;Aesthetik;fettabsaugung-graz.com;;H;NEU;v4;;0
+49;1;Graz;G111;Priv.-Doz. Dr. Bernd Leinweber (Dermatologie);Steiermark;Graz;;Aesthetik;dr-leinweber.at;;H;NEU;v4;;0
+50;1;Graz;S14;Priv.-Doz. Dr.med. Florian Ensat;Steiermark;Graz;;Aesthetik;dr-ensat.at;;H;NEU;v4;;0
+51;1;Graz;S25;Univ. Doz.Dr.med. Franz Haas;Steiermark;Graz;;Aesthetik;haasplast.at;;H;NEU;v4;;0
+52;1;Graz;S66;Univ.-Prof.Dr.med. Erwin Scharnagl;Steiermark;Graz;;Aesthetik;scharnagl.co.at;;H;NEU;v4;;0
+53;1;Graz;G99;Bernadette Weglehner Haarsalon;Steiermark;Graz;;Friseur;bernadette-weglehner.at;;H;NEU;v4;;0
+54;1;Graz;G100;Ginger Hairstyling;Steiermark;Graz;;Friseur;ginger.at;;H;NEU;v4;;0
+55;1;Graz;G88;NobleStyle – Stefan Taucher;Steiermark;Graz;;Friseur;noblestyle.at;;H;NEU;v4;;0
+56;1;Graz;G66;Salon Fell;Steiermark;Graz;;Friseur;fell-salon.com;;H;NEU;v4;;0
+57;1;Graz;V5S244;Luxo Beauty;Steiermark;Graz und Leibnitz;;Nägel + Laser;luxobeauty.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1
+58;1;Graz;V5S242;Nail-Lounge Graz;Steiermark;Graz;;Nagelstudio;nail-lounge.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1
+59;1;Graz;V5S240;SKINS Aesthetics;Steiermark;Graz-St. Peter;;Kosmetik;skinsaesthetics.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1
+60;1;Graz;V5S241;Top Nails Graz;Steiermark;Graz;;Nagelstudio;nagelstudio-graz.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1
+61;1;Graz;V5S224;bambooo hair + spa;Steiermark;Graz (Neutorgasse);;Friseur + Spa;bambooo.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Website-Stand 2021;1
+62;1;Graz;V5S237;Completed Hairstyle;Steiermark;Graz (Kärntner Straße);;Friseur;completed-hairstyle.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Preise mittel;1
+63;1;Graz;V5S222;Die Wölfin;Steiermark;Graz (am Stadtpark);;Friseur;diewoelfin.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1
+64;1;Graz;V5S230;Dieter Ferschinger;Steiermark;Graz (Neutorgasse);;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;Status prüfen (Website offline);1
+65;1;Graz;V5S236;Duke John's Barber Shop;Steiermark;Graz;;Barber;;;N;NEU_v5;Luxusliste Friseur & Beauty;Status prüfen;1
+66;1;Graz;V5S229;Edel WildWuchs;Steiermark;Graz;;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;Status prüfen (keine Website gefunden);1
+67;1;Graz;V5S231;Fade & Flair;Steiermark;Graz-Gösting;;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;Website derzeit nicht erreichbar;1
+68;1;Graz;V5S232;Friseursalon Pölzl;Steiermark;Graz (Lendplatz);;Friseur;friseursalon-poelzl.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1
+69;1;Graz;V5S225;Hairdreams Center Graz;Steiermark;Graz;;Extensions / Haarverdichtung;hairdreams.com;;H;NEU_v5;Luxusliste Friseur & Beauty;Adresse vor Kontakt prüfen;1
+70;1;Graz;V5S228;Holy Tiger Barber Shop;Steiermark;Graz;;Barber;;;N;NEU_v5;Luxusliste Friseur & Beauty;Status prüfen (Domain holytiger.com steht zum Verkauf);1
+71;1;Graz;V5S238;Kamm & Seele;Steiermark;Graz-St. Leonhard;;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;Preise mittel;1
+72;1;Graz;V5S239;NaturTon;Steiermark;Graz-St. Leonhard;;Friseur;naturton.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1
+73;1;Graz;V5S226;Salon Palmira;Steiermark;Graz (Shopping Nord);;Friseur;salonpalmira.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1
+74;1;Graz;V5S235;Salon Reina;Steiermark;Graz-Gries;;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;;1
+75;1;Graz;V5S221;THE ROOM Hairdressing;Steiermark;Graz (Klosterwiesgasse);;Friseur;the-room.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1
+76;1;Graz;V5S227;Zeitgeist;Steiermark;Graz und Leibnitz;;Friseur;zeitgeist-graz.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1
+77;1;Graz;V5S243;Nailux;Steiermark;Seiersberg (Shopping City);;Nagelstudio;nailux.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;12
+78;1;Graz;V5S223;Head Spa Design;Steiermark;Unterpremstätten (Graz-Umgebung);;Head Spa / Haarpflege;headspa.at;;H;NEU_v5;Luxusliste Friseur & Beauty;kein klassischer Friseur;18
+79;1;Graz;S22;OA Dr. med. Martin Grohmann;Steiermark;Laßnitzhöhe;;Aesthetik;drgrohmann.at;;H;NEU;v4;;42
+80;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M382;Almwellness Hotel Pierer;Steiermark;Fladnitz an der Teichalm;;Hotel+Spa;pierer.at;@almwellnesshotelpierer;H;PRUEFEN;v4;;74
+81;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M553;Posthotel Der Thaller;Steiermark;Anger;;Hotel;thaller.at;;M;PRUEFEN;v4;;96
+82;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M383;Retter Bio-Natur-Resort;Steiermark;Poellauberg;;Hotel+Spa;retter.at;@retter_bio_natur_resort;H;PRUEFEN;v4;;113
+83;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;W134;Hotel Grüne Au (Adults only);Steiermark;Winzendorf;;Hotel+Spa;gruene-au.at;;H;NEU;v4;;120
+84;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5S233;Hair Beauty Lounge – Pia Lechner;Steiermark;Hartberg;;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;Website nicht gefunden;129
+85;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M167;Hotel Steirerhof;Steiermark;Bad Waltersdorf;;Hotel+Spa;hotelsteirerhof.at;@hotelsteirerhof;M;PRUEFEN;v4;;146
+86;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M374;Spa Resort Styria;Steiermark;Bad Waltersdorf;;Hotel+Spa;spa-resort-styria.at;;M;PRUEFEN;v4;;146
+87;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M471;Ayurveda Resort Mandira;Steiermark;Bad Waltersdorf;;Hotel+Spa;mandira-ayurveda.at;@mandira_ayurveda;M;PRUEFEN;v4;;146
+88;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M259;Schloss Obermayerhofen;Steiermark;Sebersdorf;;Hotel;obermayerhofen.at;@schlossobermayerhofen;M;PRUEFEN;v4;;150
+89;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M250;Goelles Manufaktur;Steiermark;Riegersburg;;Manufaktur;goelles.at;@goellesmanufaktur;H;PRUEFEN;v4;;175
+90;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5H008;Genusshotel Riegersburg;Steiermark;Riegersburg;Starzenberg 144, 8333 Riegersburg;Hotel;;;M;NEU_v5;Hotelliste (von dir);früher von mir als „gewöhnliches Hotel“ aussortiert – von dir wieder aufgenommen;177
+91;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5H002;Hotel Stenitzer;Steiermark;Bad Gleichenberg;Schulstraße 19, 8344 Bad Gleichenberg;Hotel;;;M;NEU_v5;Hotelliste (von dir);;196
+92;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M252;Weingut Neumeister;Steiermark;Straden;;Weingut;neumeister.cc;@weingutneumeister;H;PRUEFEN;v4;;207
+93;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M255;Weingut Frauwallner;Steiermark;Straden;;Weingut;frauwallner.com;@weingutfrauwallner;M;PRUEFEN;v4;;207
+94;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M386;Hotel im Park;Steiermark;Bad Radkersburg;;Hotel+Spa;hotel-im-park.at;;M;PRUEFEN;v4;;226
+95;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5H018;Winzerhof Deutsch Haseldorf;Steiermark;Deutsch Haseldorf;Deutsch Haseldorf 5, 8493 Deutsch Haseldorf;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;241
+96;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M254;Schloss Kapfenstein Winkler-Hermaden;Steiermark;Kapfenstein;;Hotel+Weingut;schloss-kapfenstein.at;@schlosskapfenstein;M;PRUEFEN;v4;;253
+97;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5S012;Friseurhandwerk Mausser;Burgenland;Jennersdorf;;Friseur;friseur-mausser.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;273
+98;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M258;Das Meister Hotel;Steiermark;Bad Loipersdorf;;Hotel;das-meister.com;@dasmeisterhotel;N;PRUEFEN;v4;;282
+99;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M375;Falkensteiner Hotel Loipersdorf (ehem. Sonnreich);Steiermark;Bad Loipersdorf;;Hotel+Spa;falkensteiner.com/hotel-loipersdorf;;M;PRUEFEN;v4;;282
+100;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5H009;Thermalhotel Leitner;Steiermark;Loipersdorf bei Fürstenfeld;An der Therme 218, 8282 Loipersdorf bei Fürstenfeld;Hotel;;;M;NEU_v5;Hotelliste (von dir);früher von mir als „gewöhnliches Hotel“ aussortiert – von dir wieder aufgenommen;288
+101;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M66;Rogner Bad Blumau;Steiermark;Bad Blumau;;Spa;blumau.com;@rognerbadblumau;H;PRUEFEN;v4;;306
+102;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M83;Hotel & Spa Larimar;Burgenland;Stegersbach;;Spa;larimarhotel.at;@hotellarimar;H;PRUEFEN;v4;;318
+103;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;X15;Falkensteiner Balance Resort Stegersbach;Burgenland;Stegersbach;;Hotel+Spa;falkensteiner.com/de/hotel/stegersbach;;H;NEU;v4;;318
+104;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5S036;Cosmetic Birgit;Burgenland;Stegersbach;;Kosmetik;cosmeticbirgit.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;319
+105;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5S028;Pure Skin;Burgenland;Stegersbach;;Kosmetik;pure-skin.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;319
+106;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5S011;Fiducie Friseursalon;Burgenland;Stegersbach;;Friseur;friseur-fiducie.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;319
+107;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5S010;VaSaDi;Burgenland;Stegersbach;;Friseur + Extensions;vasadi.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;319
+108;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5S050;Matrix-Cosmetics;Burgenland;Wolfau;;Kosmetik;matrix-cosmetics.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;333
+109;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5S043;Beauty Center Oberwart;Burgenland;Oberwart;;Kosmetik;beautycenteroberwart.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;344
+110;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5S032;Kosmetik Justyna;Burgenland;Oberwart;;Kosmetik;kosmetikjustyna.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;344
+111;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5S024;Figaro Oberwart;Burgenland;Oberwart;;Friseur;figaro-oberwart.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;344
+112;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5S018;Haircreativ Eva Breineder;Burgenland;Oberwart;;Friseur;haircreativ-eva.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;344
+113;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5S035;Kosmetikstudio Michaela Varga;Burgenland;Schachendorf;;Kosmetik;deine-kosmetikerin.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;369
+114;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;M85;Avita Resort;Burgenland;Bad Tatzmannsdorf;;Spa;avita.at;@avitaresort;H;PRUEFEN;v4;;392
+115;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;W7;Hotel Reiter’s Supreme;Burgenland;Bad Tatzmannsdorf;;Hotel+Spa;supremehotel.at;;H;NEU;v4;;392
+116;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5S046;Hi-Tec Kosmetik;Burgenland;Oberschützen;;Kosmetik;hi-tec-kosmetik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;396
+117;2;Thermen- & Vulkanland, Oststeiermark & Südburgenland;V5S013;Heidi's Hairdesign;Burgenland;Bernstein;;Friseur;heidis-hairdesign.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;406
+118;3;Nordburgenland & Wiener Umland;V5S020;Bauer Friseure;Burgenland;Oberpullendorf und Oberwart;;Friseur;bauerfriseure.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;435
+119;3;Nordburgenland & Wiener Umland;V5S002;Intercoiffure Hoarschoarf;Burgenland;Horitschon;;Friseur;hoarschoarf.at;;H;NEU_v5;Luxusliste Friseur & Beauty;in v4 gestrichen (Dorf-Salon, Lage passt nicht), hier nur als Luxus-Beleg gelistet;447
+120;3;Nordburgenland & Wiener Umland;V5S041;Beauty Lounge Schubi;Burgenland;Mörbisch am See;;Kosmetik;beautylounge-schubi.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;475
+121;3;Nordburgenland & Wiener Umland;V5S031;Kosmetik Deluxe Anita;Burgenland;Illmitz;;Kosmetik;kosmetik-deluxe-anita.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;488
+122;3;Nordburgenland & Wiener Umland;M181;Vila Vita Pannonia;Burgenland;Pamhagen;;Hotel+Spa;vilavitapannonia.at;@vilavitapannonia;M;PRUEFEN;v4;;503
+123;3;Nordburgenland & Wiener Umland;V5S049;Natürlich schön;Burgenland;Tadten;;Kosmetik;natuerlich-schoen.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;515
+124;3;Nordburgenland & Wiener Umland;W40;Scheiblhofer THE RESORT;Burgenland;Andau;;Hotel+Spa;theresort.at;;H;NEU;v4;;520
+125;3;Nordburgenland & Wiener Umland;V5S009;Frisiersalon Schrammel;Burgenland;Andau;;Friseur;friseur-schrammel.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;520
+126;3;Nordburgenland & Wiener Umland;V5S008;Highlight Hair & Make-up;Burgenland;Frauenkirchen;;Friseur;highlight-hair.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;534
+127;3;Nordburgenland & Wiener Umland;V5S048;Kosmetikstudio Alexandra Nemeth;Burgenland;Podersdorf am See;;Kosmetik;kosmetikstudio-nemeth.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;544
+128;3;Nordburgenland & Wiener Umland;V5S044;Top Kosmetikstudio Gols;Burgenland;Gols;;Kosmetik + Nägel;nail1.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;554
+129;3;Nordburgenland & Wiener Umland;V5S045;Beautinum;Burgenland;Neusiedl am See (und Wien);;Kosmetik;beautinum.com;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;564
+130;3;Nordburgenland & Wiener Umland;V5S026;Beautyveda;Burgenland;Neusiedl am See;;Kosmetik;beautyveda.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;564
+131;3;Nordburgenland & Wiener Umland;V5S038;Fab & Fancy Nails & Lashes;Burgenland;Neusiedl am See;;Nägel + Wimpern;fabandfancynails.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;564
+132;3;Nordburgenland & Wiener Umland;V5S027;The Bliss;Burgenland;Neusiedl am See;;Kosmetik;thebliss.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;564
+133;3;Nordburgenland & Wiener Umland;V5S015;Cut and Color by Nadine Schönbauer;Burgenland;Neusiedl am See;;Friseur;cutandcolor.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;564
+134;3;Nordburgenland & Wiener Umland;V5S005;Grabner Friseur;Burgenland;Neusiedl am See und Siegendorf;;Friseur;grabnerfriseur.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;564
+135;3;Nordburgenland & Wiener Umland;V5S021;Haarstudio Sabrina;Burgenland;Neusiedl am See;;Friseur;haarstudio-sabrina.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;564
+136;3;Nordburgenland & Wiener Umland;V5S025;Head First;Burgenland;Neusiedl am See;;Friseur;head-first.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;564
+137;3;Nordburgenland & Wiener Umland;V5S140;Fontaine de Jouvence Beauty;Niederoesterreich;Bruck an der Leitha;;Kosmetik;fdjbeauty.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Preise mittel;577
+138;3;Nordburgenland & Wiener Umland;V5S136;Julia Lessel Kosmetik;Niederoesterreich;Bruck an der Leitha;;Kosmetik;julialessel.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;577
+139;3;Nordburgenland & Wiener Umland;V5S104;Lisa-Marie Dinhof Salon;Niederoesterreich;Bruck an der Leitha;;Friseur;lisasalon.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;577
+140;3;Nordburgenland & Wiener Umland;V5S007;Schönheit ohne Tierversuche – Andrea;Burgenland;Bruckneudorf;;Friseur;andreatierversuchsfrei.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;578
+141;3;Nordburgenland & Wiener Umland;V5S022;Hairteam Steindl;Burgenland;Purbach am Neusiedler See;;Friseur + Extensions;hairteam-steindl.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;596
+142;3;Nordburgenland & Wiener Umland;V5S003;Feeling by Marion;Burgenland;Oggau am Neusiedler See;;Friseur;feelingbymarion.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;609
+143;3;Nordburgenland & Wiener Umland;W34;Hotel Galantha Eisenstadt;Burgenland;Eisenstadt;;Hotel+Spa;hotelgalantha.at;;H;NEU;v4;;623
+144;3;Nordburgenland & Wiener Umland;V5S040;Schönheit Skincare;Burgenland;Eisenstadt;;Kosmetik;schoenheit.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;623
+145;3;Nordburgenland & Wiener Umland;V5S014;Bianca Blond;Burgenland;Eisenstadt;;Friseur;biancablond.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;623
+146;3;Nordburgenland & Wiener Umland;V5S006;Friseursalon Art of Hair;Burgenland;Eisenstadt;;Friseur;friseur-eisenstadt.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;623
+147;3;Nordburgenland & Wiener Umland;V5S004;Hairfair Strassl;Burgenland;Eisenstadt;;Friseur;hairfair-strassl.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;623
+148;3;Nordburgenland & Wiener Umland;V5S037;VIP Beauty Angie;Burgenland;Großhöflein;;Kosmetik;vipbeautyangie.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;628
+149;3;Nordburgenland & Wiener Umland;V5S039;Kosmetik Vital Studio Elke;Burgenland;Wulkaprodersdorf;;Kosmetik;kosmetik-elke.at;;H;NEU_v5;Luxusliste Friseur & Beauty;in v4 gestrichen (kein Webauftritt), jetzt Website gefunden;634
+150;3;Nordburgenland & Wiener Umland;V5S047;Comfort-Sugaring Visagistik by Iris;Burgenland;Siegendorf;;Kosmetik;comfortsugaring-visagistik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;639
+151;3;Nordburgenland & Wiener Umland;V5S001;Frisiersalon Elke;Burgenland;Schattendorf;;Friseur;frisiersalonelke.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;650
+152;3;Nordburgenland & Wiener Umland;V5S033;Eva Strodl Kosmetik;Burgenland;Marz;;Kosmetik;eva-strodl.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;659
+153;3;Nordburgenland & Wiener Umland;V5S017;Friseur Pucher;Burgenland;Mattersburg;;Friseur;friseurpucher.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Preise mittel;662
+154;3;Nordburgenland & Wiener Umland;V5S042;Beauty by Jasmin;Burgenland;Bad Sauerbrunn;;Kosmetik;beauty-by-jasmin.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;672
+155;3;Nordburgenland & Wiener Umland;V5S029;Beauty in Balance;Burgenland;Bad Sauerbrunn (Kurzentrum);;Kosmetik;beautyinbalance.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;672
+156;3;Nordburgenland & Wiener Umland;V5S034;Beautykick;Burgenland;Bad Sauerbrunn;;Kosmetik;beautykick.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;672
+157;3;Nordburgenland & Wiener Umland;V5S030;Kosmetikquelle;Burgenland;Bad Sauerbrunn;;Kosmetik;kosmetikquelle.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;672
+158;3;Nordburgenland & Wiener Umland;W56;Hotel Therme & Spa Linsberg Asia;Niederoesterreich;Bad Erlach;;Hotel+Spa;linsbergasia.at;;H;NEU;v4;;685
+159;3;Nordburgenland & Wiener Umland;V5S131;Manuela Kosmetik;Niederoesterreich;Lanzenkirchen;;Kosmetik;manu-kosmetik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;687
+160;3;Nordburgenland & Wiener Umland;V5S116;Skindesa;Niederoesterreich;Wiener Neustadt;;Kosmetik;skindesa.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;699
+161;3;Nordburgenland & Wiener Umland;V5S118;The House of Beauty;Niederoesterreich;Wiener Neustadt;;Kosmetik;house-beauty.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;699
+162;3;Nordburgenland & Wiener Umland;V5S137;YOUR BEAUTY;Niederoesterreich;Wiener Neustadt;;Kosmetik + Laser;yourbeauty.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;699
+163;3;Nordburgenland & Wiener Umland;V5S122;Medizin und Kosmetik;Niederoesterreich;Wiener Neustadt;;Medizinische Kosmetik;medizinundkosmetik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;699
+164;3;Nordburgenland & Wiener Umland;V5S110;Friseur Verlockung;Niederoesterreich;Wiener Neustadt;;Friseur;friseur-verlockung.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;699
+165;3;Nordburgenland & Wiener Umland;V5S023;Haarstudio Burgenland;Burgenland;Neudörfl;;Friseur + Extensions;haarstudio-burgenland.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;705
+166;3;Nordburgenland & Wiener Umland;V5S019;Friseur Götz;Burgenland;Neufeld an der Leitha;;Friseur;friseurgoetz.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;718
+167;3;Nordburgenland & Wiener Umland;V5S016;Gent's Life Barbershop;Burgenland;Neufeld an der Leitha;;Barber;gents-life.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;718
+168;3;Nordburgenland & Wiener Umland;V5S125;Skinlux;Niederoesterreich;Pottendorf;;Kosmetik;skinlux.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;723
+169;3;Nordburgenland & Wiener Umland;V5S134;Beautyprofi Rak;Niederoesterreich;Enzesfeld-Lindabrunn;;Kosmetik;beautyprofi.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;745
+170;3;Nordburgenland & Wiener Umland;V5S124;The Beauty Staff;Niederoesterreich;Bad Vöslau;;Kosmetik;thebeautystaff.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;752
+171;3;Nordburgenland & Wiener Umland;V5S109;Haarklinik Wolfgang Rosensteiner;Niederoesterreich;Bad Vöslau;;Haarverdichtung;hairdreams-haarklinik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;752
+172;3;Nordburgenland & Wiener Umland;V5S135;natürlich schön sein;Niederoesterreich;Baden;;Kosmetik;natuerlich-schoen-sein.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;759
+173;3;Nordburgenland & Wiener Umland;V5S100;Haarcult Petra Hein;Niederoesterreich;Baden;;Friseur;haarcult.co.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;759
+174;3;Nordburgenland & Wiener Umland;V5S112;Biosthetiksalon Karin Moik;Niederoesterreich;Traiskirchen;;Friseur;biosthetik.stadtausstellung.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;765
+175;3;Nordburgenland & Wiener Umland;V5S105;Friseur Cut & Color;Niederoesterreich;Trumau;;Friseur;friseur-cutandcolor.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;771
+176;3;Nordburgenland & Wiener Umland;V5S130;Beauty Box;Niederoesterreich;Himberg;;Kosmetik;kosmetik-beautybox.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;788
+177;3;Nordburgenland & Wiener Umland;V5S097;Intercoiffeur Strassl – Schaider Salon SCS;Niederoesterreich;Vösendorf (SCS);;Friseur;schaider.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Website blockiert automatische Abrufe;800
+178;3;Nordburgenland & Wiener Umland;V5S108;Hair & Beautyspot Sabine Sima;Niederoesterreich;Mödling;;Friseur;sabinesima.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;807
+179;3;Nordburgenland & Wiener Umland;V5S107;Melli's HairLounge;Niederoesterreich;Mödling;;Friseur;mellishairlounge.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;807
+180;3;Nordburgenland & Wiener Umland;V5S119;Cosmetic Brigitte;Niederoesterreich;Perchtoldsdorf;;Kosmetik;cosmetic-brigitte.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;813
+181;3;Nordburgenland & Wiener Umland;V5S101;Nell – haar.macht.erfolg;Niederoesterreich;Perchtoldsdorf;;Friseur;nell.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;813
+182;3;Nordburgenland & Wiener Umland;I13;Tino Intercoiffeur;Niederoesterreich;Perchtoldsdorf;;Friseur;tino-intercoiffeur.at;;H;NEU;v4;;813
+183;3;Nordburgenland & Wiener Umland;V5S126;Sissi Relax & Beauty;Niederoesterreich;Gießhübl;;Kosmetik + Nägel;sissirelax.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;817
+184;3;Nordburgenland & Wiener Umland;V5S096;Hair & Beauty Salon Christine;Niederoesterreich;Breitenfurt bei Wien;;Friseur;salon-christine.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;826
+185;3;Nordburgenland & Wiener Umland;W55;Hotel Schlosspark Mauerbach;Niederoesterreich;Mauerbach;;Hotel+Spa;schlosspark.at;;H;NEU;v4;;842
+186;4;Wien;V5H170;Grand Hotel Palace Schönbrunn;Wien;Wien 1140;Schlossallee 8, 1140 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;856
+187;4;Wien;V5S361;QOQO Nails;Wien;Wien 1140;;Nagelstudio;qoqo.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Preise mittel;856
+188;4;Wien;M159;Dr Edvin Turkof;Wien;Wien 1180;;Aesthetik;turkof.at;@drturkof;N;PRUEFEN;v4;;862
+189;4;Wien;H24;Konzept Schönheit – med. Kosmetikinstitut;Wien;Wien 1180;;Beauty;konzeptschoenheit.at;;H;NEU;v4;;862
+190;4;Wien;S18;Dr.med. Stefan Gärner;Wien;Wien 1180;;Aesthetik;drgaerner.at;;H;NEU;v4;;862
+191;4;Wien;V5S363;Topsi;Wien;Wien 1180;;Nagelstudio;topsi.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Preise mittel;862
+192;4;Wien;M158;Dr Artur Worseg;Wien;Wien 1190;;Aesthetik;worseg.at;@drworseg;M;PRUEFEN;v4;;865
+193;4;Wien;M206;re:flow Studio Daringerhof;Wien;Wien 1190;;Pilates;reflowstudio.at;@reflow.studio;M;PRUEFEN;v4;;865
+194;4;Wien;H16;Nägele & Strubell Kosmetiksalon Wien;Wien;Wien 1190;;Beauty;naegelestrubell.at;;H;NEU;v4;;865
+195;4;Wien;H100;Trendloft Kosmetik;Wien;Wien 1190;;Beauty;trendloft-kosmetik.at;;H;NEU;v4;;865
+196;4;Wien;S45;Dr.med. Harald Kubiena;Wien;Wien 1190;;Aesthetik;drkubiena.at;;H;NEU;v4;;865
+197;4;Wien;S59;Dr.med. Roland Resch;Wien;Wien 1190;;Aesthetik;drresch.at;;H;NEU;v4;;865
+198;4;Wien;S5;Dr.med. Rudolf Bartsch;Wien;Wien 1190;;Aesthetik;theaesthetics.at;;H;NEU;v4;;865
+199;4;Wien;S40;Radetzky Villa – Dr. Heike Klepetko;Wien;Wien 1190;;Aesthetik;radetzky-villa.com;;H;NEU;v4;;865
+200;4;Wien;V5S353;Studio Hairline;Wien;Wien 1210;;Friseur;studio-hairline.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Lage Floridsdorf;871
+201;4;Wien;V5H175;A by Adina Vienna;Wien;Wien 1220;Wagramer Straße 2, 1220 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;880
+202;4;Wien;V5H143;Meliá Vienna;Wien;Wien 1220;Donau-City-Straße 7, 1220 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;880
+203;4;Wien;V5H134;Beautiful Danube Apartment;Wien;Wien 1220;Wagramer Straße 2, 1220 Wien;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;880
+204;4;Wien;V5H182;Citadines Danube Vienna;Wien;Wien 1220;Dr.-Adolf-Schärf-Platz 7, 1220 Wien;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;880
+205;4;Wien;V5S341;Salon Privat;Wien;Wien 1220;;Friseur + Hair Spa;salonprivat.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;880
+206;4;Wien;M331;La Princessa Beauty;Wien;Wien 1020;;Beauty;laprincessa.at;@laprincessa.beauty;H;PRUEFEN;v4;;887
+207;4;Wien;M522;Mon Corps Luxury Hamam;Wien;Wien 1020;;Spa;mon-corps.at;;N;PRUEFEN;v4;;887
+208;4;Wien;M207;Vigour Pilates;Wien;Wien 1020 LeopoldQuartier;;Pilates;vigourpilates.at;@vigourpilates;M;PRUEFEN;v4;;887
+209;4;Wien;C14;Daniel Doujak;Wien;Wien 1020;;Friseur;danieldoujak.com;;H;NEU;v4;;887
+210;4;Wien;V5H172;Hilton Vienna Waterfront;Wien;Wien 1020;Handelskai 269, 1020 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;887
+211;4;Wien;V5H163;Hotel Stefanie;Wien;Wien 1020;Taborstraße 12, 1020 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);früher von mir als „gewöhnliches Hotel“ aussortiert – von dir wieder aufgenommen;887
+212;4;Wien;V5H132;Radisson RED Hotel Vienna;Wien;Wien 1020;Obere Donaustraße 61, 1020 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;887
+213;4;Wien;V5H141;SO/ Vienna;Wien;Wien 1020;Praterstraße 1, 1020 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;887
+214;4;Wien;M496;Hotel Daniel Vienna;Wien;Wien 1030;;Hotel;hoteldaniel.com;@hoteldaniel;H;PRUEFEN;v4;;890
+215;4;Wien;X7;Hotel Savoyen Vienna;Wien;Wien 1030;;Hotel;marriott.com/en-us/hotels/viesi-hotel-savoyen-vienna;;H;NEU;v4;;890
+216;4;Wien;X6;Imperial Riding School – Autograph Collection;Wien;Wien 1030;;Hotel;marriott.com/en-us/hotels/vieir-imperial-riding-school-autograph-collection;;H;NEU;v4;;890
+217;4;Wien;H139;Afacial Skinbar;Wien;Wien 1030;;Beauty;afacial.at;;H;NEU;v4;;890
+218;4;Wien;H182;Kosmetik Julia Moser-Schöber;Wien;Wien 1030;;Beauty;kosmetikmoser.at;;H;NEU;v4;;890
+219;4;Wien;H314;BUNDY New Luxury Hair;Wien;Wien 1030;;Friseur;bundy.at;;H;NEU;v4;;890
+220;4;Wien;H434;Hairdreams Couture Salon;Wien;Wien 1030;;Friseur;hairdreamscouture.at;;H;NEU;v4;;890
+221;4;Wien;H339;Pixie Salon;Wien;Wien 1030;;Friseur;pixiesalon.at;;H;NEU;v4;;890
+222;4;Wien;V5H157;Boutique Hotel Spiess & Spiess;Wien;Wien 1030;Hainburger Straße 19, 1030 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);früher von mir als „gewöhnliches Hotel“ aussortiert – von dir wieder aufgenommen;890
+223;4;Wien;V5H160;Hilton Vienna Park;Wien;Wien 1030;Am Stadtpark 1, 1030 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;890
+224;4;Wien;V5H171;Hotel Am Konzerthaus MGallery;Wien;Wien 1030;Am Heumarkt 35, 1030 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;890
+225;4;Wien;V5H159;InterContinental Wien;Wien;Wien 1030;Johannesgasse 28, 1030 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;890
+226;4;Wien;V5H162;Moxy Vienna City East;Wien;Wien 1030;Im Erdberger Mais 1, 1030 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;890
+227;4;Wien;V5H177;Ruby Sofie Hotel;Wien;Wien 1030;Marxergasse 17, 1030 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;890
+228;4;Wien;V5S366;Absolutely Fabulous (ABFAB);Wien;Wien 1030 (Invalidenstraße);;Nagelstudio;;;N;NEU_v5;Luxusliste Friseur & Beauty;nur Instagram-Auftritt;890
+229;4;Wien;M1;Hotel Sacher Wien;Wien;Wien 1010;;Hotel;sacher.com;@sacherhotels;H;PRUEFEN;v4;;893
+230;4;Wien;M8;Grand Ferdinand;Wien;Wien 1010;;Hotel;grandferdinand.com;@grandferdinand;H;PRUEFEN;v4;;893
+231;4;Wien;M10;The Amauris Vienna;Wien;Wien 1010;;Hotel;theamauris.com;@theamaurisvienna;H;PRUEFEN;v4;;893
+232;4;Wien;M11;The Guesthouse Vienna;Wien;Wien 1010;;Hotel;theguesthouse.at;@theguesthousevienna;H;PRUEFEN;v4;;893
+233;4;Wien;M14;The Leo Grand;Wien;Wien 1010;;Hotel;theleogrand.com;@theleogrand;H;PRUEFEN;v4;;893
+234;4;Wien;M15;Grand Hotel Wien;Wien;Wien 1010;;Hotel;grandhotelwien.com;@grandhotelwien;H;PRUEFEN;v4;;893
+235;4;Wien;M16;Hotel Koenig von Ungarn;Wien;Wien 1010;;Hotel;kvu.at;@koenigvonungarn;H;PRUEFEN;v4;;893
+236;4;Wien;M336;Mooi Beauty;Wien;Wien;;Beauty;mooi-beauty.at;@mooibeauty;N;PRUEFEN;v4;;893
+237;4;Wien;M343;The Bangs;Wien;Wien;;Friseur;thebangs.at;@thebangs.vienna;M;PRUEFEN;v4;;893
+238;4;Wien;M413;Hoaschneida Stefan Joham;Wien;Wien;;Friseur;hoaschneida.at;;N;PRUEFEN;v4;;893
+239;4;Wien;M469;one of a kind Salon;Wien;Wien;;Friseur;oneofakind.at;;N;PRUEFEN;v4;;893
+240;4;Wien;M94;1st Beauty SPA;Wien;Wien 1010;;Beauty;firstbeautyspa.at;@1stbeautyspa;N;PRUEFEN;v4;;893
+241;4;Wien;M97;HAIRBYPETER;Wien;Wien 1010;;Friseur;hairbypeter.com;@hairbypeter;N;PRUEFEN;v4;;893
+242;4;Wien;M148;Hollmann Beletage;Wien;Wien 1010;;Hotel;hollmann-beletage.at;@hollmannbeletage;M;PRUEFEN;v4;;893
+243;4;Wien;M334;b.well Garden;Wien;Wien 1010;;Beauty+Spa;bwellgarden.com;@bwellgarden;M;PRUEFEN;v4;;893
+244;4;Wien;M339;DermaHome;Wien;Wien 1010;;Beauty;dermahome.at;@dermahome;M;PRUEFEN;v4;;893
+245;4;Wien;M344;Coiffeur Bohac;Wien;Wien 1010;;Friseur;bohac.at;@coiffeurbohac;M;PRUEFEN;v4;;893
+246;4;Wien;M405;Palais Coburg Residenz;Wien;Wien 1010;;Hotel;palais-coburg.com;@palaiscoburg;H;PRUEFEN;v4;;893
+247;4;Wien;M407;Dermacare Morzinplatz;Wien;Wien 1010;;Aesthetik;dermacare.at;;M;PRUEFEN;v4;;893
+248;4;Wien;M408;Kuzbari Zentrum fuer Aesthetische Medizin;Wien;Wien 1010;;Aesthetik;kuzbari.at;@kuzbari;H;PRUEFEN;v4;;893
+249;4;Wien;M409;AGOPIAN Haute Coiffure;Wien;Wien 1010;;Friseur;agopian.at;;M;PRUEFEN;v4;;893
+250;4;Wien;M410;Intercoiffeur Strassl Exklusiv;Wien;Wien 1010;;Friseur;strassl.at;;N;PRUEFEN;v4;;893
+251;4;Wien;M411;Ossig Hairstyle & Beauty;Wien;Wien 1010;;Friseur;ossig.at;;M;PRUEFEN;v4;;893
+252;4;Wien;M412;Intercoiffure Wallmeier;Wien;Wien 1010;;Friseur;wallmeier.at;;M;PRUEFEN;v4;;893
+253;4;Wien;M415;Panfili Beauty Lounge;Wien;Wien 1010;;Beauty;panfili.at;;N;PRUEFEN;v4;;893
+254;4;Wien;M466;Boutique Hotel Am Stephansplatz;Wien;Wien 1010;;Hotel;hotelamstephansplatz.at;@hotelamstephansplatz;H;PRUEFEN;v4;;893
+255;4;Wien;M467;Hotel Kaiserin Elisabeth;Wien;Wien 1010;;Hotel;kaiserinelisabeth.at;;M;PRUEFEN;v4;;893
+256;4;Wien;M468;Hotel Ambassador;Wien;Wien 1010;;Hotel;ambassador.at;@hotelambassadorvienna;M;PRUEFEN;v4;;893
+257;4;Wien;M500;Hotel Mailberger Hof;Wien;Wien 1010;;Hotel;mailbergerhof.at;;M;PRUEFEN;v4;;893
+258;4;Wien;M508;Dr Eva Wegrostek Aesthetische Medizin;Wien;Wien 1010;;Aesthetik;wegrostek.info;;N;PRUEFEN;v4;;893
+259;4;Wien;M519;Skinbar Vienna;Wien;Wien 1010;;Beauty;skinbar.at;;N;PRUEFEN;v4;;893
+260;4;Wien;M521;Friseur Fontaine de Jouvence;Wien;Wien 1010;;Friseur;fontainedejouvence.at;;N;PRUEFEN;v4;;893
+261;4;Wien;M544;JUNE Dynamic Reformer;Wien;Wien 1010;;Pilates;wearejune.at;;N;PRUEFEN;v4;;893
+262;4;Wien;M205;Pilatesbar;Wien;Wien 1010 Franz-Josefs-Kai;;Pilates;pilatesbar.at;@pilatesbar.vienna;M;PRUEFEN;v4;;893
+263;4;Wien;M218b;Aisawan Boutique Spa;Wien;Wien 1010 Gruenangergasse;;Spa;aisawanspa.at;@aisawanspa;M;PRUEFEN;v4;;893
+264;4;Wien;M219b;Taiga Spa;Wien;Wien 1010 Helferstorferstrasse;;Spa;taiga-spa.at;@taigaspa;N;PRUEFEN;v4;;893
+265;4;Wien;M202;MAE Studio Reformer;Wien;Wien 1010 Predigergasse;;Pilates;maepilates.at;@maestudio.vienna;M;PRUEFEN;v4;;893
+266;4;Wien;M201;Pilates Boutique Vienna;Wien;Wien 1010 Rauhensteingasse;;Pilates;pilatesboutiquevienna.at;@pilatesboutiquevienna;M;PRUEFEN;v4;;893
+267;4;Wien;M91;Beauty Embassy;Wien;Wien 1010 Spiegelgasse;;Beauty;beauty-embassy.at;@beautyembassy;M;PRUEFEN;v4;;893
+268;4;Wien;X3;Hotel Imperial – The Luxury Collection;Wien;Wien 1010;;Hotel;marriott.com/en-us/hotels/vieil-hotel-imperial-a-luxury-collection-hotel-vienna;;H;NEU;v4;;893
+269;4;Wien;X5;Le Méridien Vienna;Wien;Wien 1010;;Hotel;marriott.com/en-us/hotels/viemd-le-meridien-vienna;;H;NEU;v4;;893
+270;4;Wien;X1;Park Hyatt Vienna;Wien;Wien 1010;;Hotel;hyatt.com/park-hyatt/en-US/vieph-park-hyatt-vienna;;H;NEU;v4;;893
+271;4;Wien;X8;Radisson Blu Style Hotel Vienna;Wien;Wien 1010;;Hotel;radissonhotels.com/en-us/hotels/radisson-blu-vienna;;H;NEU;v4;;893
+272;4;Wien;X2;The Ritz-Carlton, Vienna;Wien;Wien 1010;;Hotel;ritzcarlton.com/en/hotels/vierz-the-ritz-carlton-vienna;;H;NEU;v4;;893
+273;4;Wien;M146;Topazz & Lamée Hotels;Wien;Wien 1010;;Hotel;lameehotel.com;@hotellamee;M;PRUEFEN;v4;;893
+274;4;Wien;X4;Vienna Marriott Hotel;Wien;Wien 1010;;Hotel;marriott.com/en-us/hotels/vieat-vienna-marriott-hotel;;H;NEU;v4;;893
+275;4;Wien;H227;MaiSpa Boutique-Spa;Wien;Wien 1010;;Spa;maispa.at;;H;NEU;v4;;893
+276;4;Wien;H172;Medicare Wien – Aureus Kosmetik;Wien;Wien 1010;;Med-Spa;medicare-wien.at;;H;NEU;v4;;893
+277;4;Wien;H38;be aesthetic;Wien;Wien 1010;;Beauty;be-aesthetic.at;;H;NEU;v4;;893
+278;4;Wien;H153;Face to Face Cosmetics;Wien;Wien 1010;;Beauty;facetoface-cosmetics.com;;H;NEU;v4;;893
+279;4;Wien;C24;I am now;Wien;Wien 1010;;Beauty;iamnow.at;;H;NEU;v4;;893
+280;4;Wien;H166;Laila Beauty House;Wien;Wien 1010;;Beauty;lailabeautyhouse.at;;H;NEU;v4;;893
+281;4;Wien;H3;MF Ästhetik am Kohlmarkt;Wien;Wien 1010;;Beauty;kosmetikamkohlmarkt.at;;H;NEU;v4;;893
+282;4;Wien;H171;N1 Beauty;Wien;Wien 1010;;Beauty;n1beauty.salon;;H;NEU;v4;;893
+283;4;Wien;H215;Royal Beauty & Aesthetics;Wien;Wien 1010;;Beauty;royalbeauty-vienna.com;;H;NEU;v4;;893
+284;4;Wien;H7;Secret De Femme;Wien;Wien 1010;;Beauty;secretdefemme.at;;H;NEU;v4;;893
+285;4;Wien;C1;Sweet Treat Vienna;Wien;Wien 1010;;Beauty;sweettreat.at;;H;NEU;v4;;893
+286;4;Wien;H154;Time of Ease Cosmetic;Wien;Wien 1010;;Beauty;timeofease.at;;H;NEU;v4;;893
+287;4;Wien;H195;Urania Beauty;Wien;Wien 1010;;Beauty;urania-beauty.at;;H;NEU;v4;;893
+288;4;Wien;H218;VD Aesthetic;Wien;Wien 1010;;Beauty;vdaesthetic.at;;H;NEU;v4;;893
+289;4;Wien;H138;Vitalité Esthetics;Wien;Wien 1010;;Beauty;v-esthetics.at;;H;NEU;v4;;893
+290;4;Wien;S44;Dr. Alexander Kozlowski, MBA;Wien;Wien 1010;;Aesthetik;kozlowski.at;;H;NEU;v4;;893
+291;4;Wien;S43;Dr. Tatiana Komenko;Wien;Wien 1010;;Aesthetik;drkomenko.at;;H;NEU;v4;;893
+292;4;Wien;S19;Dr.med. Barbara Gebhard;Wien;Wien 1010;;Aesthetik;drgebhard.at;;H;NEU;v4;;893
+293;4;Wien;S7;Dr.med. Harald Beck;Wien;Wien 1010;;Aesthetik;doktorbeck.at;;H;NEU;v4;;893
+294;4;Wien;S41;Dr.med. Jörg Knabl;Wien;Wien 1010;;Aesthetik;drknabl.at;;H;NEU;v4;;893
+295;4;Wien;S1;Dr.med. Natalia Adamskaya;Wien;Wien 1010;;Aesthetik;adamskaya.at;;H;NEU;v4;;893
+296;4;Wien;S49;Moser Milani – Dr. Veith Moser & Dr. Shirin Milani;Wien;Wien 1010;;Aesthetik;medspa.cc;;H;NEU;v4;;893
+297;4;Wien;S78;OA Priv.-Doz. Dr. med. univ. Maximilian Zaussinger, PhD;Wien;Wien 1010;;Aesthetik;tf-plasticsurgery.at;;H;NEU;v4;;893
+298;4;Wien;S32;Ordination Dr. Philipp & Dr. Nina Hüttinger;Wien;Wien 1010;;Aesthetik;huettinger.at;;H;NEU;v4;;893
+299;4;Wien;S16;Priv.-Doz. Dr. Alexandra Fochtmann-Frana;Wien;Wien 1010;;Aesthetik;juvenile.at;;H;NEU;v4;;893
+300;4;Wien;I1;Coiffure Bramo;Wien;Wien 1010;;Friseur;bramo.at;;H;NEU;v4;;893
+301;4;Wien;H383;Die Wiener Friseure;Wien;Wien 1010;;Friseur;diewienerfriseure.at;;H;NEU;v4;;893
+302;4;Wien;H322;Hairclub Oliver Maly;Wien;Wien 1010;;Friseur;hairclub.wien;;H;NEU;v4;;893
+303;4;Wien;C5;Ich bin Friseur;Wien;Wien 1010;;Friseur;ichbin.co.at;;H;NEU;v4;;893
+304;4;Wien;I3;Intercoiffure Steinmetz-Bundy;Wien;Wien 1010;;Friseur;steinmetz-bundy.at;;H;NEU;v4;;893
+305;4;Wien;H414;Kastor & Pollux;Wien;Wien 1010;;Friseur;kastorundpollux.com;;H;NEU;v4;;893
+306;4;Wien;H456;Katrin Koch Hairdesign;Wien;Wien 1010;;Friseur;katrinkoch.at;;H;NEU;v4;;893
+307;4;Wien;H446;Kirsten Kunze Hairsalon;Wien;Wien 1010;;Friseur;kirstenkunze.at;;H;NEU;v4;;893
+308;4;Wien;C7;N°11 Salon;Wien;Wien 1010;;Friseur;no11.at;;H;NEU;v4;;893
+309;4;Wien;C15;Sven König;Wien;Wien 1010;;Friseur;sven-koenig.com;;H;NEU;v4;;893
+310;4;Wien;H245;Theuermann Wien;Wien;Wien 1010;;Friseur;theuermann-wien.at;;H;NEU;v4;;893
+311;4;Wien;H335;Uler Private Hairdressing;Wien;Wien 1010;;Friseur;ulerhairdressing.at;;H;NEU;v4;;893
+312;4;Wien;H252;Zur schneidenden Riesin;Wien;Wien 1010;;Friseur;zur-schneidenden-riesin.at;;H;NEU;v4;;893
+313;4;Wien;C20;Aura Social Club;Wien;Wien 1010;;Pilates;aurasocialclub.com;;H;NEU;v4;;893
+314;4;Wien;V5H164;Alma Boutique-Hotel;Wien;Wien 1010;Hafnersteig 7, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+315;4;Wien;V5H139;Almanac Palais Vienna;Wien;Wien 1010;Parkring 14, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+316;4;Wien;V5H135;Anantara Palais Hansen Vienna;Wien;Wien 1010;Schottenring 24, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+317;4;Wien;V5H174;ARTIST Boutique Hotel;Wien;Wien 1010;Elisabethstraße 5, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+318;4;Wien;V5H150;Boutique Hotel Zur Wiener Staatsoper;Wien;Wien 1010;Krugerstraße 11, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+319;4;Wien;V5H146;DO&CO Hotel Vienna;Wien;Wien 1010;Stephansplatz 12, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+320;4;Wien;V5H169;elaya hotel vienna city center;Wien;Wien 1010;Wildpretmarkt 5, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+321;4;Wien;V5H138;Eurostars Grand Hotel Wien;Wien;Wien 1010;Kärntner Ring 9, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+322;4;Wien;V5H149;Hilton Vienna Plaza;Wien;Wien 1010;Schottenring 11, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+323;4;Wien;V5H155;Hotel Am Parkring;Wien;Wien 1010;Parkring 12, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);früher von mir als „gewöhnliches Hotel“ aussortiert – von dir wieder aufgenommen;893
+324;4;Wien;V5H165;Hotel Astoria Vienna Curio Collection;Wien;Wien 1010;Kärntner Straße 32, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+325;4;Wien;V5H161;Hotel Wandl;Wien;Wien 1010;Petersplatz 9, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);früher von mir als „gewöhnliches Hotel“ aussortiert – von dir wieder aufgenommen;893
+326;4;Wien;V5H137;Mandarin Oriental Vienna;Wien;Wien 1010;Riemergasse 7, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+327;4;Wien;V5H152;Miiro Palais Rudolf;Wien;Wien 1010;Rudolfsplatz 11, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+328;4;Wien;V5H166;O11 Boutique Hotel Vienna;Wien;Wien 1010;Opernring 11, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+329;4;Wien;V5H136;Rosewood Vienna;Wien;Wien 1010;Petersplatz 7, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+330;4;Wien;V5H178;Ruby Lissi Hotel;Wien;Wien 1010;Fleischmarkt 19, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+331;4;Wien;V5H140;Steigenberger Icon Herrenhof;Wien;Wien 1010;Herrengasse 10, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+332;4;Wien;V5H173;The Cloud One Wien-Staatsoper;Wien;Wien 1010;Elisabethstraße 5, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+333;4;Wien;V5H168;THE Victoria Hotel Vienna;Wien;Wien 1010;Börsegasse 1, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+334;4;Wien;V5H147;VYEN Rosen Hotel;Wien;Wien 1010;Dominikanerbastei 12, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+335;4;Wien;V5H156;Wilde Vienna Fleischmarkt;Wien;Wien 1010;Dominikanerbastei 15a, 1010 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;893
+336;4;Wien;V5H153;LOVIS Suites Vienna;Wien;Wien 1010;Kärntner Straße 8, 1010 Wien;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;893
+337;4;Wien;V5H154;MyPlace Premium Apartments;Wien;Wien 1010;Vorlaufstraße 3, 1010 Wien;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;893
+338;4;Wien;V5H148;Rooms by Wolfensson;Wien;Wien 1010;Habsburgergasse 3, 1010 Wien;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;893
+339;4;Wien;V5S367;Beverly Hills Beauty;Wien;Wien;;Kosmetik;;;N;NEU_v5;Luxusliste Friseur & Beauty;nur Treatwell-Eintrag gefunden, Website prüfen;893
+340;4;Wien;V5S355;Individual Beauty;Wien;Wien 1010 und 1170;;Kosmetik;beautywien.at;;H;NEU_v5;Luxusliste Friseur & Beauty;in v4 gestrichen (Website nicht erreichbar), jetzt erreichbar;893
+341;4;Wien;V5S357;KOLIYA;Wien;Wien 1010;;Nagelstudio;koliya.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;893
+342;4;Wien;V5S354;Maison Sisley Vienna;Wien;Wien 1010;;Kosmetik;sisley-paris.com;;H;NEU_v5;Luxusliste Friseur & Beauty;⚠ Adresse prüfen (Website blockiert automatische Abrufe);893
+343;4;Wien;V5S356;Nailbar Wien;Wien;Wien 1010;;Nagelstudio;nailbar.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;893
+344;4;Wien;V5S362;nu.nails;Wien;Wien;;Nagelstudio;nu-nails.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;893
+345;4;Wien;V5S358;Paint and Pepper;Wien;Wien 1010;;Nagelstudio;paintandpepper.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;893
+346;4;Wien;V5S360;peaches;Wien;Wien 1010;;Nagelstudio;peaches.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;893
+347;4;Wien;V5S364;Studio Deea;Wien;Wien 1010 (nahe Stephansplatz);;Nagelstudio;deea.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Website derzeit nicht erreichbar;893
+348;4;Wien;V5S342;GINGER LEMON Hairspace;Wien;Wien 1010;;Friseur;gingerlemonhair.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;893
+349;4;Wien;V5S343;Markus Meidinger Intercoiffure;Wien;Wien 1010 (Rudolfsplatz);;Friseur;markus-meidinger.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;893
+350;4;Wien;V5S344;Propaganda;Wien;Wien;;Friseur;propaganda-haare.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;893
+351;4;Wien;V5S351;Stufenschnitt;Wien;Wien;;Friseur;stufenschnitt.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;893
+352;4;Wien;V5S349;THE DISTRICT BARBER;Wien;Wien 1010 (Gonzagagasse);;Barber;;;N;NEU_v5;Luxusliste Friseur & Beauty;keine eigene Website gefunden;893
+353;4;Wien;V5S346;TONI&GUY Vienna;Wien;Wien 1010;;Friseur;toniandguy.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;893
+354;4;Wien;M99;KASA Academy;Wien;Wien 1090;;Friseur;kasaacademy.at;@kasaacademy;N;PRUEFEN;v4;;895
+355;4;Wien;C21;Shofah Spa;Wien;Wien 1090;;Spa;shofah.at;;H;NEU;v4;;895
+356;4;Wien;H127;Kosmetik Kalser & Jansohn;Wien;Wien 1090;;Beauty;kosmetik-kalser-jansohn-wien.at;;H;NEU;v4;;895
+357;4;Wien;S24;Dr. Claudia Gschnitzer;Wien;Wien 1090;;Aesthetik;dr-gschnitzer.com;;H;NEU;v4;;895
+358;4;Wien;S4;Dr. Giovanni Bartellas;Wien;Wien 1090;;Aesthetik;bartellas.at;;H;NEU;v4;;895
+359;4;Wien;S20;Dr. med. Leonhard Gmelch;Wien;Wien 1090;;Aesthetik;leogmelch.at;;H;NEU;v4;;895
+360;4;Wien;S72;Dr.med. Alexander Siegl;Wien;Wien 1090;;Aesthetik;drsiegl.at;;H;NEU;v4;;895
+361;4;Wien;S52;Dr.med. Univ.Doz. Greta Nehrer;Wien;Wien 1090;;Aesthetik;nehrer.com;;H;NEU;v4;;895
+362;4;Wien;H119;Laser Ästhetik Wien;Wien;Wien 1090;;Aesthetik;laser-aesthetik.at;;H;NEU;v4;;895
+363;4;Wien;S8;Priv. Doz. Dr. Konstantin Bergmeister, PhD;Wien;Wien 1090;;Aesthetik;drbergmeister.at;;H;NEU;v4;;895
+364;4;Wien;H338;Friseur Barbara Dvorak (Great Lengths);Wien;Wien 1090;;Friseur;barbaradvorak.at;;H;NEU;v4;;895
+365;4;Wien;C13;le friseur;Wien;Wien 1090;;Friseur;lefriseur.at;;H;NEU;v4;;895
+366;4;Wien;H436;your choice hairstyling (Palais Schlick);Wien;Wien 1090;;Friseur;yourchoice-vienna.at;;H;NEU;v4;;895
+367;4;Wien;V5H167;EST Hotel Palais Chotek;Wien;Wien 1090;Währinger Straße 28, 1090 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;895
+368;4;Wien;V5H151;The Harmonie Vienna BW Premier Collection;Wien;Wien 1090;Harmoniegasse 5, 1090 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);früher von mir als „gewöhnliches Hotel“ aussortiert – von dir wieder aufgenommen;895
+369;4;Wien;V5H145;Spacious 3BR Escape with Sauna and Billiard;Wien;Wien 1090;Liechtensteinstraße 9, 1090 Wien;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;895
+370;4;Wien;M155;Hotel Rathaus Wein & Design;Wien;Wien 1080;;Hotel;hotel-rathaus-wien.at;@hotelrathauswien;N;PRUEFEN;v4;;897
+371;4;Wien;S26;Priv.-Doz. Dr. Stefan Hacker, FEBOPRAS;Wien;Wien 1080;;Aesthetik;dr-hacker.at;;H;NEU;v4;;897
+372;4;Wien;H463;Ben Shabtai Hair Stylist;Wien;Wien 1080;;Friseur;ben.co.at;;H;NEU;v4;;897
+373;4;Wien;V5H179;The Cloud One Wien-Rathaus;Wien;Wien 1080;Josefstädter Straße 10, 1080 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;897
+374;4;Wien;V5S359;Babetown;Wien;Wien 1080;;Nagelstudio;babetown.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;897
+375;4;Wien;M7;Hotel Sans Souci Wien;Wien;Wien 1070;;Hotel;sanssouci-wien.com;@sanssouciwien;H;PRUEFEN;v4;;899
+376;4;Wien;M12;Hotel Altstadt Vienna;Wien;Wien 1070;;Hotel;altstadt.at;@altstadtvienna;H;PRUEFEN;v4;;899
+377;4;Wien;M151;Hotel Gilbert;Wien;Wien 1070;;Hotel;hotel-gilbert.at;@hotelgilbert;M;PRUEFEN;v4;;899
+378;4;Wien;M545;Train and Tone;Wien;Wien 1070;;Pilates;trainandtone.at;;N;PRUEFEN;v4;;899
+379;4;Wien;H22;zeitlos schön;Wien;Wien 1070;;Beauty;zeitlos-schoen.eu;;H;NEU;v4;;899
+380;4;Wien;C9;Bertram K;Wien;Wien 1070;;Friseur;bertramk.com;;H;NEU;v4;;899
+381;4;Wien;H474;Sandra Halasz Hair Make-Up Care;Wien;Wien 1070;;Friseur;sandrahalasz.at;;H;NEU;v4;;899
+382;4;Wien;C2;The Fringe;Wien;Wien 1070;;Friseur;thefringe.at;;H;NEU;v4;;899
+383;4;Wien;M464;Domain gehoert einer Werbeagentur;Wien;Wien 1070;;Pilates;maite-reformation.com;;N;PRUEFEN;v4;;899
+384;4;Wien;V5H133;Luxury Residence for 10 (Siebensterngasse);Wien;Wien 1070;Siebensterngasse 1, 1070 Wien;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;899
+385;4;Wien;V5S347;Hauptsache Franz;Wien;Wien 1070;;Friseur;hauptsachefranz.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;899
+386;4;Wien;V5S350;minusplus;Wien;Wien 1070;;Friseur;minusplus.company;;H;NEU_v5;Luxusliste Friseur & Beauty;;899
+387;4;Wien;V5S352;Zweischneidig;Wien;Wien 1070;;Friseur;zweischneidig.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;899
+388;4;Wien;M18;Hotel Motto;Wien;Wien 1060;;Hotel;hotelmotto.at;@hotelmotto;H;PRUEFEN;v4;;899
+389;4;Wien;M92;Saint Charles Hideaway;Wien;Wien 1060;;Beauty+Spa;saint-charles.eu;@saintcharlesapothecary;M;PRUEFEN;v4;;899
+390;4;Wien;M149;Boutique Hotel Das Tyrol;Wien;Wien 1060;;Hotel;das-tyrol.at;@hoteldastyrol;N;PRUEFEN;v4;;899
+391;4;Wien;M186;Saint Charles Apothecary;Wien;Wien 1060;;Beauty+Supplements;saint-charles.eu;@saintcharlesapothecary;M;PRUEFEN;v4;;899
+392;4;Wien;M566;Aux Gazelles;Wien;Wien 1060;;Spa+Beauty;auxgazelles.at;;H;PRUEFEN;v4;;899
+393;4;Wien;M203;Reformer Atelier No1;Wien;Wien 1060 Koenigsegggasse;;Pilates;reformeratelierno1.com;@reformeratelierno1;M;PRUEFEN;v4;;899
+394;4;Wien;S75;Assoc.-Prof. Priv.-Doz. Dr. med. Chieh-Han Tzou, MBA;Wien;Wien 1060;;Aesthetik;tzoumedical.com;;H;NEU;v4;;899
+395;4;Wien;S0;Dr. med. Sara Abayev;Wien;Wien 1060;;Aesthetik;abayev-aesthetics.at;;H;NEU;v4;;899
+396;4;Wien;S28;Dr.med. Markus Handle;Wien;Wien 1060;;Aesthetik;purecell.ch;;H;NEU;v4;;899
+397;4;Wien;H411;kopfart Aveda Friseure;Wien;Wien 1060;;Friseur;kopfart.at;;H;NEU;v4;;899
+398;4;Wien;C12;VYDEN Salon;Wien;Wien 1060;;Friseur;vydensalon.com;;H;NEU;v4;;899
+399;4;Wien;V5H144;Luxury Penthouse Wien (2 Dachterrassen);Wien;Wien 1060;Mittelgasse 1, 1060 Wien;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;899
+400;4;Wien;V5S345;G-Room;Wien;Wien 1060;;Friseur;g-room.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;899
+401;4;Wien;V5S348;Joel's Dreamhair Exklusiv;Wien;Wien 1050 (Schönbrunner Straße);;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;keine eigene Website gefunden;901
+402;4;Wien;M13;Das Triest;Wien;Wien 1040;;Hotel;dastriest.at;@hoteldastriest;H;PRUEFEN;v4;;902
+403;4;Wien;M497;Hotel Kaiserhof Wien;Wien;Wien 1040;;Hotel+Spa;hotel-kaiserhof.at;@hotelkaiserhofwien;H;PRUEFEN;v4;;902
+404;4;Wien;M204;Pilu Reformer Pilates;Wien;Wien 1040 Rechte Wienzeile;;Pilates;pilu.at;@pilu.pilates;M;PRUEFEN;v4;;902
+405;4;Wien;I4;Intercoiffure Katharina Strassl;Wien;Wien 1040;;Friseur;katharina-strassl.com;;H;NEU;v4;;902
+406;4;Wien;V5H180;MOOONS Vienna;Wien;Wien 1040;Wiedner Gürtel 16, 1040 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;902
+407;4;Wien;V5H176;Adina Apartment Hotel Vienna Belvedere;Wien;Wien 1100;Canettistraße 3, 1100 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;906
+408;4;Wien;V5H181;DoubleTree by Hilton Vienna Bosei;Wien;Wien 1100;Gutheil-Schoder-Gasse 7B, 1100 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;906
+409;4;Wien;V5H142;Hyatt Regency Vienna;Wien;Wien 1100;Arsenalstraße 10, 1100 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;906
+410;4;Wien;V5H183;Motel One Wien-Hauptbahnhof;Wien;Wien 1100;Gerhard-Bronner-Straße 11, 1100 Wien;Hotel;;;M;NEU_v5;Hotelliste (von dir);;906
+411;4;Wien;V5H158;WELTWIEN Luxury Art Apartments;Wien;Wien 1120;Mandlgasse 18, 1120 Wien;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;912
+412;4;Wien;V5S365;Maintain Beauty;Wien;Wien 1120 (Meidling);;Brows + PMU;maintain-beauty.at;;H;NEU_v5;Luxusliste Friseur & Beauty;in v4 gestrichen (Lage Wien-Meidling passt nicht), hier nur als Luxus-Beleg gelistet;912
+413;4;Wien;M492;Dr Koemuercue Fercan Plastische Chirurgie;Wien;Wien 1130;;Aesthetik;plastische-chirurgie-wien.at;;N;PRUEFEN;v4;;916
+414;4;Wien;H130;SkinConcept Beauty;Wien;Wien 1130;;Beauty;skinconcept.at;;H;NEU;v4;;916
+415;4;Wien;S48;Dr.med. Maria Michaelidou;Wien;Wien 1130;;Aesthetik;entdecke-schoenheit.at;;H;NEU;v4;;916
+416;4;Wien;H274;SK Hairlounge;Wien;Wien 1130;;Friseur;sk-hairlounge.com;;H;NEU;v4;;916
+417;5;Niederösterreich & Oberösterreich;V5S113;Friseursalon Reiser;Niederoesterreich;Neulengbach;;Friseur;friseur-reiser.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;954
+418;5;Niederösterreich & Oberösterreich;V5S102;die-haarschneiderei;Niederoesterreich;Tulln an der Donau;;Friseur;die-haarschneiderei.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;979
+419;5;Niederösterreich & Oberösterreich;V5S114;TIP-TOP Friseur;Niederoesterreich;Langenlebarn;;Friseur;tiptopsalon.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;985
+420;5;Niederösterreich & Oberösterreich;V5S129;Salonfähig;Niederoesterreich;Stockerau;;Kosmetik + PMU;salonfaehig.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;998
+421;5;Niederösterreich & Oberösterreich;V5S128;ARKADEN der Schönheit;Niederoesterreich;Korneuburg;;Kosmetik;kosmetik-korneuburg.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1010
+422;5;Niederösterreich & Oberösterreich;V5S121;Agnes SPA Lounge;Niederoesterreich;Klosterneuburg;;Kosmetik + Massage;agnesspa.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1017
+423;5;Niederösterreich & Oberösterreich;V5S123;Donata D'Oria Kosmetik;Niederoesterreich;Langenzersdorf;;Kosmetik;donata-doria.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1021
+424;5;Niederösterreich & Oberösterreich;V5S120;Salon Reckendorfer;Niederoesterreich;Gänserndorf;;Kosmetik;salon-reckendorfer.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1057
+425;5;Niederösterreich & Oberösterreich;V5S094;einzigHAARig Intercoiffure;Niederoesterreich;Katzelsdorf;;Friseur;einzighaarig.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1112
+426;5;Niederösterreich & Oberösterreich;V5S095;Haarschneiderei Mistelbach;Niederoesterreich;Mistelbach;;Friseur;haarschneiderei.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1145
+427;5;Niederösterreich & Oberösterreich;V5S098;HAIRSALONS.AT by Martin Hammerschmid;Niederoesterreich;Mistelbach;;Friseur;hairsalons.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1145
+428;5;Niederösterreich & Oberösterreich;M174;Therme Laa Hotel & Spa;Niederoesterreich;Laa an der Thaya;;Spa;therme-laa.at;@thermelaa;M;PRUEFEN;v4;;1175
+429;5;Niederösterreich & Oberösterreich;V5S138;Xandi's Nails;Niederoesterreich;Hollabrunn;;Nagelstudio;xandis-nails.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1214
+430;5;Niederösterreich & Oberösterreich;V5S111;Hair & Beauty Großweikersdorf;Niederoesterreich;Großweikersdorf;;Friseur;hair-and-beauty.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1230
+431;5;Niederösterreich & Oberösterreich;M86;Loisium Wine & Spa Langenlois;Niederoesterreich;Langenlois;;Hotel+Spa;loisium.com;@loisium;H;PRUEFEN;v4;;1260
+432;5;Niederösterreich & Oberösterreich;V5S117;Friseur & Wellness Oase Silvia Schuh;Niederoesterreich;Waidhofen an der Thaya;;Kosmetik + Day Spa;friseur-wellness.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1325
+433;5;Niederösterreich & Oberösterreich;V5S127;Lombagine;Niederoesterreich;Gmünd;;Kosmetik;lombagine.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;1356
+434;5;Niederösterreich & Oberösterreich;V5S133;BLOOMING BEAUTY;Niederoesterreich;Zwettl;;Kosmetik;blooming-beauty.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1387
+435;5;Niederösterreich & Oberösterreich;M87;Schloss Duernstein;Niederoesterreich;Duernstein;;Hotel;schloss.at;@schlossduernstein;H;PRUEFEN;v4;;1433
+436;5;Niederösterreich & Oberösterreich;V5S093;Christoph Nussbaumer Intercoiffeur;Niederoesterreich;St. Pölten;;Friseur;christophnussbaumer.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1465
+437;5;Niederösterreich & Oberösterreich;V5H012;Hideaway Hotel Montestyria Chalets & Suiten;Steiermark;Mariazell;Kalvarienberg 5, 8630 Mariazell;Hotel;;;M;NEU_v5;Hotelliste (von dir);;1535
+438;5;Niederösterreich & Oberösterreich;V5S099;Intercoiffeur TopHair;Niederoesterreich;Scheibbs;;Friseur;tophair-friseur.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1573
+439;5;Niederösterreich & Oberösterreich;V5S115;Hairrichtn;Niederoesterreich;Wolfpassing;;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;in v4 gestrichen (kein Webauftritt), weiterhin keine Website gefunden;1588
+440;5;Niederösterreich & Oberösterreich;V5S139;NobleNails;Niederoesterreich;Neumarkt an der Ybbs;;Nagelstudio;veronika-noble-nails.webnode.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;1598
+441;5;Niederösterreich & Oberösterreich;V5S103;Fesch mit Gerti;Niederoesterreich;Winklarn;;Friseur;feschmitgerti.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1620
+442;5;Niederösterreich & Oberösterreich;W52;Relax Resort Kothmühle;Niederoesterreich;Neuhofen an der Ybbs;;Hotel+Spa;kothmuehle.at;;H;NEU;v4;;1625
+443;5;Niederösterreich & Oberösterreich;V5S106;Anitas Hoarschneidstüberl;Niederoesterreich;Waidhofen an der Ybbs;;Friseur;anitas-hoarschneidstuberl.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1642
+444;5;Niederösterreich & Oberösterreich;V5S132;Kosmetikstudio Jenny Kirisits;Niederoesterreich;Haidershofen;;Kosmetik;jennykirisits.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1678
+445;5;Niederösterreich & Oberösterreich;V5S169;HAUTSACHE Simone Petermair;Oberoesterreich;Steyr;;Dermokosmetik;hautsache-simone.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;1684
+446;5;Niederösterreich & Oberösterreich;V5S148;Dessange Steyr;Oberoesterreich;Steyr;;Friseur;dessange.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1684
+447;5;Niederösterreich & Oberösterreich;V5S144;Haar'le Julia;Oberoesterreich;Steyr;;Friseur;haar-le-julia.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1684
+448;5;Niederösterreich & Oberösterreich;V5S157;Haarcenter Steyr;Oberoesterreich;Steyr;;Friseur + Extensions;haarcenter.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1684
+449;5;Niederösterreich & Oberösterreich;V5S183;Hautliebe;Oberoesterreich;Bad Hall;;Kosmetik;hautliebe.cc;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;1705
+450;5;Niederösterreich & Oberösterreich;V5S174;WAXBAR;Oberoesterreich;Wels;;Kosmetik + Laser;waxbar.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1732
+451;5;Niederösterreich & Oberösterreich;V5S158;BLCK. Barber Studio;Oberoesterreich;Wels;;Barber;blckpoint.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1732
+452;5;Niederösterreich & Oberösterreich;V5S159;raffeinhaar;Oberoesterreich;Wels;;Friseur;raffeinhaar.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1732
+453;5;Niederösterreich & Oberösterreich;V5S160;Roman Haarkult;Oberoesterreich;Wels;;Friseur;haarkult.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1732
+454;5;Niederösterreich & Oberösterreich;V5S161;CreHAARtiv;Oberoesterreich;Feldkirchen an der Donau;;Friseur;crehaartiv.co.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1759
+455;5;Niederösterreich & Oberösterreich;V5S167;Dermavin;Oberoesterreich;Pasching;;Kosmetik;dermavin.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;1779
+456;5;Niederösterreich & Oberösterreich;V5S165;Beauty Zone TM;Oberoesterreich;Traun;;Kosmetik;beautyzone-tm.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1785
+457;5;Niederösterreich & Oberösterreich;V5S181;Nagel Lounge;Oberoesterreich;Traun;;Nagelstudio;nagel-lounge.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;1785
+458;5;Niederösterreich & Oberösterreich;V5S147;Schnitt. Styling. Sabrina.;Oberoesterreich;Traun;;Friseur;schnitt-styling.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1785
+459;5;Niederösterreich & Oberösterreich;V5S162;Friseur Leitner;Oberoesterreich;Haid;;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;in v4 gestrichen (kein Webauftritt), weiterhin keine Website gefunden;1788
+460;5;Niederösterreich & Oberösterreich;V5S168;die Lugerie;Oberoesterreich;Asten;;Kosmetik;dielugerie.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1805
+461;5;Niederösterreich & Oberösterreich;V5S145;Intercoiffure Thomas Walter;Oberoesterreich;Asten;;Friseur;coiffeur-walter.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1805
+462;5;Niederösterreich & Oberösterreich;V5S175;Beauty Rooms;Oberoesterreich;Linz-Urfahr;;Kosmetik;beautyrooms.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1824
+463;5;Niederösterreich & Oberösterreich;V5S185;EP Wonderland Beautylounge;Oberoesterreich;Linz;;Kosmetik;wonderbeauty.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1824
+464;5;Niederösterreich & Oberösterreich;V5S186;H2 lifestyle in motion (Gabriele Höfner);Oberoesterreich;Linz (Taubenmarkt);;Kosmetik;;;N;NEU_v5;Luxusliste Friseur & Beauty;Website nicht geprüft;1824
+465;5;Niederösterreich & Oberösterreich;V5S171;Julia Grünberger Make-up;Oberoesterreich;Linz;;Make-up;juliagruenberger-makeup.at;;H;NEU_v5;Luxusliste Friseur & Beauty;kein Kosmetik- oder Nagelstudio im engeren Sinn;1824
+466;5;Niederösterreich & Oberösterreich;V5S163;Kosmetikstudio Winkler;Oberoesterreich;Linz;;Kosmetik;kosmetikwinkler.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1824
+467;5;Niederösterreich & Oberösterreich;V5S182;n'Style;Oberoesterreich;Linz;;Kosmetik + Nägel;nstyle.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;1824
+468;5;Niederösterreich & Oberösterreich;V5S173;Naturkosmetik Studio Sabine Forster;Oberoesterreich;Linz;;Kosmetik;naturkosmetik-studio.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1824
+469;5;Niederösterreich & Oberösterreich;V5S180;Studio Kosmeo;Oberoesterreich;Linz;;Kosmetik + Nägel;studiokosmeo.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1824
+470;5;Niederösterreich & Oberösterreich;V5S153;Bachmayr/Spenbauer;Oberoesterreich;Linz;;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;keine eigene Website gefunden;1824
+471;5;Niederösterreich & Oberösterreich;V5S150;ERGIN h.studio;Oberoesterreich;Linz;;Friseur;ergin.studio;;H;NEU_v5;Luxusliste Friseur & Beauty;;1824
+472;5;Niederösterreich & Oberösterreich;V5S151;Haarschneider Franz;Oberoesterreich;Linz;;Friseur;haarschneiderfranz.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1824
+473;5;Niederösterreich & Oberösterreich;V5S149;Haircutters;Oberoesterreich;Linz und Traun;;Friseur;haircutters.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1824
+474;5;Niederösterreich & Oberösterreich;V5S141;LEPSCHI&LEPSCHI Hairdressing;Oberoesterreich;Linz;;Friseur;lepschi-lepschi.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1824
+475;5;Niederösterreich & Oberösterreich;I11;Edinger Salon;Oberoesterreich;Linz;;Friseur;edinger.salon;;H;NEU;v4;;1824
+476;5;Niederösterreich & Oberösterreich;I10;Intercoiffure Inmann;Oberoesterreich;Linz;;Friseur;inmann.at;;H;NEU;v4;;1824
+477;5;Niederösterreich & Oberösterreich;V5S166;beautylounge philomena;Oberoesterreich;Gallneukirchen;;Kosmetik;beautylounge-philomena.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1839
+478;5;Niederösterreich & Oberösterreich;M180;Lebensquell Bad Zell;Oberoesterreich;Bad Zell;;Hotel+Spa;lebensquell-badzell.at;@lebensquellbadzell;N;PRUEFEN;v4;;1863
+479;5;Niederösterreich & Oberösterreich;V5S176;Kosmeja;Oberoesterreich;Freistadt;;Kosmetik;kosmeja.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;1892
+480;5;Niederösterreich & Oberösterreich;X17;Falkensteiner Hotel Bad Leonfelden;Oberoesterreich;Bad Leonfelden;;Hotel+Spa;falkensteiner.com/de/hotel/bad-leonfelden;;H;NEU;v4;;1913
+481;5;Niederösterreich & Oberösterreich;M179;Hotel Guglwald;Oberoesterreich;Vorderweissenbach;;Hotel+Spa;guglwald.at;@hotelguglwald;M;PRUEFEN;v4;;1921
+482;5;Niederösterreich & Oberösterreich;V5S154;Haarwerkstatt (Nikola Hofmann);Oberoesterreich;Ulrichsberg;;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;keine eigene Website gefunden;1959
+483;5;Niederösterreich & Oberösterreich;V5S170;Beauty Relax;Oberoesterreich;Münzkirchen;;Kosmetik;kosmetikstudio-beauty-relax.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2004
+484;5;Niederösterreich & Oberösterreich;V5S172;Salon Duft;Oberoesterreich;Schärding;;Kosmetik;salon-duft.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;2017
+485;5;Niederösterreich & Oberösterreich;V5S179;Royal Beauty;Oberoesterreich;Andorf;;Kosmetik;royalbeauty.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2036
+486;5;Niederösterreich & Oberösterreich;V5S156;Friseur Maier;Oberoesterreich;Pram;;Friseur;friseurmaier.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2056
+487;5;Niederösterreich & Oberösterreich;V5S146;Intercoiffure Daniela;Oberoesterreich;Schwanenstadt;;Friseur;daniela.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2089
+488;5;Niederösterreich & Oberösterreich;V5S143;Kernzone Hairstudio;Oberoesterreich;Vöcklabruck;;Friseur;kernzone-hairstudio.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2103
+489;5;Niederösterreich & Oberösterreich;V5S178;Smoothskin Nadine;Oberoesterreich;Ried im Innkreis;;Laser + Kosmetik;smoothskin-nadine.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2139
+490;5;Niederösterreich & Oberösterreich;V5S184;Kosmetik Ernestine Schwarz;Oberoesterreich;Aurolzmünster;;Kosmetik;kosmetik-fusspflege-ernestine.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2145
+491;5;Niederösterreich & Oberösterreich;M198;Spa Resort Therme Geinberg;Oberoesterreich;Geinberg;;Spa;therme-geinberg.at;@thermegeinberg;M;PRUEFEN;v4;;2158
+492;5;Niederösterreich & Oberösterreich;V5S164;Viva Kosmetik;Oberoesterreich;Mattighofen;;Kosmetik;kosmetik-viva.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;2186
+493;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S206;Cosmetic Judith Adam;Salzburg;Straßwalchen;;Kosmetik;cosmetic-judithadam.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2207
+494;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S198;Die Federstutzerei;Salzburg;Köstendorf;;Friseur;federstutzerei.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2214
+495;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H083;Seeside Hotel SEEWIRT Mattsee;Salzburg;Mattsee;Seestraße 4, 5163 Mattsee;Hotel;;;M;NEU_v5;Hotelliste (von dir);;2225
+496;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H078;Seehaus LAKEHOUSE Obertrum;Salzburg;Obertrum am See;Bambachweg 9, 5162 Obertrum am See;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;2234
+497;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H082;zumOXN;Bayern;Laufen;Tittmoninger Straße 19, 83410 Laufen (DE);Hotel;;;M;NEU_v5;Hotelliste (von dir);liegt in Bayern, direkt bei Salzburg;2249
+498;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H077;Bayern Chalets bei Salzburg und Berchtesgaden;Bayern;Ainring;Moos 2, 83404 Ainring (DE);Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);liegt in Bayern, direkt bei Salzburg;2265
+499;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;SB57;Institut Dr. Ulrike Lanner – Dermatologie & Kosmetik;Salzburg;Wals-Siezenheim;;Aesthetik;institut-lanner.at;;H;NEU;v4;;2272
+500;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S215;Creative Nails;Salzburg;Wals-Siezenheim;;Nagelstudio;creativenails.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2274
+501;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H092;Hotel Grünauerhof;Salzburg;Wals;Grünauerstraße 90, 5071 Wals;Hotel;;;M;NEU_v5;Hotelliste (von dir);;2274
+502;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H090;Laschenskyhof Hotel & Spa;Salzburg;Wals;Josef-Hauthaler-Straße 2, 5071 Wals;Hotel;;;M;NEU_v5;Hotelliste (von dir);;2274
+503;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H088;Kulturhof Stanggass;Bayern;Bischofswiesen;Berchtesgadener Straße 111, 83483 Bischofswiesen (DE);Hotel;;;M;NEU_v5;Hotelliste (von dir);liegt in Bayern, direkt bei Salzburg;2293
+504;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H080;Hotel EDELWEISS Berchtesgaden;Bayern;Berchtesgaden;Maximilianstraße 2, 83471 Berchtesgaden (DE);Hotel;;;M;NEU_v5;Hotelliste (von dir);liegt in Bayern, direkt bei Salzburg;2300
+505;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H075;Sonneckalm Berchtesgaden;Bayern;Berchtesgaden;Scharitzkehlstraße 2, 83471 Berchtesgaden (DE);Hotel;;;M;NEU_v5;Hotelliste (von dir);liegt in Bayern, direkt bei Salzburg;2300
+506;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H091;Ferienwohnung am Obersalzberg;Bayern;Berchtesgaden;Buchenhöhe, 83471 Berchtesgaden (DE);Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);liegt in Bayern, direkt bei Salzburg;2300
+507;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S217;La Belle Nails;Salzburg;Hallein;;Nägel + Wimpern;labellenails.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2312
+508;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S212;Salon lux;Salzburg;Hallein;;Kosmetik;salonluxhallein.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;2312
+509;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M474;Hotel Friesacher;Salzburg;Anif;;Hotel+Spa;hotelfriesacher.com;@hotelfriesacher;M;PRUEFEN;v4;;2323
+510;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S192;Haarboutique Salzburg;Salzburg;Anif;;Friseur;haarboutique.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2323
+511;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S204;Maison Colloredo;Salzburg;Salzburg;;Kosmetik + Spa;maison-colloredo.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+512;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S220;Art of Beauty;Salzburg;Salzburg;;Kosmetik;artofbeauty.co.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;2331
+513;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S207;Beautik;Salzburg;Salzburg;;Kosmetik;beautik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+514;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S218;Institut Hobé;Salzburg;Salzburg;;Kosmetik;institut-hobe.at;;H;NEU_v5;Luxusliste Friseur & Beauty;in v4 gestrichen (Website nicht erreichbar), jetzt erreichbar;2331
+515;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S211;Institut Lisa – Babor Beauty Spa;Salzburg;Salzburg;;Kosmetik;institut-lisa.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+516;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S209;Kata-Beauty;Salzburg;Salzburg;;Kosmetik + Nägel;kata-beauty.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+517;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S213;prime cosmetic;Salzburg;Salzburg;;Kosmetik;prime.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+518;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S210;Sissi Nails;Salzburg;Salzburg;;Nagelstudio;sissi-nails.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+519;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S214;Soft Skin Beauty;Salzburg;Salzburg;;Kosmetik;softskin-beauty.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+520;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S208;Victrastudio;Salzburg;Salzburg;;Kosmetik;victrastudio.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+521;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S195;Friseur am Kai;Salzburg;Salzburg;;Friseur;friseur-am-kai.at;;H;NEU_v5;Luxusliste Friseur & Beauty;in v4 gestrichen (kein Webauftritt), jetzt Website gefunden;2331
+522;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S191;Friseur Paischer;Salzburg;Salzburg, Straßwalchen und Mattighofen;;Friseur;friseurpaischer.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+523;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S196;Haardesign by Neunkirchner;Salzburg;Salzburg;;Friseur;neunkirchner.com;;H;NEU_v5;Luxusliste Friseur & Beauty;in v4 gestrichen (Website nicht erreichbar), jetzt erreichbar;2331
+524;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S187;Hair by Vian;Salzburg;Salzburg;;Friseur + Extensions;hair-by-vian.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+525;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S194;HairArtiz;Salzburg;Salzburg;;Friseur;hairartiz.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+526;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S200;HAIRein;Salzburg;Salzburg;;Friseur;hairein.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+527;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S188;Helten Hairstyling;Salzburg;Salzburg;;Friseur;heltenhairstyling.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+528;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S189;Le Coiffeur;Salzburg;Salzburg (Zentrum);;Friseur;lecoiffeur.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+529;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S199;MP Style;Salzburg;Salzburg;;Friseur;mp-style.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Preise mittel;2331
+530;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S193;Styling by Andrea;Salzburg;Salzburg;;Friseur + Extensions;styling-by-andrea.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+531;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S190;The BARBER Intercoiffure;Salzburg;Salzburg;;Barber;thebarber.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2331
+532;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M50;Hotel Sacher Salzburg;Salzburg;Salzburg;;Hotel;sacher.com;@sacherhotels;H;PRUEFEN;v4;;2331
+533;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M53;Schloss Leopoldskron;Salzburg;Salzburg;;Hotel;schloss-leopoldskron.com;@schlossleopoldskron;H;PRUEFEN;v4;;2331
+534;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M54;Hotel Schloss Moenchstein;Salzburg;Salzburg;;Hotel+Spa;monchstein.at;@schlossmoenchstein;H;PRUEFEN;v4;;2331
+535;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M55;Hotel Bristol Salzburg;Salzburg;Salzburg;;Hotel;bristol-salzburg.at;@hotelbristolsalzburg;H;PRUEFEN;v4;;2331
+536;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M56;Arthotel Blaue Gans;Salzburg;Salzburg;;Hotel;blauegans.at;@blauegans;H;PRUEFEN;v4;;2331
+537;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M57;Hotel Stein;Salzburg;Salzburg;;Hotel;hotelstein.at;@hotelsteinsalzburg;H;PRUEFEN;v4;;2331
+538;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M210b;bliss studio salzburg;Salzburg;Salzburg;;Pilates+Yoga;blissstudio.at;@blissstudiosalzburg;M;PRUEFEN;v4;;2331
+539;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M366;Mario Krankl Friseurweltmeister;Salzburg;Salzburg;;Friseur;mariokrankl.com;@mariokrankl;H;PRUEFEN;v4;;2331
+540;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M417;Small Luxury Hotel Goldgasse;Salzburg;Salzburg;;Hotel;hotelgoldgasse.at;@hotelgoldgasse;H;PRUEFEN;v4;;2331
+541;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M433;Moderno Coiffeur;Salzburg;Salzburg;;Friseur;moderno-coiffeur.at;;N;PRUEFEN;v4;;2331
+542;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M435;HENO Coiffeur;Salzburg;Salzburg;;Friseur;heno.at;;N;PRUEFEN;v4;;2331
+543;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M438;Dr Josef Thurner Aesthetische Chirurgie;Salzburg;Salzburg;;Aesthetik;dr-thurner.at;;M;PRUEFEN;v4;;2331
+544;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M489;Bondi Studios Pilates;Salzburg;Salzburg;;Pilates;bondi-studios.com;@bondistudios;M;PRUEFEN;v4;;2331
+545;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M490;STUDIO SIX Pilates;Salzburg;Salzburg;;Pilates;studio-six.at;;N;PRUEFEN;v4;;2331
+546;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M510;IMLAUER Hotel Pitter;Salzburg;Salzburg;;Hotel;imlauer.com;@imlauerhotels;M;PRUEFEN;v4;;2331
+547;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M516;Imperial Beauty & Health;Salzburg;Salzburg;;Beauty;imperialbeauty.at;;H;PRUEFEN;v4;;2331
+548;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M517;Febeyz Kosmetikinstitut;Salzburg;Salzburg;;Beauty;febeyz.at;;N;PRUEFEN;v4;;2331
+549;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M532;Hotel Auersperg;Salzburg;Salzburg;;Hotel;auersperg.at;@hotelauersperg;M;PRUEFEN;v4;;2331
+550;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M564;Sturmayr Coiffeure;Salzburg;Salzburg;;Friseur;sturmayr.at;;M;PRUEFEN;v4;;2331
+551;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;X9;Hotel Goldener Hirsch – The Luxury Collection;Salzburg;Salzburg;;Hotel;marriott.com/en-us/hotels/szglc-hotel-goldener-hirsch-a-luxury-collection-hotel-salzburg;;H;NEU;v4;;2331
+552;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;X11;Radisson Blu Hotel Altstadt Salzburg;Salzburg;Salzburg;;Hotel;radissonhotels.com/en-us/hotels/radisson-blu-salzburg-altstadt;;H;NEU;v4;;2331
+553;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;X10;Sheraton Grand Salzburg;Salzburg;Salzburg;;Hotel;marriott.com/en-us/hotels/szgsi-sheraton-grand-salzburg;;H;NEU;v4;;2331
+554;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;SB63;Velvet Aesthetics – Luxury Skin & Hair Spa;Salzburg;Salzburg;;Beauty+Spa;velvet-aesthetics.at;;H;NEU;v4;;2331
+555;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;SB38;Belle Fleur Cosmetics;Salzburg;Salzburg;;Beauty;bellefleur.at;;H;NEU;v4;;2331
+556;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;SB44;Le Salon – Culture de Beauté;Salzburg;Salzburg;;Beauty;le-salon.at;;H;NEU;v4;;2331
+557;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;SB8;Nägele & Strubell Kosmetiksalon Salzburg;Salzburg;Salzburg;;Beauty;naegelestrubell.at;;H;NEU;v4;;2331
+558;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;SB37;Real Beauty Salzburg;Salzburg;Salzburg;;Beauty;realbeautyhealth.at;;H;NEU;v4;;2331
+559;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;SB56;The Most Beautiful Kosmetikstudio;Salzburg;Salzburg;;Beauty;themostbeautiful-kosmetikstudio.com;;H;NEU;v4;;2331
+560;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;SB144;derma-point – Dr. Michael Sigmund;Salzburg;Salzburg;;Aesthetik;derma-point.at;;H;NEU;v4;;2331
+561;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;SB139;Die Hautärzte Salzburg;Salzburg;Salzburg;;Aesthetik;diehautaerzte.co.at;;H;NEU;v4;;2331
+562;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;S70;Dr. Bernd Schuster;Salzburg;Salzburg;;Aesthetik;lookgood.at;;H;NEU;v4;;2331
+563;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;S11;Dr.med. Jörg Dabernig;Salzburg;Salzburg;;Aesthetik;drdabernig.com;;H;NEU;v4;;2331
+564;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;S23;Dr.med. Sabine Gruber;Salzburg;Salzburg;;Aesthetik;dr-sabinegruber.at;;H;NEU;v4;;2331
+565;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;S69;Priv.Doz. Dr.med. Heinrich Schubert;Salzburg;Salzburg;;Aesthetik;doz-schubert.at;;H;NEU;v4;;2331
+566;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;SB123;Hairdesign Ludwig Kaufmann;Salzburg;Salzburg;;Friseur;hairdesignkaufmann.at;;H;NEU;v4;;2331
+567;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;SB129;Helmut Gundolf – Art of Hair;Salzburg;Salzburg;;Friseur;artofhair.at;;H;NEU;v4;;2331
+568;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;I5;Intercoiffure Eder;Salzburg;Salzburg;;Friseur;friseureder.at;;H;NEU;v4;;2331
+569;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;SB118;Tina Maier Hair;Salzburg;Salzburg;;Friseur;tinamhair.at;;H;NEU;v4;;2331
+570;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H087;Boutiquehotel am Dom;Salzburg;Salzburg;Goldgasse 17, 5020 Salzburg;Hotel;;;M;NEU_v5;Hotelliste (von dir);;2335
+571;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H072;IMLAUER Palais Mirabell;Salzburg;Salzburg;Mirabellplatz 8, 5020 Salzburg;Hotel;;;M;NEU_v5;Hotelliste (von dir);;2335
+572;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H074;master Mirabell;Salzburg;Salzburg;Rainerstraße 7, 5020 Salzburg;Hotel;;;M;NEU_v5;Hotelliste (von dir);;2335
+573;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H073;The Cloud One Salzburg;Salzburg;Salzburg;Rainerstraße 4, 5020 Salzburg;Hotel;;;M;NEU_v5;Hotelliste (von dir);;2335
+574;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H070;Historic Penthouse Loft mit Festungsblick;Salzburg;Salzburg;Imbergstraße 1, 5020 Salzburg;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;2335
+575;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H071;La Maison;Salzburg;Salzburg;Steingasse 24, 5020 Salzburg;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;2335
+576;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S202;Friseur Gabriele;Salzburg;Bergheim;;Friseur + Extensions;friseur-gabriele.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2338
+577;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M423;Romantik Hotel Gmachl;Salzburg;Elixhausen;;Hotel+Spa;gmachl.com;@romantikhotelgmachl;H;PRUEFEN;v4;;2344
+578;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M424;Romantik Hotel Die Gersberg Alm;Salzburg;Salzburg Gersberg;;Hotel+Spa;gersbergalm.at;;M;PRUEFEN;v4;;2352
+579;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;X12;Arabella Jagdhof Resort am Fuschlsee – Tribute Portfolio;Salzburg;Hof bei Salzburg;;Hotel+Spa;marriott.com/en-us/hotels/szgjf-arabella-jagdhof-resort-am-fuschlsee-a-tribute-portfolio-hotel;;H;NEU;v4;;2364
+580;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H079;haus und hof - Design Apartments;Salzburg;Hof bei Salzburg;Postplattenstraße 22, 5322 Hof bei Salzburg;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;2366
+581;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H081;Hotel Fischerwirt Natur WaldSPA;Salzburg;Faistenau;Hinterseestraße 101, 5324 Faistenau;Hotel;;;M;NEU_v5;Hotelliste (von dir);;2371
+582;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M58;Ebners Waldhof am See;Salzburg;Fuschl am See;;Hotel+Spa;ebners-waldhof.at;@ebnerswaldhof;H;PRUEFEN;v4;;2378
+583;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H086;Vogl's Nest;Salzburg;Fuschl am See;Dorfstraße 14, 5330 Fuschl am See;Hotel;;;M;NEU_v5;Hotelliste (von dir);;2379
+584;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H084;Villa Alma - Lakeside Boutique Hotel;Salzburg;St. Gilgen;Mondseestraße 20, 5340 St. Gilgen;Hotel;;;M;NEU_v5;Hotelliste (von dir);;2386
+585;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M535;Romantik Hotel Im Weissen Roessl;Oberoesterreich;St Wolfgang;;Hotel+Spa;weissesroessl.at;@weissesroessl;H;PRUEFEN;v4;;2396
+586;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;W58;CORTISEN am See;Oberoesterreich;St Wolfgang;;Hotel+Spa;cortisen.at;;H;NEU;v4;;2396
+587;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;W74;Seevilla Wolfgangsee;Oberoesterreich;St Wolfgang;;Hotel+Spa;seevilla-wolfgangsee.at;;H;NEU;v4;;2396
+588;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;W122;Seehotel Brandauer's Villen;Salzburg;Strobl am Wolfgangsee;;Hotel+Spa;brandauers.info;;H;NEU;v4;;2401
+589;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;W73;Seehotel Stadler;Oberoesterreich;Unterach am Attersee;;Hotel+Spa;seegasthof-stadler.at;;H;NEU;v4;;2414
+590;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H089;Apollo AchtQuartier Das Hotel am Mondsee;Oberoesterreich;Mondsee;Robert-Baum-Promenade 1, 5310 Mondsee;Hotel;;;M;NEU_v5;Hotelliste (von dir);;2429
+591;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H085;Seehotel Lackner;Oberoesterreich;Mondsee;Mondseestraße 1, 5310 Mondsee;Hotel;;;M;NEU_v5;Hotelliste (von dir);;2429
+592;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H076;Luxus-Wohnung mit Panoramablick Mondsee;Oberoesterreich;Mondsee;Mondseeberg, 5310 Mondsee;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;2429
+593;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M534;Iris Porsche Hotel;Oberoesterreich;Mondsee;;Hotel;irisporsche.at;@irisporschehotel;M;PRUEFEN;v4;;2431
+594;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;W64;Hotel Eichingerbauer;Oberoesterreich;Mondsee;;Hotel+Spa;eichingerbauer.at;;H;NEU;v4;;2431
+595;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;W69;Hotel Winzer;Oberoesterreich;St Georgen im Attergau;;Hotel+Spa;hotel-winzer.at;;H;NEU;v4;;2448
+596;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S152;Julias Salon;Oberoesterreich;St. Georgen im Attergau;;Friseur;julias-salon.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2449
+597;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S177;Sara Kosmetik;Oberoesterreich;Laakirchen;;Kosmetik;sarakosmetik.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;2484
+598;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S155;Haircraft & Lounge Bar Andreas Sieberer;Oberoesterreich;Pettenbach;;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;Website haircraft.at nicht erreichbar;2504
+599;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5S142;Ornella Hairstyling;Oberoesterreich;Gmunden;;Friseur;hairstyling-ornella.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2527
+600;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M177;Hotel Das Traunsee;Oberoesterreich;Traunkirchen;;Hotel+Spa;dastraunsee.at;@dastraunsee;M;PRUEFEN;v4;;2537
+601;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;I12;Gregory John Salon;Oberoesterreich;Traunkirchen;;Friseur;gregoryjohn.at;;H;NEU;v4;;2537
+602;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M88;Villa Seilern Vital Resort;Oberoesterreich;Bad Ischl;;Hotel+Spa;villaseilern.at;@villaseilern;H;PRUEFEN;v4;;2564
+603;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;W66;Hotel Grand Elisabeth;Oberoesterreich;Bad Ischl;;Hotel+Spa;grand-elisabeth.at;;H;NEU;v4;;2564
+604;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M68;Vivamayr Altaussee;Steiermark;Altaussee;;Med-Spa;vivamayr.com;@vivamayr;H;PRUEFEN;v4;;2582
+605;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M260;Hotel Seevilla Altaussee;Steiermark;Altaussee;;Hotel+Spa;seevilla.at;@hotelseevilla;H;PRUEFEN;v4;;2582
+606;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H019;Hideaway Chalets Loser;Steiermark;Altaussee;Lichtersberg 88, 8992 Altaussee;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;2582
+607;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M384;Die Wasnerin G'sund & Natur Hotel;Steiermark;Bad Aussee;;Hotel+Spa;diewasnerin.at;@diewasnerin;H;PRUEFEN;v4;;2587
+608;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M523;SPA Hotel Erzherzog Johann;Steiermark;Bad Aussee;;Hotel+Spa;erzherzogjohann.at;@spahotelerzherzogjohann;M;PRUEFEN;v4;;2587
+609;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;M378;Seehotel Grundlsee;Steiermark;Grundlsee;;Hotel;seehotel-grundlsee.at;@seehotelgrundlsee;H;PRUEFEN;v4;;2595
+610;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H003;Aldiana Club Salzkammergut und Grimming Therme;Steiermark;Bad Mitterndorf;Neuhofen 183, 8983 Bad Mitterndorf;Hotel;;;M;NEU_v5;Hotelliste (von dir);;2609
+611;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;V5H006;Narzissen Vital Resort Bad Aussee;Steiermark;Bad Aussee;Pötschenstraße 172, 8990 Bad Aussee;Hotel;;;M;NEU_v5;Hotelliste (von dir);früher von mir als „gewöhnliches Hotel“ aussortiert – von dir wieder aufgenommen;2624
+612;6;Salzburg Stadt, Salzkammergut & Berchtesgaden;W72;Seehotel Grüner Baum;Oberoesterreich;Hallstatt;;Hotel+Spa;gruenerbaum.cc;;H;NEU;v4;;2644
+613;7;Ennstal, Pongau, Gastein & Lungau;M550;Geniesserhotel Hubertus Johanna Maier;Salzburg;Filzmoos;;Hotel;hotelhubertus.at;@johannamaier_hubertus;M;PRUEFEN;v4;;2662
+614;7;Ennstal, Pongau, Gastein & Lungau;V5H010;Almwelt Austria;Steiermark;Schladming;Preunegg 45, 8973 Schladming;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;2678
+615;7;Ennstal, Pongau, Gastein & Lungau;M377;Hotel Roesslhof;Steiermark;Ramsau am Dachstein;;Hotel+Spa;roesslhof.at;;M;PRUEFEN;v4;;2690
+616;7;Ennstal, Pongau, Gastein & Lungau;V5H013;Sun Lodge Schladming;Steiermark;Schladming;Hochstraße 827, 8970 Schladming;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;2695
+617;7;Ennstal, Pongau, Gastein & Lungau;M262;noa Schladming;Steiermark;Schladming;;Hotel;noa-schladming.com;@noaschladming;N;PRUEFEN;v4;;2697
+618;7;Ennstal, Pongau, Gastein & Lungau;M557;Alpine Boutique Hotel wollee;Steiermark;Schladming;;Hotel;wollee.at;;N;PRUEFEN;v4;;2697
+619;7;Ennstal, Pongau, Gastein & Lungau;X18;Falkensteiner Hotel Schladming;Steiermark;Schladming;;Hotel+Spa;falkensteiner.com/de/hotel/schladming;;H;NEU;v4;;2697
+620;7;Ennstal, Pongau, Gastein & Lungau;S47;Priv.-Doz. Dr. med. Johannes Matiasek;Steiermark;Schladming;;Aesthetik;drmatiasek.at;;H;NEU;v4;;2697
+621;7;Ennstal, Pongau, Gastein & Lungau;M261;Hoeflehner Natur- und Wellnesshotel;Steiermark;Haus im Ennstal;;Hotel+Spa;hoeflehner.com;@hoeflehner;H;PRUEFEN;v4;;2705
+622;7;Ennstal, Pongau, Gastein & Lungau;M67;Schloss Pichlarn;Steiermark;Aigen im Ennstal;;Hotel+Spa;schlosspichlarn.at;@schlosspichlarn;H;PRUEFEN;v4;;2747
+623;7;Ennstal, Pongau, Gastein & Lungau;V5S216;Marlen – Studio für Kosmetik & Massagen;Salzburg;Unternberg;;Kosmetik;marlen-kosmetik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2821
+624;7;Ennstal, Pongau, Gastein & Lungau;W76;ALMGUT Mountain Wellness Hotel;Salzburg;St Margarethen im Lungau;;Hotel+Spa;almgut.at;;H;NEU;v4;;2828
+625;7;Ennstal, Pongau, Gastein & Lungau;M480;Hotel Schneider Obertauern;Salzburg;Obertauern;;Hotel+Spa;hotel-schneider.at;;M;PRUEFEN;v4;;2858
+626;7;Ennstal, Pongau, Gastein & Lungau;M481;Superior Hotel Panorama Obertauern;Salzburg;Obertauern;;Hotel;panorama-obertauern.at;;N;PRUEFEN;v4;;2858
+627;7;Ennstal, Pongau, Gastein & Lungau;M483;Hotel Enzian Obertauern;Salzburg;Obertauern;;Hotel+Spa;hotel-enzian.at;;N;PRUEFEN;v4;;2858
+628;7;Ennstal, Pongau, Gastein & Lungau;W77;Alpenhotel Römerhof;Salzburg;Obertauern;;Hotel+Spa;roemerhof.at;;H;NEU;v4;;2858
+629;7;Ennstal, Pongau, Gastein & Lungau;W9;Cinderella Spa & Resort;Salzburg;Obertauern;;Hotel+Spa;cinderella-obertauern.at;;H;NEU;v4;;2858
+630;7;Ennstal, Pongau, Gastein & Lungau;W85;Das Kohlmayr;Salzburg;Obertauern;;Hotel+Spa;daskohlmayr.at;;H;NEU;v4;;2858
+631;7;Ennstal, Pongau, Gastein & Lungau;M476;Wellnesshotel Luerzerhof;Salzburg;Untertauern;;Hotel+Spa;luerzerhof.at;@luerzerhof;H;PRUEFEN;v4;;2867
+632;7;Ennstal, Pongau, Gastein & Lungau;V5S205;Hautcouture Cosmetics;Salzburg;Altenmarkt im Pongau;;Kosmetik;hautcouturecosmetics.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2875
+633;7;Ennstal, Pongau, Gastein & Lungau;V5S203;Stylelounge Sabrina;Salzburg;Wagrain;;Friseur;stylelounge-sabrina.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;2890
+634;7;Ennstal, Pongau, Gastein & Lungau;M428;Alpines Lifestyle Hotel Tannenhof;Salzburg;St Johann im Pongau;;Hotel+Spa;hotel-tannenhof.at;@tannenhof_stjohann;N;PRUEFEN;v4;;2900
+635;7;Ennstal, Pongau, Gastein & Lungau;M475;Hotel Der Seehof Goldegg;Salzburg;Goldegg;;Hotel;derseehof.at;;M;PRUEFEN;v4;;2911
+636;7;Ennstal, Pongau, Gastein & Lungau;M141;Hotel Nesslerhof;Salzburg;Grossarl;;Hotel+Spa;nesslerhof.at;@hotelnesslerhof;M;PRUEFEN;v4;;2927
+637;7;Ennstal, Pongau, Gastein & Lungau;V5S197;Haardesign Neumayr;Salzburg;Großarl;;Friseur;haare-mode.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Website blockiert automatische Abrufe;2928
+638;7;Ennstal, Pongau, Gastein & Lungau;M143;Sendlhofers;Salzburg;Bad Hofgastein;;Hotel+Spa;sendlhofers.com;@sendlhofers;M;PRUEFEN;v4;;2942
+639;7;Ennstal, Pongau, Gastein & Lungau;M421;Hotel Norica;Salzburg;Bad Hofgastein;;Hotel+Spa;hotel-norica.at;@hotelnorica;M;PRUEFEN;v4;;2942
+640;7;Ennstal, Pongau, Gastein & Lungau;M422;Das Goldberg;Salzburg;Bad Hofgastein;;Hotel+Spa;dasgoldberg.at;@dasgoldberg;H;PRUEFEN;v4;;2942
+641;7;Ennstal, Pongau, Gastein & Lungau;M132;Haus Hirt;Salzburg;Bad Gastein;;Hotel+Spa;haus-hirt.com;@haushirt;H;PRUEFEN;v4;;2951
+642;7;Ennstal, Pongau, Gastein & Lungau;M133;Hotel Miramonte;Salzburg;Bad Gastein;;Hotel+Spa;hotelmiramonte.com;@hotelmiramonte;H;PRUEFEN;v4;;2951
+643;7;Ennstal, Pongau, Gastein & Lungau;M134;The Comodo;Salzburg;Bad Gastein;;Hotel+Spa;thecomodo.com;@thecomodo;H;PRUEFEN;v4;;2951
+644;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M139;Tauern Spa Zell am See-Kaprun;Salzburg;Kaprun;;Spa;tauernspakaprun.com;@tauernspa;M;PRUEFEN;v4;;2996
+645;8;Abstecher: Pinzgau, Tirol & Vorarlberg;X19;Carpe Solem Kaprun (ALPS Resorts);Salzburg;Kaprun;;Hotel+Spa;alps-resorts.com/urlaubsresorts/details/carpe-solem-kaprun;;H;NEU;v4;;2996
+646;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M62;Hotel Salzburgerhof;Salzburg;Zell am See;;Hotel+Spa;salzburgerhof.at;@hotelsalzburgerhof;H;PRUEFEN;v4;;3004
+647;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M63;Schloss Prielau;Salzburg;Zell am See;;Hotel;prielau.at;@schlossprielau;H;PRUEFEN;v4;;3004
+648;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M432;Haidvogl Mavida Zell am See;Salzburg;Zell am See;;Hotel+Spa;mavida.at;@mavida_zellamsee;M;PRUEFEN;v4;;3004
+649;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W108;Hotel Jufenalm;Salzburg;Maria Alm;;Hotel+Spa;jufenalm.at;;H;NEU;v4;;3021
+650;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S201;Schnittgenau;Salzburg;Maria Alm;;Friseur;schnittgenau.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3021
+651;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M65;Gut Brandlhof;Salzburg;Saalfelden;;Hotel+Spa;brandlhof.com;@gutbrandlhof;H;PRUEFEN;v4;;3028
+652;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S219;Bettina Loicht – Beauty-Expertin;Salzburg;Saalfelden;;Kosmetik;beauty-expertin.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3028
+653;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M59;Forsthofgut;Salzburg;Leogang;;Hotel+Spa;forsthofgut.at;@forsthofgut;H;PRUEFEN;v4;;3037
+654;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M60;Krallerhof;Salzburg;Leogang;;Hotel+Spa;krallerhof.com;@krallerhof;H;PRUEFEN;v4;;3037
+655;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M61;Puradies;Salzburg;Leogang;;Hotel+Spa;puradies.com;@puradies;H;PRUEFEN;v4;;3037
+656;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M145;Hotel Salzburger Hof Leogang;Salzburg;Leogang;;Hotel+Spa;salzburgerhof-leogang.at;@salzburgerhofleogang;N;PRUEFEN;v4;;3037
+657;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M477;Priesteregg Premium Eco Resort;Salzburg;Leogang;;Hotel;priesteregg.at;@priesteregg;H;PRUEFEN;v4;;3037
+658;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W86;Das Rivus Boutique Hotel;Salzburg;Leogang;;Hotel+Spa;rivus.at;;H;NEU;v4;;3037
+659;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W116;Holzhotel Forsthofalm;Salzburg;Leogang;;Hotel+Spa;forsthofalm.com;;H;NEU;v4;;3037
+660;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M527;Hotel Kendler;Salzburg;Saalbach;;Hotel+Spa;kendler.at;@hotelkendler;M;PRUEFEN;v4;;3051
+661;8;Abstecher: Pinzgau, Tirol & Vorarlberg;X20;Saalbach Suites (ALPS Resorts);Salzburg;Saalbach;;Hotel+Spa;alps-resorts.com/urlaubsresorts/details/saalbach-suites;;H;NEU;v4;;3051
+662;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M429;Hotel Alpine Palace;Salzburg;Hinterglemm;;Hotel+Spa;hotel-alpine-palace.com;@alpinepalace;H;PRUEFEN;v4;;3055
+663;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M479;Wiesergut;Salzburg;Hinterglemm;;Hotel+Spa;wiesergut.com;@wiesergut;H;PRUEFEN;v4;;3055
+664;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W94;Hotel Alpen-Karawanserai;Salzburg;Hinterglemm;;Hotel+Spa;alpen-karawanserai.at;;H;NEU;v4;;3055
+665;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W87;Das Zwölferhaus;Salzburg;Saalbach-Hinterglemm;;Hotel+Spa;daszwoelferhaus.at;;H;NEU;v4;;3056
+666;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H039;ROBINSON Fieberbrunn - Adults Only;Tirol;Fieberbrunn;Lindau 18, 6391 Fieberbrunn;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3069
+667;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M120;Laerchenhof Tirol;Tirol;Erpfendorf;;Hotel+Spa;laerchenhof-tirol.at;@laerchenhoftirol;N;PRUEFEN;v4;;3089
+668;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W204;Hotel Peternhof;Tirol;Koessen;;Hotel+Spa;peternhof.com;;H;NEU;v4;;3105
+669;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S267;Hairkunst;Tirol;Erpfendorf;;Friseur;hairkunst.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3120
+670;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W187;Hotel Jagdschlössl;Tirol;Kirchdorf in Tirol;;Hotel+Spa;jagdschloessl.at;;H;NEU;v4;;3124
+671;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S253;Intercoiffeur Pock;Tirol;St. Johann in Tirol;;Friseur;friseur-pock.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3130
+672;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M19;Hotel Stanglwirt;Tirol;Going am Wilden Kaiser;;Hotel+Spa;stanglwirt.com;@stanglwirt;H;PRUEFEN;v4;;3140
+673;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S281;Violet Beauty;Tirol;Ellmau;;Kosmetik;violet-beauty.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Preise mittel;3143
+674;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S258;HAIRLODGE;Tirol;Ellmau;;Friseur;hairlodge.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3143
+675;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W146;Gourmet & Genießerhotel Minglers Sportalm;Tirol;Kirchberg in Tirol;;Hotel+Spa;hotel-sportalm.at;;H;NEU;v4;;3153
+676;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S276;Theres Kosmetik Kitzbühel;Tirol;Reith bei Kitzbühel;;Kosmetik;theres-kosmetik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3157
+677;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H021;Kitzbühel Residences;Tirol;Kitzbühel;Kitzbüheler Straße 53, 6370 Kitzbühel;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3163
+678;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H042;Stadtchalet Forsthaus Kitzbühel;Tirol;Kitzbühel;6370 Kitzbühel;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3163
+679;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M20;Hotel Kitzhof Mountain Design Resort;Tirol;Kitzbuehel;;Hotel;hotel-kitzhof.com;@hotelkitzhof;H;PRUEFEN;v4;;3164
+680;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M22;Tennerhof Gourmet & Spa de Charme;Tirol;Kitzbuehel;;Hotel;tennerhof.com;@tennerhof;H;PRUEFEN;v4;;3164
+681;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M23;Hotel Schwarzer Adler Kitzbuehel;Tirol;Kitzbuehel;;Hotel;adlerkitz.at;@schwarzeradlerkitzbuehel;H;PRUEFEN;v4;;3164
+682;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M121;Hotel Kaiserhof Kitzbuehel;Tirol;Kitzbuehel;;Hotel+Spa;hotel-kaiserhof.at;@hotelkaiserhofkitzbuehel;M;PRUEFEN;v4;;3164
+683;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M189;Alpenhotel Kitzbuehel am Schwarzsee;Tirol;Kitzbuehel;;Hotel;alpenhotel-kitzbuehel.at;@alpenhotelkitzbuehel;N;PRUEFEN;v4;;3164
+684;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W145;Der Bichlhof;Tirol;Kitzbuehel;;Hotel+Spa;bichlhof.at;;H;NEU;v4;;3164
+685;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W24;Hotel Weißes Rössl;Tirol;Kitzbuehel;;Hotel+Spa;roesslkitz.at;;H;NEU;v4;;3164
+686;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W26;Kitzbühel Lodge;Tirol;Kitzbuehel;;Hotel+Spa;kitzbuehel-lodge.cc;;H;NEU;v4;;3164
+687;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W28;Schlosshotel Kitzbühel;Tirol;Kitzbuehel;;Hotel+Spa;schlosshotel-kitzbuehel.com;;H;NEU;v4;;3164
+688;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S250;Intercoiffeur Walter;Tirol;Kitzbühel;;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;Website intercoiffeur-walter.at nicht erreichbar;3165
+689;8;Abstecher: Pinzgau, Tirol & Vorarlberg;X13;Kempinski Hotel Das Tirol;Tirol;Jochberg;;Hotel+Spa;dastirol-kitzbuehel.com;;H;NEU;v4;;3175
+690;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H041;Villa Kitzbühel;Tirol;Kirchberg in Tirol;Waldschützweg 16, 6365 Kirchberg in Tirol;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3186
+691;8;Abstecher: Pinzgau, Tirol & Vorarlberg;X21;Bergresort Westendorf (ALPS Resorts);Tirol;Westendorf;;Hotel+Spa;alps-resorts.com/urlaubsresorts/details/berg-golf-resort-westendorf;;H;NEU;v4;;3197
+692;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S257;Die Riederei;Tirol;Hopfgarten im Brixental;;Friseur;riederei.tirol;;H;NEU_v5;Luxusliste Friseur & Beauty;;3204
+693;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S265;Haarhaus Christine;Tirol;Söll;;Friseur;haarhaus.cc;;H;NEU_v5;Luxusliste Friseur & Beauty;;3213
+694;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M197;Das Sieben;Tirol;Bad Haering;;Hotel+Spa;dassieben.at;@dassieben;N;PRUEFEN;v4;;3220
+695;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W22;Hotel Panorama Royal;Tirol;Bad Haering;;Hotel+Spa;panorama-royal.at;;H;NEU;v4;;3220
+696;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S252;chaos hairconcept (Weißbacher);Tirol;Wörgl;;Friseur;chaos.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3227
+697;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W210;Hotel Residenz Juffing;Tirol;Thiersee;;Hotel+Spa;juffing.at;;H;NEU;v4;;3241
+698;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S282;Hautnah Cosmetics;Tirol;Steinberg am Rofan;;Kosmetik;hautnah-cosmetics.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3267
+699;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H025;VAYA Achensee;Tirol;Achenkirch;Pulvermühlstraße 173, 6215 Achenkirch;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3276
+700;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M115;Das Kronthaler;Tirol;Achenkirch;;Hotel+Spa;daskronthaler.com;@daskronthaler;H;PRUEFEN;v4;;3277
+701;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M116;Posthotel Achenkirch;Tirol;Achenkirch;;Hotel+Spa;posthotel.at;@posthotelachenkirch;H;PRUEFEN;v4;;3277
+702;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S271;Julia Eva – Skindeed;Tirol;Achenkirch;;Kosmetik;juliaeva.beauty;;H;NEU_v5;Luxusliste Friseur & Beauty;;3277
+703;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H029;Hotel Auszeit;Tirol;Pertisau;Wiesengasse 14, 6213 Pertisau;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3289
+704;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H020;Hotel Wagnerhof;Tirol;Pertisau;Wagnergasse 2, 6213 Pertisau;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3289
+705;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H030;Verwöhnhotel Kristall;Tirol;Pertisau;Seebergstraße 10, 6213 Pertisau;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3289
+706;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M117;Entners am See;Tirol;Pertisau;;Hotel+Spa;entners.at;@entnersamsee;M;PRUEFEN;v4;;3292
+707;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W142;Das Karwendel Achensee;Tirol;Pertisau;;Hotel+Spa;karwendel-achensee.com;;H;NEU;v4;;3292
+708;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H046;Familienresort Buchau;Tirol;Maurach;Buchau 3, 6212 Maurach;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3295
+709;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S245;Looksus;Tirol;Schwaz;;Friseur;looksus.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;3307
+710;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M118;Hotel Schwarzbrunn;Tirol;Stans;;Hotel+Spa;schwarzbrunn.at;@hotelschwarzbrunn;M;PRUEFEN;v4;;3310
+711;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S272;Feinschliff Kosmetik;Tirol;Hall in Tirol;;Kosmetik;feinschliff-kosmetik.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;3330
+712;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H033;Der WALZL;Tirol;Lans;Dorfstraße 56, 6072 Lans;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3341
+713;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M89;Lanserhof Lans;Tirol;Lans;;Med-Spa;lanserhof.com;@lanserhof;H;PRUEFEN;v4;;3343
+714;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M90;Park Igls Medical Spa Resort;Tirol;Igls;;Med-Spa;park-igls.at;@parkigls;H;PRUEFEN;v4;;3344
+715;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S278;Kosmetik im Park;Tirol;Innsbruck-Igls;;Kosmetik;kosmetik-park-igls.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3344
+716;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S286;Bellecare by Sarah Larger;Tirol;Innsbruck;;Kosmetik;bellecare.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;3349
+717;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S277;Haus der Schönheit;Tirol;Innsbruck;;Kosmetik + Friseur;haus-der-schoenheit.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+718;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S292;Helena Melmer Nails;Tirol;Innsbruck;;Nagelstudio;helena-melmer.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Titel nicht auf eigener Website bestätigt;3349
+719;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S279;Kosmetik Hautnah – Tina An der Lan;Tirol;Innsbruck;;Kosmetik;kosmetikhautnah.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+720;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S291;Lisa Maria Beauty Expert;Tirol;Innsbruck;;Kosmetik;lisamaria-beauty.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+721;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S284;Nailqueen;Tirol;Innsbruck;;Nägel + Wimpern;nailqueen.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+722;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S285;Nails Excellence;Tirol;Innsbruck;;Nagelstudio;nails-excellence.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+723;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S270;Qbeauty;Tirol;Innsbruck;;Kosmetik;qbeauty.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+724;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S287;Schön. Kosmetik;Tirol;Innsbruck;;Kosmetik;schoenpunkt-kosmetik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+725;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S269;ST sixtytwo – Luxury Beauté;Tirol;Innsbruck;;Kosmetik;sixtytwo.at;;H;NEU_v5;Luxusliste Friseur & Beauty;in v4 gestrichen (kein Webauftritt), jetzt Website gefunden;3349
+726;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S273;INCEBEL Medical Beauty Institut;Tirol;Innsbruck;;Medizinische Kosmetik;incebel.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+727;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S264;Coiffeur Lautsch;Tirol;Innsbruck;;Friseur + Brautstyling;coiffeur-lautsch.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+728;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S260;Degler hair-art;Tirol;Innsbruck;;Friseur;degler.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+729;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S263;Este Hairdresser;Tirol;Innsbruck;;Friseur;este-hairdresser.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+730;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S255;Friseur X;Tirol;Innsbruck;;Friseur;friseurx.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+731;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S256;Haar Kosmetik Lounge Marina Menghin;Tirol;Innsbruck;;Friseur + Kosmetik;haar-kosmetik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+732;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S268;Luxus Styling Salon;Tirol;Innsbruck;;Friseur + Barbier;;;N;NEU_v5;Luxusliste Friseur & Beauty;Website luxusstylingsalon.at nicht erreichbar;3349
+733;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S251;Martin Mair Coiffeur;Tirol;Innsbruck;;Friseur;friseurmair.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+734;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S254;STIL Hairdressing;Tirol;Innsbruck;;Friseur;stilhairdressing.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3349
+735;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M191;Boutiquehotel Schwarzer Adler;Tirol;Innsbruck;;Hotel;schwarzeradler-innsbruck.com;@schwarzeradlerinnsbruck;N;PRUEFEN;v4;;3350
+736;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M214b;FORM Premium Pilates;Tirol;Innsbruck;;Pilates;form-studio.at;@form.studio.innsbruck;M;PRUEFEN;v4;;3350
+737;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M369;Innskin;Tirol;Innsbruck;;Beauty;innskin.at;@innskin;M;PRUEFEN;v4;;3350
+738;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M213b;Myndflow Pilates Studios;Tirol;Innsbruck + Schwaz;;Pilates;myndflow-studios.at;@myndflow.studios;M;PRUEFEN;v4;;3350
+739;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H034;ADLERS Hotel Innsbruck;Tirol;Innsbruck;Bruneckerstraße 1, 6020 Innsbruck;Hotel;;;M;NEU_v5;Hotelliste (von dir);früher von mir als „gewöhnliches Hotel“ aussortiert – von dir wieder aufgenommen;3354
+740;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H027;Hotel Das Innsbruck;Tirol;Innsbruck;Innrain 3, 6020 Innsbruck;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3354
+741;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S288;Kosmetik Weidner;Tirol;Völs;;Kosmetik;kosmetik-weidner.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3361
+742;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S246;Der Kruder;Tirol;Zirl;;Friseur;kruder.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3372
+743;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M27;Astoria Resort Seefeld;Tirol;Seefeld;;Hotel+Spa;astoria-seefeld.com;@astoriaresort;H;PRUEFEN;v4;;3381
+744;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M28;Hotel Klosterbraeu Seefeld;Tirol;Seefeld;;Hotel+Spa;klosterbraeu.com;@klosterbraeu;H;PRUEFEN;v4;;3381
+745;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W2;Alpin Resort Sacher;Tirol;Seefeld;;Hotel+Spa;seefeld.sacher.com;;H;NEU;v4;;3381
+746;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H032;Mountains Hotel;Tirol;Seefeld;Mösererstraße 53, 6100 Seefeld;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3382
+747;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H024;NIDUM - Casual Luxury Hotel;Tirol;Seefeld;Am Wiesenhang 1, 6100 Seefeld;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3382
+748;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M26;Interalpen-Hotel Tyrol;Tirol;Telfs-Buchen;;Hotel+Spa;interalpen.com;@interalpenhoteltyrol;H;PRUEFEN;v4;;3386
+749;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S283;Natürlich Schön;Tirol;Telfs;;Kosmetik;telfs-kosmetik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3398
+750;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S289;Hautsache Schön;Tirol;Mötz;;Kosmetik;hautsacheschoen.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3410
+751;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H036;Bergresort Zugspitze Ehrwald by ALPS RESORTS;Tirol;Ehrwald;Florentin-Wehner-Weg 21, 6632 Ehrwald;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3429
+752;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H023;Hotel Lärchenhof;Tirol;Lermoos;Gries 16, 6631 Lermoos;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3436
+753;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M37;Hotel Post Lermoos;Tirol;Lermoos;;Hotel+Spa;post-lermoos.at;@hotelpostlermoos;H;PRUEFEN;v4;;3436
+754;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W199;Hotel Mohr Life Resort;Tirol;Lermoos;;Hotel+Spa;mohr-life-resort.at;;H;NEU;v4;;3436
+755;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M119;Hotel Singer Sporthotel;Tirol;Berwang;;Hotel+Spa;hotel-singer.at;@hotelsinger;N;PRUEFEN;v4;;3448
+756;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H031;haldensee - Naturerlebnis und Wellnesshotel;Tirol;Nesselwängle;Haller 27, 6672 Nesselwängle;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3466
+757;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W11;Bergblick Hotel & Spa;Tirol;Graen;;Hotel+Spa;hotelbergblick.at;;H;NEU;v4;;3472
+758;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W175;Hotel Der Engel;Tirol;Graen;;Hotel+Spa;engel-tirol.com;;H;NEU;v4;;3472
+759;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W21;Jungbrunn – Der Gutzeitort;Tirol;Tannheim;;Hotel+Spa;jungbrunn.at;;H;NEU;v4;;3477
+760;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W278;Das Naturhotel CHESA VALISA;Vorarlberg;Hirschegg;;Hotel+Spa;naturhotel.at;;H;NEU;v4;;3518
+761;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W267;Hotel Gams;Vorarlberg;Bezau;;Hotel+Spa;hotel-gams.at;;H;NEU;v4;;3532
+762;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H061;Biohotel Schwanen;Vorarlberg;Bizau;Kirchdorf 77, 6874 Bizau;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3539
+763;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H069;Hotel Hubertus Au Bregenzerwald;Vorarlberg;Au;Bundesstraße 397, 6883 Au;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3548
+764;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H066;Hotel Krone in Au;Vorarlberg;Au;Jaghausen 4, 6883 Au;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3548
+765;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H056;Chalet Frederik;Vorarlberg;Fontanella;Türtsch 8, 6733 Fontanella;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3557
+766;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W265;Hotel Die Wälderin;Vorarlberg;Mellau;;Hotel+Spa;diewaelderin.at;;H;NEU;v4;;3568
+767;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W271;Hotel Sonne Mellau;Vorarlberg;Mellau;;Hotel+Spa;sonnemellau.com;;H;NEU;v4;;3568
+768;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S293;GETHAIR;Vorarlberg;Schwarzenberg;;Friseur;gethair.me;;H;NEU_v5;Luxusliste Friseur & Beauty;;3580
+769;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S339;Nina Mennel Kosmetik;Vorarlberg;Egg;;Kosmetik;nm-kosmetik.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;3586
+770;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S308;Haarwerk Sonja;Vorarlberg;Hittisau;;Friseur;haar-werk.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3593
+771;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H062;Wellnesshotel Linde;Vorarlberg;Sulzberg;Schönenbühl 191, 6934 Sulzberg;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3604
+772;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S307;SAX Cut + Colour;Vorarlberg;Lochau;;Friseur;sax-cut-and-colour.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3621
+773;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W276;Seehotel am Kaiserstrand;Vorarlberg;Lochau;;Hotel+Spa;kaiserstrand.at;;H;NEU;v4;;3621
+774;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H059;Fritsch am Berg - Adults Only;Vorarlberg;Lochau;Buchenberg 10, 6911 Lochau;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3621
+775;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S325;Kosmetikstudio Marga Greiter;Vorarlberg;Bregenz;;Kosmetik;kosmetikstudiomargagreiter.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;3626
+776;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S315;haarcult;Vorarlberg;Bregenz;;Friseur;haar-cult.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3626
+777;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S298;Hair Couture Alex;Vorarlberg;Bregenz;;Friseur;hair-couture-alex.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3626
+778;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S309;Kamile Sahin Hair;Vorarlberg;Bregenz;;Friseur;kamilesahinhair.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3626
+779;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S310;MIRO Hair + Soul;Vorarlberg;Bregenz;;Friseur;miro-hairandsoul.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3626
+780;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S300;Ölz Intercoiffure;Vorarlberg;Bregenz;;Friseur;oelz-intercoiffeur.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3626
+781;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H067;Hotel am See;Vorarlberg;Hard;Uferstraße 1, 6971 Hard;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3633
+782;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S331;DONELLA;Vorarlberg;Hard;;Apparative Kosmetik;donella.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3636
+783;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S337;Einzigartig schön;Vorarlberg;Hard;;Kosmetik;einzigartigschoen.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3636
+784;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S316;Hairzenssache;Vorarlberg;Hard;;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;in v4 gestrichen (kein Webauftritt), weiterhin keine Website gefunden;3636
+785;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S311;HAARSCHARF;Vorarlberg;Höchst;;Friseur;haarscharf.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3641
+786;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S336;Beauty Studio Marika;Vorarlberg;Lustenau;;Kosmetik;studiomarika.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3647
+787;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S324;CHIARA'S;Vorarlberg;Lustenau;;Kosmetik;chiaras.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3647
+788;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S335;Elfi Mayer Kosmetik;Vorarlberg;Lustenau;;Kosmetik;elfi-kosmetik.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;3647
+789;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S295;EGGER3 Hair Beauty Photo;Vorarlberg;Lustenau;;Friseur;egger3.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3647
+790;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S333;LA PICO;Vorarlberg;Schwarzach;;Kosmetik;lapico.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3658
+791;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S327;Beauty Bar Dornbirn;Vorarlberg;Dornbirn;;Kosmetik + Nägel;beautybardornbirn.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;3663
+792;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S338;Beautyhouse Dornbirn;Vorarlberg;Dornbirn;;Kosmetik;beautyhouse.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3663
+793;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S330;med fit;Vorarlberg;Dornbirn;;Kosmetik;med-fit.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;3663
+794;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S326;Tanja Kosmetik;Vorarlberg;Dornbirn;;Kosmetik;tanja-kosmetik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3663
+795;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S317;The Beauty Lab;Vorarlberg;Dornbirn;;Medizinische Kosmetik;thebeautylab.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3663
+796;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S299;HAARCHITEKTUR;Vorarlberg;Dornbirn;;Friseur;haarchitektur.org;;H;NEU_v5;Luxusliste Friseur & Beauty;;3663
+797;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S296;Haarstudio Wolfgang;Vorarlberg;Dornbirn;;Friseur;haarstudio.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3663
+798;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S312;Rath Frisuren;Vorarlberg;Dornbirn;;Friseur;rath-frisuren.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Preise mittel;3663
+799;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S332;beautyconcepts;Vorarlberg;Hohenems;;Kosmetik;beautyconcepts.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3673
+800;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S320;Karin Glatthaar beauty&cosmetic;Vorarlberg;Hohenems;;Kosmetik;glatthaar.eu;;H;NEU_v5;Luxusliste Friseur & Beauty;;3673
+801;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S304;Coiffeur Petra Ölz;Vorarlberg;Hohenems;;Friseur;friseur-oelz.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3673
+802;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S301;DANIEL W.;Vorarlberg;Hohenems;;Friseur;daniel-w.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3673
+803;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S319;Bella Donna Kosmetikinstitut;Vorarlberg;Götzis;;Kosmetik;bella-donna.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3680
+804;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S313;Ferda for You;Vorarlberg;Götzis;;Friseur;ferda.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3680
+805;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S294;Intercoiffeur Plaickner;Vorarlberg;Götzis;;Friseur;plaickner.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3680
+806;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S340;Kosmetiksalon Carolin;Vorarlberg;Koblach;;Kosmetik;at.babor.com/institute/kosmetiksalon-carolin;;H;NEU_v5;Luxusliste Friseur & Beauty;keine eigene Website, nur Babor-Institutsseite;3683
+807;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S329;Nude & Neat by Janine;Vorarlberg;Weiler;;Nagelstudio;nudeneatbyjanine.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3690
+808;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S302;Frisuell;Vorarlberg;Röthis (Rankweil);;Friseur;frisuell.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3692
+809;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H055;Furx 13 - Designhaus mit Sauna & Panoramablick;Vorarlberg;Zwischenwasser;Furx 13, 6835 Zwischenwasser;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3697
+810;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H058;Peterhof Chalets;Vorarlberg;Zwischenwasser;Furx 25, 6835 Zwischenwasser;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3697
+811;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S321;ELArt Kosmetikstudio;Vorarlberg;Feldkirch;;Kosmetik;elart.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3711
+812;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S334;Kosmetiksalon Manuela;Vorarlberg;Feldkirch;;Kosmetik;kosmetik-manuela.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3711
+813;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S303;Kings & Queens Hairdresser;Vorarlberg;Feldkirch;;Friseur + Extensions;kings-queens.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3711
+814;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S305;Schneide Raum Deluxe;Vorarlberg;Feldkirch und Bürs;;Friseur;schneide-raum.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3711
+815;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S328;Let it shine;Vorarlberg;Frastanz;;Kosmetik;letitshine-kosmetikstudio.com;;H;NEU_v5;Luxusliste Friseur & Beauty;Preise mittel;3715
+816;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S314;Hairdesign Ramona;Vorarlberg;Bludesch;;Friseur;hairdesign-ramona.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3726
+817;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H065;Aktiv-Hotel Sarotla;Vorarlberg;Brand;Mühledörfle 23, 6708 Brand;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3741
+818;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H057;Valavier Aktivresort;Vorarlberg;Brand;Mühledörfle 25, 6708 Brand;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3741
+819;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H049;Chalet GM by A-Appartments;Vorarlberg;Brand;Studa 63, 6708 Brand;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3741
+820;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H054;Haus Fellner by A-Appartments;Vorarlberg;Brand;Studa 68, 6708 Brand;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3741
+821;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H060;Luxus Penthouse Zentral by A-Appartments;Vorarlberg;Brand;Mühledörfle 122, 6708 Brand;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3741
+822;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H053;Panorama Chalet Bellavista;Vorarlberg;Brand;Mühledörfle 14, 6708 Brand;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3741
+823;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H068;Rufana Alpin;Vorarlberg;Bürserberg;Matin 54, 6707 Bürserberg;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3750
+824;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S297;Haarkonzept by Dolores;Vorarlberg;Bürs;;Friseur;haar-konzept.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3755
+825;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S322;Kosmetikstudio Lins;Vorarlberg;Bludenz;;Kosmetik;kosmetik-lins.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3757
+826;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S318;Claudia Preite Kosmetikinstitut;Vorarlberg;Bludenz;;Medizinische Kosmetik;claudia-preite.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3757
+827;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S306;Friseur Karoline;Vorarlberg;Bludenz;;Friseur;karoline.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3757
+828;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W251;Alpenhotel Montafon;Vorarlberg;Schruns;;Hotel+Spa;alpenhotel-montafon.net;;H;NEU;v4;;3772
+829;8;Abstecher: Pinzgau, Tirol & Vorarlberg;I16;Intercoiffure Sprenger;Vorarlberg;Schruns;;Friseur;sprenger.at;;H;NEU;v4;;3772
+830;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H064;Posthotel Taube;Vorarlberg;Schruns;Silvrettastraße 1, 6780 Schruns;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3775
+831;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H063;Luxus Chalet Gortipohl (Skilift fußläufig);Vorarlberg;St. Gallenkirch;Alte Landstraße 75g, 6791 St. Gallenkirch;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3784
+832;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H051;Chalet Montafon in Gaschurn with Sauna;Vorarlberg;Gaschurn;6793 Gaschurn;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3793
+833;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H052;Graceful Chalet in Gaschurn with Sauna;Vorarlberg;Gaschurn;6793 Gaschurn;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3793
+834;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H050;Luxury Chalet Gaschurn near Ski Lift;Vorarlberg;Gaschurn;6793 Gaschurn;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3793
+835;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S323;Janine Aesthetics;Vorarlberg;Dalaas;;Kosmetik + PMU;janine-aesthetics.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;3816
+836;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M46;Hotel Rote Wand;Vorarlberg;Lech-Zug;;Hotel;rotewand.com;@rotewand;H;PRUEFEN;v4;;3833
+837;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M127;Pfefferkorns Hotel;Vorarlberg;Lech;;Hotel;pfefferkorns.net;@pfefferkornshotel;M;PRUEFEN;v4;;3835
+838;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M194;Hotel Jagdhaus Monzabon;Vorarlberg;Lech;;Hotel;monzabon.at;@jagdhausmonzabon;N;PRUEFEN;v4;;3835
+839;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M38;Hotel Almhof Schneider;Vorarlberg;Lech am Arlberg;;Hotel;almhof.at;@almhofschneider;H;PRUEFEN;v4;;3835
+840;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M39;Aurelio Lech;Vorarlberg;Lech am Arlberg;;Hotel+Spa;aureliolech.com;@aureliolech;H;PRUEFEN;v4;;3835
+841;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M40;Hotel Arlberg Lech;Vorarlberg;Lech am Arlberg;;Hotel;arlberghotel.at;@hotelarlberglech;H;PRUEFEN;v4;;3835
+842;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M42;Severins The Alpine Retreat;Vorarlberg;Lech am Arlberg;;Hotel+Spa;severins-lech.at;@severins_lech;H;PRUEFEN;v4;;3835
+843;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M47;Gasthof Post Lech;Vorarlberg;Lech am Arlberg;;Hotel;postlech.com;@gasthofpostlech;H;PRUEFEN;v4;;3835
+844;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M49;Hotel Krone Lech;Vorarlberg;Lech am Arlberg;;Hotel;kronelech.at;@hotelkronelech;H;PRUEFEN;v4;;3835
+845;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W259;Hotel Angela;Vorarlberg;Lech am Arlberg;;Hotel+Spa;hotel-angela.at;;H;NEU;v4;;3835
+846;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W260;Hotel Auriga;Vorarlberg;Lech am Arlberg;;Hotel+Spa;hotel-auriga.com;;H;NEU;v4;;3835
+847;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W261;Hotel Austria Lech;Vorarlberg;Lech am Arlberg;;Hotel+Spa;hotelaustria.com;;H;NEU;v4;;3835
+848;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H048;ULA signature;Vorarlberg;Lech;Omesberg 433, 6764 Lech;Hotel;;;M;NEU_v5;Hotelliste (von dir);;3836
+849;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M41;Burg Vital Resort Oberlech;Vorarlberg;Oberlech;;Hotel+Spa;burgvitalresort.com;@burgvitalresort;H;PRUEFEN;v4;;3837
+850;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M48;Hotel Goldener Berg;Vorarlberg;Oberlech;;Hotel;goldenerberg.at;@hotelgoldenerberg;H;PRUEFEN;v4;;3837
+851;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M125;Hotel Mohnenfluh;Vorarlberg;Oberlech;;Hotel+Spa;mohnenfluh.com;@hotelmohnenfluh;M;PRUEFEN;v4;;3837
+852;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M126;Hotel Montana Oberlech;Vorarlberg;Oberlech;;Hotel;montanaoberlech.at;@hotelmontanaoberlech;N;PRUEFEN;v4;;3837
+853;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M44;Thurnhers Alpenhof;Vorarlberg;Zuers am Arlberg;;Hotel+Spa;thurnhers-alpenhof.com;@thurnhersalpenhof;H;PRUEFEN;v4;;3845
+854;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M45;Hotel Zuerserhof;Vorarlberg;Zuers am Arlberg;;Hotel+Spa;zuerserhof.at;@zuerserhof;H;PRUEFEN;v4;;3845
+855;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W33;Sporthotel Lorünser;Vorarlberg;Zuers am Arlberg;;Hotel+Spa;lorunser.com;;H;NEU;v4;;3845
+856;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M199;Hotel Schwarzer Adler Sankt Anton;Tirol;St Anton am Arlberg;;Hotel;schwarzeradler.com;@schwarzeradlerstanton;N;PRUEFEN;v4;;3857
+857;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M200;Hotel Mooser St Anton;Tirol;St Anton am Arlberg;;Hotel+Spa;hotelmooser.com;@hotelmooser;M;PRUEFEN;v4;;3857
+858;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W158;Hotel Arlmont;Tirol;St Anton am Arlberg;;Hotel+Spa;arlmont.at;;H;NEU;v4;;3857
+859;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W159;Hotel Arpuria;Tirol;St Anton am Arlberg;;Hotel+Spa;arpuria.com;;H;NEU;v4;;3857
+860;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W228;Hotel Ullrhaus;Tirol;St Anton am Arlberg;;Hotel+Spa;ullrhaus.at;;H;NEU;v4;;3857
+861;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H043;Zirben Luxus Apartments Kappl;Tirol;Kappl;Dorf 452, 6555 Kappl;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3872
+862;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W25;Hotel Zhero;Tirol;Kappl;;Hotel+Spa;zherohotelischgl.com;;H;NEU;v4;;3872
+863;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M101;Trofana Royal;Tirol;Ischgl;;Hotel+Spa;trofana.at;@trofanaroyal;H;PRUEFEN;v4;;3884
+864;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M102;Hotel Yscla;Tirol;Ischgl;;Hotel;yscla.at;@hotelyscla;M;PRUEFEN;v4;;3884
+865;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M103;Hotel Madlein;Tirol;Ischgl;;Hotel+Spa;madlein.com;@hotelmadlein;M;PRUEFEN;v4;;3884
+866;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M104;Hotel Elisabeth;Tirol;Ischgl;;Hotel;hotel-elisabeth.at;@hotelelisabethischgl;M;PRUEFEN;v4;;3884
+867;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M105;Hotel Post Ischgl;Tirol;Ischgl;;Hotel;post-ischgl.at;@hotelpostischgl;M;PRUEFEN;v4;;3884
+868;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W15;Elizabeth Arthotel;Tirol;Ischgl;;Hotel+Spa;elizabeth.at;;H;NEU;v4;;3884
+869;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W176;Hotel Fliana;Tirol;Ischgl;;Hotel+Spa;fliana.com;;H;NEU;v4;;3884
+870;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W214;Hotel Salnerhof;Tirol;Ischgl;;Hotel+Spa;salnerhof.at;;H;NEU;v4;;3884
+871;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W219;Hotel Seespitz;Tirol;Ischgl;;Hotel+Spa;seespitz-ischgl.com;;H;NEU;v4;;3884
+872;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W4;Schlosshotel Ischgl;Tirol;Ischgl;;Hotel+Spa;schlosshotel-ischgl.com;;H;NEU;v4;;3884
+873;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W30;Sport- & Genusshotel Silvretta;Tirol;Ischgl;;Hotel+Spa;sporthotel-silvretta.at;;H;NEU;v4;;3884
+874;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H045;Stadl Chalet Ischgl;Tirol;Ischgl;Ebeneweg, 6561 Ischgl;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3887
+875;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W236;Naudererhof Alpin Art und Spa Hotel;Tirol;Nauders;;Hotel+Spa;naudererhof.at;;H;NEU;v4;;3914
+876;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M107;Hotel Cervosa;Tirol;Serfaus;;Hotel+Spa;cervosa.com;@hotelcervosa;M;PRUEFEN;v4;;3938
+877;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W5;Wellnessresidenz Schalber;Tirol;Serfaus;;Hotel+Spa;schalber.com;;H;NEU;v4;;3938
+878;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M106;Schlosshotel Fiss;Tirol;Fiss;;Hotel+Spa;schlosshotel-fiss.com;@schlosshotelfiss;M;PRUEFEN;v4;;3941
+879;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W166;Hotel Chesa Monte;Tirol;Fiss;;Hotel+Spa;chesa-monte.com;;H;NEU;v4;;3941
+880;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S249;Paradies für Haare;Tirol;Landeck;;Friseur;paradies-haare.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3955
+881;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H037;Puitalm Apartments & SPA by Peak Stay;Tirol;Arzl im Pitztal;Plattenrain 1, 6471 Arzl im Pitztal;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;3977
+882;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S275;Carmen & Melanie;Tirol;Oetz;;Kosmetik;carmenundmelanie.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;3991
+883;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W27;Naturhotel Waldklause;Tirol;Unterlaengenfeld;;Hotel+Spa;waldklause.at;;H;NEU;v4;;4011
+884;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M33;Aqua Dome Laengenfeld;Tirol;Laengenfeld;;Spa;aqua-dome.at;@aquadometirol;H;PRUEFEN;v4;;4012
+885;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M30;Das Central Soelden;Tirol;Soelden;;Hotel+Spa;central-soelden.at;@dascentralsoelden;H;PRUEFEN;v4;;4028
+886;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M32;Bergland Design- und Wellnesshotel;Tirol;Soelden;;Hotel+Spa;bergland-soelden.at;@berglandsoelden;H;PRUEFEN;v4;;4028
+887;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W193;Hotel Liebe Sonne;Tirol;Soelden;;Hotel+Spa;liebesonne.at;;H;NEU;v4;;4028
+888;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W209;Regina Hotel & Suites;Tirol;Soelden;;Hotel+Spa;regina-hotelsuites.at;;H;NEU;v4;;4028
+889;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S266;Friseur Grüner;Tirol;Sölden;;Friseur;friseur-gruener.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4029
+890;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M110;Top Hotel Hochgurgl;Tirol;Hochgurgl;;Hotel+Spa;tophotelhochgurgl.com;@tophotelhochgurgl;M;PRUEFEN;v4;;4044
+891;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M109;Hotel Hochfirst;Tirol;Obergurgl;;Hotel+Spa;hochfirst.com;@hotelhochfirst;M;PRUEFEN;v4;;4044
+892;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M111;Hotel Edelweiss & Gurgl;Tirol;Obergurgl;;Hotel;edelweiss-gurgl.com;@edelweissgurgl;N;PRUEFEN;v4;;4044
+893;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W154;Hotel Alpina Deluxe;Tirol;Obergurgl;;Hotel+Spa;hotelalpina.com;;H;NEU;v4;;4044
+894;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W23;Hotel Riml – Das Resort;Tirol;Obergurgl;;Hotel+Spa;hotel-riml.com;;H;NEU;v4;;4044
+895;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H022;Premium Activehotel Bergkönig;Tirol;Neustift im Stubaital;Schulweg 9, 6167 Neustift im Stubaital;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4078
+896;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H028;SLOW Chalets;Tirol;Neustift im Stubaital;Schaller 36, 6167 Neustift im Stubaital;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4078
+897;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M25;Hotel Jagdhof;Tirol;Neustift im Stubaital;;Hotel+Spa;hotel-jagdhof.at;@relaischateaux.jagdhof;H;PRUEFEN;v4;;4090
+898;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W149;Alpeiner Nature Resort;Tirol;Neustift im Stubaital;;Hotel+Spa;alpeiner.at;;H;NEU;v4;;4090
+899;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M114;Hotel Alpenhof Hintertux;Tirol;Hintertux;;Hotel+Spa;alpenhof.at;@hotelalpenhof;N;PRUEFEN;v4;;4126
+900;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W226;Hotel Tirolerhof;Tirol;Tux;;Hotel+Spa;tirolerhof-tux.at;;H;NEU;v4;;4130
+901;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M112;Stock Resort;Tirol;Finkenberg Zillertal;;Hotel+Spa;stock.at;@stockresort;H;PRUEFEN;v4;;4147
+902;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W143;Das ZillergrundRock – Luxury Mountain Resort;Tirol;Mayrhofen;;Hotel+Spa;zillergrund.at;;H;NEU;v4;;4152
+903;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W247;Zillertalerhof Alpine Hideaway;Tirol;Mayrhofen;;Hotel+Spa;zillertalerhof.at;;H;NEU;v4;;4152
+904;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H026;Neuhaus Zillertal Resort;Tirol;Mayrhofen;Am Marktplatz 202, 6290 Mayrhofen;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4152
+905;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S290;Marie Beauty Center;Tirol;Mayrhofen;;Kosmetik;marie-beautycenter.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4152
+906;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S247;Intercoiffeur Pfister;Tirol;Ramsau im Zillertal;;Friseur;pfister.cc;;H;NEU_v5;Luxusliste Friseur & Beauty;;4158
+907;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M196;Hotel Theresa;Tirol;Zell im Zillertal;;Hotel+Spa;theresa.at;@hoteltheresa;M;PRUEFEN;v4;;4161
+908;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W12;Das Posthotel;Tirol;Zell am Ziller;;Hotel+Spa;dasposthotel.at;;H;NEU;v4;;4162
+909;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W3;Hotel MalisGarten;Tirol;Zell am Ziller;;Hotel+Spa;malisgarten.at;;H;NEU;v4;;4162
+910;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H038;VAYA Zillertal;Tirol;Aschau im Zillertal;Höhenstraße 17, 6274 Aschau im Zillertal;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4166
+911;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H044;ASTER Boutique Hotel & Chalets;Tirol;Fügenberg;Asterweg 3, 6264 Fügenberg;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4177
+912;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W241;Sportresidenz Zillertal;Tirol;Uderns;;Hotel+Spa;sportresidenz.at;;H;NEU;v4;;4185
+913;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W185;Hotel Held;Tirol;Fuegen;;Hotel+Spa;held.at;;H;NEU;v4;;4188
+914;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H035;Kohlerhof Wellness & Active Hotel;Tirol;Fügen;Hochfügenerstraße 84, 6263 Fügen;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4189
+915;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S280;Elysium Kosmetikstudio;Tirol;Münster;;Kosmetik;elysium-cosmetic.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4200
+916;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S259;daniels haare;Tirol;Kramsach;;Friseur;daniels-haare.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;4206
+917;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5S261;Coiffeur Team Hohenauer;Tirol;Brixlegg;;Friseur;hohenauer.com;;H;NEU_v5;Luxusliste Friseur & Beauty;in v4 gestrichen (kein Webauftritt), jetzt Website gefunden;4208
+918;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W13;Der Böglerhof;Tirol;Alpbach;;Hotel+Spa;boeglerhof.at;;H;NEU;v4;;4216
+919;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W144;Die Alpbacherin Boutiquehotel;Tirol;Alpbach;;Hotel+Spa;die-alpbacherin.com;;H;NEU;v4;;4216
+920;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H047;Galtenberg Resort;Tirol;Alpbach;Alpbach 40, 6236 Alpbach;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4221
+921;8;Abstecher: Pinzgau, Tirol & Vorarlberg;V5H040;Chalet Bischofer Bergwelt;Tirol;Alpbach;Außerbischofen 131, 6236 Alpbach;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4221
+922;8;Abstecher: Pinzgau, Tirol & Vorarlberg;W103;Hotel Gassner;Salzburg;Neukirchen am Grossvenediger;;Hotel+Spa;hotel-gassner.at;;H;NEU;v4;;4257
+923;8;Abstecher: Pinzgau, Tirol & Vorarlberg;M144;Schloss Mittersill;Salzburg;Mittersill;;Hotel;schloss-mittersill.com;@schlossmittersill;M;PRUEFEN;v4;;4279
+924;9;Osttirol (Rückweg nach Süden);V5S248;GERDA M – The Art of Hair;Tirol;Matrei in Osttirol;;Friseur + Barber;gerdam.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4321
+925;9;Osttirol (Rückweg nach Süden);W203;Hotel Outside;Tirol;Matrei in Osttirol;;Hotel+Spa;hotel-outside.at;;H;NEU;v4;;4322
+926;9;Osttirol (Rückweg nach Süden);M188;Gradonna Mountain Resort;Tirol;Kals am Grossglockner;;Hotel+Spa;gradonna.at;@gradonna;M;PRUEFEN;v4;;4333
+927;9;Osttirol (Rückweg nach Süden);W17;Grandhotel Lienz;Tirol;Lienz;;Hotel+Spa;grandhotel-lienz.com;;H;NEU;v4;;4361
+928;9;Osttirol (Rückweg nach Süden);V5S274;Anita Obersteiner Cosmetiques;Tirol;Lienz;;Kosmetik;anitaobersteiner.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4361
+929;9;Osttirol (Rückweg nach Süden);V5S262;Friseur Verena;Tirol;Lienz;;Friseur;friseur-verena.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4361
+930;9;Osttirol (Rückweg nach Süden);W238;Parkhotel Tristachersee;Tirol;Tristach;;Hotel+Spa;parkhotel-tristachersee.at;;H;NEU;v4;;4364
+931;9;Osttirol (Rückweg nach Süden);W14;Dolomitengolf Resort;Tirol;Lavant;;Hotel+Spa;dolomitengolf-resort.com;;H;NEU;v4;;4370
+932;10;Kärnten;V5H130;Hänsles Hütte;Kaernten;Winklern;Winklern 64, 9841 Winklern;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4383
+933;10;Kärnten;V5H124;Exklusives Chalet in Alleinlage mit Saunahaus;Kaernten;Großkirchheim;Sagritz 51, 9843 Großkirchheim;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4399
+934;10;Kärnten;V5H098;Chalet ORUS;Kaernten;Irschen;Simmerlach 152, 9773 Irschen;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4434
+935;10;Kärnten;M538;Almwellness Resort Tuffbad;Kaernten;St Lorenzen im Lesachtal;;Hotel+Spa;tuffbad.at;@tuffbad;M;PRUEFEN;v4;;4456
+936;10;Kärnten;M166;Der Daberer Biohotel;Kaernten;Dellach im Gailtal;;Hotel+Spa;biohotel-daberer.at;@derdaberer;M;PRUEFEN;v4;;4479
+937;10;Kärnten;V5S058;MyHappyHair;Kaernten;Greifenburg;;Friseur + Kosmetik;myhappyhair.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4497
+938;10;Kärnten;V5H109;Hotel Neusacherhof;Kaernten;Weissensee;Neusach 1, 9762 Weissensee;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4509
+939;10;Kärnten;M511;Strandhotel am Weissensee;Kaernten;Weissensee;;Hotel+Spa;strandhotel-weissensee.at;;N;PRUEFEN;v4;;4511
+940;10;Kärnten;W45;"Hotel ""Die Forelle""";Kaernten;Weissensee;;Hotel+Spa;dieforelle.at;;H;NEU;v4;;4511
+941;10;Kärnten;V5H110;Alpen Adria Hotel & Spa;Kaernten;Hermagor;Presseggersee 2, 9620 Hermagor;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4524
+942;10;Kärnten;X16;Falkensteiner Hotel & Spa Carinzia (Nassfeld);Kaernten;Hermagor;;Hotel+Spa;falkensteiner.com/de/hotel/carinzia;;H;NEU;v4;;4528
+943;10;Kärnten;W47;Hotel & Spa Wulfenia;Kaernten;Hermagor;;Hotel+Spa;hotelwulfenia.at;;H;NEU;v4;;4528
+944;10;Kärnten;V5S056;Stuppnig Beauty;Kaernten;Möllbrücke (Spittal);;Friseur + Beauty;stuppnig-beauty.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4560
+945;10;Kärnten;W42;Das KATSCHBERG;Kaernten;Rennweg;;Hotel+Spa;das-katschberg.at;;H;NEU;v4;;4596
+946;10;Kärnten;V5H115;Hotel Moserhof;Kaernten;Seeboden;Hauptstraße 48, 9871 Seeboden;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4625
+947;10;Kärnten;V5H122;Waldstrand Berger;Kaernten;Seeboden;Süduferweg 97, 9871 Seeboden;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4625
+948;10;Kärnten;M401;Kollers Hotel;Kaernten;Seeboden;;Hotel+Spa;kollers.at;@kollershotel;H;PRUEFEN;v4;;4628
+949;10;Kärnten;M512;Das Moerisch;Kaernten;Seeboden;;Hotel+Spa;moerisch.at;@dasmoerisch;M;PRUEFEN;v4;;4628
+950;10;Kärnten;V5S075;Marilyn Kosmetik;Kaernten;Spittal an der Drau und Klagenfurt;;Medizinische Kosmetik;marilyn-kosmetik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4631
+951;10;Kärnten;S67;Univ.-Prof. Mag. Dr. Dr. med. Kurt Alexander Schicho;Kaernten;Spittal an der Drau;;Aesthetik;schicho-medical.at;;H;NEU;v4;;4632
+952;10;Kärnten;M400;Seeglueck Hotel Forelle;Kaernten;Millstatt;;Hotel+Spa;hotel-forelle.at;@seeglueckhotelforelle;M;PRUEFEN;v4;;4641
+953;10;Kärnten;M402;Villa Postillion am See;Kaernten;Millstatt;;Hotel;villa-postillion.at;;N;PRUEFEN;v4;;4641
+954;10;Kärnten;M561;Hotel See-Villa;Kaernten;Millstatt;;Hotel;see-villa.eu;;N;PRUEFEN;v4;;4641
+955;10;Kärnten;V5H100;Eco Lodges Millstätter See;Kaernten;Döbriach;Glanzerstraße 117, 9873 Döbriach;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4649
+956;10;Kärnten;M560;Romantik SPA Hotel Seefischer;Kaernten;Doebriach;;Hotel+Spa;seefischer.at;;M;PRUEFEN;v4;;4651
+957;10;Kärnten;V5S070;Haarsalon Andrea Karitnig;Kaernten;Feistritz an der Drau;;Friseur;haarsalon-andrea.eu;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;4661
+958;10;Kärnten;V5S064;Haarkraft;Kaernten;Arnoldstein;;Friseur;haarkraft.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;4684
+959;10;Kärnten;V5H114;Hotel Karawankenhof;Kaernten;Villach;Kadischenallee 27, 9504 Villach;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4697
+960;10;Kärnten;V5H118;voco Villach by IHG;Kaernten;Villach;Europaplatz 2, 9500 Villach;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4701
+961;10;Kärnten;M164;Warmbaderhof;Kaernten;Villach;;Hotel+Spa;warmbaderhof.com;@warmbaderhof;M;PRUEFEN;v4;;4705
+962;10;Kärnten;V5S081;PRONAILS Premium Salon Princess;Kaernten;Villach;;Nagelstudio;princess-pronails.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;4706
+963;10;Kärnten;V5S074;Schön.sein Kosmetik;Kaernten;Villach;;Kosmetik;schoen-sein.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;4706
+964;10;Kärnten;V5H097;ROBINSON Landskron;Kaernten;Landskron;Süduferstraße 69, 9523 Landskron;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4711
+965;10;Kärnten;V5S089;Kosmetik-Fachinstitut Carmen Strauss;Kaernten;Wernberg;;Kosmetik;kosmetik-strauss.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;4716
+966;10;Kärnten;V5H126;Kleines Hotel Kärnten;Kaernten;Egg am Faaker See;Egger Seepromenade 8, 9580 Egg am Faaker See;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4721
+967;10;Kärnten;M444;Wellness- & Geniesserhotel Karnerhof;Kaernten;Egg am Faaker See;;Hotel+Spa;karnerhof.com;@karnerhof;H;PRUEFEN;v4;;4722
+968;10;Kärnten;M445;Inselhotel Faakersee;Kaernten;Faak am See;;Hotel+Spa;inselhotel.at;;N;PRUEFEN;v4;;4724
+969;10;Kärnten;V5H119;Seehotel Hubertushof;Kaernten;Velden am Wörthersee;Europaplatz 1, 9220 Velden am Wörthersee;Hotel;;;M;NEU_v5;Hotelliste (von dir);früher von mir als „gewöhnliches Hotel“ aussortiert – von dir wieder aufgenommen;4737
+970;10;Kärnten;V5H112;Boutique Apartments Velden;Kaernten;Velden am Wörthersee;Seepromenade 3, 9220 Velden am Wörthersee;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4737
+971;10;Kärnten;V5S055;Biosthétique Frisör Ingrid Bein;Kaernten;Velden am Wörthersee;;Friseur;ingrid-bein.at;;H;NEU_v5;Luxusliste Friseur & Beauty;in v4 gestrichen (Website veraltet), neu geprüft;4738
+972;10;Kärnten;V5S062;The BARBER Velden;Kaernten;Velden am Wörthersee;;Barber;thebarber.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4738
+973;10;Kärnten;M448;Seehotel Europa;Kaernten;Velden;;Hotel+Spa;seehotel-europa.at;@seehoteleuropa;M;PRUEFEN;v4;;4738
+974;10;Kärnten;M556;Werzer's Hotel Velden;Kaernten;Velden;;Hotel;werzers.at;@werzers;H;PRUEFEN;v4;;4738
+975;10;Kärnten;M75;Seeschloessl Velden;Kaernten;Velden am Woerthersee;;Hotel;seeschloessl.at;@seeschloesslvelden;H;PRUEFEN;v4;;4738
+976;10;Kärnten;M355;Beautyderm;Kaernten;Velden am Woerthersee;;Beauty;beautyderm.at;@beautyderm;M;PRUEFEN;v4;;4738
+977;10;Kärnten;X14;Falkensteiner Schlosshotel Velden;Kaernten;Velden am Woerthersee;;Hotel+Spa;falkensteiner.com/schlosshotel-velden;;H;NEU;v4;;4738
+978;10;Kärnten;K41;Lanique Aesthetics;Kaernten;Velden am Woerthersee;;Beauty;lanique.at;;H;NEU;v4;;4738
+979;10;Kärnten;V5S079;Nissi Nails;Kaernten;St. Kathrein;;Nagelstudio;nissi-nails.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Preise mittel;4743
+980;10;Kärnten;M81;Original FX Mayr;Kaernten;Dellach am Woerthersee;;Med-Spa;original-mayr.com;@originalfxmayr;H;PRUEFEN;v4;;4751
+981;10;Kärnten;M80;Vivamayr Maria Woerth;Kaernten;Maria Woerth;;Med-Spa;vivamayr.com;@vivamayr;H;PRUEFEN;v4;;4754
+982;10;Kärnten;M449;Hotel Linde Maria Woerth;Kaernten;Maria Woerth;;Hotel;hotel-linde.at;;N;PRUEFEN;v4;;4754
+983;10;Kärnten;M447;Aenea Lake Retreat;Kaernten;Reifnitz;;Hotel;aenea.at;@aenea_woerthersee;H;PRUEFEN;v4;;4755
+984;10;Kärnten;V5H101;Strandhotel Kärntnerhof;Kaernten;Pörtschach am Wörthersee;Hauptstraße 217, 9210 Pörtschach am Wörthersee;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4758
+985;10;Kärnten;V5H096;Lakes Apartment by Interhome;Kaernten;Pörtschach am Wörthersee;9210 Pörtschach am Wörthersee;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4758
+986;10;Kärnten;M76;Hotel Schloss Seefels;Kaernten;Poertschach;;Hotel+Spa;seefels.at;@schlossseefels;H;PRUEFEN;v4;;4759
+987;10;Kärnten;M77;Werzers Hotel Resort;Kaernten;Poertschach;;Hotel+Spa;werzers.at;@werzers;H;PRUEFEN;v4;;4759
+988;10;Kärnten;M396;Seehotel Dr Jilly;Kaernten;Poertschach;;Hotel;jilly.at;;M;PRUEFEN;v4;;4759
+989;10;Kärnten;M399;Balance Das 4 Elemente Spa & Golf Hotel;Kaernten;Poertschach;;Hotel+Spa;balancehotel.at;;N;PRUEFEN;v4;;4759
+990;10;Kärnten;V5S065;Friseur Isi;Kaernten;Pörtschach am Wörthersee;;Friseur;friseur-isi.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;4760
+991;10;Kärnten;V5H113;Werzers Seehotel Wallerwirt;Kaernten;Techelsberg;Töschling 96, 9212 Techelsberg;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4766
+992;10;Kärnten;V5H103;Bergidylle Winkler;Kaernten;Steindorf am Ossiacher See;Ossiachberg 22, 9552 Steindorf am Ossiacher See;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4778
+993;10;Kärnten;V5H108;Hotel SeeRose;Kaernten;Bodensdorf;Fischerweg 7, 9551 Bodensdorf;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4782
+994;10;Kärnten;V5H107;Seehotel Urban;Kaernten;Bodensdorf;Sankt-Urban-Weg 16, 9551 Bodensdorf;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4782
+995;10;Kärnten;V5H099;Maris Luxury Chalet Gerlitzen;Kaernten;Bodensdorf;Gerlitzenstraße 80, 9551 Bodensdorf;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4782
+996;10;Kärnten;V5H128;SeeZeit am Ossiacher See;Kaernten;Bodensdorf;Helmut-Wobisch-Weg 51, 9551 Bodensdorf;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4782
+997;10;Kärnten;M537;Mountain Resort Feuerberg;Kaernten;Bodensdorf Gerlitzen;;Hotel+Spa;feuerberg.at;@feuerberg_mountain_resort;H;PRUEFEN;v4;;4783
+998;10;Kärnten;V5H105;Unterkircher Chalet;Kaernten;Arriach;Oberwöllan 3, 9543 Arriach;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4794
+999;10;Kärnten;V5H116;Landhotel Lindenhof;Kaernten;Feld am See;Kirchenplatz 2, 9544 Feld am See;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4809
+1000;10;Kärnten;M394;Das Ronacher Therme & Spa Resort;Kaernten;Bad Kleinkirchheim;;Hotel+Spa;ronacher.com;@dasronacher;H;PRUEFEN;v4;;4816
+1001;10;Kärnten;M395;Thermenwelt Hotel Pulverer;Kaernten;Bad Kleinkirchheim;;Hotel+Spa;pulverer.at;@thermenwelthotelpulverer;H;PRUEFEN;v4;;4816
+1002;10;Kärnten;M450;Gut Trattlerhof & Chalets;Kaernten;Bad Kleinkirchheim;;Hotel+Spa;trattlerhof.at;@guttrattlerhof;H;PRUEFEN;v4;;4816
+1003;10;Kärnten;M451;Hotel Praegant;Kaernten;Bad Kleinkirchheim;;Hotel+Spa;praegant.at;@hotelpraegant;M;PRUEFEN;v4;;4816
+1004;10;Kärnten;M568;Ortners Eschenhof;Kaernten;Bad Kleinkirchheim;;Hotel+Spa;eschenhof.at;;M;PRUEFEN;v4;;4816
+1005;10;Kärnten;V5H111;Knappengut Appartements;Kaernten;Bad Kleinkirchheim;Wasserbrunnenweg 5, 9546 Bad Kleinkirchheim;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4821
+1006;10;Kärnten;V5H127;Falkert Lodge Alpine Escape;Kaernten;Falkertsee;Falkertsee 81, 9564 Falkertsee;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4827
+1007;10;Kärnten;M78;Hotel Hochschober;Kaernten;Turracher Hoehe;;Hotel+Spa;hochschober.com;@hotelhochschober;H;PRUEFEN;v4;;4837
+1008;10;Kärnten;M487;Romantik Seehotel Jaegerwirt;Steiermark;Turracher Hoehe;;Hotel+Spa;seehotel-jaegerwirt.at;@seehoteljaegerwirt;H;PRUEFEN;v4;;4837
+1009;10;Kärnten;V5H131;MarktlAlm Turracher Höhe;Steiermark;Turracher Höhe;Turracherhöhe 500, 8864 Turracher Höhe;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);PLZ 8864 = steirische Seite der Turracher Höhe;4837
+1010;10;Kärnten;V5H102;Tomtegl-Bergchalet No. 13;Kaernten;Hochrindl;Tomteglweg 1, 9571 Hochrindl;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4852
+1011;10;Kärnten;V5S080;All in One Kosmetik;Kaernten;Sirnitz;;Kosmetik;all-in-one-kosmetik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4861
+1012;10;Kärnten;V5H094;Forsthaus Gradisch;Kaernten;Feldkirchen in Kärnten;Gradisch 5, 9560 Feldkirchen in Kärnten;Hotel;;;M;NEU_v5;Hotelliste (von dir);;4875
+1013;10;Kärnten;V5S072;Heidi Roth Kosmetik;Kaernten;Feldkirchen in Kärnten;;Kosmetik;heidi-roth.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4877
+1014;10;Kärnten;V5S053;Intercoiffure Grabnegger;Kaernten;Feldkirchen in Kärnten;;Friseur;grabnegger.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Website blockiert automatische Abrufe;4877
+1015;10;Kärnten;V5H095;Hochleben-Chalets am Erlebnisbauernhof Steinerhof;Kaernten;Liebenfels;Pflausach 8, 9556 Liebenfels;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4893
+1016;10;Kärnten;V5S071;Schönheitssalon Jäger;Kaernten;St. Veit an der Glan;;Kosmetik;schoenheitssalonjaeger.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4905
+1017;10;Kärnten;V5S091;MBA – Medical Beauty & Academy;Kaernten;St. Veit an der Glan;;Medizinische Kosmetik;melanie-engelmann.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4905
+1018;10;Kärnten;V5H093;Modern Luxury Villa (max. 12 Personen);Kaernten;Klagenfurt;Mölltalweg 31, 9061 Klagenfurt;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4923
+1019;10;Kärnten;V5S086;CNS cosmetics;Kaernten;Klagenfurt;;Nagelstudio;nagelkosmetik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;4932
+1020;10;Kärnten;V5S090;Kosmetik Matré;Kaernten;Klagenfurt;;Kosmetik;kosmetik-matre.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;4932
+1021;10;Kärnten;V5S084;Kosmetik Studio Christiane;Kaernten;Klagenfurt;;Kosmetik;christiane-kosmetik.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;4932
+1022;10;Kärnten;V5S088;La Vie Belle;Kaernten;Klagenfurt;;Kosmetik;laviebelle.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;4932
+1023;10;Kärnten;V5S083;Lashes Deluxe;Kaernten;Klagenfurt;;Wimpernstudio;lashesdeluxe.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4932
+1024;10;Kärnten;V5S087;Nägel mit Köpfchen;Kaernten;Klagenfurt;;Nagelstudio;naegelmitkoepfchen.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;4932
+1025;10;Kärnten;V5S073;ROM Cosmetics;Kaernten;Klagenfurt;;Kosmetik;rom-cosmetics.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4932
+1026;10;Kärnten;V5S085;Silvia Jann Kosmetik;Kaernten;Klagenfurt;;Kosmetik;beauty-silvia.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4932
+1027;10;Kärnten;V5S077;Studio Stojana;Kaernten;Klagenfurt;;PMU;permanentmakeup-stojana.com;;H;NEU_v5;Luxusliste Friseur & Beauty;;4932
+1028;10;Kärnten;V5S063;Belle Vie;Kaernten;Klagenfurt;;Friseur;bellevie.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4932
+1029;10;Kärnten;V5S068;Coiffeur Adele;Kaernten;Klagenfurt;;Friseur;coiffeur-adele.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;4932
+1030;10;Kärnten;V5S067;Coiffeur Messier;Kaernten;Klagenfurt;;Friseur;messier.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;4932
+1031;10;Kärnten;V5S054;Glamour Hair;Kaernten;Klagenfurt;;Friseur;glamour-hair.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4932
+1032;10;Kärnten;V5S066;Hairstyling Haarscharf;Kaernten;Klagenfurt;;Friseur;hairstyling-haarscharf.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;4932
+1033;10;Kärnten;V5S059;Jasmin Winkler;Kaernten;Klagenfurt;;Friseur + PMU;jasminwinkler.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4932
+1034;10;Kärnten;V5S061;Likar Friseure;Kaernten;Klagenfurt;;Friseur;likarfriseure.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4932
+1035;10;Kärnten;M456;Omnimed Klagenfurt Aesthetik;Kaernten;Klagenfurt;;Aesthetik;omnimed.at;;N;PRUEFEN;v4;;4933
+1036;10;Kärnten;K2;Institut Fercher;Kaernten;Klagenfurt;;Beauty;institut-fercher.at;;H;NEU;v4;;4933
+1037;10;Kärnten;K94;Dr. Elke Janig – Dermatologie & Ästhetik;Kaernten;Klagenfurt;;Aesthetik;janig-derma.at;;H;NEU;v4;;4933
+1038;10;Kärnten;S13;Dr.med. Peter Durnig;Kaernten;Klagenfurt;;Aesthetik;durnig.at;;H;NEU;v4;;4933
+1039;10;Kärnten;S3;Dr.med. Werner Arthofer;Kaernten;Klagenfurt;;Aesthetik;dr-arthofer.at;;H;NEU;v4;;4933
+1040;10;Kärnten;S58;Prim. Univ. Prof. Dr. Matthias Rab FEBOPRAS;Kaernten;Klagenfurt;;Aesthetik;rab-plast.at;;H;NEU;v4;;4933
+1041;10;Kärnten;S79;Univ.Doz.Dr.med. Barbara Zink;Kaernten;Klagenfurt;;Aesthetik;drzink.at;;H;NEU;v4;;4933
+1042;10;Kärnten;K84;Intercoiffeur Martina Glaser;Kaernten;Klagenfurt;;Friseur;martina-glaser.at;;H;NEU;v4;;4933
+1043;10;Kärnten;I9;Intercoiffure Unistyle;Kaernten;Klagenfurt;;Friseur;unistyle.at;;H;NEU;v4;;4933
+1044;10;Kärnten;I8;Intercoiffure Welle;Kaernten;Klagenfurt;;Friseur;welle.co.at;;H;NEU;v4;;4933
+1045;10;Kärnten;K86;Kuss & Kuss Frisuren;Kaernten;Klagenfurt;;Friseur;kuss-friseure.at;;H;NEU;v4;;4933
+1046;10;Kärnten;K65;Schweigreiter Friseure;Kaernten;Klagenfurt;;Friseur;schweigreiter-friseure.at;;H;NEU;v4;;4933
+1047;10;Kärnten;V5S082;Permanent Make-up Praxis;Kaernten;Ebenthal in Kärnten;;PMU;permanentmakeup-praxis.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4943
+1048;10;Kärnten;V5S057;Coiffeur Karin;Kaernten;Grafenstein;;Friseur;coiffeur-karin.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4951
+1049;10;Kärnten;V5H117;Seewirt Apartments Klopein;Kaernten;Klopein;9122 Klopein;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;4962
+1050;10;Kärnten;V5S052;Haare von Assel;Kaernten;Eberndorf;;Friseur;haarevonassel.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;4972
+1051;10;Kärnten;V5H104;Klippitz Resort;Kaernten;Klippitztörl;Kliening 371, 9462 Klippitztörl;Hotel;;;M;NEU_v5;Hotelliste (von dir);;5023
+1052;10;Kärnten;V5H125;Almhütten Skorianz;Kaernten;Klippitztörl;Kliening 393, 9462 Klippitztörl;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;5023
+1053;10;Kärnten;V5H129;MoselebauerAlm;Kaernten;Klippitztörl;Kliening 241, 9462 Klippitztörl;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;5023
+1054;10;Kärnten;V5H121;The Lodges am Klippitztörl;Kaernten;Klippitztörl;Kliening 391, 9462 Klippitztörl;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;5023
+1055;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5H001;ROHO MURAU Hotel Rosenhof Murau;Steiermark;Murau;Roseggerstraße 9, 8850 Murau;Hotel;;;M;NEU_v5;Hotelliste (von dir);;5079
+1056;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M265;Schloss Gabelhofen;Steiermark;Fohnsdorf;;Hotel;gabelhofen.at;@schlossgabelhofen;M;PRUEFEN;v4;;5131
+1057;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M267;Hotel Steirerschloessl;Steiermark;Zeltweg;;Hotel;steirerschloessl.at;@steirerschloessl;M;PRUEFEN;v4;;5139
+1058;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M266;GSchloessl Murtal;Steiermark;Grosslobming;;Hotel;tauroa.at;@gschloesslmurtal;M;PRUEFEN;v4;;5142
+1059;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5S234;In coiffeur Leoben (Christiane Größing);Steiermark;Leoben;;Friseur;;;N;NEU_v5;Luxusliste Friseur & Beauty;;5187
+1060;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5H004;Hotel und Therme NOVA;Steiermark;Köflach;An der Quelle 1, 8580 Köflach;Hotel;;;M;NEU_v5;Hotelliste (von dir);;5238
+1061;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5H016;"Ein JUWEL ""zum-Auerhahn""";Steiermark;Modriach;Modriach 102, 8583 Modriach;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;5251
+1062;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5S076;Laser Now Wolfsberg;Kaernten;Wolfsberg;;Laser + Kosmetik;lasernow.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;5279
+1063;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5S060;Frisur Pur;Kaernten;Wolfsberg;;Friseur;frisur-pur.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;5279
+1064;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;S46;Dr. med. Peter Mallinger;Kaernten;Wolfsberg;;Aesthetik;doc-mallinger.com;;H;NEU;v4;;5279
+1065;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5H120;1A Chalet Koralpe 70;Kaernten;Hartelsberg;Hartelsberg 70, 9431 Hartelsberg;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;5288
+1066;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5S051;Street Glamour;Kaernten;St. Andrä im Lavanttal;;Friseur;street-glamour.at;;H;NEU_v5;Luxusliste Friseur & Beauty;in v4 gestrichen (kein Webauftritt), jetzt Website gefunden;5297
+1067;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5S092;Beauty Diamonds;Kaernten;St. Paul im Lavanttal;;Kosmetik;beautydiamonds.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Beleg dünn;5306
+1068;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5H123;Lakeside Petzen Glamping;Kaernten;Feistritz ob Bleiburg;Pirkdorf 29, 9143 Feistritz ob Bleiburg;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;5331
+1069;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5S078;Indigo Nails;Kaernten;Neuhaus;;Nagelstudio;indigonails.at;;H;NEU_v5;Luxusliste Friseur & Beauty;;5348
+1070;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5S069;infinity hairpower;Kaernten;Lavamünd und Wolfsberg;;Friseur;deinfriseur.at;;H;NEU_v5;Luxusliste Friseur & Beauty;Preise mittel;5355
+1071;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5H106;Brandlalm Chalets;Kaernten;Gundisch;Gundisch-Nord, 9423 Gundisch;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;5365
+1072;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5H005;Boutiquehotel DAS ZEITWERT;Steiermark;Deutschlandsberg;Hollenegg 10, 8530 Deutschlandsberg;Hotel;;;M;NEU_v5;Hotelliste (von dir);;5397
+1073;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5H015;Ferienhaus am Weinberg Krast;Steiermark;Oberhaag;Krast 33, 8455 Oberhaag;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;5421
+1074;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M379;Wurzenberg Panoramalodges;Steiermark;Leutschach;;Hotel;wurzenberg.at;@wurzenberg;M;PRUEFEN;v4;;5436
+1075;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M488;Landgut am Poessnitzberg;Steiermark;Leutschach;;Hotel+Weingut;poessnitzberg.at;;M;PRUEFEN;v4;;5436
+1076;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M380;Mahorko Weingut & Suiten;Steiermark;Glanz an der Weinstrasse;;Hotel+Weingut;mahorko.at;;N;PRUEFEN;v4;;5440
+1077;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M214;Weingut Gross;Steiermark;Ratsch an der Weinstrasse;;Weingut;gross.at;@weingutgross;H;PRUEFEN;v4;;5448
+1078;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M381;Ratscher Landhaus;Steiermark;Ratsch an der Weinstrasse;;Hotel+Spa;ratscher-landhaus.at;@ratscherlandhaus;H;PRUEFEN;v4;;5448
+1079;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5H007;Weinrefugium Brolli;Steiermark;Gamlitz;Eckberg 107, 8462 Gamlitz;Hotel;;;M;NEU_v5;Hotelliste (von dir);;5449
+1080;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M212;Weingut Erwin Sabathi;Steiermark;Poessnitz;;Weingut;sabathi.com;@erwinsabathi;H;PRUEFEN;v4;;5451
+1081;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M170;Sattlerhof Weingut & Hotel;Steiermark;Gamlitz;;Hotel;sattlerhof.at;@sattlerhof;M;PRUEFEN;v4;;5454
+1082;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M213;Weingut Hannes Sabathi;Steiermark;Gamlitz;;Weingut;hannessabathi.at;@hannessabathi;M;PRUEFEN;v4;;5454
+1083;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M215;Weingut Lackner-Tinnacher;Steiermark;Gamlitz;;Weingut;tinnacher.at;@lacknertinnacher;H;PRUEFEN;v4;;5454
+1084;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M217b;Weingut Skoff Original;Steiermark;Gamlitz;;Weingut;skofforiginal.com;@skofforiginal;M;PRUEFEN;v4;;5454
+1085;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M73;Loisium Wine & Spa Suedsteiermark;Steiermark;Ehrenhausen;;Hotel+Spa;loisium.com;@loisium;H;PRUEFEN;v4;;5459
+1086;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M210;Weingut Maitz Winzerwohnungen;Steiermark;Ehrenhausen;;Weingut+Hotel;weingut-maitz.at;@weingutmaitz;M;PRUEFEN;v4;;5459
+1087;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M171;Weingut Polz;Steiermark;Spielfeld;;Weingut;polz.co.at;@weingutpolz;M;PRUEFEN;v4;;5463
+1088;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M211;Weingut Tement;Steiermark;Berghausen;;Weingut;tement.at;@weinguttement;H;PRUEFEN;v4;;5469
+1089;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M218;Weingut Tscheppe;Steiermark;Berghausen;;Weingut;weingut-tscheppe.at;@weinguttscheppe;N;PRUEFEN;v4;;5469
+1090;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M325;Dr Luidold Ordination fuer Aesthetik;Steiermark;Leibnitz;;Aesthetik;dr-luidold.at;@drluidold;M;PRUEFEN;v4;;5479
+1091;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5H011;Das Dietrich - Landhaus 64;Steiermark;Leibnitz;Am Sonnenhang 64, 8430 Leibnitz;Hotel;;;M;NEU_v5;Hotelliste (von dir);;5480
+1092;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M216b;Weingut Wohlmuth;Steiermark;Kitzeck im Sausal;;Weingut;wohlmuth.at;@weingutwohlmuth;H;PRUEFEN;v4;;5492
+1093;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M219;Weingut Jaunegg;Steiermark;Kitzeck im Sausal;;Weingut;jaunegg.at;@weingutjaunegg;N;PRUEFEN;v4;;5492
+1094;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M220;Weingut Pichler-Schober;Steiermark;Kitzeck im Sausal;;Weingut;pichler-schober.at;@pichlerschober;N;PRUEFEN;v4;;5492
+1095;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M505;Das Kappel wein.gut.hotel;Steiermark;Kitzeck im Sausal;;Hotel+Spa;daskappel.at;@daskappel;H;PRUEFEN;v4;;5492
+1096;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5H014;Biochalet Haus 2;Steiermark;Sausal;Sausal 230, 8443 Sausal;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;5492
+1097;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;M536;Weingartenhotel Harkamp;Steiermark;St Nikolai im Sausal;;Hotel+Weingut;harkamp.at;@weingut_harkamp;H;PRUEFEN;v4;;5500
+1098;11;Lavanttal, Murtal, West- & Südsteiermark → zurück nach Graz;V5H017;KRISTOMI Weinbergvillen;Steiermark;Oberburgstall;Flamberg 92, 8505 Oberburgstall;Chalet/Apartment;;;M;NEU_v5;Hotelliste (von dir);;5504
