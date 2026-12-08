@@ -1,1238 +1,1575 @@
 # Lunora – Broschüren-Skripte je Nische
 
-Skript-Entwurf v1 · Stand 8. Dezember 2026 · 9 Nischen · je 4 Seiten
+Entwurf v2 · Stand 8. Dezember 2026 · 9 Nischen · je 4 Broschüren-Seiten
 
-Aufbau: Seite 1–2 Vorteile, Seite 3 Fallbeispiel als Comic (6 Panels), Seite 4 Ergebnis, Psychologie, Angebot.
-[Eckige Klammern] = Platzhalter. Alle Zahlen im Fallbeispiel sind Beispielwerte.
+Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschreibt, was gezeichnet werden soll. [Eckige Klammern] = Platzhalter.
+
+## Leitfaden: Warum die Texte so geschrieben sind
+
+| Prinzip | Quelle | Wo |
+|---|---|---|
+| Persönliche Einladung, Vorab-Einstimmung | Cialdini (Pre-Suasion, Sympathie) | S. 1: Kicker „Persönliche Einladung“ und ehrlicher, konkreter Grund, warum genau dieser Betrieb |
+| Zugehörigkeit (Unity) | Cialdini | „Club der besten Adressen“, „Gründungspartner“, Plakette „Handverlesen“ |
+| Mit dem Warum beginnen | Sinek (Golden Circle) | S. 1: „Wir glauben: Die besten Adressen sollten nicht mit Rabatten kämpfen müssen …“ |
+| Kunde als Held, Problem als Gegner, klarer Plan | Miller (StoryBrand) | S. 1: „Kennen Sie das?“ · S. 2: „So einfach sind Sie dabei“ in 3 Schritten |
+| Beim bekannten Problem abholen | Schwartz (Bewusstseinsstufen) | Die Betriebe kennen ihr Problem (leere Termine, Rabattkunden) – darum Problem vor Lösung |
+| Wert-Gleichung | Hormozi ($100M Offers) | Überschrift = Traumergebnis · Studien und Garantien = Wahrscheinlichkeit · „15 Minuten, 30 Sekunden“ = wenig Aufwand und Zeit |
+| Wert-Stapel und Preisanker | Hormozi; Kahneman & Tversky (Anker) | S. 2: Gründungspaket mit Gesamtwert → „Ihr Preis: 0 €“ · Hotels: Portal-Vergleich 12–20 % |
+| Risikoumkehr durch Garantien | Hormozi | S. 2: „Das Risiko liegt bei uns“ · S. 4: „Im schlechtesten Fall … nichts bezahlt“ |
+| Null-Preis-Effekt | Shampanier, Mazar & Ariely (2007) | „0 € Fixkosten“ · Bonus „gratis“ statt Rabatt |
+| Verlustaversion | Kahneman & Tversky | „Das Geld ist weg“ · Leerstands-Rechnung · P.S.: „danach nicht mehr“ |
+| Echte Knappheit | Cialdini; Greene (Gesetz 16) | Höchstens 3 pro Bereich und Bezirk · „[X] von 3 Plätzen frei“ – nur, wenn es stimmt (UWG) |
+| Autorität durch Belege | Cialdini; Nunes & Drèze (2006); Kivetz u. a. (2006) | „34 % statt 19 %“ (Vorsprung-Effekt) · „je näher die Belohnung, desto öfter kommen sie“ (Zielgradient) |
+| Einfachheit und richtiger Moment | Fogg (B = MAP) | 15 Minuten Einrichtung, 30 Sekunden Scan · im Comic: Anstoß genau beim „Pass voll“ |
+| Etwas zum Herzeigen | Berger (STEPPS: Social Currency) | Plakette „Handverlesen von Lunora“ · „nur für Onyx sichtbar“ |
+| Umdeuten | Sutherland (Alchemy) | Bonus statt Rabatt · Nebensaison als Privileg · Stufe als Signal, das man nicht fälschen kann |
+| Einwände vorwegnehmen | Voss (Accusation Audit) | S. 3: „Sie fragen sich vielleicht …“ – wir sprechen die Bedenken aus, bevor sie kommen |
+| Frage, bei der „Nein“ Zustimmung heißt | Voss (No-oriented Questions) | S. 4: „Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen …?“ |
+| Erst geben, dann fragen | Cialdini (Reziprozität) | S. 4: Leerstands-Rechnung als Geschenk – auch ohne Zusage |
+| „Sie entscheiden“ | But-you-are-free-Technik (Meta-Analyse 2020: mittlerer Effekt) | S. 4: „Ob Sie dabei sind, entscheiden natürlich Sie.“ |
+| Selbst gestalten bindet | Norton, Mochon & Ariely (IKEA-Effekt); Cialdini (Commitment) | S. 2: „Ihr Angebot – Sie bestimmen“: Bonus, Punkte und Stufe legt der Betrieb selbst fest |
+| Souverän auftreten | Greene (Gesetz 34) | Selbstbewusster Ton, Auswahl statt Bitte: „Wir nehmen höchstens 3 pro Bezirk“ |
 
 ---
 
-# Lunora – Broschüre Friseur
-*Für Friseursalons · Skript-Entwurf v1 · Stand 8. Dezember 2026*
+# Lunora – Broschüren-Skript Friseur
 
 ## Seite 1 – Vorteile
 
-**Kicker:** Lunora · Für Friseursalons  ·  **Tagline:** Curated with Intention
+**Kicker:** Lunora · Persönliche Einladung für Friseursalons
 
-### Neue Stammkundinnen, die den vollen Preis zahlen.
+**Persönliche Zeile:** Für [Name des Betriebs] – weil [ehrlicher, konkreter Grund, z. B. „Ihre Balayage-Arbeiten gehören zu den besten in Graz“].
 
-Lunora bringt Ihnen Kundinnen, die regelmäßig für Beauty und Wellness zahlen – und Sie zahlen nur, wenn sie wirklich bei Ihnen waren.
+**Überschrift:** **Ihre Stammkundinnen buchen mehr. Neue kommen dazu – und bleiben.**
 
-Lunora ist der Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs – handverlesen.
+**Unterzeile:** Lunora bringt Ihnen Frauen, die regelmäßig in sich investieren. Einrichtung in 15 Minuten, ein Scan dauert 30 Sekunden – und Sie zahlen erst, wenn wir liefern.
 
-**Ihr größter Vorteil – Stammkundinnen statt Schnäppchenjägerinnen**
+**Unser Warum:** Wir glauben: Die besten Adressen sollten nicht mit Rabatten um Kundschaft kämpfen müssen. Wer Qualität liefert, verdient Stammgäste – keine Schnäppchenjäger. Darum gibt es Lunora: den Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs.
 
-Rabattportale bringen Gäste, die beim nächsten Rabatt weiterziehen. Lunora belohnt das Wiederkommen: Kommt eine neue Kundin innerhalb von 60 Tagen ein zweites Mal, bekommt sie 10 % in Punkten zurück – bezahlt von Lunora, nicht von Ihnen. Und an ihrer Stufe sehen Sie schon bei der Anfrage, wie viel sie regelmäßig in sich investiert.
+**Kennen Sie das?:**
+- Neue Kundinnen kommen über Aktionen – und ziehen beim nächsten Rabatt weiter.
+- Ihre Stammkundinnen buchen seit Jahren dasselbe: Farbe, Schnitt, fertig.
+- Werbung kostet jeden Monat – egal, ob jemand kommt.
 
-**Was Lunora Ihnen bringt**
+**Lunora macht zwei Dinge für Sie:**
+1. **Ihre Stammkundinnen buchen mehr** – Lunora zeigt ihnen, welches Extra sie zur nächsten Stufe bringt: Pflege-Treatment, Glossing, Styling. Sie kaufen mehr – ohne einen Cent Rabatt.
+2. **Neue Kundinnen kommen über Punkte** – Mitglieder lösen ihre Punkte bei Ihnen für ein Upgrade ein, das Sie festlegen – und buchen danach die größere Leistung zum vollen Preis.
 
-1. **Erst liefern, dann kassieren** – Keine Fixkosten, keine Einrichtungsgebühr, monatlich kündbar. Auf Ihre Stammkundinnen zahlen Sie 0 %, bis wir Ihnen 10 neue gebracht haben.
-2. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie die Neukunden-Provision – egal, wo sie sich anmeldet.
-3. **Sie verdienen mit, wenn sie woanders bucht** – Meldet sich eine Kundin über Ihren QR-Code an, bekommen Sie 2 % von allem, was sie als neue Kundin bei anderen Partnern ausgibt – Hotel, Kosmetik, Day-Spa.
-4. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen selbst, welchen Bonus es für Punkte gibt – etwa Pflege-Treatment oder Kopfmassage – und wie viele Punkte er kostet.
-5. **Ein Treueprogramm, das Sie nicht bauen müssen** – Punkte, Stufen und Karte im Wallet gibt es fertig. Kundinnen kommen öfter, weil jeder Termin sie der nächsten Stufe näher bringt.
-6. **Leere Termine füllen** – Freie Slots am Dienstagvormittag geben Sie als Last-Minute-Termin frei – zuerst für Seide- und Onyx-Mitglieder.
-7. **Kein Aufwand** – Wir richten alles in 15 Minuten vor Ort ein. Ihr Team scannt nur einen Code – 30 Sekunden pro Kundin.
-8. **Exklusiv in Ihrem Bezirk** – Höchstens 3 Salons pro Bezirk. Ihre Konkurrenz ums Eck ist nicht automatisch dabei.
+**Warum Lunora funktioniert:**
+1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre Stammkundinnen 0 %, bis wir Ihnen 10 neue Kundinnen gebracht haben. 12 % nur auf neue Kundinnen – und nur 12 Monate lang.
+2. **Leere Termine füllen** – Freie Slots am Dienstagvormittag geben Sie als Last-Minute-Termin frei – nur für die Stufen, die Sie wählen.
+3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Glossing, Kopfmassage, Pflege-Treatment – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
+4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
+5. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
+6. **Handverlesen – mit Plakette** – Höchstens 3 Salons pro Bezirk. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kundinnen: Hier sind Sie bei den Besten.
 
-> Bild-Platzhalter: Salon-Atmosphäre: Kundin im Spiegel nach dem Färben, Lunora-Karte im Wallet am Handy daneben.
+**Tagline:** Curated with Intention
 
-## Seite 2 – So funktioniert es
+**Bild (später):** Salon-Atmosphäre: Kundin im Spiegel nach dem Färben, Lunora-Karte im Wallet am Handy daneben.
 
-1. **Bezahlen** – Das Mitglied zahlt bei Ihnen ganz normal – Ihre Kassa, Ihre Preise.
-2. **Scannen** – Ihr Team scannt den Lunora-Code mit Handy oder Tablet. Dauert 30 Sekunden.
-3. **Sammeln** – Das Mitglied bekommt Punkte und steigt in der Stufe: Sand, Travertin, Marmor, Onyx.
-4. **Einlösen** – Punkte werden bei Partnern eingelöst – für einen Bonus, den jeder Partner selbst festlegt.
+## Seite 2 – Ihr Angebot
 
-**Ihre Konditionen**
+**Überschrift:** **So einfach sind Sie dabei**
+
+**3 Schritte:**
+1. **15 Minuten bei Ihnen** – Wir kommen vorbei und richten Profil, Fotos und Scan ein. Ihren Profil-Entwurf bringen wir schon mit.
+2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
+3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
+
+**Für Ihre Kundinnen:** So funktioniert es für Ihre Kundinnen: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+
+**Ihre Konditionen:**
 
 | | |
 |---|---|
-| Fixkosten & Einrichtung | keine – wir richten alles in 15 Minuten bei Ihnen ein |
+| Fixkosten & Einrichtung | 0 € – wir richten alles in 15 Minuten ein |
 | Laufzeit | monatlich kündbar |
-| Ihre Stammgäste | 0 %, bis wir Ihnen 10 neue Gäste gebracht haben – danach 3 % |
-| Neue Gäste über Lunora | 12 %, nur in den ersten 12 Monaten – danach 3 % |
-| Kund:innen von vor Lunora | nie 12 % – egal, wo sie sich angemeldet haben |
-| Netzwerk-Provision | +2 % für Sie, wenn Ihre Kund:innen bei anderen Partnern neu buchen |
+| Ihre Stammkundinnen | 0 %, bis wir Ihnen 10 neue Kundinnen gebracht haben – danach 3 % |
+| Neue Kundinnen über Lunora | 12 %, nur in den ersten 12 Monaten – danach 3 % |
+| Kundinnen von vor Lunora | nie 12 % – egal, wo sie sich anmelden |
+| Netzwerk-Provision | +2 % für Sie, wenn Ihre Kundinnen bei anderen Partnern neu buchen |
 | Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
 
-**Unsere Garantien**
-
-- **Erst-liefern-dann-kassieren-Garantie** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben.
-- **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie die Neukunden-Provision.
-- **Wohlfühl-Garantie** – War ein erster Besuch nicht gut, bekommt das Mitglied 10 € Guthaben – von Lunora, nicht von Ihnen.
-- **Gäste-Garantie (optional)** – Marketing-Pool 350 €/Monat: [10] neue Gäste in 60 Tagen – sonst nächster Monat gratis.
-
-**Rabatt oder Bonus – Sie entscheiden**
-
-- Rabatt: Balayage 196 € statt 245 € (−20 %) – Die Kundin merkt sich 196 €. Beim nächsten Mal wirken 245 € teuer.
-- Bonus (Empfehlung): Balayage 245 € + Pflege-Treatment gratis (Wert 35 €) – Die Kundin merkt sich 245 € – und lernt Ihre Pflege kennen.
-- Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest.
-
-**Gründungsplätze.** 25 Partner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer, bekommen die Plakette „Handverlesen von Lunora“, bevorzugte Platzierung und den ersten Creator-Besuch mit Video gratis. In [Bezirk] sind für [Bereich] noch [X] von 3 Plätzen frei.
-
-*Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.*
-
-> Bild-Platzhalter: Ablauf in 4 Icons (Bezahlen, Scannen, Sammeln, Einlösen) und die vier Stufen-Steine Sand, Travertin, Marmor, Onyx.
-
-## Seite 3 – Fallbeispiel als Comic: Die neue Kundin, die geblieben ist
-
-*Julia, 34, Marketingleiterin, neu in Graz · Stufe Marmor  |  Ihr Salon: Coloristen-Salon in Graz-Geidorf*
-
-**Ausgangslage:** Dienstag- und Mittwochvormittag hat Ihr Salon Lücken. Instagram-Werbung bringt Klicks, aber kaum Kundinnen, die ein zweites Mal kommen.
-
-*Comic-Stil: Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.*
-
-**Panel 1 – Montag, 20:14**
-- Bild: Julia auf dem Sofa zwischen Umzugskartons, Handy in der Hand.
-- Text: Julia ist neu in Graz und sucht eine Coloristin. In Lunora filtert sie: Balayage · Geidorf.
-- Sprechblase: Gedanke: „Bitte nicht wieder ein Glücksspiel.“
-
-**Panel 2 – Montag, 20:16**
-- Bild: Handy-Screen: Ihr Salon mit Plakette „Handverlesen von Lunora“ und „Willkommens-Upgrade: Pflege-Treatment gratis“.
-- Text: Handverlesen, echte Bewertungen, ein Geschenk beim ersten Besuch. Sie fragt Mittwoch 10:00 an.
-- Sprechblase: Julia: „Mittwoch, 10 Uhr – passt!“
-
-**Panel 3 – Dienstag**
-- Bild: Rezeption im Salon, Tablet zeigt die Anfrage „Julia · Marmor“.
-- Text: Ihr Team sieht die Anfrage – und die Stufe Marmor: eine Kundin, die regelmäßig in sich investiert.
-- Sprechblase: Team: „Marmor. Die nehmen wir gern.“
-
-**Panel 4 – Mittwoch, 10:00**
-- Bild: Julia im Stuhl, die Coloristin arbeitet, Pflege-Treatment am Waschbecken.
-- Text: Balayage und Schnitt um 245 €. Scan an der Kassa: 30 Sekunden. Das Upgrade kostet Sie rund 6 € Material.
-- Sprechblase: Julia: „Genau so wollte ich es.“
-
-**Panel 5 – 7 Wochen später**
-- Bild: Handy-Nachricht neben einer Kaffeetasse: „Beim zweiten Besuch bekommst du 10 % zurück.“
-- Text: Lunora erinnert Julia. Die 10 % in Punkten zahlt Lunora – nicht Sie.
-- Sprechblase: Julia: „Na dann – gleich buchen.“
-
-**Panel 6 – Ein Jahr später**
-- Bild: Julia mit perfekten Haaren vor einem Event, auf dem Handy „Noch 180 Punkte bis Onyx“.
-- Text: Sieben Besuche, 1.715 € Umsatz. Ab jetzt zahlen Sie für Julia nur noch 3 %.
-- Sprechblase: Julia zur Freundin: „Meine Friseurin? Die beste in Graz.“
-
-## Seite 4 – Was das für Sie bedeutet
-
-**Das Ergebnis für Sie** (Beispielwerte)
+**Ihr Gründungspaket:**
 
 | | |
 |---|---|
-| Umsatz mit Julia in 12 Monaten | 1.715 € |
-| Provision 12 % (nur im 1. Jahr) | 205,80 € |
-| Ihr Upgrade beim ersten Besuch | ca. 6 € |
-| Ab dem 2. Jahr | 3 % statt 12 % |
-| Ohne Lunora | leerer Mittwochvormittag |
+| Einrichtung vor Ort, Profil mit Fotos und Texten | [490] € |
+| Creator-Besuch mit Kurzvideo für Profil und Instagram | [600] € |
+| Bevorzugte Platzierung in Ihrer Stadt, 12 Monate | [1.200] € |
+| Plakette „Handverlesen von Lunora“ und Startpaket mit QR-Aufstellern | [120] € |
+| Leerstands-Rechnung: wie viel Umsatz in Ihren freien Zeiten liegt | [250] € |
+| Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
+| Gesamtwert | [2.660] € |
 
-Sie haben nur gezahlt, weil Julia wirklich gekommen ist – keine Werbekosten vorab, kein Rabatt, kein Risiko.
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Kundinnen, die wirklich kommen.
 
-**Warum es wirkt**
+**Das Risiko liegt bei uns:**
+1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammkundinnen, bis wir Ihnen 10 neue Kundinnen gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Kundinnen in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
-1. **Ein Höhepunkt beim ersten Besuch** – Menschen erinnern sich an den besten Moment eines Erlebnisses. Das Upgrade macht den ersten Termin besonders – genau dann entscheidet sich, ob jemand wiederkommt.
-2. **Das Ziel vor Augen** – Julia sieht in der App, wie nah sie der nächsten Stufe ist. Je näher ein Ziel, desto mehr strengen wir uns an. Deshalb kommt sie öfter.
-3. **Der Preis bleibt im Kopf** – Weil es einen Bonus statt Rabatt gab, ist 245 € für Julia der normale Preis – auch beim siebten Besuch.
-4. **Weniger Risiko beim ersten Mal** – Handverlesene Auswahl, echte Bewertungen und die Wohlfühl-Garantie machen es leicht, einen neuen Salon zu probieren.
+**Rabatt oder Bonus – Sie entscheiden:**
+1. **Rabatt: Balayage 196 € statt 245 € (−20 %)** – Die Kundin merkt sich 196 €. Beim nächsten Mal wirken 245 € teuer.
+2. **Bonus (unsere Empfehlung): Balayage 245 € + Glossing gratis (Wert 35 €)** – Die Kundin merkt sich 245 € – und will das Glossing wieder.
 
-**Ihr Angebot – Sie entscheiden**
+**Hinweis darunter:** Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest. Rabatt geht auch – wir empfehlen den Bonus: Studien zeigen, dass „gratis“ stärker wirkt als ein gleich großer Preisnachlass, und Ihr Preis bleibt im Kopf.
 
-- **Willkommens-Upgrade** – Pflege-Treatment, Kopfmassage oder Glossing beim ersten Besuch
-- **Bonus für Punkte** – z. B. Event-Styling gratis zu jedem Farbtermin – für [1.500] Punkte
-- **Vorteil nach Stufe** – z. B. Onyx: Termin innerhalb von 72 Stunden
+**Ihr Angebot – Sie bestimmen:**
+1. **Mein Upgrade für Punkte** – z. B. Schnitt → Schnitt + Glossing + Kopfmassage
+2. **Punkte dafür · sichtbar ab Stufe** – z. B. 1.000 Punkte · ab Travertin
+3. **Mein Willkommens-Upgrade** – z. B. Pflege-Treatment beim ersten Besuch
 
-**Nächster Schritt:** 15 Minuten – und Sie sind dabei. Wir kommen vorbei, richten alles ein und legen mit Ihnen Ihr erstes Angebot an. [Name] · [Telefon] · [E-Mail] · [Website]
+**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
+
+## Seite 3 – Comic, Teil 1
+
+**Comic-Titel:** **Mehr Pflege, eine neue Stammkundin – kein Cent Rabatt**
+
+**Figuren:** Julia, 34, Ihre Stammkundin seit 2 Jahren · Mira, 41, Stammkundin eines Kosmetikstudios  |  Ihr Salon in Graz
+
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+
+**Reihe 1:** **Ihre Stammkundin bucht mehr – und entdeckt eine Partnerin**
+
+**Panel 1 – Farbtermin**
+- Bild: Julia im Stuhl; Tablet an der Kassa: „Mit Glossing heute erreichst du Marmor.“
+- Text: Julia kommt alle 7 Wochen zur Farbe. Heute zeigt Lunora: Mit Glossing erreicht sie Marmor. Sie bucht es dazu – und ab jetzt jedes Mal.
+- Sprechblase: Julia: „Dann gleich mit Glossing.“
+
+**Panel 2 – Vor der Hochzeit**
+- Bild: Julia vor dem Spiegel, Einladung am Kühlschrank; Handy: „Kosmetikstudio [X]: Zupfen 20 → Brow-Lifting 45 Min. · 900 Punkte“.
+- Text: Eine Hochzeit steht an. Mit ihren Punkten bekommt Julia im Kosmetikstudio ums Eck statt Zupfen ein Brow-Lifting.
+- Sprechblase: Julia: „Perfekt für die Hochzeit.“
+
+**Panel 3 – Seitdem**
+- Bild: Julia im Kosmetikstudio; Kalender „alle 6 Wochen“.
+- Text: Julia geht jetzt auch dort regelmäßig hin. Ihre Kundin hat einer Partnerin eine Stammkundin gebracht – und umgekehrt passiert dasselbe.
+- Sprechblase: Julia: „Mein neuer Fixtermin.“
+
+**Randnotiz: Darum wirkt es:** Kurz vor einem Ziel sagen Menschen leichter Ja: Kund:innen kaufen nachweislich schneller, je näher die Belohnung ist.
+
+**Sie fragen sich vielleicht …:**
+1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
+2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
+3. **„Dann zahle ich für meine eigenen Stammkundinnen.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
+4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+5. **„Meine Kundinnen gehen dann zur Konkurrenz.“** – Höchstens 3 Salons pro Bezirk. Punkte lösen Ihre Kundinnen vor allem bei Kosmetik, Spa und Hotel ein.
+6. **„Für Extras haben wir keine Zeit.“** – Sie wählen Extras, die in Ihren Ablauf passen – etwa ein Treatment während der Einwirkzeit.
+
+## Seite 4 – Comic, Teil 2 und Abschluss
+
+**Reihe 2:** **Eine neue Kundin kommt über Punkte – und bleibt**
+
+**Panel 4 – Und umgekehrt**
+- Bild: Mira auf der Liege im Kosmetikstudio; Handy: Ihr Salon „Schnitt → Schnitt + Glossing + Kopfmassage · 1.000 Punkte“.
+- Text: Mira ist seit Jahren Stammkundin im Kosmetikstudio – mit ihrem Friseur ist sie unzufrieden. In Lunora sieht sie Ihr Upgrade.
+- Sprechblase: Mira: „Glossing und Kopfmassage? Probiere ich.“
+
+**Panel 5 – Samstag, 9:00**
+- Bild: Mira bei Ihnen am Waschbecken mit Kopfmassage, entspannt.
+- Text: Mira bucht einen Schnitt zum normalen Preis – und bekommt das volle Pflege-Programm.
+- Sprechblase: Mira: „So fühlen sich meine Haare also an.“
+
+**Panel 6 – An der Kassa**
+- Bild: Mira bucht am Tablet: „Farbe + Glossing in 7 Wochen“.
+- Text: Mira wechselt zu Ihnen – Farbe mit Glossing, zum vollen Preis. Eine neue Stammkundin ohne Werbung und ohne Rabatt.
+- Sprechblase: Mira: „Ab jetzt nur noch hier.“
+
+**Randnotiz: Darum wirkt es:** Wer einmal die bessere Leistung erlebt hat, will nicht zurück. Und „gratis“ senkt die Hürde, Neues zu probieren.
+
+**Das Ergebnis für Sie:**
+
+| | |
+|---|---|
+| Julia: Glossing bei jedem Termin | +35 € × 7 = 245 € im Jahr |
+| Provision auf Julia | 0 %, bis 10 neue Gäste da sind – danach 3 % |
+| Mira: neue Stammkundin, 7 Farbtermine | ca. 1.900 € im Jahr |
+| Provision 12 % auf Mira (nur 1. Jahr) | −228 € |
+| Gutschrift für 1.000 eingelöste Punkte | +10 € |
+
+**Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihre Stammkundin gibt mehr aus, eine neue kommt dazu – ohne Werbebudget und ohne Rabatt. Bezahlt haben Sie nur für Mira, und nur im ersten Jahr 12 %.
+
+**Abschluss: Frage:** **Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?**
+
+**Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in leeren Terminen liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
+
+**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammkundinnen und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
+
+**Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
+
+**Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
+
+**P.S.:** P.S. In [Bezirk] sind für [Friseur] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Friseur] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
 
 ---
 
-# Lunora – Broschüre Beauty & Kosmetik
-*Für Kosmetik-, Nagel-, Lash- und Brow-Studios · Skript-Entwurf v1 · Stand 8. Dezember 2026*
+# Lunora – Broschüren-Skript Beauty & Kosmetik
 
 ## Seite 1 – Vorteile
 
-**Kicker:** Lunora · Für Kosmetik-, Nagel-, Lash- und Brow-Studios  ·  **Tagline:** Curated with Intention
+**Kicker:** Lunora · Persönliche Einladung für Kosmetik-, Nagel-, Lash- und Brow-Studios
 
-### Volle Kalender – auch am Dienstagnachmittag.
+**Persönliche Zeile:** Für [Name des Betriebs] – weil [ehrlicher, konkreter Grund, z. B. „Ihre Bewertungen gehören zu den besten im 7. Bezirk“].
 
-Lunora füllt Ihre freien Termine mit Kundinnen, die gern und regelmäßig in ihre Haut investieren – und Sie zahlen nur, wenn sie wirklich bei Ihnen waren.
+**Überschrift:** **Kuren statt Einzeltermine. Neue Stammkundinnen. Kein Cent Rabatt.**
 
-Lunora ist der Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs – handverlesen.
+**Unterzeile:** Lunora füllt Ihren Kalender mit Frauen, die gern in ihre Haut investieren. Einrichtung in 15 Minuten, ein Scan dauert 30 Sekunden – und Sie zahlen erst, wenn wir liefern.
 
-**Ihr größter Vorteil – Freie Termine in Minuten füllen – mit den richtigen Kundinnen**
+**Unser Warum:** Wir glauben: Die besten Adressen sollten nicht mit Rabatten um Kundschaft kämpfen müssen. Wer Qualität liefert, verdient Stammgäste – keine Schnäppchenjäger. Darum gibt es Lunora: den Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs.
 
-Sagt jemand ab, stellen Sie den Termin in Lunora ein. Lunora zeigt ihn sofort passenden Mitgliedern in Ihrer Nähe – Seide- und Onyx-Mitgliedern zuerst. Sie bestimmen, ab welcher Stufe er sichtbar ist und ob es einen Bonus dazu gibt. So wird aus einer Absage ein voll bezahlter Termin mit einer neuen Stammkundin.
+**Kennen Sie das?:**
+- Neue Kundinnen kommen einmal – und probieren dann das nächste Studio.
+- Stammkundinnen buchen Einzeltermine statt Kuren.
+- Abgesagte Termine bleiben leer – und das Geld ist weg.
 
-**Was Lunora Ihnen bringt**
+**Lunora macht zwei Dinge für Sie:**
+1. **Ihre Stammkundinnen buchen mehr** – Lunora zeigt ihnen, wann eine Kur sie zur nächsten Stufe bringt. Aus Einzelterminen werden Kuren, aus 30 Minuten 60.
+2. **Neue Kundinnen kommen über Punkte** – Mitglieder anderer Partner lösen ihre Punkte bei Ihnen für ein Upgrade ein – und bleiben bei der großen Behandlung.
 
-1. **Aus der ersten Behandlung wird die zweite** – Kommt eine neue Kundin innerhalb von 60 Tagen wieder, bekommt sie 10 % in Punkten zurück – bezahlt von Lunora. Genau beim zweiten Besuch verlieren Studios sonst die meisten Kundinnen.
-2. **Erst liefern, dann kassieren** – Keine Fixkosten, keine Einrichtungsgebühr, monatlich kündbar. 0 % auf Ihre Stammkundinnen, bis wir Ihnen 10 neue gebracht haben.
-3. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie die Neukunden-Provision.
-4. **Sie verdienen mit** – Kundinnen, die sich über Ihren QR-Code anmelden, bringen Ihnen 2 % von dem, was sie als neue Kundin bei anderen Partnern ausgeben.
-5. **Bonus statt Rabatt** – Sie bestimmen selbst, welchen Bonus es gibt – LED-Maske, Augenbrauen-Styling, Hand-Ritual – und wie viele Punkte er kostet. Ihr Preis bleibt.
-6. **Patientinnen aus der Ästhetik** – Praxen im Lunora-Netz empfehlen Pflege-Partner für die Zeit nach der Behandlung. Das sind Kundinnen mit hohem Budget.
-7. **Kein Aufwand** – Einrichtung in 15 Minuten vor Ort. An der Kassa dauert ein Scan 30 Sekunden.
-8. **Exklusiv in Ihrem Bezirk** – Höchstens 3 Studios pro Bereich und Bezirk. Nur Premium-Adressen – auch bei Nägeln und Lashes.
+**Warum Lunora funktioniert:**
+1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre Stammkundinnen 0 %, bis wir Ihnen 10 neue Kundinnen gebracht haben. 12 % nur auf neue Kundinnen – und nur 12 Monate lang.
+2. **Absagen in Minuten füllen** – Sagt jemand ab, stellen Sie den Termin ein. Lunora zeigt ihn sofort passenden Mitgliedern in der Nähe – Marmor und Onyx zuerst.
+3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – LED-Maske, 60 statt 30 Minuten – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
+4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
+5. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
+6. **Handverlesen – mit Plakette** – Höchstens 3 Studios pro Bezirk. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kundinnen: Hier sind Sie bei den Besten.
 
-> Bild-Platzhalter: Ruhiger Behandlungsraum, warmes Licht, Kundin unter der LED-Maske.
+**Tagline:** Curated with Intention
 
-## Seite 2 – So funktioniert es
+**Bild (später):** Ruhiger Behandlungsraum, warmes Licht, Kundin unter der LED-Maske.
 
-1. **Bezahlen** – Das Mitglied zahlt bei Ihnen ganz normal – Ihre Kassa, Ihre Preise.
-2. **Scannen** – Ihr Team scannt den Lunora-Code mit Handy oder Tablet. Dauert 30 Sekunden.
-3. **Sammeln** – Das Mitglied bekommt Punkte und steigt in der Stufe: Sand, Travertin, Marmor, Onyx.
-4. **Einlösen** – Punkte werden bei Partnern eingelöst – für einen Bonus, den jeder Partner selbst festlegt.
+## Seite 2 – Ihr Angebot
 
-**Ihre Konditionen**
+**Überschrift:** **So einfach sind Sie dabei**
+
+**3 Schritte:**
+1. **15 Minuten bei Ihnen** – Wir kommen vorbei und richten Profil, Fotos und Scan ein. Ihren Profil-Entwurf bringen wir schon mit.
+2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
+3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
+
+**Für Ihre Kundinnen:** So funktioniert es für Ihre Kundinnen: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+
+**Ihre Konditionen:**
 
 | | |
 |---|---|
-| Fixkosten & Einrichtung | keine – wir richten alles in 15 Minuten bei Ihnen ein |
+| Fixkosten & Einrichtung | 0 € – wir richten alles in 15 Minuten ein |
 | Laufzeit | monatlich kündbar |
-| Ihre Stammgäste | 0 %, bis wir Ihnen 10 neue Gäste gebracht haben – danach 3 % |
-| Neue Gäste über Lunora | 12 %, nur in den ersten 12 Monaten – danach 3 % |
-| Kund:innen von vor Lunora | nie 12 % – egal, wo sie sich angemeldet haben |
-| Netzwerk-Provision | +2 % für Sie, wenn Ihre Kund:innen bei anderen Partnern neu buchen |
+| Ihre Stammkundinnen | 0 %, bis wir Ihnen 10 neue Kundinnen gebracht haben – danach 3 % |
+| Neue Kundinnen über Lunora | 12 %, nur in den ersten 12 Monaten – danach 3 % |
+| Kundinnen von vor Lunora | nie 12 % – egal, wo sie sich anmelden |
+| Netzwerk-Provision | +2 % für Sie, wenn Ihre Kundinnen bei anderen Partnern neu buchen |
 | Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
 
-**Unsere Garantien**
-
-- **Erst-liefern-dann-kassieren-Garantie** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben.
-- **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie die Neukunden-Provision.
-- **Wohlfühl-Garantie** – War ein erster Besuch nicht gut, bekommt das Mitglied 10 € Guthaben – von Lunora, nicht von Ihnen.
-- **Gäste-Garantie (optional)** – Marketing-Pool 350 €/Monat: [10] neue Gäste in 60 Tagen – sonst nächster Monat gratis.
-
-**Rabatt oder Bonus – Sie entscheiden**
-
-- Rabatt: Hydrafacial 112 € statt 140 € (−20 %) – Die Kundin merkt sich 112 € und wartet auf die nächste Aktion.
-- Bonus (Empfehlung): Hydrafacial 140 € + LED-Maske gratis (Wert 30 €) – Die Kundin merkt sich 140 € – und will die LED-Maske wieder.
-- Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest.
-
-**Gründungsplätze.** 25 Partner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer, bekommen die Plakette „Handverlesen von Lunora“, bevorzugte Platzierung und den ersten Creator-Besuch mit Video gratis. In [Bezirk] sind für [Bereich] noch [X] von 3 Plätzen frei.
-
-*Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.*
-
-> Bild-Platzhalter: Ablauf in 4 Icons und die vier Stufen-Steine; daneben ein Push „Heute 15:30 frei – nur für Marmor“.
-
-## Seite 3 – Fallbeispiel als Comic: Die Absage um 13:40
-
-*Anna, 31, Juristin, arbeitet zwei Straßen weiter · Stufe Marmor  |  Ihr Studio: Kosmetikstudio in Wien 1070*
-
-**Ausgangslage:** Dienstag, 13:40: Eine Kundin sagt ihr Hydrafacial um 15:30 ab. Normalerweise bleibt dieser Termin leer – oder Sie posten eine Story und hoffen.
-
-*Comic-Stil: Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.*
-
-**Panel 1 – Dienstag, 13:40**
-- Bild: Inhaberin mit Handy im leeren Behandlungsraum, Nachricht „Muss leider absagen“.
-- Text: Absage für das Hydrafacial um 15:30. Ohne Lunora bleibt dieser Termin leer.
-- Sprechblase: Inhaberin: „Schon wieder ein Loch im Kalender.“
-
-**Panel 2 – 13:42**
-- Bild: Tablet: „Heute 15:30 frei · LED-Maske gratis · sichtbar ab Marmor“.
-- Text: Sie stellen den Termin in Lunora ein – mit Bonus, nur für hohe Stufen. Dauert eine Minute.
-- Sprechblase: Inhaberin: „Raus damit.“
-
-**Panel 3 – 13:46**
-- Bild: Anna im Büro zwei Straßen weiter, Handy-Push „Nur für dich sichtbar“.
-- Text: Anna war noch nie bei Ihnen. Sie kennt Ihr Studio nur vom Vorbeigehen.
-- Sprechblase: Anna: „Heute? Um die Ecke? Mit LED-Maske?“
-
-**Panel 4 – 13:50**
-- Bild: Daumen tippt auf „Buchen“; im Studio erscheint auf dem Tablet „Anna · Marmor“.
-- Text: Gebucht. Sie sehen ihre Stufe Marmor.
-- Sprechblase: Team: „Der Nachmittag ist gerettet.“
-
-**Panel 5 – 15:30**
-- Bild: Anna entspannt unter der LED-Maske.
-- Text: Voller Preis: 140 €. Danach kauft Anna ein Serum um 65 €.
-- Sprechblase: Anna: „Warum war ich nie hier?“
-
-**Panel 6 – 16:40**
-- Bild: Kassa: Anna bucht den nächsten Termin, Kalender „in 4 Wochen“.
-- Text: Beim zweiten Besuch bekommt Anna 10 % zurück – bezahlt von Lunora. Aus der Absage wurde eine Stammkundin.
-- Sprechblase: Anna: „In vier Wochen wieder, bitte.“
-
-## Seite 4 – Was das für Sie bedeutet
-
-**Das Ergebnis für Sie** (Beispielwerte)
+**Ihr Gründungspaket:**
 
 | | |
 |---|---|
-| Termin ohne Lunora | 0 € |
-| Termin mit Lunora | 140 € + 65 € Serum |
-| Provision 12 % (neue Kundin) | 24,60 € |
-| Ihr Bonus (LED-Maske, 15 Min.) | Strom und Zeit |
-| Annas Wert im ersten Jahr | ca. 1.700 € bei 10 Besuchen |
+| Einrichtung vor Ort, Profil mit Fotos und Texten | [490] € |
+| Creator-Besuch mit Kurzvideo für Profil und Instagram | [600] € |
+| Bevorzugte Platzierung in Ihrer Stadt, 12 Monate | [1.200] € |
+| Plakette „Handverlesen von Lunora“ und Startpaket mit QR-Aufstellern | [120] € |
+| Leerstands-Rechnung: wie viel Umsatz in Ihren freien Zeiten liegt | [250] € |
+| Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
+| Gesamtwert | [2.660] € |
 
-Aus einer Absage wurde eine Stammkundin. Ohne Werbung, ohne Rabatt – und bezahlt haben Sie nur, weil Anna wirklich da war.
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Kundinnen, die wirklich kommen.
 
-**Warum es wirkt**
+**Das Risiko liegt bei uns:**
+1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammkundinnen, bis wir Ihnen 10 neue Kundinnen gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Kundinnen in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
-1. **Knappheit und ein klarer Zeitpunkt** – „Heute, 1 Termin frei“ verlangt eine schnelle Entscheidung. Echte Knappheit bewegt mehr als jeder Rabatt.
-2. **„Nur für dich sichtbar“** – Exklusiver Zugang fühlt sich wie ein Privileg an – Anna fühlt sich ausgewählt, nicht beworben.
-3. **Bequemlichkeit gewinnt** – Zwei Straßen weiter, sofort buchbar: Je kleiner der Aufwand, desto eher handeln wir.
-4. **Die nächste Buchung gleich mitnehmen** – Wer sich an der Kassa auf einen Termin festlegt, kommt mit hoher Wahrscheinlichkeit wieder. Der 10-%-Bonus gibt den Anstoß.
+**Rabatt oder Bonus – Sie entscheiden:**
+1. **Rabatt: Hydrafacial 112 € statt 140 € (−20 %)** – Die Kundin merkt sich 112 € und wartet auf die nächste Aktion.
+2. **Bonus (unsere Empfehlung): Hydrafacial 140 € + LED-Maske gratis (Wert 30 €)** – Die Kundin merkt sich 140 € – und will die LED-Maske wieder.
 
-**Ihr Angebot – Sie entscheiden**
+**Hinweis darunter:** Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest. Rabatt geht auch – wir empfehlen den Bonus: Studien zeigen, dass „gratis“ stärker wirkt als ein gleich großer Preisnachlass, und Ihr Preis bleibt im Kopf.
 
-- **Willkommens-Upgrade** – LED-Maske, Augenbrauen-Styling, Hand-Ritual oder 10 Minuten extra
-- **Bonus für Punkte** – z. B. Peeling-Upgrade zu jeder Gesichtsbehandlung – für [1.000] Punkte
-- **Last-Minute-Regeln** – Sie wählen Stufe, Umkreis und ob es einen Bonus dazu gibt
+**Ihr Angebot – Sie bestimmen:**
+1. **Mein Upgrade für Punkte** – z. B. Express-Facial → Hydrafacial 60 Min.
+2. **Punkte dafür · sichtbar ab Stufe** – z. B. 1.500 Punkte · ab Marmor
+3. **Meine Kur zur nächsten Stufe** – z. B. 5er-Kur Hydrafacial
 
-**Nächster Schritt:** 15 Minuten – und Sie sind dabei. Wir kommen vorbei, richten alles ein und legen mit Ihnen Ihr erstes Angebot an. [Name] · [Telefon] · [E-Mail] · [Website]
+**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
+
+## Seite 3 – Comic, Teil 1
+
+**Comic-Titel:** **Die Kur statt des Einzeltermins – und eine neue Stammkundin**
+
+**Figuren:** Anna, 31, Ihre Stammkundin · Lisa, 27, Stammkundin eines Nagelstudios  |  Ihr Kosmetikstudio in Wien 1070
+
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+
+**Reihe 1:** **Ihre Stammkundin bucht mehr – und entdeckt eine Partnerin**
+
+**Panel 1 – Monatstermin**
+- Bild: Anna nach dem Facial an der Kassa; Tablet: „Mit der 5er-Kur erreichst du heute Marmor.“
+- Text: Anna kommt jeden Monat. Lunora zeigt: Mit der 5er-Hydrafacial-Kur erreicht sie heute Marmor. Sie kauft die Kur statt des Einzeltermins.
+- Sprechblase: Anna: „Dann gleich die Kur.“
+
+**Panel 2 – Vor dem Urlaub**
+- Bild: Anna mit Sonnenhut und Koffer; Handy: „Nagelstudio [X]: Maniküre 30 → Spa-Maniküre + Pediküre 75 Min. · 1.200 Punkte“.
+- Text: Anna fliegt ans Meer. Mit ihren Punkten bekommt sie im Nagelstudio ums Eck statt der Maniküre das volle Spa-Programm.
+- Sprechblase: Anna: „Hände und Füße – urlaubsfertig.“
+
+**Panel 3 – Seitdem**
+- Bild: Anna im Nagelstudio; Kalender „alle 3 Wochen“.
+- Text: Anna geht seitdem alle drei Wochen ins Nagelstudio. Ihre Kundin hat einer Partnerin eine Stammkundin gebracht – und umgekehrt passiert dasselbe.
+- Sprechblase: Anna: „Hier bin ich jetzt fix.“
+
+**Randnotiz: Darum wirkt es:** Kurz vor einem Ziel wählen Menschen eher das größere Paket. Und wer sich für fünf Termine festlegt, kommt fünfmal.
+
+**Sie fragen sich vielleicht …:**
+1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
+2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
+3. **„Dann zahle ich für meine eigenen Stammkundinnen.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
+4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+5. **„Ich will meine Preise nicht verwässern.“** – Müssen Sie nicht. Bonus statt Rabatt: Ihr Preis bleibt, das Upgrade bestimmen Sie.
+6. **„Last-Minute ist mir zu hektisch.“** – Sie geben nur frei, was Sie wollen – und nur für die Stufen, die Sie wählen.
+
+## Seite 4 – Comic, Teil 2 und Abschluss
+
+**Reihe 2:** **Eine neue Kundin kommt über Punkte – und bleibt**
+
+**Panel 4 – Und umgekehrt**
+- Bild: Lisa im Nagelstudio mit Handy: Ihr Studio „Express-Facial 30 → Hydrafacial 60 Min. · 1.500 Punkte“.
+- Text: Lisa ist Stammkundin im Nagelstudio – eine Kosmetikerin hatte sie nie. In Lunora sieht sie Ihr Upgrade.
+- Sprechblase: Lisa: „60 Minuten Hydrafacial? Her damit.“
+
+**Panel 5 – Donnerstag, 17:00**
+- Bild: Lisa entspannt unter der LED-Lampe bei Ihnen.
+- Text: Lisa bucht ein Express-Facial und bekommt das ganze Hydrafacial. Danach kauft sie ein Serum um 65 €.
+- Sprechblase: Lisa: „So sah meine Haut noch nie aus.“
+
+**Panel 6 – Vier Wochen später**
+- Bild: Lisa wieder bei Ihnen, ohne Punkte; Kalender „jeden Monat“.
+- Text: Lisa bucht das Hydrafacial jetzt jeden Monat – zum vollen Preis. Aus einem Upgrade wurde eine Stammkundin.
+- Sprechblase: Lisa: „Wie immer, bitte.“
+
+**Randnotiz: Darum wirkt es:** Nach 60 Minuten wirken 30 zu wenig: Das Upgrade macht die große Behandlung zum neuen Standard.
+
+**Das Ergebnis für Sie:**
+
+| | |
+|---|---|
+| Anna: 5er-Kur statt Einzeltermin | 650 € auf einmal statt 140 € |
+| Provision auf Anna | 0 %, bis 10 neue Gäste da sind – danach 3 % |
+| Lisa: neue Stammkundin, Hydrafacial monatlich | ca. 1.700 € im Jahr |
+| Provision 12 % auf Lisa (nur 1. Jahr) | −204 € |
+| Gutschrift für 1.500 eingelöste Punkte | +15 € |
+
+**Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Anna hat sich für fünf Monate festgelegt, Lisa ist neu dazugekommen – ohne Werbung und ohne Rabatt. Provision fällt nur für Lisa an, und nur im ersten Jahr.
+
+**Abschluss: Frage:** **Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?**
+
+**Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in abgesagten und freien Terminen liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
+
+**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammkundinnen und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
+
+**Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
+
+**Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
+
+**P.S.:** P.S. In [Bezirk] sind für [Kosmetik] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Kosmetik] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
 
 ---
 
-# Lunora – Broschüre Pilates & Yoga
-*Für Pilates-, Reformer- und Yoga-Studios · Skript-Entwurf v1 · Stand 8. Dezember 2026*
+# Lunora – Broschüren-Skript Pilates & Yoga
 
 ## Seite 1 – Vorteile
 
-**Kicker:** Lunora · Für Pilates-, Reformer- und Yoga-Studios  ·  **Tagline:** Curated with Intention
+**Kicker:** Lunora · Persönliche Einladung für Pilates-, Reformer- und Yoga-Studios
 
-### Ihre Kundinnen kommen öfter – und bringen Ihnen Geld, wenn sie verreisen.
+**Persönliche Zeile:** Für [Name des Betriebs] – weil [ehrlicher, konkreter Grund, z. B. „Ihr Reformer-Studio gehört zu den schönsten in Graz“].
 
-Mit Lunora wird jede Stunde in Ihrem Studio zu einem Schritt Richtung Hotelwochenende oder Spa-Tag. Das hält Kundinnen bei der Stange – und Sie verdienen mit, wenn sie die Punkte woanders einlösen.
+**Überschrift:** **Größere Blöcke, weniger Pausen – und neue Kundinnen, die bleiben.**
 
-Lunora ist der Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs – handverlesen.
+**Unterzeile:** Mit Lunora bringt jede Stunde in Ihrem Studio Punkte und eine höhere Stufe. Einrichtung in 15 Minuten, ein Scan beim Blockkauf reicht – und Sie zahlen erst, wenn wir liefern.
 
-**Ihr größter Vorteil – Jede Stunde bringt Ihre Kundin einem großen Ziel näher**
+**Unser Warum:** Wir glauben: Die besten Adressen sollten nicht mit Rabatten um Kundschaft kämpfen müssen. Wer Qualität liefert, verdient Stammgäste – keine Schnäppchenjäger. Darum gibt es Lunora: den Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs.
 
-Das größte Problem von Studios ist nicht die erste Stunde, sondern die zwanzigste. Mit Lunora sammelt Ihre Kundin mit jeder Stunde Punkte und steigt in der Stufe. Einlösen kann sie die Punkte bei Hotels, Resorts und Spas im ganzen Land. So hat jede Woche bei Ihnen ein Ziel. Und weil sie sich über Ihren QR-Code angemeldet hat, bekommen Sie 2 % von dem, was sie dort ausgibt.
+**Kennen Sie das?:**
+- Kundinnen kaufen den kleinsten Block – und machen dann Pause.
+- Probestunden-Rabatte bringen Kundinnen, die nach einem Monat weg sind.
+- Um 6:30 und 13:00 bleiben Plätze leer.
 
-**Was Lunora Ihnen bringt**
+**Lunora macht zwei Dinge für Sie:**
+1. **Ihre Stammkundinnen kaufen größer** – Ist der Block voll, zeigt Lunora: „Mit dem 20er erreichst du Marmor.“ Ihre Kundinnen kaufen größer und machen weniger Pausen.
+2. **Neue Kundinnen kommen über Punkte** – Kundinnen von Massage-, Kosmetik- und Spa-Partnern lösen ihre Punkte bei Ihnen ein – Probestunde mit Privat-Korrektur – und kaufen danach einen Block.
 
-1. **Weniger Pausen, weniger Kündigungen** – Die App zeigt: „Noch 2 Stunden bis Marmor.“ Wer ein Ziel vor Augen hat, lässt keine Woche aus.
-2. **Sie verdienen mit – automatisch** – Netzwerk-Provision: 2 % von allem, was Ihre angemeldeten Kundinnen als neue Gäste bei anderen Partnern ausgeben. Ein Hotelwochenende Ihrer Kundin bringt Ihnen Geld.
-3. **Neue Kundinnen aus dem Beauty-Netz** – Wer regelmäßig zur Kosmetik und zum Friseur geht, ist fast immer auch Ihre Zielgruppe. Lunora zeigt Ihr Studio genau diesen Frauen.
-4. **Erst liefern, dann kassieren** – Keine Fixkosten, monatlich kündbar. 0 % auf Ihre Stammkundinnen, bis wir Ihnen 10 neue gebracht haben. Blöcke und Abos werden einfach beim Kauf gescannt.
-5. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen trainiert hat, kostet nie die Neukunden-Provision.
-6. **Bonus statt Rabatt** – Ihr Block-Preis bleibt. Sie bestimmen den Bonus – z. B. 15 Minuten Privat-Session oder Grip-Socken – und wie viele Punkte er kostet.
-7. **Randzeiten füllen** – Leere Plätze um 6:30 oder 13:00 geben Sie gezielt frei – zuerst für Seide-Mitglieder.
-8. **Exklusiv in Ihrem Bezirk** – Höchstens 3 Studios pro Bezirk. 15 Minuten Einrichtung, 30 Sekunden pro Scan.
+**Warum Lunora funktioniert:**
+1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre Stammkundinnen 0 %, bis wir Ihnen 10 neue Kundinnen gebracht haben. 12 % nur auf neue Kundinnen – und nur 12 Monate lang.
+2. **Randzeiten füllen** – Leere Plätze um 6:30 oder 13:00 geben Sie gezielt frei – mit einem Bonus statt Rabatt.
+3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Privat-Korrektur, Grip-Socken – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
+4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
+5. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
+6. **Handverlesen – mit Plakette** – Höchstens 3 Studios pro Bezirk. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kundinnen: Hier sind Sie bei den Besten.
 
-> Bild-Platzhalter: Helles Reformer-Studio am Morgen, Kundin auf dem Reformer, Sonnenlicht durch große Fenster.
+**Tagline:** Curated with Intention
 
-## Seite 2 – So funktioniert es
+**Bild (später):** Helles Reformer-Studio am Morgen, Kundin auf dem Reformer, Sonnenlicht durch große Fenster.
 
-1. **Bezahlen** – Das Mitglied zahlt bei Ihnen ganz normal – Ihre Kassa, Ihre Preise.
-2. **Scannen** – Ihr Team scannt den Lunora-Code mit Handy oder Tablet. Dauert 30 Sekunden.
-3. **Sammeln** – Das Mitglied bekommt Punkte und steigt in der Stufe: Sand, Travertin, Marmor, Onyx.
-4. **Einlösen** – Punkte werden bei Partnern eingelöst – für einen Bonus, den jeder Partner selbst festlegt.
+## Seite 2 – Ihr Angebot
 
-**Ihre Konditionen**
+**Überschrift:** **So einfach sind Sie dabei**
+
+**3 Schritte:**
+1. **15 Minuten bei Ihnen** – Wir kommen vorbei und richten Profil, Fotos und Scan ein. Ihren Profil-Entwurf bringen wir schon mit.
+2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
+3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
+
+**Für Ihre Kundinnen:** So funktioniert es für Ihre Kundinnen: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+
+**Ihre Konditionen:**
 
 | | |
 |---|---|
-| Fixkosten & Einrichtung | keine – wir richten alles in 15 Minuten bei Ihnen ein |
+| Fixkosten & Einrichtung | 0 € – wir richten alles in 15 Minuten ein |
 | Laufzeit | monatlich kündbar |
-| Ihre Stammgäste | 0 %, bis wir Ihnen 10 neue Gäste gebracht haben – danach 3 % |
-| Neue Gäste über Lunora | 12 %, nur in den ersten 12 Monaten – danach 3 % |
-| Kund:innen von vor Lunora | nie 12 % – egal, wo sie sich angemeldet haben |
-| Netzwerk-Provision | +2 % für Sie, wenn Ihre Kund:innen bei anderen Partnern neu buchen |
+| Ihre Stammkundinnen | 0 %, bis wir Ihnen 10 neue Kundinnen gebracht haben – danach 3 % |
+| Neue Kundinnen über Lunora | 12 %, nur in den ersten 12 Monaten – danach 3 % |
+| Kundinnen von vor Lunora | nie 12 % – egal, wo sie sich anmelden |
+| Netzwerk-Provision | +2 % für Sie, wenn Ihre Kundinnen bei anderen Partnern neu buchen |
 | Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
 
-**Unsere Garantien**
-
-- **Erst-liefern-dann-kassieren-Garantie** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben.
-- **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie die Neukunden-Provision.
-- **Wohlfühl-Garantie** – War ein erster Besuch nicht gut, bekommt das Mitglied 10 € Guthaben – von Lunora, nicht von Ihnen.
-- **Gäste-Garantie (optional)** – Marketing-Pool 350 €/Monat: [10] neue Gäste in 60 Tagen – sonst nächster Monat gratis.
-
-**Rabatt oder Bonus – Sie entscheiden**
-
-- Rabatt: 10er-Block 250 € statt 300 € – Die Kundin merkt sich 250 € und wartet auf die nächste Aktion.
-- Bonus (Empfehlung): 10er-Block 300 € + Privat-Session 30 Minuten gratis (Wert 45 €) – Die Kundin merkt sich 300 € – und erlebt Ihre beste Trainerin.
-- Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest.
-
-**Gründungsplätze.** 25 Partner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer, bekommen die Plakette „Handverlesen von Lunora“, bevorzugte Platzierung und den ersten Creator-Besuch mit Video gratis. In [Bezirk] sind für [Bereich] noch [X] von 3 Plätzen frei.
-
-*Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.*
-
-> Bild-Platzhalter: Ablauf in 4 Icons; Fortschrittsbalken „Noch 2 Stunden bis Marmor“; Netzwerk-Grafik Studio → Hotel → 2 % zurück.
-
-## Seite 3 – Fallbeispiel als Comic: Lena, ihr Reformer – und ein Wochenende in Wien
-
-*Lena, 29, Architektin aus Graz, 2× pro Woche Reformer · Stufe Marmor  |  Ihr Studio: Reformer-Studio in Graz*
-
-**Ausgangslage:** Lena trainiert gern bei Ihnen. Aber wie viele Kundinnen macht sie im Sommer und vor Weihnachten Pause – und manchmal kommt sie danach nicht mehr wieder.
-
-*Comic-Stil: Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.*
-
-**Panel 1 – Jänner**
-- Bild: Rezeption des Reformer-Studios, Aufsteller mit Lunora-QR-Code, Lena scannt ihn.
-- Text: Lena meldet sich an Ihrer Rezeption über Ihren QR-Code an: 30 Sekunden, 200 Willkommenspunkte.
-- Sprechblase: Lena: „Punkte fürs Pilates? Bin dabei.“
-
-**Panel 2 – Februar bis April**
-- Bild: Lena auf dem Reformer um 7 Uhr früh; daneben das Handy: „Noch 2 Stunden bis Marmor“.
-- Text: Zweimal pro Woche Reformer, dazu Kosmetik und Friseur bei Lunora-Partnern. Jede Stunde zählt.
-- Sprechblase: Lena: „Nur noch zwei Stunden …“
-
-**Panel 3 – Ende April**
-- Bild: Lena nach der Stunde, Handy mit Konfetti: „10er-Block voll! Du bist jetzt Marmor · 2.700 Punkte“.
-- Text: Ihr 10er-Block ist voll. Lena schaut in der App, wofür sie ihre Punkte einlösen kann.
-- Sprechblase: Lena: „Mal sehen, was ich dafür bekomme.“
-
-**Panel 4 – Am selben Abend**
-- Bild: Lena auf dem Sofa; Handy zeigt ein Hotel in Wien: „Massage 50 Min. gratis ab 2 Nächten · 2.500 Punkte · ab Marmor“.
-- Text: Ein Wochenende in Wien wollte sie ohnehin machen. Jetzt weiß sie, in welchem Hotel.
-- Sprechblase: Lena: „Gratis-Massage? Wien, ich komme!“
-
-**Panel 5 – Das Wochenende**
-- Bild: Lena im Bademantel auf der Massageliege im Spa des Wiener Hotels.
-- Text: Zwei Nächte, Abendessen, Massage: 640 € im Hotel. Ihr Studio bekommt 2 % davon – 12,80 €, ohne etwas zu tun.
-- Sprechblase: Lena: „Danke, Reformer.“
-
-**Panel 6 – Montag danach**
-- Bild: Lena wieder an Ihrer Rezeption, sie kauft einen 20er-Block.
-- Text: Lena will Marmor halten – und spart schon auf das nächste Wochenende.
-- Sprechblase: Lena: „Den 20er-Block, bitte.“
-
-## Seite 4 – Was das für Sie bedeutet
-
-**Das Ergebnis für Sie** (Beispielwerte)
+**Ihr Gründungspaket:**
 
 | | |
 |---|---|
-| Lenas Stunden pro Monat | 8 statt vorher 5–6 |
-| Mehrumsatz bei Ihnen (Mai–Dez.) | ca. [600] € |
-| Ihre Netzwerk-Provision vom Hotel | 2 % von 640 € = 12,80 € |
-| Ihre Kosten für Lenas Bonus | 0 € – den gab das Hotel |
-| Ihre Provision auf Lenas Stunden | 0 %, bis 10 neue Gäste da sind – danach 3 % |
+| Einrichtung vor Ort, Profil mit Fotos und Texten | [490] € |
+| Creator-Besuch mit Kurzvideo für Profil und Instagram | [600] € |
+| Bevorzugte Platzierung in Ihrer Stadt, 12 Monate | [1.200] € |
+| Plakette „Handverlesen von Lunora“ und Startpaket mit QR-Aufstellern | [120] € |
+| Leerstands-Rechnung: wie viel Umsatz in Ihren freien Zeiten liegt | [250] € |
+| Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
+| Gesamtwert | [2.660] € |
 
-Lena trainiert öfter, bleibt länger und hat einen Grund, Ihnen treu zu sein. Ihre Preise blieben unberührt – und Sie haben an ihrem Wochenende in Wien sogar mitverdient.
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Kundinnen, die wirklich kommen.
 
-**Warum es wirkt**
+**Das Risiko liegt bei uns:**
+1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammkundinnen, bis wir Ihnen 10 neue Kundinnen gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Kundinnen in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
-1. **Das Ziel zieht** – Je näher ein Ziel, desto mehr strengen wir uns an. Die nächste Stufe und das Hotelwochenende machen aus „heute keine Lust“ ein „nur noch zwei Stunden“.
-2. **Punkte fühlen sich wie Geschenk-Geld an** – Geld, das sich „geschenkt“ anfühlt, geben Menschen lieber für Genuss aus als für Alltag. Darum löst Lena ihre Punkte für ein Luxus-Erlebnis ein – nicht als Rabatt bei Ihnen.
-3. **Gewohnheit durch Belohnung** – Studio, Scan, Punkte: Jede Stunde endet mit einer kleinen Belohnung. So wird Training zur Gewohnheit.
-4. **Verlust tut mehr weh als Gewinn** – Wer Marmor erreicht hat, will die Stufe nicht wieder verlieren. Das hält Lena auch im Sommer im Studio.
+**Rabatt oder Bonus – Sie entscheiden:**
+1. **Rabatt: 10er-Block 250 € statt 300 €** – Die Kundin merkt sich 250 € und wartet auf die nächste Aktion.
+2. **Bonus (unsere Empfehlung): 10er-Block 300 € + Privat-Session 30 Min. gratis (Wert 45 €)** – Die Kundin merkt sich 300 € – und erlebt Ihre beste Trainerin.
 
-**Ihr Angebot – Sie entscheiden**
+**Hinweis darunter:** Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest. Rabatt geht auch – wir empfehlen den Bonus: Studien zeigen, dass „gratis“ stärker wirkt als ein gleich großer Preisnachlass, und Ihr Preis bleibt im Kopf.
 
-- **Willkommens-Upgrade** – Grip-Socken, 15 Minuten Privat-Korrektur oder ein Smoothie nach der Stunde
-- **Bonus für Punkte** – z. B. Privat-Session 30 Minuten – für [2.000] Punkte
-- **Umgekehrt** – Hotelgäste in Ihrer Nähe sehen Ihr Studio beim Check-in – mit Ihrem Willkommens-Upgrade
+**Ihr Angebot – Sie bestimmen:**
+1. **Mein Upgrade für Punkte** – z. B. Probestunde + 15 Min. Privat-Korrektur
+2. **Punkte dafür · sichtbar ab Stufe** – z. B. 500 Punkte · ab Sand
+3. **Mein Block zur nächsten Stufe** – z. B. 20er-Block
 
-**Nächster Schritt:** 15 Minuten – und Sie sind dabei. Wir kommen vorbei, richten alles ein und legen mit Ihnen Ihr erstes Angebot an. [Name] · [Telefon] · [E-Mail] · [Website]
+**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
+
+## Seite 3 – Comic, Teil 1
+
+**Comic-Titel:** **Pass voll, Schultern verspannt – und zwei neue Stammkundinnen**
+
+**Figuren:** Lena, 29, Ihre Stammkundin · Sophie, 36, Stammkundin eines Massage-Studios  |  Ihr Reformer-Studio in Graz
+
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+
+**Reihe 1:** **Ihre Stammkundin kauft größer – und entdeckt eine Partnerin**
+
+**Panel 1 – Pass voll**
+- Bild: Lena an Ihrer Rezeption; Handy: „10er-Block voll! Mit dem 20er erreichst du Marmor.“
+- Text: Lena trainiert seit einem Jahr bei Ihnen. Ihr 10er-Block ist voll. Lunora zeigt: Mit dem 20er erreicht sie Marmor. Sie kauft den 20er.
+- Sprechblase: Lena: „Dann gleich den 20er.“
+
+**Panel 2 – Eine Woche später**
+- Bild: Lena greift sich nach dem Reformer an die Schulter; Handy: „Massage-Studio [X]: 30 → 60 Minuten · 800 Punkte“.
+- Text: Dreimal Reformer pro Woche – die Schultern sind verspannt. Mit ihren Punkten wird im Massage-Studio ums Eck aus 30 Minuten eine ganze Stunde.
+- Sprechblase: Lena: „Genau das brauche ich jetzt.“
+
+**Panel 3 – Seitdem**
+- Bild: Lena entspannt auf der Massageliege; Kalender „jeden Monat: Massage 60 Min.“.
+- Text: Nach einer Stunde will Lena nicht mehr zurück zu 30 Minuten. Sie bucht jetzt jeden Monat 60 – zum vollen Preis. Das Massage-Studio hat eine neue Stammkundin.
+- Sprechblase: Lena: „Pilates und Massage – mein Ritual.“
+
+**Randnotiz: Darum wirkt es:** Ein voller Pass ist ein Entscheidungsmoment. Genau dann zeigt Lunora, was der größere Block bringt: die nächste Stufe.
+
+**Sie fragen sich vielleicht …:**
+1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
+2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
+3. **„Dann zahle ich für meine eigenen Stammkundinnen.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
+4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+5. **„Ich habe schon ein Buchungssystem.“** – Das bleibt. Lunora ersetzt nichts – ein Scan beim Blockkauf reicht.
+6. **„Meine Kundinnen lösen ihre Punkte dann woanders ein.“** – Genau das hält sie bei Ihnen: Für das nächste Ziel trainieren sie weiter – in Ihrem Studio.
+
+## Seite 4 – Comic, Teil 2 und Abschluss
+
+**Reihe 2:** **Eine neue Kundin kommt über Punkte – und bleibt**
+
+**Panel 4 – Und umgekehrt**
+- Bild: Sophie auf der Massageliege, die Masseurin spricht mit ihr; Handy: Ihr Studio „Probestunde + 15 Min. Privat-Korrektur · 500 Punkte“.
+- Text: Sophie ist seit Jahren Stammkundin im Massage-Studio. Ihr Rücken braucht Kraft. In Lunora sieht sie Ihr Studio – mit Upgrade für ihre Punkte.
+- Sprechblase: Masseurin: „Pilates würde dir guttun.“
+
+**Panel 5 – Dienstag, 18:00**
+- Bild: Sophie auf dem Reformer, Ihre Trainerin korrigiert ihre Haltung.
+- Text: Probestunde mit 15 Minuten Privat-Korrektur. Sophie merkt sofort, was ihrem Rücken gefehlt hat.
+- Sprechblase: Sophie: „Warum habe ich das nicht früher gemacht?“
+
+**Panel 6 – An der Rezeption**
+- Bild: Sophie kauft einen 10er-Block; im Hintergrund winkt Lena vom Reformer.
+- Text: Sophie kauft einen 10er-Block zum vollen Preis. Lena trainiert mehr, Sophie ist neu – ohne Rabatt und ohne Werbekosten.
+- Sprechblase: Sophie: „Den 10er, bitte.“
+
+**Randnotiz: Darum wirkt es:** Ein Angebot wirkt am stärksten, wenn es ein Problem löst, das man gerade spürt – und eine Empfehlung von der eigenen Masseurin wiegt mehr als jede Werbung.
+
+**Das Ergebnis für Sie:**
+
+| | |
+|---|---|
+| Lena: 20er statt 10er-Block | [560] € statt 300 € auf einmal |
+| Provision auf Lena | 0 %, bis 10 neue Gäste da sind – danach 3 % |
+| Sophie: neue Stammkundin | ca. [2.000] € im ersten Jahr |
+| Provision 12 % auf Sophie (nur 1. Jahr) | ca. −[240] € |
+| Ihr Bonus: 15 Min. Privat-Korrektur | Zeit Ihrer Trainerin · +5 € Gutschrift |
+
+**Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihre Stammkundin kauft größer und bleibt dran. Eine neue Kundin kommt über Punkte und kauft zum vollen Preis. Das Massage-Studio ums Eck hat dasselbe erlebt – nur in die andere Richtung.
+
+**Abschluss: Frage:** **Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?**
+
+**Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in leeren Plätzen und Randzeiten liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
+
+**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammkundinnen und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
+
+**Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
+
+**Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
+
+**P.S.:** P.S. In [Bezirk] sind für [Pilates] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Pilates] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
 
 ---
 
-# Lunora – Broschüre Ästhetik & Privatärzt:innen
-*Für Privatpraxen und Kliniken: Ästhetik, Haut, Vorsorge · Skript-Entwurf v1 · Stand 8. Dezember 2026*
+# Lunora – Broschüren-Skript Ästhetik & Privatärzt:innen
 
 ## Seite 1 – Vorteile
 
-**Kicker:** Lunora · Für Privatpraxen und Kliniken: Ästhetik, Haut, Vorsorge  ·  **Tagline:** Curated with Intention
+**Kicker:** Lunora · Persönliche Einladung für Privatpraxen: Ästhetik, Haut, Vorsorge
 
-### Ihre freien Termine – für Patientinnen, die Sie sich wünschen.
+**Persönliche Zeile:** Für [Name des Betriebs] – weil [ehrlicher, konkreter Grund, z. B. „Ihre Praxis wird uns von Mitgliedern immer wieder genannt“].
 
-Lunora macht Ihre Praxis diskret sichtbar – nur für Mitglieder mit hoher Stufe. So füllen Sie Lücken im Kalender mit Selbstzahlerinnen statt mit Zufall.
+**Überschrift:** **Ihre freien Termine – für Patientinnen, die Sie sich wünschen.**
 
-Lunora ist der Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs – handverlesen.
+**Unterzeile:** Lunora macht Ihre Praxis diskret sichtbar – nur für Mitglieder mit hoher Stufe. Ohne Werbung, ohne Rabatte, ohne Provision.
 
-**Ihr größter Vorteil – Diskret sichtbar – nur für die Stufen, die Sie wählen**
+**Unser Warum:** Wir glauben: Die besten Praxen sollten nicht um Aufmerksamkeit werben müssen. Wer exzellent arbeitet, verdient die richtigen Patientinnen – diskret und ohne Werbung. Darum gibt es Lunora: den Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs.
 
-Auch gefragte Praxen haben jede Woche Lücken: Absagen, Verschiebungen, Termine, die an Zufallspatient:innen gehen. Bei Lunora geben Sie genau diese freien Termine frei – sichtbar nur für Mitglieder ab Onyx oder Noir. Die Stufe zeigt, dass jemand regelmäßig und viel in Beauty, Wellness und Gesundheit investiert. Ganz ohne öffentliche Werbung, ohne Rabatte und ohne Provision.
+**Kennen Sie das?:**
+- Neue Patientinnen warten Monate – trotzdem bleiben abgesagte Termine leer.
+- Wer zufällig anruft, bekommt den Termin – nicht, wer am besten zu Ihnen passt.
+- Werbung ist für Ärzt:innen heikel – und passt nicht zu Ihrem Haus.
 
-**Was Lunora Ihnen bringt**
+**Lunora macht zwei Dinge für Sie:**
+1. **Ihre Patientinnen nutzen Ihr Kosmetik-Team öfter** – Im nicht-ärztlichen Kosmetik-Bereich sammeln sie Punkte – und entscheiden sich eher für die Kur als für Einzeltermine.
+2. **Wunschpatientinnen finden zu Ihnen** – Mitglieder ab Onyx lösen Punkte bei Ihrem Kosmetik-Team ein, lernen Ihr Haus kennen und buchen die ärztliche Beratung – zum vollen Honorar.
 
-1. **Lücken füllen statt Lückenfüller** – Abgesagte Termine gehen nicht an den, der zufällig anruft, sondern an Selbstzahlerinnen, die Sie sich aussuchen.
-2. **Die Stufe als Signal** – Onyx erreicht nur, wer über Monate viel bei Premium-Adressen ausgibt. Ein glaubwürdigeres Signal gibt es nicht – und Sie sehen trotzdem nie Beträge.
-3. **Berufsrechtlich sauber** – Sachliches Profil statt Werbung. Feste Monatsgebühr statt Provision pro Patient:in. Keine Werbung für verschreibungspflichtige Mittel.
-4. **Wunschpatientinnen, die Sie schon kennen** – Viele Mitglieder kennen Ihren Namen aus dem Freundeskreis – und haben nie einen Termin bekommen. Lunora bringt sie im richtigen Moment zu Ihnen.
-5. **Nachsorge im Netz** – Nach der Behandlung empfehlen Sie Pflege-Partner aus dem Netz. Ihre Patientin ist gut versorgt – und bleibt bei Ihnen als medizinische Adresse.
-6. **Kein Aufwand** – Profil, Fotos und Leistungen richten wir ein. Ihre Assistenz gibt freie Termine mit einem Klick frei.
-7. **Exklusiv** – In der Gründungsphase höchstens [2] Praxen pro Fachrichtung und Stadt.
-8. **Mitgestalten** – Die ersten Praxen bestimmen mit, wie der Ärzte-Bereich von Lunora aussieht – und behalten ihre Konditionen für immer.
+**Warum Lunora funktioniert:**
+1. **Lücken füllen statt Lückenfüller** – Abgesagte Termine gehen nicht an den, der zufällig anruft, sondern an Selbstzahlerinnen ab der Stufe, die Sie wählen.
+2. **Die Stufe als Signal** – Onyx erreicht nur, wer über Monate viel bei Premium-Adressen ausgibt – ein Signal, das man nicht fälschen kann. Beträge sehen Sie nie.
+3. **Berufsrechtlich sauber** – Sachliches Profil statt Werbung. Feste Monatsgebühr statt Provision. Keine Werbung für verschreibungspflichtige Mittel.
+4. **Diskret statt öffentlich** – Ihr Profil sehen nur die Stufen, die Sie wählen. Keine Preise, keine Aktionen.
+5. **Kein Aufwand** – Profil und Fotos richten wir ein. Ihre Assistenz gibt freie Termine mit einem Klick frei.
+6. **Exklusiv** – Höchstens [2] Praxen pro Fachrichtung und Stadt. Die ersten behalten ihre Monatsgebühr für immer.
 
-> Bild-Platzhalter: Ruhige, hochwertige Ordination: Empfang mit Marmor, Blumen, keine Patient:innen im Bild.
+**Tagline:** Curated with Intention
 
-## Seite 2 – So funktioniert es
+**Bild (später):** Ruhige, hochwertige Ordination: Empfang mit Marmor, Blumen, keine Patient:innen im Bild.
 
-1. **Freigeben** – Ihre Assistenz gibt einen freien Termin mit einem Klick frei.
-2. **Auswählen** – Sie bestimmen, wer ihn sieht: z. B. nur Mitglieder ab Onyx.
-3. **Buchen** – Das Mitglied bucht direkt bei Ihnen. Sie sehen Vorname und Stufe – nie Beträge.
-4. **Fertig** – Sie zahlen eine feste Monatsgebühr. Keine Provision, keine Rabatte.
+## Seite 2 – Ihr Angebot
 
-**Ihre Konditionen**
+**Überschrift:** **So einfach sind Sie dabei**
+
+**3 Schritte:**
+1. **15 Minuten in der Praxis** – Wir richten ein sachliches Profil ein. Den Entwurf bringen wir schon mit.
+2. **Sie legen die Regeln fest** – Welche Termine, für welche Stufen, in welchem Zeitfenster.
+3. **Ein Klick pro Termin** – Ihre Assistenz gibt freie Termine frei. Alles andere macht Lunora.
+
+**Ihre Konditionen:**
 
 | | |
 |---|---|
 | Kosten | feste Monatsgebühr [ ] € – sonst nichts |
-| Provision | keine – auch keine Netzwerk-Provision (Ärztegesetz) |
-| Rabatte & Aktionen | keine – Ihre Honorare bleiben unberührt |
+| Ärztliche Leistungen | keine Provision, keine Punkte, keine Rabatte |
+| Kosmetik-Bereich (nicht ärztlich) | auf Wunsch wie bei Studios: Punkte, Upgrade-Bonus [rechtlich prüfen] |
 | Sichtbarkeit | nur für die Stufen, die Sie wählen (z. B. Onyx und Noir) |
-| Einrichtung | gratis – Profil, Fotos, Leistungen richten wir ein |
+| Einrichtung | 0 € – Profil und Fotos richten wir ein |
 | Laufzeit | monatlich kündbar |
 | Daten | Sie sehen Vorname und Stufe – nur mit Zustimmung, nie Beträge |
 
-**Unsere Garantien**
-
-- **Diskretions-Versprechen** – Ihr Profil ist nicht öffentlich. Es sehen nur die Stufen, die Sie wählen.
-- **Monatlich kündbar** – Kein Vertrag mit Laufzeit. Wenn es nichts bringt, hören Sie einfach auf.
-- **Keine Rabatt-Logik** – Lunora bewirbt bei Ärzt:innen nie Preise oder Nachlässe.
-- **Mitgestalten** – Die ersten Praxen bestimmen mit, wie der Ärzte-Bereich aussieht.
-
-**Keine Rabatte, keine Werbung** – Honorare bleiben unberührt; sachliches Profil nur für gewählte Stufen; Sie geben nur frei, was Sie freigeben wollen.
-
-**Gründungsphase:** höchstens [2] Praxen pro Fachrichtung und Stadt; Monatsgebühr für immer; Stufen-Filter in Arbeit – Start [Monat Jahr].
-
-*Im besten Fall füllen Sie abgesagte Termine mit Patientinnen, die Sie sich wünschen. Im schlechtesten Fall kündigen Sie nach einem Monat.*
-
-> Bild-Platzhalter: Ablauf in 4 Icons (Freigeben, Auswählen, Buchen, Fertig); Onyx-Karte in Stein-Optik.
-
-## Seite 3 – Fallbeispiel als Comic: Der freie Termin am Donnerstag
-
-*Sophie, 38, Unternehmerin · erreicht gerade Onyx  |  Ihre Praxis: Privatpraxis für Haut und Ästhetik, Wien 1010*
-
-**Ausgangslage:** Neue Patientinnen warten bei Ihnen vier Monate. Trotzdem bleiben jede Woche zwei, drei Termine durch Absagen frei – sie gehen an den, der gerade anruft, oder bleiben leer.
-
-*Comic-Stil: Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.*
-
-**Panel 1 – Dienstag, 8:10**
-- Bild: Assistenz am Empfang einer eleganten Praxis; Kalender zeigt „Do 9:30 – abgesagt“.
-- Text: Donnerstag 9:30 ist frei geworden. Ihre Assistenz gibt den Termin in Lunora frei – nur für Onyx und Noir.
-- Sprechblase: Assistenz: „Für die Warteliste zu kurzfristig. Also Lunora.“
-
-**Panel 2 – Dienstag, 11:52**
-- Bild: Sophie im Büro, ihr Handy leuchtet: „Willkommen bei Onyx“ mit dunkler Steinkarte.
-- Text: Sophie erreicht Onyx. Neu für sie freigeschaltet: 4 Privatpraxen, die nur Onyx-Mitglieder sehen.
-- Sprechblase: Sophie: „Oh – Onyx!“
-
-**Panel 3 – 11:55**
-- Bild: Handy-Screen: Ihre Praxis, „Do 9:30 – 1 Termin frei“. Kleine Rückblende: Sophie am Telefon, „Leider erst in vier Monaten“.
-- Text: Sophie kennt Ihren Namen – zwei Freundinnen schwören auf Sie. Zweimal hat sie angerufen. Nie ein Termin.
-- Sprechblase: Sophie: „Donnerstag?! Das gibt’s nicht.“
-
-**Panel 4 – 11:57**
-- Bild: Daumen auf „Buchen“; am Praxis-Bildschirm erscheint „Sophie · Onyx“.
-- Text: Gebucht. Ihre Assistenz sieht Vorname und Stufe – nie Beträge.
-- Sprechblase: Assistenz: „Onyx. Passt.“
-
-**Panel 5 – Donnerstag, 9:30**
-- Bild: Ruhiges Beratungsgespräch: Ärztin und Sophie am Tisch, Tageslicht.
-- Text: Erstberatung. Sophie entscheidet sich für einen Behandlungsplan über sechs Monate.
-- Sprechblase: Sophie: „Endlich bin ich hier.“
-
-**Panel 6 – Am Wochenende**
-- Bild: Sophie mit zwei Freundinnen beim Brunch, sie zeigt auf ihr Handy.
-- Text: Sophie erzählt, wie sie zu dem Termin gekommen ist. Ihre Freundinnen wollen jetzt auch Onyx erreichen.
-- Sprechblase: Sophie: „Mit Onyx bekommst du dort Termine.“
-
-## Seite 4 – Was das für Sie bedeutet
-
-**Das Ergebnis für Sie** (Beispielwerte)
+**Ihr Gründungspaket:**
 
 | | |
 |---|---|
-| Termin ohne Lunora | leer oder Zufall |
-| Termin mit Lunora | neue Selbstzahlerin mit Behandlungsplan |
-| Ihre Kosten für diese Patientin | 0 € extra – nur die feste Monatsgebühr |
+| Einrichtung, sachliches Profil mit professionellen Fotos | [690] € |
+| Bevorzugte Platzierung für Onyx und Noir, 12 Monate | [1.200] € |
+| Rechnung: wie viel Honorar in abgesagten Terminen liegt | [250] € |
+| Mitsprache beim Aufbau des Ärzte-Bereichs | exklusiv |
+| Ihre Gründungs-Monatsgebühr – für immer festgeschrieben | für immer |
+| Gesamtwert | [2.140] € |
+
+**Ihr Preis:** Ihr Preis: nur die feste Monatsgebühr von [ ] € – keine Provision, monatlich kündbar.
+
+**Das Risiko liegt bei uns:**
+1. **Diskretion** – Ihr Profil ist nicht öffentlich. Es sehen nur die Stufen, die Sie wählen.
+2. **Monatlich kündbar** – Kein Vertrag mit Laufzeit. Bringt es nichts, hören Sie einfach auf.
+3. **Keine Rabatt-Logik** – Lunora bewirbt ärztliche Leistungen nie mit Preisen, Nachlässen oder Punkten.
+
+**Keine Rabatte, keine Werbung:** Lunora bewirbt ärztliche Leistungen nie mit Preisen, Nachlässen oder Punkten. Sichtbar ist ein sachliches Profil – nur für die Stufen, die Sie wählen.
+
+**Ihr Angebot – Sie bestimmen:**
+1. **Welche Termine gebe ich frei?** – z. B. abgesagte Erstberatungen der nächsten 72 Stunden
+2. **Für wen sichtbar?** – z. B. nur Onyx und Noir
+3. **Upgrade im Kosmetik-Bereich** – z. B. Facial → Medical-Facial mit Hautanalyse
+
+**Gründungsplätze:** Höchstens [2] Praxen pro Fachrichtung und Stadt. Die ersten Praxen behalten ihre Monatsgebühr für immer und gestalten den Ärzte-Bereich mit. Der Stufen-Filter für Praxen startet [Monat Jahr].
+
+## Seite 3 – Comic, Teil 1
+
+**Comic-Titel:** **Die Pflegekur, das Onyx-Upgrade – und eine neue Patientin**
+
+**Figuren:** Claudia, 45, Ihre Stammpatientin · Sophie, 38, Stammkundin eines Day-Spas, erreicht gerade Onyx  |  Ihre Privatpraxis mit Kosmetik-Team, Wien 1010
+
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+
+**Reihe 1:** **Ihre Stammpatientin bucht mehr – im Kosmetik-Bereich**
+
+**Panel 1 – Nach der Kontrolle**
+- Bild: Claudia am Empfang der Praxis; Tablet: „Kosmetik-Team: Mit der 4er-Pflegekur erreichst du Onyx.“
+- Text: Claudia ist seit Jahren Ihre Patientin. Punkte gibt es bei Ihnen nur im Kosmetik-Bereich. Mit der 4er-Pflegekur erreicht sie Onyx – sie bucht die Kur.
+- Sprechblase: Claudia: „Dann mache ich die Kur bei Ihnen.“
+
+**Panel 2 – Ein Monat später**
+- Bild: Claudia gestresst am Laptop; Handy: „Day-Spa [X]: Massage 30 → 60 Min. · 800 Punkte“.
+- Text: Stressige Wochen. Mit ihren Punkten wird im Day-Spa in der Nähe aus 30 Minuten Massage eine Stunde.
+- Sprechblase: Claudia: „Eine Stunde nur für mich.“
+
+**Panel 3 – Seitdem**
+- Bild: Claudia mit Tee im Ruhebereich des Day-Spas; Kalender „jeden Monat“.
+- Text: Claudia geht jetzt jeden Monat ins Day-Spa. Ihre Patientin hat einem Partner eine Stammkundin gebracht – und umgekehrt passiert dasselbe.
+- Sprechblase: Claudia: „Mein Monats-Ritual.“
+
+**Randnotiz: Darum wirkt es:** Kurz vor einem Ziel entscheiden sich Menschen eher für das größere Paket – hier ausschließlich bei nicht-ärztlichen Leistungen.
+
+**Sie fragen sich vielleicht …:**
+1. **„Ist das berufsrechtlich zulässig?“** – Sachliches Profil, feste Monatsgebühr, keine Provision und keine Rabatte auf ärztliche Leistungen. [Vor dem Start rechtlich geprüft.]
+2. **„Meine Patientinnen sind keine Kundinnen.“** – Eben. Darum sehen Sie nur Vorname und Stufe – mit Zustimmung, nie Beträge.
+3. **„Ich habe ohnehin eine Warteliste.“** – Die füllt keine Absage von heute auf morgen. Lunora schon – mit Patientinnen ab Onyx.
+4. **„Werbung passt nicht zu meiner Praxis.“** – Lunora ist keine Werbung: Ihr Profil sehen nur die Stufen, die Sie wählen.
+5. **„Noch ein System für meine Assistenz.“** – Ein Klick pro freiem Termin. Den Rest machen wir.
+6. **„Und wenn es nichts bringt?“** – Dann kündigen Sie nach einem Monat.
+
+## Seite 4 – Comic, Teil 2 und Abschluss
+
+**Reihe 2:** **Eine Wunschpatientin kommt über Punkte – und bleibt**
+
+**Panel 4 – Und umgekehrt**
+- Bild: Sophie im Day-Spa; Handy: „Willkommen bei Onyx – neu für dich: Kosmetik-Team der Privatpraxis [X], Facial 30 → Medical-Facial mit Hautanalyse 60 Min. · 1.500 Punkte“.
+- Text: Sophie, Stammkundin im Day-Spa, erreicht Onyx. Neu freigeschaltet: Ihre Praxis. Sie kennt Ihren Namen – einen Termin hat sie nie bekommen.
+- Sprechblase: Sophie: „Endlich komme ich da rein.“
+
+**Panel 5 – Donnerstag, 9:00**
+- Bild: Ihr Kosmetik-Team bei der Hautanalyse; Bildschirm: „Fr 10:00 – Erstberatung frei, nur Onyx“.
+- Text: Nach der Hautanalyse empfiehlt Ihr Team eine ärztliche Beratung. Am nächsten Tag ist eine Erstberatung frei geworden – nur für Onyx sichtbar. Sophie bucht.
+- Sprechblase: Sophie: „Morgen schon? Gern!“
+
+**Panel 6 – Ab jetzt**
+- Bild: Ruhiges Beratungsgespräch mit der Ärztin; daneben Kalender mit Kosmetik-Terminen.
+- Text: Sophie zahlt die Erstberatung ganz normal – ohne Punkte, ohne Rabatt. Sie wird Ihre Patientin und kommt regelmäßig zu Ihrem Kosmetik-Team.
+- Sprechblase: Sophie: „Hier bin ich gut aufgehoben.“
+
+**Randnotiz: Darum wirkt es:** Erst kennenlernen, dann vertrauen: Ein Facial ist ein leichter Einstieg. Und was man sich mit Onyx verdient hat, schätzt man mehr.
+
+**Das Ergebnis für Sie:**
+
+| | |
+|---|---|
+| Claudia: 4er-Pflegekur im Kosmetik-Bereich | [480] € statt Einzeltermin |
+| Sophie: neue Patientin | Erstberatung + Behandlungsplan, volles Honorar |
+| Sophie im Kosmetik-Bereich | ca. [1.200] € im Jahr |
+| Ärztliche Leistungen | keine Punkte, kein Rabatt, keine Provision |
 | Öffentliche Werbung | keine |
-| Rabatt | keiner |
 
-Ein Termin, der leer geblieben wäre, ging an eine Patientin, die Sie sich gewünscht hätten – diskret, ohne Werbung und ohne Provision.
+**Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihre Stammpatientin nutzt Ihr Kosmetik-Team öfter, und eine Wunschpatientin findet über Punkte zu Ihnen. Die ärztliche Leistung bleibt dabei völlig unberührt.
 
-**Warum es wirkt**
+**Rechtlicher Hinweis:** Punkte und Bonus nur im nicht-ärztlichen Kosmetik-Bereich. Ärztliche Leistungen: keine Punkte, kein Rabatt, keine Provision, keine Werbung für verschreibungspflichtige Mittel. Vor dem Start rechtlich prüfen lassen.
 
-1. **Der Freischalt-Moment** – Der Zugang zu Ihrer Praxis ist eine Belohnung für Onyx. Was man sich verdient hat, schätzt man mehr als alles, was man geschenkt bekommt.
-2. **Ein vorhandener Wunsch, eine Hürde weniger** – Sophie wollte längst zu Ihnen. Lunora hat nur die Hürde entfernt: den Termin. Am stärksten wirkt, was einen bestehenden Wunsch sofort möglich macht.
-3. **Echte Knappheit** – „1 Termin frei“ ist wahr – und genau deshalb entscheidet Sophie in zwei Minuten.
-4. **Ein Signal, das nicht lügt** – Onyx kann man nicht behaupten, man muss es erreichen. Für Sie ist das verlässlicher als jede Selbstauskunft.
+**Abschluss: Frage:** **Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie Ihr Profil aussehen würde?**
 
-**Ihr Angebot – Sie entscheiden**
+**Abschluss: Geschenk:** Wir bringen eine Rechnung mit: wie viel Honorar jeden Monat in abgesagten Terminen liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
 
-- **Freigabe nach Stufe** – z. B. Erstberatungen nur für Onyx und Noir
-- **Zeitfenster** – z. B. nur Termine, die in den nächsten 72 Stunden frei werden
-- **Nachsorge-Partner** – Sie wählen Kosmetik- und Spa-Partner, die Sie Ihren Patientinnen empfehlen
+**Abschluss: bester/schlechtester Fall:** Im besten Fall füllen Sie abgesagte Termine mit Patientinnen, die Sie sich wünschen. Im schlechtesten Fall kündigen Sie nach einem Monat.
 
-> Hinweis: Beispiel bewusst ohne konkrete Behandlung: Für verschreibungspflichtige Mittel darf gegenüber Laien nicht geworben werden. Ärztliche Leistungen ohne Provision und ohne Punkte-Rabatt – vor dem Start rechtlich prüfen lassen.
+**Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
 
-**Nächster Schritt:** 15 Minuten – und Sie sind dabei. Wir kommen vorbei, richten alles ein und legen mit Ihnen Ihr erstes Angebot an. [Name] · [Telefon] · [E-Mail] · [Website]
+**Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
+
+**P.S.:** P.S. In [Stadt] sind für [Fachrichtung] noch [X] von [2] Gründungsplätzen frei. Sind sie vergeben, ist [Fachrichtung] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
 
 ---
 
-# Lunora – Broschüre Hotels
-*Für Stadt- und Boutique-Hotels · Skript-Entwurf v1 · Stand 8. Dezember 2026*
+# Lunora – Broschüren-Skript Hotels
 
 ## Seite 1 – Vorteile
 
-**Kicker:** Lunora · Für Stadt- und Boutique-Hotels  ·  **Tagline:** Curated with Intention
+**Kicker:** Lunora · Persönliche Einladung für Stadt- und Boutique-Hotels
 
-### Ihre freien Zimmer – für Gäste, die zahlen können und wollen.
+**Persönliche Zeile:** Für [Name des Betriebs] – weil [ehrlicher, konkreter Grund, z. B. „Ihr Haus gehört zu den schönsten Boutique-Hotels in Wien“].
 
-Lunora bringt Ihnen Gäste, die das ganze Jahr bei Premium-Adressen Punkte sammeln – und sie bei Ihnen einlösen. Sie zahlen nur, wenn jemand wirklich bei Ihnen war.
+**Überschrift:** **Stammgäste, die länger bleiben. Neue Gäste, die direkt buchen.**
 
-Lunora ist der Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs – handverlesen.
+**Unterzeile:** Lunora bringt Ihnen Gäste, die das ganze Jahr bei Premium-Adressen Punkte sammeln. Einrichtung in 15 Minuten – und Sie zahlen erst, wenn wir liefern.
 
-**Ihr größter Vorteil – Sie sehen, wer zahlen kann – bevor Sie zusagen**
+**Unser Warum:** Wir glauben: Die besten Adressen sollten nicht mit Rabatten um Kundschaft kämpfen müssen. Wer Qualität liefert, verdient Stammgäste – keine Schnäppchenjäger. Darum gibt es Lunora: den Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs.
 
-Jedes Mitglied hat eine Stufe von Sand bis Onyx, je nachdem, wie viel es über Lunora ausgibt. Sie entscheiden, wem Sie freie Nächte geben, und können Ihr Angebot nur für hohe Stufen sichtbar machen. Ist Ihr Haus zu 85 % zum vollen Preis belegt, füllen Sie die letzten 15 % mit Gästen, die zahlen können – statt sie leer zu lassen oder billig herzugeben.
+**Kennen Sie das?:**
+- Buchungsportale nehmen in Österreich meist 12 bis über 20 % – bei jeder Buchung, Jahr für Jahr.
+- Stammgäste buchen immer dasselbe Zimmer, nur unter der Woche.
+- An manchen Wochenenden bleiben Zimmer und Spa leer.
 
-**Was Lunora Ihnen bringt**
+**Lunora macht zwei Dinge für Sie:**
+1. **Ihre Stammgäste bleiben länger** – Lunora zeigt ihnen, wann eine Zusatznacht sie zur nächsten Stufe bringt. Aus Dienstag bis Donnerstag wird Dienstag bis Samstag.
+2. **Neue Gäste kommen über Punkte** – Mitglieder lösen ihre Punkte für ein Upgrade ein – etwa Junior-Suite statt Classic – und buchen beim nächsten Mal direkt die größere Kategorie.
 
-1. **Neue Gäste aus der Stadt** – Menschen, die regelmäßig für Beauty und Wellness zahlen – ideal für Wochenenden außerhalb der Saison und Spa-Tage unter der Woche.
-2. **Günstiger als Buchungsportale** – 12 % nur für echte Neukunden und nur 12 Monate lang, danach 3 %. Der Gast bucht direkt bei Ihnen – die Beziehung gehört Ihnen.
-3. **Bonus statt Rabatt** – Ihr Zimmerpreis bleibt auf allen Kanälen gleich. Sie bestimmen den Bonus – Massage, Upgrade, Late-Checkout – und wie viele Punkte er kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
-4. **Erst liefern, dann kassieren** – Keine Fixkosten, keine Einrichtungsgebühr, monatlich kündbar. 0 % auf Stammgäste, bis wir 10 neue Gäste gebracht haben.
-5. **Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. Wir gleichen Ihre Gästeliste zum Start verschlüsselt ab.
-6. **Ihre Gäste verdienen Ihnen Geld** – Gäste, die sich beim Check-in über Ihren QR-Code anmelden, bringen Ihnen 2 % von allem, was sie neu bei Partnern in der Stadt ausgeben.
-7. **Ein Concierge-Service ohne Arbeit** – Ihre Gäste sehen die besten Studios und Spas der Umgebung – mit Willkommens-Upgrade. Das wertet Ihr Haus auf.
-8. **Exklusiv** – Höchstens 3 Hotels pro Bezirk. 15 Minuten Einrichtung, 30 Sekunden pro Scan an der Rezeption.
+**Warum Lunora funktioniert:**
+1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre Stammgäste 0 %, bis wir Ihnen 10 neue Gäste gebracht haben. 12 % nur auf neue Gäste – und nur 12 Monate lang.
+2. **Günstiger als Portale** – Lunora: 12 % nur im ersten Jahr, danach 3 %. Gebucht wird direkt bei Ihnen – die Beziehung gehört Ihnen.
+3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Junior-Suite statt Classic, Late-Checkout – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
+4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
+5. **Ihre Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
+6. **Handverlesen – mit Plakette** – Höchstens 3 Hotels pro Bezirk. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Gäste: Hier sind Sie bei den Besten.
 
-> Bild-Platzhalter: Hotelzimmer am Samstagmorgen: Bademantel, Frühstück am Fenster, Blick über die Stadt.
+**Tagline:** Curated with Intention
 
-## Seite 2 – So funktioniert es
+**Bild (später):** Hotelzimmer am Samstagmorgen: Bademantel, Frühstück am Fenster, Blick über die Stadt.
 
-1. **Bezahlen** – Das Mitglied zahlt bei Ihnen ganz normal – Ihre Kassa, Ihre Preise.
-2. **Scannen** – Ihr Team scannt den Lunora-Code mit Handy oder Tablet. Dauert 30 Sekunden.
-3. **Sammeln** – Das Mitglied bekommt Punkte und steigt in der Stufe: Sand, Travertin, Marmor, Onyx.
-4. **Einlösen** – Punkte werden bei Partnern eingelöst – für einen Bonus, den jeder Partner selbst festlegt.
+## Seite 2 – Ihr Angebot
 
-**Ihre Konditionen**
+**Überschrift:** **So einfach sind Sie dabei**
+
+**3 Schritte:**
+1. **15 Minuten bei Ihnen** – Wir kommen vorbei und richten Profil, Fotos und Scan ein. Ihren Profil-Entwurf bringen wir schon mit.
+2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
+3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
+
+**Für Ihre Gäste:** So funktioniert es für Ihre Gäste: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+
+**Ihre Konditionen:**
 
 | | |
 |---|---|
-| Fixkosten & Einrichtung | keine – wir richten alles in 15 Minuten bei Ihnen ein |
+| Fixkosten & Einrichtung | 0 € – wir richten alles in 15 Minuten ein |
 | Laufzeit | monatlich kündbar |
 | Ihre Stammgäste | 0 %, bis wir Ihnen 10 neue Gäste gebracht haben – danach 3 % |
-| Neue Gäste über Lunora | 12 %, nur 12 Monate lang – danach 3 %. Buchung direkt bei Ihnen. |
-| Zum Vergleich | Buchungsportale: rund 15 % – bei jeder Buchung, ohne Ende |
-| Netzwerk-Provision | +2 % für Sie, wenn Ihre Gäste bei anderen Partnern neu buchen |
+| Neue Gäste über Lunora | 12 %, nur 12 Monate lang – danach 3 %. Gebucht wird direkt bei Ihnen. |
+| Zum Vergleich | Buchungsportale in Österreich: meist 12 bis über 20 % – bei jeder Buchung, ohne Ende |
+| Gäste von vor Lunora | nie 12 % – wir gleichen Ihre Gästeliste verschlüsselt ab |
 | Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
 
-**Unsere Garantien**
+**Ihr Gründungspaket:**
 
-- **Erst-liefern-dann-kassieren-Garantie** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben.
-- **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie die Neukunden-Provision.
-- **Wohlfühl-Garantie** – War ein erster Besuch nicht gut, bekommt das Mitglied 10 € Guthaben – von Lunora, nicht von Ihnen.
-- **Gäste-Garantie (optional)** – Marketing-Pool 350 €/Monat: [10] neue Gäste in 60 Tagen – sonst nächster Monat gratis.
+| | |
+|---|---|
+| Einrichtung vor Ort, Profil mit Fotos und Texten | [490] € |
+| Creator-Besuch mit Kurzvideo für Profil und Instagram | [600] € |
+| Bevorzugte Platzierung in Ihrer Stadt, 12 Monate | [1.200] € |
+| Plakette „Handverlesen von Lunora“ und Startpaket mit QR-Aufstellern | [120] € |
+| Leerstands-Rechnung: wie viel Umsatz in Ihren freien Zeiten liegt | [250] € |
+| Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
+| Gesamtwert | [2.660] € |
 
-**Rabatt oder Bonus – Sie entscheiden**
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Gäste, die wirklich kommen.
 
-- Rabatt: 2 Nächte um 430 € statt 480 € – Der Gast merkt sich 430 €. Beim nächsten Mal wirken 480 € teuer.
-- Bonus (Empfehlung): 2 Nächte um 480 € + Massage 50 Min. gratis (Wert 90 €) – Der Gast merkt sich 480 € – und lernt Ihr Spa kennen.
-- Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest.
+**Das Risiko liegt bei uns:**
+1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Gäste in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
-**Gründungsplätze.** 25 Partner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer, bekommen die Plakette „Handverlesen von Lunora“, bevorzugte Platzierung und den ersten Creator-Besuch mit Video gratis. In [Bezirk] sind für [Bereich] noch [X] von 3 Plätzen frei.
+**Rabatt oder Bonus – Sie entscheiden:**
+1. **Rabatt: 2 Nächte um 430 € statt 480 €** – Der Gast merkt sich 430 €. Beim nächsten Mal wirken 480 € teuer.
+2. **Bonus (unsere Empfehlung): 2 Nächte um 480 € + Junior-Suite statt Classic** – Der Gast merkt sich 480 € – und will nie wieder Classic.
 
-*Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.*
+**Hinweis darunter:** Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest. Rabatt geht auch – wir empfehlen den Bonus: Studien zeigen, dass „gratis“ stärker wirkt als ein gleich großer Preisnachlass, und Ihr Preis bleibt im Kopf.
 
-> Bild-Platzhalter: Ablauf in 4 Icons; Gegenüberstellung Rabatt vs. Bonus als zwei Preisschilder.
+**Ihr Angebot – Sie bestimmen:**
+1. **Mein Upgrade für Punkte** – z. B. Classic → Junior-Suite ab 2 Nächten
+2. **Punkte · Stufe · Zeitraum** – z. B. 2.500 Punkte · ab Marmor · Wochenenden außerhalb der Saison
+3. **Mein Extra zur nächsten Stufe** – z. B. Zusatznacht mit Spa-Zugang
 
-## Seite 3 – Fallbeispiel als Comic: Das Wochenende, das es ohne Lunora nicht gegeben hätte
+**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
 
-*Lena, 29, Architektin aus Graz, geht 2× pro Woche zum Reformer-Pilates · Stufe Marmor  |  Ihr Hotel: Boutique-Hotel mit Spa, Wien 1010*
+## Seite 3 – Comic, Teil 1
 
-**Ausgangslage:** Unter der Woche ist Ihr Haus mit Geschäftsreisenden gut belegt. An manchen Wochenenden außerhalb der Saison bleiben 15 % der Zimmer frei – und Ihr Spa ist am Sonntagvormittag leer.
+**Comic-Titel:** **Die Suite, die zum Standard wurde**
 
-*Comic-Stil: Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.*
+**Figuren:** Martina, 48, Ihr Stammgast (4× im Jahr geschäftlich) · Lena, 29, Pilates-Stammkundin aus Graz  |  Ihr Boutique-Hotel mit Spa, Wien 1010
 
-**Panel 1 – Ihr Angebot**
-- Bild: Hotelmanager am Laptop in der Lobby; Formular „Bonus: Massage 50 Min. · 2.500 Punkte · ab Marmor · Wochenenden“.
-- Text: In fünf Minuten angelegt. Bonus, Punkte, Stufe und Zeitraum bestimmen Sie.
-- Sprechblase: Manager: „Massage statt Rabatt. Mein Preis bleibt.“
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
 
-**Panel 2 – Graz, Ende April**
-- Bild: Lena nach dem Reformer-Pilates; Handy: „10er-Block voll · Marmor · 2.700 Punkte“.
-- Text: Lena geht zweimal pro Woche zum Pilates – bei einem Lunora-Partner in Graz. Ihr 10er-Block ist voll.
-- Sprechblase: Lena: „Mal sehen, was ich dafür bekomme.“
+**Reihe 1:** **Ihr Stammgast bleibt länger – und entdeckt einen Partner**
 
-**Panel 3 – Am selben Abend**
-- Bild: Lena auf dem Sofa, auf dem Handy Ihr Angebot mit Foto vom Hotel-Spa.
-- Text: Ein Wochenende in Wien wollte sie ohnehin machen. Wegen der Gratis-Massage wählt sie Ihr Haus.
-- Sprechblase: Lena: „Das wird mein Hotel.“
+**Panel 1 – Buchung im Mai**
+- Bild: Martina bucht am Laptop; Hinweis: „Mit einer Nacht übers Wochenende erreichst du Onyx.“
+- Text: Martina kommt viermal im Jahr geschäftlich. Lunora zeigt: Mit einer Nacht übers Wochenende erreicht sie Onyx. Sie bleibt bis Samstag – ihr Mann kommt nach.
+- Sprechblase: Martina: „Dann bleiben wir übers Wochenende.“
 
-**Panel 4 – Die Buchung**
-- Bild: Rezeption, Bildschirm: „Anfrage: Lena · Marmor · 2 Nächte“.
-- Text: Lena bucht direkt bei Ihnen: 2 Nächte à 240 €. Sie sehen: Stufe Marmor.
-- Sprechblase: Rezeption: „Marmor – herzlich willkommen.“
+**Panel 2 – Freitagnachmittag**
+- Bild: Martina im Zimmer, Abendkleid am Bügel; Handy: „Salon [X] ums Eck: Föhnen 30 → Hochsteckfrisur 60 Min. · 1.000 Punkte“.
+- Text: Am Abend ist ein Ball. Mit ihren Punkten wird im Salon zwei Straßen weiter aus Föhnen eine Hochsteckfrisur.
+- Sprechblase: Martina: „Perfekt für heute Abend.“
+
+**Panel 3 – Seitdem**
+- Bild: Martina im Salon; Kalender „bei jedem Wien-Besuch“.
+- Text: Martina geht bei jedem Wien-Aufenthalt in diesen Salon. Ihr Gast hat einem Partner eine Stammkundin gebracht – und umgekehrt passiert dasselbe.
+- Sprechblase: Martina: „Wien ohne meinen Salon? Nie wieder.“
+
+**Randnotiz: Darum wirkt es:** Eine Nacht bis zur nächsten Stufe: Kurz vor einem Ziel verlängern Gäste gern – ganz ohne Rabatt.
+
+**Sie fragen sich vielleicht …:**
+1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
+2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
+3. **„Dann zahle ich für meine eigenen Stammgäste.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
+4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+5. **„Wir haben schon Booking.com.“** – Behalten Sie es. Lunora bringt Gäste, die direkt bei Ihnen buchen – und ab dem 2. Jahr nur 3 % kosten.
+6. **„Upgrades verschenken wir nicht.“** – Sie geben nur, was sonst leer bliebe – und Lunora schreibt Ihnen die Punkte gut.
+
+## Seite 4 – Comic, Teil 2 und Abschluss
+
+**Reihe 2:** **Ein neuer Gast kommt über Punkte – und bucht direkt**
+
+**Panel 4 – Und umgekehrt**
+- Bild: Lena in Graz nach dem Pilates; Handy: Ihr Hotel „Classic → Junior-Suite ab 2 Nächten · 2.500 Punkte · ab Marmor“.
+- Text: Lena sammelt in Graz bei Pilates, Kosmetik und Friseur. Ein Wien-Wochenende wollte sie ohnehin machen. Ihr Upgrade gibt den Ausschlag.
+- Sprechblase: Lena: „Junior-Suite? Das wird mein Hotel.“
 
 **Panel 5 – Das Wochenende**
-- Bild: Lena beim Abendessen im Hotelrestaurant; kleines Bild daneben: Massage am Sonntag um 10 Uhr.
-- Text: Abendessen 120 €, Massage am Sonntag um 10 – zur ruhigsten Zeit im Spa. Im Spa-Shop kauft sie ein Öl um 40 €.
+- Bild: Lena in der Junior-Suite am Fenster mit Frühstück, Blick über die Dächer.
+- Text: Lena bucht direkt bei Ihnen zwei Nächte Classic – und wohnt in der Junior-Suite, die sonst leer geblieben wäre. Dazu Abendessen und Spa: 640 €.
 - Sprechblase: Lena: „So ein Wochenende hatte ich lange nicht.“
 
 **Panel 6 – Im Herbst**
-- Bild: Lena checkt wieder ein, diesmal mit einer Freundin.
-- Text: Lena kommt wieder – direkt, ohne Punkte, als Stammgast. Ab dem 2. Jahr zahlen Sie für sie nur 3 %.
-- Sprechblase: Lena: „Wir sind wieder da!“
+- Bild: Lena checkt wieder ein, mit einer Freundin; Schlüsselkarte „Junior-Suite“.
+- Text: Lena kommt wieder – direkt, ohne Punkte, und bucht gleich die Junior-Suite zum vollen Preis.
+- Sprechblase: Lena: „Die Suite wie letztes Mal, bitte.“
 
-## Seite 4 – Was das für Sie bedeutet
+**Randnotiz: Darum wirkt es:** Wer einmal Suite geschlafen hat, bucht nicht mehr Classic. Der Bonus verkauft die größere Kategorie für die Zukunft.
 
-**Das Ergebnis für Sie** (Beispielwerte)
+**Das Ergebnis für Sie:**
 
 | | |
 |---|---|
-| Umsatz mit Lena | 640 € |
-| Provision 12 % (neuer Gast) | −76,80 € |
-| Gutschrift für 2.500 eingelöste Punkte | +25,00 € |
-| Ihre Kosten für die Massage (ruhige Zeit) | ca. −[35] € |
-| Kosten für den neuen Gast | ca. 87 € = 13,6 % |
+| Martina: Zusatznacht, Partner, Abendessen | +[420] € |
+| Provision auf Martina | 0 %, bis 10 neue Gäste da sind – danach 3 % |
+| Lena: neuer Gast, erstes Wochenende | 640 € · 12 % = −76,80 € |
+| Gutschrift für 2.500 eingelöste Punkte | +25 € |
+| Lena im Herbst: Junior-Suite direkt | [720] € zum vollen Preis |
 
-Weniger als beim Buchungsportal – und Lena gehört Ihnen: Sie bucht beim nächsten Mal direkt. Übrigens: Lenas Pilates-Studio in Graz bekommt 2 % von ihrem Wochenende. Genau deshalb erzählen Studios ihren Kundinnen von Lunora – und so kommen Gäste wie Lena zu Ihnen.
+**Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihr Stammgast bleibt länger, ein neuer Gast kommt über Punkte und bucht beim zweiten Mal direkt die Suite. Kein Rabatt, kein Portal – und die Suite wäre an diesem Wochenende ohnehin leer gewesen.
 
-**Warum es wirkt**
+**Abschluss: Frage:** **Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?**
 
-1. **Der Bonus gibt den Ausschlag** – Lena wollte ohnehin nach Wien. Zwischen ähnlichen Hotels entscheidet oft ein kleines Extra. Die Gratis-Massage war dieses Extra.
-2. **Punkte fühlen sich wie Geschenk-Geld an** – Geld, das sich „geschenkt“ anfühlt, gibt man für Genuss aus. Deshalb lösen Mitglieder Punkte lieber für ein Hotelwochenende ein als für Alltägliches.
-3. **Wer etwas geschenkt bekommt, gibt gern zurück** – Nach der Gratis-Massage isst Lena im Hotelrestaurant und kauft im Spa-Shop ein.
-4. **Ihr Preis bleibt im Kopf** – 240 € pro Nacht ist für Lena der normale Preis – auch beim nächsten Besuch.
+**Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in leeren Zimmern und ruhigen Spa-Zeiten liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
 
-**Ihr Angebot – Sie entscheiden**
+**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
 
-- **Bonus** – Massage, Zimmer-Upgrade, Late-Checkout, Spa-Zugang, Frühstück im Zimmer
-- **Punkte & Stufe** – Sie bestimmen, wie viele Punkte der Bonus kostet und ab welcher Stufe er sichtbar ist
-- **Zeitraum** – z. B. nur Wochenenden außerhalb der Saison oder nur So–Do
+**Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
 
-**Nächster Schritt:** 15 Minuten – und Sie sind dabei. Wir kommen vorbei, richten alles ein und legen mit Ihnen Ihr erstes Angebot an. [Name] · [Telefon] · [E-Mail] · [Website]
+**Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
+
+**P.S.:** P.S. In [Bezirk] sind für [Hotel] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Hotel] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
 
 ---
 
-# Lunora – Broschüre Spa- & Wellnessresorts
-*Für Spa- und Wellnessresorts in den Bergen und am See · Skript-Entwurf v1 · Stand 8. Dezember 2026*
+# Lunora – Broschüren-Skript Spa- & Wellnessresorts
 
 ## Seite 1 – Vorteile
 
-**Kicker:** Lunora · Für Spa- und Wellnessresorts in den Bergen und am See  ·  **Tagline:** Curated with Intention
+**Kicker:** Lunora · Persönliche Einladung für Spa- und Wellnessresorts
 
-### Die Nebensaison füllen – mit Gästen, die das ganze Jahr für Sie sammeln.
+**Persönliche Zeile:** Für [Name des Betriebs] – weil [ehrlicher, konkreter Grund, z. B. „Ihr Spa gehört zu den besten in Tirol“].
 
-Mitglieder sammeln in der Stadt Punkte – beim Friseur, in der Kosmetik, beim Pilates. Das große Ziel, für das sie sammeln, ist ein Aufenthalt bei Ihnen.
+**Überschrift:** **Längere Aufenthalte Ihrer Stammgäste. Eine volle Nebensaison – ohne Rabatt.**
 
-Lunora ist der Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs – handverlesen.
+**Unterzeile:** Mitglieder sammeln in Wien, Graz und Salzburg Punkte – beim Friseur, in der Kosmetik, beim Pilates. Das große Ziel, für das sie sammeln: ein Aufenthalt bei Ihnen.
 
-**Ihr größter Vorteil – Gesammelt wird in der Stadt – eingelöst bei Ihnen**
+**Unser Warum:** Wir glauben: Die besten Adressen sollten nicht mit Rabatten um Kundschaft kämpfen müssen. Wer Qualität liefert, verdient Stammgäste – keine Schnäppchenjäger. Darum gibt es Lunora: den Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs.
 
-Ihre zukünftigen Gäste geben jeden Monat Geld für Beauty und Wellness in Wien, Graz oder Salzburg aus. Mit Lunora wird jeder dieser Einkäufe zu einem Schritt in Richtung Auszeit bei Ihnen. Sie legen Kontingente für ruhige Zeiten fest – sichtbar nur für Marmor und Onyx. So füllen Sie die Nebensaison mit Gästen, die zahlen können, statt mit Rabatt-Jägern.
+**Kennen Sie das?:**
+- Von Oktober bis Dezember stehen unter der Woche Zimmer leer.
+- Rabatte auf Portalen bringen Gäste, die nur mit Rabatt wiederkommen.
+- Ihre Stammgäste kommen jedes Jahr – aber immer gleich lang.
 
-**Was Lunora Ihnen bringt**
+**Lunora macht zwei Dinge für Sie:**
+1. **Ihre Stammgäste bleiben länger** – Lunora zeigt ihnen, wann zwei Nächte mehr zur nächsten Stufe führen. Aus fünf Nächten werden sieben.
+2. **Neue Gäste kommen über Punkte** – Mitglieder aus der Stadt lösen ihre Punkte in Ihrer Nebensaison ein – Upgrade statt Rabatt – und kommen zur Hauptsaison wieder.
 
-1. **Kontingente nur für hohe Stufen** – Sie bestimmen, wie viele Zimmer, wann und für wen. Ein Zähler zeigt: „Noch 3 von 12 Zimmern.“
-2. **Bonus statt Rabatt** – Private-Spa-Ritual, Upgrade oder Late-Checkout statt Nachlass. Ihr Preis bleibt auf allen Kanälen gleich. Eingelöste Punkte schreibt Lunora Ihnen gut.
-3. **Günstiger als Buchungsportale** – 12 % nur für neue Gäste und nur 12 Monate lang, danach 3 %. Gebucht wird direkt bei Ihnen.
-4. **Erst liefern, dann kassieren** – Keine Fixkosten, monatlich kündbar. 0 % auf Stammgäste, bis wir 10 neue Gäste gebracht haben.
-5. **Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %.
-6. **Ihre Gäste verdienen Ihnen Geld** – Melden sich Ihre Gäste über Ihren QR-Code an, bekommen Sie 2 % von allem, was sie danach neu bei Partnern in der Stadt ausgeben – das ganze Jahr.
-7. **Wiederkehr statt Einmal-Besuch** – Wer im November kommt, bucht oft auch die Wintersaison – direkt bei Ihnen, als Stammgast.
-8. **Exklusiv in Ihrer Region** – Höchstens 3 Resorts pro Region in der Gründungsphase. Einrichtung in 15 Minuten.
+**Warum Lunora funktioniert:**
+1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre Stammgäste 0 %, bis wir Ihnen 10 neue Gäste gebracht haben. 12 % nur auf neue Gäste – und nur 12 Monate lang.
+2. **Kontingente nur für hohe Stufen** – Sie bestimmen Zimmer, Zeitraum und Stufe. Ein Zähler zeigt: „Noch 3 von 12 Zimmern.“
+3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Suite statt Doppelzimmer, Spa-Ritual – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
+4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
+5. **Ihre Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
+6. **Handverlesen – mit Plakette** – Höchstens 3 Resorts pro Region. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Gäste: Hier sind Sie bei den Besten.
 
-> Bild-Platzhalter: Infinity-Pool im Herbst, Nebel über dem Tal, eine Person im Bademantel am Beckenrand.
+**Tagline:** Curated with Intention
 
-## Seite 2 – So funktioniert es
+**Bild (später):** Infinity-Pool im Herbst, Nebel über dem Tal, eine Person im Bademantel am Beckenrand.
 
-1. **Bezahlen** – Das Mitglied zahlt bei Ihnen ganz normal – Ihre Kassa, Ihre Preise.
-2. **Scannen** – Ihr Team scannt den Lunora-Code mit Handy oder Tablet. Dauert 30 Sekunden.
-3. **Sammeln** – Das Mitglied bekommt Punkte und steigt in der Stufe: Sand, Travertin, Marmor, Onyx.
-4. **Einlösen** – Punkte werden bei Partnern eingelöst – für einen Bonus, den jeder Partner selbst festlegt.
+## Seite 2 – Ihr Angebot
 
-**Ihre Konditionen**
+**Überschrift:** **So einfach sind Sie dabei**
+
+**3 Schritte:**
+1. **15 Minuten bei Ihnen** – Wir kommen vorbei und richten Profil, Fotos und Scan ein. Ihren Profil-Entwurf bringen wir schon mit.
+2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
+3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
+
+**Für Ihre Gäste:** So funktioniert es für Ihre Gäste: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+
+**Ihre Konditionen:**
 
 | | |
 |---|---|
-| Fixkosten & Einrichtung | keine – wir richten alles in 15 Minuten bei Ihnen ein |
+| Fixkosten & Einrichtung | 0 € – wir richten alles in 15 Minuten ein |
 | Laufzeit | monatlich kündbar |
 | Ihre Stammgäste | 0 %, bis wir Ihnen 10 neue Gäste gebracht haben – danach 3 % |
-| Neue Gäste über Lunora | 12 %, nur 12 Monate lang – danach 3 %. Buchung direkt bei Ihnen. |
-| Zum Vergleich | Buchungsportale: rund 15 % – bei jeder Buchung, ohne Ende |
-| Netzwerk-Provision | +2 % für Sie, wenn Ihre Gäste bei anderen Partnern neu buchen |
+| Neue Gäste über Lunora | 12 %, nur 12 Monate lang – danach 3 %. Gebucht wird direkt bei Ihnen. |
+| Zum Vergleich | Buchungsportale in Österreich: meist 12 bis über 20 % – bei jeder Buchung, ohne Ende |
+| Gäste von vor Lunora | nie 12 % – wir gleichen Ihre Gästeliste verschlüsselt ab |
 | Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
 
-**Unsere Garantien**
-
-- **Erst-liefern-dann-kassieren-Garantie** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben.
-- **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie die Neukunden-Provision.
-- **Wohlfühl-Garantie** – War ein erster Besuch nicht gut, bekommt das Mitglied 10 € Guthaben – von Lunora, nicht von Ihnen.
-- **Gäste-Garantie (optional)** – Marketing-Pool 350 €/Monat: [10] neue Gäste in 60 Tagen – sonst nächster Monat gratis.
-
-**Rabatt oder Bonus – Sie entscheiden**
-
-- Rabatt: 4 Nächte −15 % – Der Gast merkt sich den reduzierten Preis und bucht nur noch mit Aktion.
-- Bonus (Empfehlung): 4 Nächte + Private-Spa-Ritual für zwei (Wert 180 €) – Der Gast merkt sich Ihren vollen Preis – und ein Erlebnis, von dem er erzählt.
-- Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest.
-
-**Gründungsplätze.** 25 Partner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer, bekommen die Plakette „Handverlesen von Lunora“, bevorzugte Platzierung und den ersten Creator-Besuch mit Video gratis. In [Bezirk] sind für [Bereich] noch [X] von 3 Plätzen frei.
-
-*Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.*
-
-> Bild-Platzhalter: Ablauf in 4 Icons; Landkarte: Punkte in Wien, Graz, Salzburg → Pfeile zu einem Resort in den Bergen.
-
-## Seite 3 – Fallbeispiel als Comic: Vier Nächte im November
-
-*Clara, 41, Ärztin aus Wien, mit ihrem Mann Markus · Stufe Onyx  |  Ihr Resort: Spa-Resort in Tirol*
-
-**Ausgangslage:** Von Mitte Oktober bis Mitte Dezember stehen unter der Woche bis zu 40 % Ihrer Zimmer leer. Rabatte auf Portalen bringen Gäste, die nur mit Rabatt wiederkommen.
-
-*Comic-Stil: Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.*
-
-**Panel 1 – September**
-- Bild: Resort-Direktorin auf der Terrasse mit Bergblick; Tablet: „November-Auszeit · Spa-Ritual für zwei · 4.000 Punkte · nur Marmor & Onyx · 12 Zimmer“.
-- Text: Sie legen ein Kontingent für die ruhigen Wochen an.
-- Sprechblase: Direktorin: „Zwölf Zimmer. Für die richtigen Gäste.“
-
-**Panel 2 – Das Jahr über in Wien**
-- Bild: Drei kleine Bilder: Clara beim Friseur, beim Pilates, in der Kosmetik – jeweils „+ Punkte“.
-- Text: Clara sammelt bei Lunora-Partnern in Wien. Seit dem Frühjahr spart sie auf „etwas Großes“.
-- Sprechblase: Clara: „Irgendwann gönnen wir uns was.“
-
-**Panel 3 – Anfang Oktober**
-- Bild: Clara mit Handy: Ihr Angebot und der Zähler „Noch 3 von 12 Zimmern“.
-- Text: Ihr Angebot – sichtbar nur für Marmor und Onyx. Und es sind nur noch drei Zimmer frei.
-- Sprechblase: Clara: „Markus! Schau mal!“
-
-**Panel 4 – Am selben Abend**
-- Bild: Clara und Markus auf dem Sofa, beide schauen aufs Handy.
-- Text: Sie buchen vier Nächte, Sonntag bis Donnerstag, direkt bei Ihnen: 380 € pro Nacht. Sie sehen: Onyx.
-- Sprechblase: Markus: „November in den Bergen? Gebucht.“
-
-**Panel 5 – Dienstag im November**
-- Bild: Private-Spa mit Kerzen, Blick auf verschneite Gipfel, beide im Bademantel.
-- Text: Das Ritual findet am Dienstag statt – wenn Ihr Spa ohnehin ruhig ist. Dazu Abendessen, Wein, Behandlungen: 380 € extra.
-- Sprechblase: Clara: „Warum waren wir nie im November hier?“
-
-**Panel 6 – Check-out**
-- Bild: Rezeption, Clara unterschreibt; Kalenderblatt „Februar“.
-- Text: Beim Check-out buchen die beiden eine Woche im Februar – direkt, ohne Punkte, zum vollen Preis.
-- Sprechblase: Markus: „Zur Skiwoche sind wir wieder da.“
-
-## Seite 4 – Was das für Sie bedeutet
-
-**Das Ergebnis für Sie** (Beispielwerte)
+**Ihr Gründungspaket:**
 
 | | |
 |---|---|
-| Umsatz im November | 1.900 € |
-| Provision 12 % (neue Gäste) | −228 € |
+| Einrichtung vor Ort, Profil mit Fotos und Texten | [490] € |
+| Creator-Besuch mit Kurzvideo für Profil und Instagram | [600] € |
+| Bevorzugte Platzierung in Ihrer Stadt, 12 Monate | [1.200] € |
+| Plakette „Handverlesen von Lunora“ und Startpaket mit QR-Aufstellern | [120] € |
+| Leerstands-Rechnung: wie viel Umsatz in Ihren freien Zeiten liegt | [250] € |
+| Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
+| Gesamtwert | [2.660] € |
+
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Gäste, die wirklich kommen.
+
+**Das Risiko liegt bei uns:**
+1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Gäste in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
+
+**Rabatt oder Bonus – Sie entscheiden:**
+1. **Rabatt: 4 Nächte −15 %** – Der Gast merkt sich den reduzierten Preis und bucht nur noch mit Aktion.
+2. **Bonus (unsere Empfehlung): 4 Nächte + Upgrade in die Suite** – Der Gast merkt sich Ihren vollen Preis – und will die Suite wieder.
+
+**Hinweis darunter:** Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest. Rabatt geht auch – wir empfehlen den Bonus: Studien zeigen, dass „gratis“ stärker wirkt als ein gleich großer Preisnachlass, und Ihr Preis bleibt im Kopf.
+
+**Ihr Angebot – Sie bestimmen:**
+1. **Mein Upgrade für Punkte** – z. B. Doppelzimmer → Suite ab 3 Nächten
+2. **Kontingent · Stufe · Zeitraum** – z. B. 12 Zimmer · nur Marmor & Onyx · November So–Do
+3. **Mein Extra zur nächsten Stufe** – z. B. 2 Zusatznächte mit Spa-Ritual
+
+**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Region. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
+
+## Seite 3 – Comic, Teil 1
+
+**Comic-Titel:** **Zwei Nächte mehr – und Gäste für jede Saison**
+
+**Figuren:** Familie Huber, Ihre Stammgäste jeden Sommer · Clara, 41, aus Wien, Stufe Onyx  |  Ihr Spa-Resort in Tirol
+
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+
+**Reihe 1:** **Ihre Stammgäste bleiben länger – und entdecken einen Partner**
+
+**Panel 1 – Buchung im März**
+- Bild: Katrin Huber am Küchentisch; Hinweis: „Mit 7 statt 5 Nächten erreicht ihr Onyx.“
+- Text: Die Hubers kommen seit Jahren jeden Sommer. Lunora zeigt: Mit sieben statt fünf Nächten erreichen sie Onyx. Sie buchen die ganze Woche.
+- Sprechblase: Katrin: „Dann gleich die ganze Woche.“
+
+**Panel 2 – Zurück in Wien**
+- Bild: Katrin müde im Büro; Handy: „Day-Spa [X] in Wien: Massage 30 → 60 Min. · 800 Punkte“.
+- Text: Der Alltag ist zurück. Mit ihren Punkten bekommt Katrin in einem Day-Spa in Wien eine Stunde Massage statt einer halben.
+- Sprechblase: Katrin: „Ein Stück Urlaub mitten in Wien.“
+
+**Panel 3 – Seitdem**
+- Bild: Katrin im Ruhebereich des Day-Spas; Kalender „jeden Monat“.
+- Text: Katrin geht jetzt jeden Monat dorthin. Ihre Gäste bringen Partnern in der Stadt Stammkundinnen – und deren Mitglieder kommen zu Ihnen.
+- Sprechblase: Katrin: „So halte ich bis zum Sommer durch.“
+
+**Randnotiz: Darum wirkt es:** Zwei Nächte bis Onyx: Gäste, die ohnehin kommen, bleiben gern länger, wenn ein Ziel in Reichweite ist.
+
+**Sie fragen sich vielleicht …:**
+1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
+2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
+3. **„Dann zahle ich für meine eigenen Stammgäste.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
+4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+5. **„Wir sind in der Hauptsaison ohnehin voll.“** – Genau. Lunora füllt die Wochen, in denen Sie es nicht sind.
+6. **„Unsere Gäste kommen von weiter her.“** – Lunora bringt zusätzlich Städter aus Österreich – für Kurzurlaube und die Nebensaison.
+
+## Seite 4 – Comic, Teil 2 und Abschluss
+
+**Reihe 2:** **Neue Gäste kommen über Punkte – und kommen wieder**
+
+**Panel 4 – Und umgekehrt**
+- Bild: Clara in Wien mit Handy: Ihr Resort „November: Doppelzimmer → Suite ab 3 Nächten · 4.000 Punkte · nur Marmor & Onyx · noch 3 von 12“.
+- Text: Clara sammelt in Wien bei Friseur, Kosmetik und Pilates – seit Monaten spart sie auf etwas Großes. Jetzt sieht sie Ihr Angebot.
+- Sprechblase: Clara: „Markus! Schau mal!“
+
+**Panel 5 – November**
+- Bild: Clara und Markus in der Suite am Panoramafenster, Nebel über dem Tal.
+- Text: Vier Nächte, Sonntag bis Donnerstag, gebucht als Doppelzimmer – gewohnt in der Suite. Dazu Abendessen, Wein und Behandlungen.
+- Sprechblase: Markus: „Warum waren wir nie im November hier?“
+
+**Panel 6 – Check-out**
+- Bild: Rezeption, Clara unterschreibt; Kalenderblatt „Februar – Suite“.
+- Text: Beim Check-out buchen die beiden eine Woche im Februar – direkt, ohne Punkte, und gleich wieder die Suite.
+- Sprechblase: Clara: „Die Suite für die Skiwoche, bitte.“
+
+**Randnotiz: Darum wirkt es:** „Noch 3 von 12 Zimmern“ ist echte Knappheit – und nach vier Nächten Suite bucht man keine Standard-Kategorie mehr.
+
+**Das Ergebnis für Sie:**
+
+| | |
+|---|---|
+| Hubers: 7 statt 5 Nächte | +[1.100] € |
+| Provision auf die Hubers | 0 %, bis 10 neue Gäste da sind – danach 3 % |
+| Clara & Markus: November, neue Gäste | 1.900 € · 12 % = −228 € |
 | Gutschrift für 4.000 eingelöste Punkte | +40 € |
-| Ihre Kosten für das Ritual (ruhige Zeit) | ca. −[50] € |
-| Folgebuchung Februar | [3.200] € zum vollen Preis |
+| Folgebuchung Februar, Suite | [4.200] € zum vollen Preis |
 
-Zimmer, die leer geblieben wären, wurden zum vollen Preis belegt – und aus einem Nebensaison-Gast wurde ein Gast für die Hauptsaison.
+**Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihre Stammgäste bleiben länger, neue Gäste füllen die Nebensaison und kommen in der Hauptsaison wieder – in der größeren Kategorie. Die Suite wäre im November ohnehin leer gewesen.
 
-**Warum es wirkt**
+**Abschluss: Frage:** **Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?**
 
-1. **Ein großes Ziel motiviert** – Menschen sammeln lieber, wenn sie wissen, wofür. Ihr Resort ist das Ziel, auf das Clara das ganze Jahr hinarbeitet.
-2. **Knappheit, die stimmt** – „Noch 3 von 12 Zimmern“ ist echt – und bringt die Entscheidung am selben Abend.
-3. **Nebensaison wird Privileg** – Nur Marmor und Onyx sehen das Angebot. So wird aus „billiger November“ ein „exklusiver November“.
-4. **Ein Erlebnis bleibt** – Ein Ritual für zwei erzählt man weiter. Einen Rabatt nicht.
+**Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in leeren Zimmern der Nebensaison liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
 
-**Ihr Angebot – Sie entscheiden**
+**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
 
-- **Bonus** – Private-Spa-Ritual, Zimmer-Upgrade, Late-Checkout, Picknick am Berg
-- **Kontingent** – Sie bestimmen Zimmer, Zeitraum, Stufe und Punkte
-- **Für Ihre Gäste** – Seide- und Noir-Mitglieder bekommen auf Wunsch eigene Kontingente
+**Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
 
-**Nächster Schritt:** 15 Minuten – und Sie sind dabei. Wir kommen vorbei, richten alles ein und legen mit Ihnen Ihr erstes Angebot an. [Name] · [Telefon] · [E-Mail] · [Website]
+**Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
+
+**P.S.:** P.S. In [Region] sind für [Resort] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Resort] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
 
 ---
 
-# Lunora – Broschüre Medical Retreats
-*Für Medical Retreats, Mayr- und Longevity-Kuren · Skript-Entwurf v1 · Stand 8. Dezember 2026*
+# Lunora – Broschüren-Skript Medical Retreats
 
 ## Seite 1 – Vorteile
 
-**Kicker:** Lunora · Für Medical Retreats, Mayr- und Longevity-Kuren  ·  **Tagline:** Curated with Intention
+**Kicker:** Lunora · Persönliche Einladung für Medical Retreats, Mayr- und Longevity-Kuren
 
-### Ihre Kuren – für Menschen, die in ihre Gesundheit investieren.
+**Persönliche Zeile:** Für [Name des Betriebs] – weil [ehrlicher, konkreter Grund, z. B. „Ihr Programm wird uns von Gästen immer wieder empfohlen“].
 
-Lunora bringt Ihnen die zahlungskräftigsten Mitglieder: Onyx und Noir. Persönlich empfohlen, diskret und genau dann, wenn sie bereit für eine Veränderung sind.
+**Überschrift:** **Längere Aufenthalte, neue Gäste aus der Stadt – diskret und ohne Werbung.**
 
-Lunora ist der Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs – handverlesen.
+**Unterzeile:** Lunora bringt Ihnen die zahlungskräftigsten Mitglieder: Onyx und Noir. Persönlich empfohlen – und genau dann, wenn sie bereit für eine Veränderung sind.
 
-**Ihr größter Vorteil – Die zahlungskräftigsten Mitglieder – gezielt**
+**Unser Warum:** Wir glauben: Die besten Adressen sollten nicht mit Rabatten um Kundschaft kämpfen müssen. Wer Qualität liefert, verdient Stammgäste – keine Schnäppchenjäger. Darum gibt es Lunora: den Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs.
 
-Ihr Angebot sehen nur Mitglieder ab Onyx und Noir. Noir-Mitglieder zahlen rund 3.000 € im Jahr für ihre Mitgliedschaft und haben eine persönliche Concierge. Diese Concierge empfiehlt Ihr Haus, wenn es passt – die stärkste Form der Empfehlung, die es gibt.
+**Kennen Sie das?:**
+- Neue Gäste zu finden ist teuer – und Werbung passt nicht zu Ihrem Haus.
+- Die Vorsaison bleibt schwach.
+- Nach der Kur verlieren Gäste den Faden – und kommen nicht wieder.
 
-**Was Lunora Ihnen bringt**
+**Lunora macht zwei Dinge für Sie:**
+1. **Ihre Stammgäste bleiben länger** – Die Noir-Concierge schlägt ihnen längere Aufenthalte vor – mit einem Bonus, den Sie bestimmen.
+2. **Neue Gäste kommen über Punkte** – Onyx- und Noir-Mitglieder lernen Sie über eine Kurzauszeit mit Upgrade kennen – und buchen danach das volle Programm.
 
-1. **Nur Onyx und Noir** – Ihr Profil ist für alle anderen unsichtbar. Keine Masse, keine Preisvergleiche.
-2. **Persönliche Empfehlung** – Die Noir-Concierge kennt ihre Mitglieder und empfiehlt Ihr Haus im richtigen Moment – per WhatsApp, in 15 Minuten.
-3. **Exklusive Kontingente** – Sie bestimmen Plätze und Zeiträume, z. B. „2 Plätze im März, nur für Noir“.
-4. **Bonus statt Rabatt** – Ein Private-Spa-Abend oder ein Late-Checkout statt Nachlass. Ihr Kurpreis bleibt Ihr Kurpreis.
-5. **Das Ergebnis hält länger** – Zurück in der Stadt empfiehlt Lunora Partner, die das Programm fortsetzen: Pilates, Kosmetik, Ernährung. Wer dranbleibt, kommt im nächsten Jahr wieder.
-6. **Saubere Konditionen** – Auf den Aufenthalt wie bei Hotels: 12 % für neue Gäste, 12 Monate lang, danach 3 %. Auf ärztliche Leistungen keine Provision.
-7. **Kein Aufwand** – Profil, Fotos und Programm richten wir ein. Freie Plätze geben Sie mit einem Klick frei.
-8. **Exklusiv** – In der Gründungsphase nur eine Handvoll Häuser in ganz Österreich.
+**Warum Lunora funktioniert:**
+1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, monatlich kündbar. Provision nur auf den Aufenthalt neuer Gäste: 12 % im ersten Jahr, danach 3 %.
+2. **Persönliche Empfehlung** – Die Noir-Concierge empfiehlt Ihr Haus im richtigen Moment – per WhatsApp, persönlich, diskret.
+3. **Bonus statt Rabatt** – Seezimmer, Spa-Abend, Late-Checkout statt Nachlass. Ihr Kurpreis bleibt. Eingelöste Punkte schreibt Lunora Ihnen gut.
+4. **Nur Onyx und Noir** – Ihr Profil ist für alle anderen unsichtbar. Keine Masse, keine Preisvergleiche.
+5. **Ärztliches bleibt unberührt** – Auf ärztliche Leistungen: keine Provision, keine Punkte, keine Rabatte.
+6. **Handverlesen** – In der Gründungsphase nur eine Handvoll Häuser in ganz Österreich.
 
-> Bild-Platzhalter: Klare, helle Retreat-Architektur am See, Morgennebel, Teetasse auf Holz.
+**Tagline:** Curated with Intention
 
-## Seite 2 – So funktioniert es
+**Bild (später):** Klare, helle Retreat-Architektur am See, Morgennebel, Teetasse auf Holz.
 
-1. **Bezahlen** – Das Mitglied zahlt bei Ihnen ganz normal – Ihre Kassa, Ihre Preise.
-2. **Scannen** – Ihr Team scannt den Lunora-Code mit Handy oder Tablet. Dauert 30 Sekunden.
-3. **Sammeln** – Das Mitglied bekommt Punkte und steigt in der Stufe: Sand, Travertin, Marmor, Onyx.
-4. **Einlösen** – Punkte werden bei Partnern eingelöst – für einen Bonus, den jeder Partner selbst festlegt.
+## Seite 2 – Ihr Angebot
 
-**Ihre Konditionen**
+**Überschrift:** **So einfach sind Sie dabei**
+
+**3 Schritte:**
+1. **15 Minuten bei Ihnen** – Wir kommen vorbei und richten Profil, Fotos und Scan ein. Ihren Profil-Entwurf bringen wir schon mit.
+2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
+3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
+
+**Für Ihre Gäste:** So funktioniert es für Ihre Gäste: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+
+**Ihre Konditionen:**
 
 | | |
 |---|---|
-| Fixkosten & Einrichtung | keine – wir richten alles ein |
+| Fixkosten & Einrichtung | 0 € – wir richten alles ein |
 | Laufzeit | monatlich kündbar |
 | Aufenthalt (Hotelanteil) | 12 % für neue Gäste, nur 12 Monate – danach 3 % |
 | Ihre Stammgäste | 0 %, bis wir 10 neue Gäste gebracht haben – danach 3 % |
-| Ärztliche Leistungen | keine Provision – auf Wunsch feste Pauschale [vor Start rechtlich prüfen] |
+| Ärztliche Leistungen | keine Provision, keine Punkte, keine Rabatte |
 | Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
 
-**Unsere Garantien**
-
-- **Erst-liefern-dann-kassieren-Garantie** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben.
-- **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie die Neukunden-Provision.
-- **Wohlfühl-Garantie** – War ein erster Besuch nicht gut, bekommt das Mitglied 10 € Guthaben – von Lunora, nicht von Ihnen.
-- **Gäste-Garantie (optional)** – Marketing-Pool 350 €/Monat: [10] neue Gäste in 60 Tagen – sonst nächster Monat gratis.
-
-**Rabatt oder Bonus – Sie entscheiden**
-
-- Rabatt: Kur −10 % – Der Gast vergleicht Preise und wartet auf das nächste Angebot.
-- Bonus (Empfehlung): Kur + Private-Spa-Abend und Late-Checkout (Wert 200 €) – Der Gast bleibt bei Ihrem Preis – und fühlt sich als besonderer Gast.
-- Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest.
-
-**Gründungsplätze.** 25 Partner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer, bekommen die Plakette „Handverlesen von Lunora“, bevorzugte Platzierung und den ersten Creator-Besuch mit Video gratis. In [Bezirk] sind für [Bereich] noch [X] von 3 Plätzen frei.
-
-*Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.*
-
-> Bild-Platzhalter: Ablauf in 4 Icons; Noir-Karte in Metall-Optik; Chat-Bubble der Concierge.
-
-## Seite 3 – Fallbeispiel als Comic: Der Reset nach dem Jahresabschluss
-
-*Thomas, 52, Unternehmer aus Wien · Noir-Mitglied  |  Ihr Haus: Medical Retreat in Kärnten*
-
-**Ausgangslage:** Ihr Haus ist im Sommer und Herbst voll. Im März und April sind Plätze frei – gerade dann, wenn viele Unternehmer nach dem Jahresabschluss erschöpft sind.
-
-*Comic-Stil: Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.*
-
-**Panel 1 – Dezember**
-- Bild: Leitung des Retreats am Seeufer; Tablet: „Frühjahrs-Reset · 2 Plätze im März · nur Noir“.
-- Text: Sie geben zwei Plätze in der ruhigeren Zeit frei – nur für Noir-Mitglieder, mit Spa-Abend und Late-Checkout.
-- Sprechblase: Leitung: „Zwei Plätze. Für die Richtigen.“
-
-**Panel 2 – Jänner, 22:40**
-- Bild: Thomas spät im Büro, Ordnerstapel, müde; er tippt aufs Handy.
-- Text: Nach dem Jahresabschluss ist Thomas erschöpft. Er schreibt seiner Noir-Concierge.
-- Sprechblase: WhatsApp: „Dieses Jahr will ich endlich etwas für mich tun.“
-
-**Panel 3 – 15 Minuten später**
-- Bild: WhatsApp-Chat mit der Concierge, ihr Profilbild mit Lunora-Noir-Signet.
-- Text: Die Concierge kennt Thomas – und empfiehlt genau Ihr Haus.
-- Sprechblase: Concierge: „Für dich passt das Frühjahrs-Reset in Kärnten. Noch 2 Plätze im März, nur für Noir.“
-
-**Panel 4 – Am nächsten Morgen**
-- Bild: Thomas beim Frühstück, Buchungsbestätigung „7 Nächte · März“ am Handy.
-- Text: Thomas bucht sieben Nächte direkt bei Ihnen. Sie sehen: Noir.
-- Sprechblase: Thomas: „Gebucht. Keine Ausreden mehr.“
-
-**Panel 5 – März**
-- Bild: Thomas beim Morgenspaziergang am See, Nebel, Frühlingslicht.
-- Text: Eine Woche bei Ihnen. Zurück in Wien schlägt ihm Lunora Partner vor, die Ihr Programm fortsetzen.
-- Sprechblase: Thomas: „So erholt war ich seit Jahren nicht.“
-
-**Panel 6 – Ein Jahr später**
-- Bild: Thomas und seine Frau beim Check-in, Seeblick im Hintergrund.
-- Text: Thomas bucht den März wieder – direkt bei Ihnen. Diesmal kommt seine Frau mit.
-- Sprechblase: Thomas: „Gleiche Woche wie letztes Jahr, bitte.“
-
-## Seite 4 – Was das für Sie bedeutet
-
-**Das Ergebnis für Sie** (Beispielwerte)
+**Ihr Gründungspaket:**
 
 | | |
 |---|---|
-| Platz im März | belegt statt leer |
-| Aufenthalt (Beispiel) | [4.200] € |
-| Provision auf den Hotelanteil (12 %) | nur auf den Aufenthalt, nicht auf Ärztliches |
-| Folgejahr | 2 Gäste, direkt gebucht |
-| Werbung | keine – persönliche Empfehlung |
+| Einrichtung vor Ort, Profil mit Fotos und Texten | [490] € |
+| Creator-Besuch mit Kurzvideo für Profil und Instagram | [600] € |
+| Bevorzugte Platzierung in Ihrer Stadt, 12 Monate | [1.200] € |
+| Plakette „Handverlesen von Lunora“ und Startpaket mit QR-Aufstellern | [120] € |
+| Leerstands-Rechnung: wie viel Umsatz in Ihren freien Zeiten liegt | [250] € |
+| Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
+| Gesamtwert | [2.660] € |
 
-Ein freier Platz in der Vorsaison wurde zu einem Stammgast – über die persönlichste Empfehlung, die es gibt.
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Gäste, die wirklich kommen.
 
-**Warum es wirkt**
+**Das Risiko liegt bei uns:**
+1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Gäste in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
-1. **Der Neustart im Jänner** – Zu Jahresbeginn, nach Geburtstagen oder großen Projekten sind Menschen besonders bereit, etwas zu ändern. Lunora ist genau dann da.
-2. **Vertrauen durch eine Person** – Eine Empfehlung von jemandem, der einen kennt, wirkt stärker als jede Anzeige.
-3. **Exklusiver Zugang** – „2 Plätze, nur für Noir“ macht die Entscheidung leicht – und wertet Ihr Haus auf.
-4. **Dranbleiben macht treu** – Wer nach der Kur Ergebnisse sieht, verbindet sie mit Ihrem Haus – und kommt wieder.
+**Rabatt oder Bonus – Sie entscheiden:**
+1. **Rabatt: Kur −10 %** – Der Gast vergleicht Preise und wartet auf das nächste Angebot.
+2. **Bonus (unsere Empfehlung): Kur + Upgrade ins Seezimmer und Spa-Abend** – Der Gast bleibt bei Ihrem Preis – und fühlt sich als besonderer Gast.
 
-**Ihr Angebot – Sie entscheiden**
+**Hinweis darunter:** Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest. Rabatt geht auch – wir empfehlen den Bonus: Studien zeigen, dass „gratis“ stärker wirkt als ein gleich großer Preisnachlass, und Ihr Preis bleibt im Kopf.
 
-- **Kontingent** – z. B. 2 Plätze pro Monat, nur für Noir
-- **Bonus** – Private-Spa-Abend, Late-Checkout, Transfer
-- **Nachsorge** – Sie empfehlen Partner, die Ihr Programm in der Stadt fortsetzen
+**Ihr Angebot – Sie bestimmen:**
+1. **Mein Upgrade für Punkte** – z. B. Kurzauszeit mit Upgrade ins Seezimmer
+2. **Kontingent · Stufe** – z. B. 2 Plätze pro Monat · nur Onyx und Noir
+3. **Mein Bonus für Verlängerer** – z. B. Private-Spa-Abend ab 10 Nächten
 
-> Hinweis: Ärztliche Leistungen: keine Provision, keine Punkte-Rabatte, keine Werbung für verschreibungspflichtige Mittel. Abgrenzung Hotel- und Arztanteil vor dem Start rechtlich prüfen lassen.
+**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Region. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
 
-**Nächster Schritt:** 15 Minuten – und Sie sind dabei. Wir kommen vorbei, richten alles ein und legen mit Ihnen Ihr erstes Angebot an. [Name] · [Telefon] · [E-Mail] · [Website]
+## Seite 3 – Comic, Teil 1
+
+**Comic-Titel:** **Zehn Nächte statt sieben – und ein Gast, der wiederkommt**
+
+**Figuren:** Thomas, 52, Ihr Stammgast (Noir) · Sarah, 44, Unternehmerin, Stufe Onyx  |  Ihr Medical Retreat in Kärnten
+
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+
+**Reihe 1:** **Ihr Stammgast bleibt länger – und entdeckt einen Partner**
+
+**Panel 1 – Jänner**
+- Bild: Thomas tippt auf seinem Handy; WhatsApp mit der Noir-Concierge.
+- Text: Thomas kommt jeden März für sieben Nächte. Die Concierge schlägt zehn vor – mit Private-Spa-Abend als Bonus. Er verlängert, seine Frau kommt mit.
+- Sprechblase: Concierge: „Diesmal 10 Nächte – mit Spa-Abend für euch beide?“
+
+**Panel 2 – Zurück in Wien**
+- Bild: Thomas im Büro; Handy: „Pilates-Studio [X]: Probestunde → Privat-Session 60 Min. · 1.000 Punkte“.
+- Text: Zurück im Alltag will Thomas dranbleiben. Mit seinen Punkten wird im Pilates-Studio in seiner Nähe aus der Probestunde eine Privat-Session.
+- Sprechblase: Thomas: „Dranbleiben – genau das.“
+
+**Panel 3 – Seitdem**
+- Bild: Thomas beim Privat-Training; Kalender „jeden Dienstag“.
+- Text: Thomas trainiert jetzt jede Woche dort. Ihr Gast hat einem Partner einen Stammkunden gebracht – und Ihr Programm wirkt länger nach.
+- Sprechblase: Thomas: „Bis März halte ich das Niveau.“
+
+**Randnotiz: Darum wirkt es:** Eine Empfehlung von jemandem, der einen kennt, wirkt stärker als jede Anzeige – auch bei der Verlängerung.
+
+**Sie fragen sich vielleicht …:**
+1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
+2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
+3. **„Dann zahle ich für meine eigenen Stammgäste.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
+4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+5. **„Unsere Gäste wollen Diskretion.“** – Ihr Profil sehen nur Onyx und Noir. Keine öffentliche Werbung.
+6. **„Ärztliches darf nicht rabattiert werden.“** – Wird es nicht. Punkte und Bonus gelten nur für den Aufenthalt.
+
+## Seite 4 – Comic, Teil 2 und Abschluss
+
+**Reihe 2:** **Ein neuer Gast kommt über Punkte – und bucht das volle Programm**
+
+**Panel 4 – Und umgekehrt**
+- Bild: Sarah nach dem Pilates in Wien; Handy: Ihr Haus „Kurzauszeit 3 Nächte: Upgrade ins Seezimmer + Spa-Abend · 5.000 Punkte · nur Onyx & Noir“.
+- Text: Sarah sammelt bei Pilates, Kosmetik und Friseur – eine Kur hat sie nie gemacht. Ihr Angebot macht den Einstieg leicht.
+- Sprechblase: Sarah: „Drei Nächte am See? Das schaffe ich.“
+
+**Panel 5 – April**
+- Bild: Sarah im Seezimmer am Fenster, Morgennebel über dem See.
+- Text: Drei Nächte zum Kennenlernen – gebucht als Standardzimmer, gewohnt im Seezimmer, mit Private-Spa-Abend.
+- Sprechblase: Sarah: „So erholt war ich seit Jahren nicht.“
+
+**Panel 6 – Beim Check-out**
+- Bild: Sarah an der Rezeption; Kalender „Oktober – 7 Nächte, Seezimmer“.
+- Text: Sarah bucht für den Herbst das volle Programm mit sieben Nächten – direkt, ohne Punkte, im Seezimmer.
+- Sprechblase: Sarah: „Im Herbst die ganze Woche.“
+
+**Randnotiz: Darum wirkt es:** Drei Nächte sind leichter zu entscheiden als eine ganze Kur. Wer den ersten Schritt macht, macht auch den zweiten.
+
+**Das Ergebnis für Sie:**
+
+| | |
+|---|---|
+| Thomas: 10 statt 7 Nächte, zu zweit | +[3.500] € |
+| Provision auf Thomas | 0 %, bis 10 neue Gäste da sind – danach 3 % |
+| Sarah: Kurzauszeit, neuer Gast | [1.350] € |
+| Sarah im Herbst: 7 Nächte, Seezimmer | [4.600] € zum vollen Preis |
+| Provision | nur auf den Aufenthalt, nie auf Ärztliches |
+
+**Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihr Stammgast bleibt länger und bringt seine Frau mit. Eine neue Kundin lernt Ihr Haus über Punkte kennen und bucht das volle Programm. Ärztliche Leistungen bleiben unberührt.
+
+**Rechtlicher Hinweis:** Punkte und Bonus nur auf den Aufenthalt. Ärztliche Leistungen: keine Provision, keine Punkte, keine Rabatte, keine Werbung für verschreibungspflichtige Mittel. Vor dem Start rechtlich prüfen lassen.
+
+**Abschluss: Frage:** **Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?**
+
+**Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in freien Plätzen der Vorsaison liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
+
+**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
+
+**Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
+
+**Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
+
+**P.S.:** P.S. In [Region] sind für [Retreat] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Retreat] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
 
 ---
 
-# Lunora – Broschüre Day-Spa & Thermen
-*Für Day-Spas, Hammams und Thermen · Skript-Entwurf v1 · Stand 8. Dezember 2026*
+# Lunora – Broschüren-Skript Day-Spa & Thermen
 
 ## Seite 1 – Vorteile
 
-**Kicker:** Lunora · Für Day-Spas, Hammams und Thermen  ·  **Tagline:** Curated with Intention
+**Kicker:** Lunora · Persönliche Einladung für Day-Spas, Hammams und Thermen
 
-### Ruhige Wochentage – voll mit Gästen, die wiederkommen.
+**Persönliche Zeile:** Für [Name des Betriebs] – weil [ehrlicher, konkreter Grund, z. B. „Ihr Dampfbad ist das schönste in Graz“].
 
-Lunora füllt Ihre Randzeiten mit Gästen, die regelmäßig in Wellness investieren – ohne dass Sie den Preis senken.
+**Überschrift:** **Volle Wochentage. Zehnerkarten statt Einzeltickets. Ihr Preis bleibt.**
 
-Lunora ist der Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs – handverlesen.
+**Unterzeile:** Lunora füllt Ihre ruhigen Zeiten mit Gästen, die regelmäßig in Wellness investieren. Einrichtung in 15 Minuten, ein Scan dauert 30 Sekunden – und Sie zahlen erst, wenn wir liefern.
 
-**Ihr größter Vorteil – Randzeiten füllen, ohne den Preis zu senken**
+**Unser Warum:** Wir glauben: Die besten Adressen sollten nicht mit Rabatten um Kundschaft kämpfen müssen. Wer Qualität liefert, verdient Stammgäste – keine Schnäppchenjäger. Darum gibt es Lunora: den Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs.
 
-Dienstag bis Donnerstag, 10 bis 15 Uhr: Ihr Spa ist halb leer. Mit Lunora geben Sie genau diese Zeiten frei – mit einem Bonus statt Rabatt, zuerst für Seide-Mitglieder. Dazu wird Ihr Spa Teil der Lunora-Pakete mit Kosmetik, Friseur und Pilates. So kommen Gäste genau dann, wenn bei Ihnen Platz ist.
+**Kennen Sie das?:**
+- Am Wochenende ist es voll, Dienstag bis Donnerstag fast leer.
+- Stammgäste kaufen Einzeltickets – und kommen, wenn sie gerade daran denken.
+- Aktionspreise holen Gäste, die nur zur Aktion kommen.
 
-**Was Lunora Ihnen bringt**
+**Lunora macht zwei Dinge für Sie:**
+1. **Ihre Stammgäste kommen öfter** – Lunora zeigt ihnen, wann die Zehnerkarte zur nächsten Stufe führt. Aus Einzeltickets werden Karten, aus Wochenend-Gästen Mittwochs-Gäste.
+2. **Neue Gäste kommen über Punkte** – Mitglieder von Pilates- und Kosmetik-Partnern lösen Punkte bei Ihnen ein – Massage-Upgrade an ruhigen Tagen – und kommen wieder.
 
-1. **Pakete mit anderen Partnern** – Reset-Programm im Jänner, Glow-Wochenende, Ball-Ready: Ihr Spa ist fester Teil der Lunora-Pakete. Andere Partner schicken Ihnen ihre Kundinnen.
-2. **Bonus statt Rabatt** – Sie bestimmen den Bonus – Peeling, Aufguss-Ritual, Tee-Zeremonie – und wie viele Punkte er kostet. Ihr Ticketpreis bleibt.
-3. **Aus dem ersten Besuch wird der zweite** – Kommt ein neuer Gast innerhalb von 60 Tagen wieder, bekommt er 10 % in Punkten zurück – bezahlt von Lunora.
-4. **Erst liefern, dann kassieren** – Keine Fixkosten, monatlich kündbar. 0 % auf Stammgäste, bis wir Ihnen 10 neue gebracht haben.
-5. **Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie die Neukunden-Provision.
-6. **Sie verdienen mit** – Gäste, die sich über Ihren QR-Code anmelden, bringen Ihnen 2 % von dem, was sie neu bei anderen Partnern ausgeben.
-7. **Kein Aufwand** – Einrichtung in 15 Minuten. An der Rezeption dauert der Scan 30 Sekunden.
-8. **Exklusiv** – Höchstens 3 Day-Spas pro Bezirk in der Gründungsphase.
+**Warum Lunora funktioniert:**
+1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre Stammgäste 0 %, bis wir Ihnen 10 neue Gäste gebracht haben. 12 % nur auf neue Gäste – und nur 12 Monate lang.
+2. **Pakete mit anderen Partnern** – Neujahrs-Reset, Glow-Wochenende, Ball-Ready: Ihr Spa wird Teil der Lunora-Pakete – andere Partner schicken Ihnen Gäste.
+3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Massage 60 statt 30 Minuten, Peeling-Ritual – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
+4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
+5. **Ihre Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
+6. **Handverlesen – mit Plakette** – Höchstens 3 Day-Spas pro Bezirk. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Gäste: Hier sind Sie bei den Besten.
 
-> Bild-Platzhalter: Dampfbad mit Lichtstrahl, Marmor, Handtücher, Ruhe.
+**Tagline:** Curated with Intention
 
-## Seite 2 – So funktioniert es
+**Bild (später):** Dampfbad mit Lichtstrahl, Marmor, Handtücher, Ruhe.
 
-1. **Bezahlen** – Das Mitglied zahlt bei Ihnen ganz normal – Ihre Kassa, Ihre Preise.
-2. **Scannen** – Ihr Team scannt den Lunora-Code mit Handy oder Tablet. Dauert 30 Sekunden.
-3. **Sammeln** – Das Mitglied bekommt Punkte und steigt in der Stufe: Sand, Travertin, Marmor, Onyx.
-4. **Einlösen** – Punkte werden bei Partnern eingelöst – für einen Bonus, den jeder Partner selbst festlegt.
+## Seite 2 – Ihr Angebot
 
-**Ihre Konditionen**
+**Überschrift:** **So einfach sind Sie dabei**
+
+**3 Schritte:**
+1. **15 Minuten bei Ihnen** – Wir kommen vorbei und richten Profil, Fotos und Scan ein. Ihren Profil-Entwurf bringen wir schon mit.
+2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
+3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
+
+**Für Ihre Gäste:** So funktioniert es für Ihre Gäste: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+
+**Ihre Konditionen:**
 
 | | |
 |---|---|
-| Fixkosten & Einrichtung | keine – wir richten alles in 15 Minuten bei Ihnen ein |
+| Fixkosten & Einrichtung | 0 € – wir richten alles in 15 Minuten ein |
 | Laufzeit | monatlich kündbar |
 | Ihre Stammgäste | 0 %, bis wir Ihnen 10 neue Gäste gebracht haben – danach 3 % |
 | Neue Gäste über Lunora | 12 %, nur in den ersten 12 Monaten – danach 3 % |
-| Kund:innen von vor Lunora | nie 12 % – egal, wo sie sich angemeldet haben |
-| Netzwerk-Provision | +2 % für Sie, wenn Ihre Kund:innen bei anderen Partnern neu buchen |
+| Gäste von vor Lunora | nie 12 % – egal, wo sie sich anmelden |
+| Netzwerk-Provision | +2 % für Sie, wenn Ihre Gäste bei anderen Partnern neu buchen |
 | Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
 
-**Unsere Garantien**
+**Ihr Gründungspaket:**
 
-- **Erst-liefern-dann-kassieren-Garantie** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben.
-- **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie die Neukunden-Provision.
-- **Wohlfühl-Garantie** – War ein erster Besuch nicht gut, bekommt das Mitglied 10 € Guthaben – von Lunora, nicht von Ihnen.
-- **Gäste-Garantie (optional)** – Marketing-Pool 350 €/Monat: [10] neue Gäste in 60 Tagen – sonst nächster Monat gratis.
+| | |
+|---|---|
+| Einrichtung vor Ort, Profil mit Fotos und Texten | [490] € |
+| Creator-Besuch mit Kurzvideo für Profil und Instagram | [600] € |
+| Bevorzugte Platzierung in Ihrer Stadt, 12 Monate | [1.200] € |
+| Plakette „Handverlesen von Lunora“ und Startpaket mit QR-Aufstellern | [120] € |
+| Leerstands-Rechnung: wie viel Umsatz in Ihren freien Zeiten liegt | [250] € |
+| Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
+| Gesamtwert | [2.660] € |
 
-**Rabatt oder Bonus – Sie entscheiden**
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Gäste, die wirklich kommen.
 
-- Rabatt: Day-Spa-Ticket 69 € statt 89 € – Der Gast merkt sich 69 € und kommt nur noch zur Aktion.
-- Bonus (Empfehlung): Day-Spa-Ticket 89 € + Peeling-Ritual gratis (Wert 45 €) – Der Gast merkt sich 89 € – und probiert eine Behandlung, die er wieder bucht.
-- Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest.
+**Das Risiko liegt bei uns:**
+1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Gäste in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
-**Gründungsplätze.** 25 Partner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer, bekommen die Plakette „Handverlesen von Lunora“, bevorzugte Platzierung und den ersten Creator-Besuch mit Video gratis. In [Bezirk] sind für [Bereich] noch [X] von 3 Plätzen frei.
+**Rabatt oder Bonus – Sie entscheiden:**
+1. **Rabatt: Day-Spa-Ticket 69 € statt 89 €** – Der Gast merkt sich 69 € und kommt nur noch zur Aktion.
+2. **Bonus (unsere Empfehlung): Day-Spa-Ticket 89 € + Massage 60 statt 30 Min.** – Der Gast merkt sich 89 € – und bucht ab jetzt die lange Massage.
 
-*Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.*
+**Hinweis darunter:** Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest. Rabatt geht auch – wir empfehlen den Bonus: Studien zeigen, dass „gratis“ stärker wirkt als ein gleich großer Preisnachlass, und Ihr Preis bleibt im Kopf.
 
-> Bild-Platzhalter: Ablauf in 4 Icons; Wochenplan, in dem Di–Do 10–15 Uhr von grau zu voll wechselt.
+**Ihr Angebot – Sie bestimmen:**
+1. **Mein Upgrade für Punkte** – z. B. Massage 30 → 60 Min. zum Ticket, Di–Do
+2. **Punkte dafür · sichtbar ab Stufe** – z. B. 800 Punkte · ab Sand
+3. **Meine Karte zur nächsten Stufe** – z. B. 10er-Karte
 
-## Seite 3 – Fallbeispiel als Comic: Mittwoch, 11 Uhr – im Jänner
+**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
 
-*Marie, 33, Lehrerin in Karenz, Graz · Stufe Travertin, mit ihrer Freundin Nina  |  Ihr Spa: Day-Spa in Graz*
+## Seite 3 – Comic, Teil 1
 
-**Ausgangslage:** Im Jänner sind Ihre Wochenenden voll, aber Dienstag bis Donnerstag bleibt Ihr Spa bis 15 Uhr fast leer.
+**Comic-Titel:** **Die Zehnerkarte, die lange Massage – und eine neue Stammkundin**
 
-*Comic-Stil: Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.*
+**Figuren:** Marie, 33, Ihre Stammkundin · Lena, 29, Pilates-Stammkundin  |  Ihr Day-Spa in Graz
 
-**Panel 1 – Anfang Jänner**
-- Bild: Spa-Leitung mit Tablet: Wochenplan mit leeren Di–Do-Vormittagen, daneben „Mittwoch-Ritual: Peeling gratis · 800 Punkte“.
-- Text: Sie machen beim Lunora-„Neujahrs-Reset“ mit. Ihr Bonus gilt Di–Do, 10 bis 15 Uhr.
-- Sprechblase: Leitung: „Endlich etwas für den Mittwochvormittag.“
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
 
-**Panel 2 – Jänner**
-- Bild: Geteiltes Bild: Marie beim Pilates, Marie bei der Gesichtsbehandlung.
-- Text: Marie macht das Reset-Programm: Pilates, Gesichtsbehandlung, Spa-Tag. Doppelte Punkte bis 31. Jänner.
-- Sprechblase: Marie: „Neues Jahr, neue Marie.“
+**Reihe 1:** **Ihre Stammkundin kauft mehr – und entdeckt eine Partnerin**
 
-**Panel 3 – Fast geschafft**
-- Bild: Handy mit Fortschrittsring: „Noch 1 Ritual bis Marmor“, darunter Ihr Mittwoch-Ritual.
-- Text: Nur noch ein Schritt fehlt. Marie sieht Ihr Angebot.
-- Sprechblase: Marie: „Mittwoch, 11 Uhr – perfekt.“
+**Panel 1 – Samstag**
+- Bild: Marie an Ihrer Rezeption; Tablet: „Mit der 10er-Karte erreichst du heute Marmor.“
+- Text: Marie kommt jeden Monat. Lunora zeigt: Mit der 10er-Karte statt des Einzeltickets erreicht sie Marmor. Sie kauft die Karte – und kommt jetzt öfter, auch unter der Woche.
+- Sprechblase: Marie: „Dann die 10er-Karte.“
 
-**Panel 4 – Ein Anruf**
-- Bild: Marie telefoniert mit ihrer Freundin Nina.
-- Text: Sie nimmt Nina mit – zu zweit sagt man nicht ab.
-- Sprechblase: Marie: „Nina, Mittwoch Spa. Keine Ausrede.“
+**Panel 2 – Vor dem Geburtstag**
+- Bild: Marie vor dem Spiegel; Handy: „Kosmetikstudio [X]: Express-Facial 30 → Hydrafacial 60 Min. · 1.500 Punkte“.
+- Text: Ihr Geburtstag steht an. Mit ihren Punkten wird im Kosmetikstudio in der Nähe aus dem Express-Facial ein ganzes Hydrafacial.
+- Sprechblase: Marie: „Das schenke ich mir selbst.“
+
+**Panel 3 – Seitdem**
+- Bild: Marie im Kosmetikstudio; Kalender „jeden Monat“.
+- Text: Marie geht jetzt jeden Monat dorthin. Ihre Stammkundin hat einer Partnerin eine Stammkundin gebracht – und umgekehrt passiert dasselbe.
+- Sprechblase: Marie: „Spa und Facial – mein Monat ist komplett.“
+
+**Randnotiz: Darum wirkt es:** Mit der Zehnerkarte erreicht Marie sofort Marmor – kurz vor dem Ziel wählen Menschen eher das größere Paket.
+
+**Sie fragen sich vielleicht …:**
+1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
+2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
+3. **„Dann zahle ich für meine eigenen Stammgäste.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
+4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+5. **„Unter der Woche kommt ohnehin niemand.“** – Doch: Mitglieder in Karenz, im Homeoffice, mit freien Tagen. Lunora zeigt ihnen Ihre ruhigen Zeiten.
+6. **„Zehnerkarten haben wir schon.“** – Lunora sorgt dafür, dass sie öfter gekauft werden – im richtigen Moment.
+
+## Seite 4 – Comic, Teil 2 und Abschluss
+
+**Reihe 2:** **Eine neue Kundin kommt über Punkte – und bleibt**
+
+**Panel 4 – Und umgekehrt**
+- Bild: Lena nach dem Reformer, Hand an der Schulter; Handy: Ihr Spa „Ticket + Massage 30 → 60 Min., Di–Do · 800 Punkte“.
+- Text: Lena trainiert dreimal pro Woche Pilates, die Schultern sind verspannt. In Lunora sieht sie Ihr Angebot – genau für Ihre ruhigen Tage.
+- Sprechblase: Lena: „Genau das brauche ich.“
 
 **Panel 5 – Mittwoch, 11:00**
-- Bild: Ihre Rezeption: Nina scannt den Lunora-QR-Code, im Hintergrund der Ruhebereich.
-- Text: Nina meldet sich über Ihren QR-Code an und bekommt das Willkommens-Upgrade. Zwei Tickets, eine Massage, Mittagessen: 288 €.
-- Sprechblase: Nina: „Ich bin ab jetzt auch dabei.“
+- Bild: Lena auf der Massageliege in Ihrem Spa, danach mit Tee im Ruhebereich.
+- Text: Ticket zum vollen Preis, 30 Minuten Massage gebucht, 60 bekommen – an einem Vormittag, an dem Ihr Spa sonst halb leer ist.
+- Sprechblase: Lena: „Warum war ich nie unter der Woche hier?“
 
-**Panel 6 – 14:30**
-- Bild: Marie und Nina mit Tee im Ruhebereich; Maries Handy: „Marmor erreicht“.
-- Text: Marie ist Marmor. Nina bringt Ihnen ab jetzt 2 % von allem, was sie neu bei Partnern bucht.
-- Sprechblase: Nina: „Nächsten Mittwoch wieder?“
+**Panel 6 – Ab jetzt**
+- Bild: Lena kauft an Ihrer Rezeption eine 10er-Karte und bucht „Massage 60 Min.“.
+- Text: Lena kommt jetzt alle zwei Wochen mittwochs – mit 60 Minuten Massage, zum vollen Preis.
+- Sprechblase: Lena: „Mittwoch ist jetzt mein Spa-Tag.“
 
-## Seite 4 – Was das für Sie bedeutet
+**Randnotiz: Darum wirkt es:** Verspannt nach dem Training – und genau dann ein Massage-Upgrade an Ihrem ruhigsten Tag. Nach 60 Minuten bucht man keine 30 mehr.
 
-**Das Ergebnis für Sie** (Beispielwerte)
+**Das Ergebnis für Sie:**
 
 | | |
 |---|---|
-| Umsatz am Mittwochvormittag | 2 × 89 € + 60 € + 50 € = 288 € |
-| Provision 12 % (neue Gäste) | −34,56 € |
+| Marie: 10er-Karte statt Einzeltickets | [790] € auf einmal |
+| Provision auf Marie | 0 %, bis 10 neue Gäste da sind – danach 3 % |
+| Lena: neue Stammkundin, Di–Do | ca. [2.400] € im Jahr |
+| Provision 12 % auf Lena (nur 1. Jahr) | ca. −[288] € |
 | Gutschrift für 800 eingelöste Punkte | +8 € |
-| Ihre Kosten für das Ritual | ca. −[12] € |
-| Neues Mitglied über Ihren QR-Code | Nina – 2 % auf ihre Neubuchungen |
 
-Zwei neue Gäste an Ihrem ruhigsten Tag, ein voller Preis – und ein neues Mitglied, das Ihnen künftig mitverdient.
+**Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihre Stammkundin kauft auf Vorrat und kommt öfter. Eine neue Kundin füllt Ihren ruhigsten Vormittag – zum vollen Preis. Ihr Ticketpreis bleibt, wie er ist.
 
-**Warum es wirkt**
+**Abschluss: Frage:** **Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?**
 
-1. **Fast am Ziel** – „Noch 1 Ritual bis Marmor“: Kurz vor dem Ziel wollen Menschen unbedingt abschließen.
-2. **Der Neustart im Jänner** – Zum Jahresbeginn sind Menschen besonders offen für neue Gewohnheiten. Das Reset-Programm nutzt genau das.
-3. **Gemeinsam ist leichter** – Wer eine Freundin mitnimmt, sagt nicht ab – und die Freundin wird selbst Mitglied.
-4. **Pakete nehmen Entscheidungen ab** – Ein fertiges Programm ist leichter als drei einzelne Buchungen. Darum machen so viele mit.
+**Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in ruhigen Wochentagen liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
 
-**Ihr Angebot – Sie entscheiden**
+**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
 
-- **Randzeiten-Bonus** – z. B. Peeling, Aufguss-Ritual oder Tee-Zeremonie Di–Do bis 15 Uhr
-- **Pakete** – Sie entscheiden, bei welchen Lunora-Paketen Sie mitmachen
-- **Punkte & Stufe** – Sie bestimmen, wie viele Punkte der Bonus kostet und für wen er sichtbar ist
+**Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
 
-**Nächster Schritt:** 15 Minuten – und Sie sind dabei. Wir kommen vorbei, richten alles ein und legen mit Ihnen Ihr erstes Angebot an. [Name] · [Telefon] · [E-Mail] · [Website]
+**Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
+
+**P.S.:** P.S. In [Bezirk] sind für [Day-Spa] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Day-Spa] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
 
 ---
 
-# Lunora – Broschüre Genuss: Weingüter & Manufakturen
-*Für Weingüter, Manufakturen und Genuss-Betriebe · Skript-Entwurf v1 · Stand 8. Dezember 2026*
+# Lunora – Broschüren-Skript Genuss: Weingüter & Manufakturen
 
 ## Seite 1 – Vorteile
 
-**Kicker:** Lunora · Für Weingüter, Manufakturen und Genuss-Betriebe  ·  **Tagline:** Curated with Intention
+**Kicker:** Lunora · Persönliche Einladung für Weingüter, Manufakturen und Genuss-Betriebe
 
-### Zahlungskräftige Gäste aus der Stadt – auch unter der Woche.
+**Persönliche Zeile:** Für [Name des Betriebs] – weil [ehrlicher, konkreter Grund, z. B. „Ihre Lagenweine stehen in den besten Restaurants von Graz“].
 
-Lunora bringt Ihnen Menschen, die gern für Qualität zahlen. Sie lösen ihre Punkte für ein Erlebnis bei Ihnen ein – und kaufen danach ein.
+**Überschrift:** **Die Kiste statt der Flasche – und neue Stammkunden aus der Stadt.**
 
-Lunora ist der Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs – handverlesen.
+**Unterzeile:** Lunora bringt Ihnen Menschen, die gern für Qualität zahlen. Sie lösen Punkte für ein Erlebnis bei Ihnen ein – und kaufen danach ein.
 
-**Ihr größter Vorteil – Erlebnis gegen Punkte – und danach kaufen Ihre Gäste ein**
+**Unser Warum:** Wir glauben: Die besten Adressen sollten nicht mit Rabatten um Kundschaft kämpfen müssen. Wer Qualität liefert, verdient Stammgäste – keine Schnäppchenjäger. Darum gibt es Lunora: den Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs.
 
-Mitglieder lösen ihre Punkte für eine Verkostung oder Kellerführung bei Ihnen ein. Sie bestimmen, was es gibt, wann und wie viele Punkte es kostet. Wer etwas geschenkt bekommt, kauft gern – Ihre Gäste fahren mit vollem Kofferraum heim. Dazu verbinden wir Sie mit Hotels und Resorts in der Nähe zu fertigen Genuss-Paketen.
+**Kennen Sie das?:**
+- Unter der Woche kommt kaum jemand – obwohl die Stadt nah ist.
+- Stammkunden kaufen ein paar Flaschen, zweimal im Jahr.
+- Rabatte machen Ihren Wein billiger, nicht begehrter.
 
-**Was Lunora Ihnen bringt**
+**Lunora macht zwei Dinge für Sie:**
+1. **Ihre Stammkunden kaufen mehr** – Lunora zeigt ihnen, wann die ganze Kiste zur nächsten Stufe führt. Aus sechs Flaschen werden zwölf, aus Einzelkäufen ein Abo.
+2. **Neue Kunden kommen über Punkte** – Mitglieder aus der Stadt lösen Punkte für ein Erlebnis bei Ihnen ein – Kellerführung statt Standard-Verkostung – und kaufen danach ein.
 
-1. **Gäste unter der Woche** – Sie legen Erlebnisse für Montag bis Donnerstag an – genau dann, wenn bei Ihnen Platz ist.
-2. **Genuss & Spa** – Verkostung, Spa-Tag und Nacht im Weingartenhotel als Paket mit Partnern in der Nähe. Das gibt es nur in Ihrer Region.
-3. **Bonus statt Rabatt** – Magnum ab 12 Flaschen, Raritäten-Verkostung, Kellerführung mit dem Winzer: Sie bestimmen Bonus und Punkte. Ihre Preise bleiben.
-4. **Sie sehen, wer kommt** – Die Stufe zeigt, ob ein Gast regelmäßig für Premium-Adressen zahlt.
-5. **Erst liefern, dann kassieren** – Keine Fixkosten, monatlich kündbar. 0 % auf Ihre Stammkunden, bis wir Ihnen 10 neue Gäste gebracht haben.
-6. **Stammkunden sind geschützt** – Wer schon vor Lunora bei Ihnen gekauft hat, kostet nie die Neukunden-Provision.
-7. **Sie verdienen mit** – Ab-Hof-Kunden, die sich über Ihren QR-Code anmelden, bringen Ihnen 2 % von dem, was sie neu bei Partnern in der Stadt ausgeben.
-8. **Exklusiv** – In der Gründungsphase höchstens [5] Weingüter pro Region.
+**Warum Lunora funktioniert:**
+1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre Stammkunden 0 %, bis wir Ihnen 10 neue Kunden gebracht haben. 12 % nur auf neue Kunden – und nur 12 Monate lang.
+2. **Genuss-Pakete mit Hotels** – Verkostung, Spa und Nacht im Weingartenhotel als fertiges Paket – das senkt die Hürde für den Ausflug.
+3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Kellerführung statt Standard-Verkostung, Magnum ab 12 Flaschen – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
+4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
+5. **Ihre Stammkunden sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
+6. **Handverlesen – mit Plakette** – Höchstens 3 Weingüter pro Region. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kunden: Hier sind Sie bei den Besten.
 
-> Bild-Platzhalter: Weingarten in der Südsteiermark am späten Nachmittag, zwei Gläser auf einem Holzfass.
+**Tagline:** Curated with Intention
 
-## Seite 2 – So funktioniert es
+**Bild (später):** Weingarten in der Südsteiermark am späten Nachmittag, zwei Gläser auf einem Holzfass.
 
-1. **Bezahlen** – Das Mitglied zahlt bei Ihnen ganz normal – Ihre Kassa, Ihre Preise.
-2. **Scannen** – Ihr Team scannt den Lunora-Code mit Handy oder Tablet. Dauert 30 Sekunden.
-3. **Sammeln** – Das Mitglied bekommt Punkte und steigt in der Stufe: Sand, Travertin, Marmor, Onyx.
-4. **Einlösen** – Punkte werden bei Partnern eingelöst – für einen Bonus, den jeder Partner selbst festlegt.
+## Seite 2 – Ihr Angebot
 
-**Ihre Konditionen**
+**Überschrift:** **So einfach sind Sie dabei**
+
+**3 Schritte:**
+1. **15 Minuten bei Ihnen** – Wir kommen vorbei und richten Profil, Fotos und Scan ein. Ihren Profil-Entwurf bringen wir schon mit.
+2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
+3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
+
+**Für Ihre Kunden:** So funktioniert es für Ihre Kunden: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+
+**Ihre Konditionen:**
 
 | | |
 |---|---|
-| Fixkosten & Einrichtung | keine – wir richten alles in 15 Minuten bei Ihnen ein |
+| Fixkosten & Einrichtung | 0 € – wir richten alles in 15 Minuten ein |
 | Laufzeit | monatlich kündbar |
-| Ihre Stammgäste | 0 %, bis wir Ihnen 10 neue Gäste gebracht haben – danach 3 % |
-| Neue Gäste über Lunora | 12 %, nur in den ersten 12 Monaten – danach 3 % |
-| Kund:innen von vor Lunora | nie 12 % – egal, wo sie sich angemeldet haben |
-| Netzwerk-Provision | +2 % für Sie, wenn Ihre Kund:innen bei anderen Partnern neu buchen |
+| Ihre Stammkunden | 0 %, bis wir Ihnen 10 neue Kunden gebracht haben – danach 3 % |
+| Neue Kunden über Lunora | 12 %, nur in den ersten 12 Monaten – danach 3 % |
+| Kunden von vor Lunora | nie 12 % – egal, wo sie sich anmelden |
+| Netzwerk-Provision | +2 % für Sie, wenn Ihre Kunden bei anderen Partnern neu buchen |
 | Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
 
-**Unsere Garantien**
-
-- **Erst-liefern-dann-kassieren-Garantie** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben.
-- **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie die Neukunden-Provision.
-- **Wohlfühl-Garantie** – War ein erster Besuch nicht gut, bekommt das Mitglied 10 € Guthaben – von Lunora, nicht von Ihnen.
-- **Gäste-Garantie (optional)** – Marketing-Pool 350 €/Monat: [10] neue Gäste in 60 Tagen – sonst nächster Monat gratis.
-
-**Rabatt oder Bonus – Sie entscheiden**
-
-- Rabatt: Alle Weine −15 % – Der Gast merkt sich den Aktionspreis – und kauft nur noch dann.
-- Bonus (Empfehlung): Ab 12 Flaschen eine Magnum gratis (Wert 48 €) – Der Gast bleibt bei Ihrem Preis – und kauft eher 12 als 6.
-- Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest.
-
-**Gründungsplätze.** 25 Partner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer, bekommen die Plakette „Handverlesen von Lunora“, bevorzugte Platzierung und den ersten Creator-Besuch mit Video gratis. In [Bezirk] sind für [Bereich] noch [X] von 3 Plätzen frei.
-
-*Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.*
-
-> Bild-Platzhalter: Ablauf in 4 Icons; Karte Graz → Südsteiermark mit Weingut und Weingartenhotel.
-
-## Seite 3 – Fallbeispiel als Comic: Donnerstag in der Südsteiermark
-
-*Eva, 45, Steuerberaterin aus Graz, mit ihrem Mann Paul · Stufe Marmor  |  Ihr Betrieb: Weingut in der Südsteiermark*
-
-**Ausgangslage:** Am Wochenende ist Ihr Verkostungsraum voll. Von Montag bis Donnerstag kommen kaum Gäste – obwohl Graz nur eine Stunde entfernt ist.
-
-*Comic-Stil: Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.*
-
-**Panel 1 – Ihr Angebot**
-- Bild: Winzer im Keller mit Tablet: „Mo–Do: Kellerführung + 6 Lagenweine · 1.200 Punkte · Magnum ab 12 Flaschen“.
-- Text: Sie legen ein Erlebnis für die ruhigen Wochentage an. Das Weingartenhotel nebenan bietet „Genuss & Spa“.
-- Sprechblase: Winzer: „Unter der Woche ist bei uns Platz.“
-
-**Panel 2 – Graz**
-- Bild: Drei kleine Bilder: Eva beim Friseur, in der Kosmetik, in der Therme – jeweils „+ Punkte“.
-- Text: Eva sammelt bei Lunora-Partnern in Graz. Bald ist Hochzeitstag.
-- Sprechblase: Eva: „Diesmal etwas, das nicht jeder macht.“
-
-**Panel 3 – Zwei Wochen vorher**
-- Bild: Eva am Küchentisch mit Handy: Ihr Weingut und das Weingartenhotel nebeneinander.
-- Text: Eva findet Ihr Erlebnis und das Hotel nebenan – und bucht beides für Donnerstag.
-- Sprechblase: Eva: „Paul, wir fahren in die Südsteiermark.“
-
-**Panel 4 – Donnerstag, 16:00**
-- Bild: Winzer führt Eva und Paul durch den Keller, Fässer, warmes Licht.
-- Text: Kellerführung mit Ihnen persönlich, Geschichten zu den Lagen, Verkostung.
-- Sprechblase: Winzer: „Diese Lage hat mein Großvater gepflanzt.“
-
-**Panel 5 – Danach**
-- Bild: Offener Kofferraum mit Weinkisten und einer Magnum, Abendsonne über den Hügeln.
-- Text: 18 Flaschen um 420 € – und die Magnum gratis dazu.
-- Sprechblase: Paul: „Passt noch eine Kiste rein?“
-
-**Panel 6 – Zwei Wochen später**
-- Bild: Paul am Handy beim Bestellen, im Hintergrund Weihnachtsdeko.
-- Text: Paul bestellt zwei Kisten als Weihnachtsgeschenke. Eva empfiehlt Sie ihrer Kanzlei für die Firmenfeier.
-- Sprechblase: Eva: „Die Firmenfeier machen wir beim Winzer.“
-
-## Seite 4 – Was das für Sie bedeutet
-
-**Das Ergebnis für Sie** (Beispielwerte)
+**Ihr Gründungspaket:**
 
 | | |
 |---|---|
-| Umsatz am Donnerstag | 420 € |
-| Folgebestellung | [360] € |
-| Provision 12 % (neue Kunden) | −93,60 € |
+| Einrichtung vor Ort, Profil mit Fotos und Texten | [490] € |
+| Creator-Besuch mit Kurzvideo für Profil und Instagram | [600] € |
+| Bevorzugte Platzierung in Ihrer Stadt, 12 Monate | [1.200] € |
+| Plakette „Handverlesen von Lunora“ und Startpaket mit QR-Aufstellern | [120] € |
+| Leerstands-Rechnung: wie viel Umsatz in Ihren freien Zeiten liegt | [250] € |
+| Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
+| Gesamtwert | [2.660] € |
+
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Kunden, die wirklich kommen.
+
+**Das Risiko liegt bei uns:**
+1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammkunden, bis wir Ihnen 10 neue Kunden gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Kunden in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
+
+**Rabatt oder Bonus – Sie entscheiden:**
+1. **Rabatt: Alle Weine −15 %** – Der Gast merkt sich den Aktionspreis – und kauft nur noch dann.
+2. **Bonus (unsere Empfehlung): Ab 12 Flaschen eine Magnum gratis (Wert 48 €)** – Der Gast bleibt bei Ihrem Preis – und kauft eher 12 als 6.
+
+**Hinweis darunter:** Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest. Rabatt geht auch – wir empfehlen den Bonus: Studien zeigen, dass „gratis“ stärker wirkt als ein gleich großer Preisnachlass, und Ihr Preis bleibt im Kopf.
+
+**Ihr Angebot – Sie bestimmen:**
+1. **Mein Upgrade für Punkte** – z. B. Verkostung → Kellerführung mit 6 Lagenweinen
+2. **Punkte · Tage** – z. B. 1.200 Punkte · nur Mo–Do
+3. **Mein Bonus zur nächsten Stufe** – z. B. Magnum ab 12 Flaschen
+
+**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Region. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
+
+## Seite 3 – Comic, Teil 1
+
+**Comic-Titel:** **Die Kiste statt der Flaschen – und neue Stammkunden aus Graz**
+
+**Figuren:** Herr Berger, 58, Ihr Stammkunde · Eva, 45, und Paul aus Graz, Stufe Marmor  |  Ihr Weingut in der Südsteiermark
+
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+
+**Reihe 1:** **Ihr Stammkunde kauft mehr – und entdeckt einen Partner**
+
+**Panel 1 – Frühjahrsbestellung**
+- Bild: Herr Berger am Ab-Hof-Verkauf; Tablet: „Mit 12 statt 6 Flaschen: Marmor + Magnum gratis.“
+- Text: Herr Berger kauft seit Jahren zweimal im Jahr sechs Flaschen. Mit zwölf erreicht er Marmor und bekommt Ihre Magnum dazu. Er nimmt zwölf – und Ihre Frühjahrsedition.
+- Sprechblase: Herr Berger: „Dann gleich die ganze Kiste.“
+
+**Panel 2 – Im Sommer**
+- Bild: Die Bergers mit Handy: „Weingartenhotel [X]: Upgrade ins Zimmer mit Weinbergblick · 2.000 Punkte“.
+- Text: Zum Hochzeitstag lösen die Bergers ihre Punkte im Weingartenhotel nebenan ein – Upgrade ins Zimmer mit Weinbergblick.
+- Sprechblase: Frau Berger: „Endlich übernachten statt heimfahren.“
+
+**Panel 3 – Seitdem**
+- Bild: Die Bergers auf der Hotelterrasse; Kalender „jeden Herbst“.
+- Text: Die Bergers kommen jetzt jeden Herbst ins Hotel. Ihr Stammkunde hat einem Partner Stammgäste gebracht – und dessen Gäste kommen zu Ihnen.
+- Sprechblase: Herr Berger: „Lese-Wochenende – fix im Kalender.“
+
+**Randnotiz: Darum wirkt es:** Zwölf Flaschen bringen Marmor und eine Magnum – ein guter Grund für die ganze Kiste statt der halben.
+
+**Sie fragen sich vielleicht …:**
+1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
+2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
+3. **„Dann zahle ich für meine eigenen Stammkunden.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
+4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+5. **„Wir sind kein Beauty-Betrieb.“** – Eben. Ihre Gäste sind Menschen, die sich Genuss leisten – Lunora bringt sie aus der Stadt zu Ihnen.
+6. **„Verkostungen machen wir ohnehin.“** – Lunora bringt die Gäste dazu – unter der Woche und mit Anlass.
+
+## Seite 4 – Comic, Teil 2 und Abschluss
+
+**Reihe 2:** **Neue Kunden kommen über Punkte – und bleiben per Abo**
+
+**Panel 4 – Und umgekehrt**
+- Bild: Eva in Graz am Küchentisch; Handy: Ihr Weingut „Verkostung 3 Weine → Kellerführung + 6 Lagenweine, Mo–Do · 1.200 Punkte“.
+- Text: Eva sammelt in Graz bei Friseur, Kosmetik und Therme. Für den Hochzeitstag sucht sie etwas Besonderes – und findet Ihr Angebot.
+- Sprechblase: Eva: „Paul, wir fahren in die Südsteiermark.“
+
+**Panel 5 – Donnerstag, 16:00**
+- Bild: Sie führen Eva und Paul durch den Keller, Fässer, warmes Licht.
+- Text: Gebucht war die kleine Verkostung, bekommen haben sie die Kellerführung mit Ihnen persönlich. Danach kaufen sie 18 Flaschen um 420 €.
+- Sprechblase: Winzer: „Diese Lage hat mein Großvater gepflanzt.“
+
+**Panel 6 – Ab jetzt**
+- Bild: Paul am Handy, Weihnachtsdeko im Hintergrund; Bestätigung „Weinabo · 4× im Jahr“.
+- Text: Eva und Paul abonnieren Ihr Weinpaket – viermal im Jahr, zum vollen Preis. Aus einem Ausflug wurden Stammkunden.
+- Sprechblase: Paul: „Die Lagenweine nehmen wir jetzt immer.“
+
+**Randnotiz: Darum wirkt es:** Wer eine persönliche Kellerführung geschenkt bekommt, kauft nicht zwei Flaschen, sondern achtzehn.
+
+**Das Ergebnis für Sie:**
+
+| | |
+|---|---|
+| Herr Berger: 12 statt 6 Flaschen + Edition | +[240] € pro Bestellung |
+| Provision auf Herrn Berger | 0 %, bis 10 neue Gäste da sind – danach 3 % |
+| Eva & Paul: erster Besuch + Weinabo | 420 € + [640] € im Jahr |
+| Provision 12 % (nur 1. Jahr) | ca. −[127] € |
 | Gutschrift für 1.200 eingelöste Punkte | +12 € |
-| Ihre Kosten | Verkostungswein, Magnum, 45 Minuten Zeit |
 
-Ein ruhiger Donnerstag wurde zu 780 € Umsatz mit zwei neuen Stammkunden – und vielleicht einer Firmenfeier.
+**Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihr Stammkunde kauft die Kiste statt der Flaschen, neue Kunden kommen an einem ruhigen Donnerstag und bleiben per Abo. Ihre Preise bleiben unberührt.
 
-**Warum es wirkt**
+**Abschluss: Frage:** **Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?**
 
-1. **Wer etwas geschenkt bekommt, gibt gern zurück** – Nach einer persönlichen Führung kauft man nicht 2 Flaschen, sondern 18.
-2. **Erlebnis statt Rabatt** – Eine Geschichte vom Winzer bleibt im Gedächtnis – und wird bei jedem Glas weitererzählt.
-3. **Ein Anlass macht die Entscheidung leicht** – Hochzeitstag, Geburtstag, Firmenfeier: Lunora zeigt das passende Erlebnis genau dann, wenn jemand danach sucht.
-4. **Das Paket senkt die Hürde** – Mit Hotel und Spa nebenan ist der Ausflug schon fertig geplant. Eine Stunde Fahrt wird kein Hindernis.
+**Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in ruhigen Wochentagen liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
 
-**Ihr Angebot – Sie entscheiden**
+**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammkunden und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
 
-- **Erlebnis für Punkte** – Verkostung, Kellerführung, Raritäten-Probe, Picknick im Weingarten
-- **Bonus beim Kauf** – z. B. Magnum ab 12 Flaschen
-- **Zeiten** – Sie bestimmen Tage, Plätze und Punkte – z. B. nur Mo–Do
+**Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
 
-**Nächster Schritt:** 15 Minuten – und Sie sind dabei. Wir kommen vorbei, richten alles ein und legen mit Ihnen Ihr erstes Angebot an. [Name] · [Telefon] · [E-Mail] · [Website]
+**Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
+
+**P.S.:** P.S. In [Region] sind für [Weingut] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Weingut] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.

@@ -1,246 +1,262 @@
 #!/usr/bin/env python3
-"""Baut aus inhalt.py + comic.py je Nische eine 4-seitige HTML-Broschüre (Skript-Entwurf)
-und eine Markdown-Datei mit allen Texten. PDF-Erzeugung: node src/render.js (siehe unten)."""
+"""Lunora – erzeugt je Nische ein Text-Skript (Copy-Deck) für die 4-seitige Broschüre:
+S. 1–2 Broschüren-Texte, S. 3–4 Comic-Skript. Kein Design, keine Bilder – nur Texte und
+Bild-Beschreibungen als Vorlage für die spätere Gestaltung (Higgsfield).
+Ausgabe: html/*.html (→ PDF über src/render.js) und Lunora_Broschueren_Skripte.md"""
 import html, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from inhalt import (NISCHEN, GRUNDLAGE, SO_GEHTS, SO_GEHTS_ARZT, KOND_STUDIO, KOND_HOTEL, KOND_ARZT,
-                    KOND_RETREAT, GARANTIEN, GARANTIEN_ARZT, GRUENDUNG)
-from comic import COMIC, STIL
+import inhalt as I
+from comic import FALL, STIL
 
 ROOT = os.path.dirname(HERE)
-OUT_HTML = os.path.join(ROOT, 'html')
-os.makedirs(OUT_HTML, exist_ok=True)
+OUT = os.path.join(ROOT, 'html')
+os.makedirs(OUT, exist_ok=True)
 STAND = '8. Dezember 2026'
-KOND = {'studio': KOND_STUDIO, 'hotel': KOND_HOTEL, 'arzt': KOND_ARZT, 'retreat': KOND_RETREAT}
+
+
+def fmt(s, n):
+    w = n['w']
+    return s.format(k=w['k'], k1=w['k1'], st=w['st'], neu=w['neu'], Neu=w['neu'][0].upper() + w['neu'][1:],
+                    K=w['k'][0].upper() + w['k'][1:], frei=n['frei'], gebiet=n['gebiet'],
+                    gebiet_name=n['gebiet_name'], bereich=n['bereich'],
+                    max='[2]' if n['kond'] == 'arzt' else '3')
 
 
 def t(s):
-    """Text escapen, Platzhalter [..] markieren, geschützte Leerzeichen setzen."""
     s = html.escape(s, quote=False)
     s = re.sub(r'\[([^\]]*)\]', r'<span class="ph">[\1]</span>', s)
-    s = re.sub(r'(\d) (€|%|Min\.|Nächte|Punkte|Flaschen|Stunden|Zimmer)', '\\1\u00a0\\2', s)
-    s = s.replace('z. B.', 'z.\u00a0B.')
-    return s
+    s = re.sub(r'(\d) (€|%|Min\.|Nächte|Punkte|Flaschen|Stunden|Zimmer|Sekunden|Minuten)', '\\1\u00a0\\2', s)
+    return s.replace('z. B.', 'z.\u00a0B.')
 
 
+# ----------------------------------------------------------------------------- Inhalt je Nische
+def teile(n):
+    """Liefert die Broschüre als Liste von Seiten: (Seitentitel, [Elemente]).
+    Element = (Label, Art, Inhalt); Art: txt | h1 | quote | list | cards | table | panel | note."""
+    arzt = n['kond'] == 'arzt'
+    F = FALL[n['nr']]
+    w = n['w']
+    kond = {'studio': I.KOND_STUDIO, 'hotel': I.KOND_HOTEL, 'arzt': I.KOND_ARZT, 'retreat': I.KOND_RETREAT}[n['kond']]
+
+    s1 = [
+        ('Kicker', 'txt', f'Lunora · Persönliche Einladung für {n["fuer"]}'),
+        ('Persönliche Zeile', 'txt', I.PERSOENLICH.format(bsp=I.PERS_BSP[n['nr']])),
+        ('Überschrift', 'h1', n['titel']),
+        ('Unterzeile', 'txt', n['unter']),
+        ('Unser Warum', 'quote', I.WARUM_ARZT if arzt else I.WARUM),
+        ('Kennen Sie das?', 'list', n['schmerz']),
+        ('Lunora macht zwei Dinge für Sie', 'cards', [n['motor1'], n['motor2']]),
+        ('Warum Lunora funktioniert', 'cards', n['args']),
+        ('Tagline', 'txt', 'Curated with Intention'),
+        ('Bild (später)', 'note', n['bild1']),
+    ]
+
+    s2 = [
+        ('Überschrift', 'h2', 'So einfach sind Sie dabei'),
+        ('3 Schritte', 'cards', I.PLAN_ARZT if arzt else I.PLAN),
+    ]
+    if not arzt:
+        s2.append(('Für Ihre ' + w['k'], 'txt', fmt(I.MITGLIED, n)))
+    s2 += [
+        ('Ihre Konditionen', 'table', [(fmt(a, n), fmt(b, n)) for a, b in kond]),
+        ('Ihr Gründungspaket', 'table', (I.STACK_ARZT if arzt else I.STACK) + [I.STACK_SUMME_ARZT if arzt else I.STACK_SUMME]),
+        ('Ihr Preis', 'txt', fmt(I.STACK_PREIS_ARZT if arzt else I.STACK_PREIS, n)),
+        ('Das Risiko liegt bei uns', 'cards', [(a, fmt(b, n)) for a, b in (I.GARANTIEN_ARZT if arzt else I.GARANTIEN)]),
+    ]
+    if n['bonus_rabatt']:
+        (r1, r2), (b1, b2) = n['bonus_rabatt']
+        s2 += [('Rabatt oder Bonus – Sie entscheiden', 'cards', [('Rabatt: ' + r1, r2), ('Bonus (unsere Empfehlung): ' + b1, b2)]),
+               ('Hinweis darunter', 'txt', I.BONUS_NOTIZ)]
+    else:
+        s2 += [('Keine Rabatte, keine Werbung', 'txt',
+                'Lunora bewirbt ärztliche Leistungen nie mit Preisen, Nachlässen oder Punkten. Sichtbar ist ein sachliches Profil – '
+                'nur für die Stufen, die Sie wählen.')]
+    s2 += [('Ihr Angebot – Sie bestimmen', 'cards', F['angebot']),
+           ('Gründungsplätze', 'txt', fmt(I.GRUENDUNG_ARZT if arzt else I.GRUENDUNG, n))]
+
+    p = F['panels']
+    s3 = [
+        ('Comic-Titel', 'h2', F['titel']),
+        ('Figuren', 'txt', F['personen']),
+        ('Stil', 'note', STIL),
+        ('Reihe 1', 'h3', F['reihe1']),
+    ] + [(f'Panel {i}', 'panel', p[i - 1]) for i in (1, 2, 3)] + [
+        ('Randnotiz: Darum wirkt es', 'txt', F['psych1']),
+        ('Sie fragen sich vielleicht …', 'cards',
+         I.EINWAENDE_ARZT if arzt else [(fmt(a, n), fmt(b, n)) for a, b in I.EINWAENDE] + n['einwaende']),
+    ]
+
+    C = I.CLOSE_ARZT if arzt else I.CLOSE
+    s4 = [
+        ('Reihe 2', 'h3', F['reihe2']),
+    ] + [(f'Panel {i}', 'panel', p[i - 1]) for i in (4, 5, 6)] + [
+        ('Randnotiz: Darum wirkt es', 'txt', F['psych2']),
+        ('Das Ergebnis für Sie', 'table', F['ergebnis']),
+        ('Unter der Tabelle', 'txt', 'Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. ' + F['ergebnis_text']),
+    ]
+    if F.get('hinweis'):
+        s4.append(('Rechtlicher Hinweis', 'note', F['hinweis']))
+    s4 += [
+        ('Abschluss: Frage', 'h2', C['frage']),
+        ('Abschluss: Geschenk', 'txt', fmt(C['geschenk'], n)),
+        ('Abschluss: bester/schlechtester Fall', 'quote', fmt(C['fall'], n)),
+        ('Abschluss: Freiheit', 'txt', C['frei']),
+        ('Kontakt', 'txt', '[Name] · [Telefon] · [E-Mail] · [Website]'),
+        ('P.S.', 'txt', fmt(I.PS, n)),
+    ]
+    return [('Seite 1 – Vorteile', s1), ('Seite 2 – Ihr Angebot', s2),
+            ('Seite 3 – Comic, Teil 1', s3), ('Seite 4 – Comic, Teil 2 und Abschluss', s4)]
+
+
+# ----------------------------------------------------------------------------- HTML
 CSS = """
-@page { size: A4; margin: 0; }
-:root { --ink:#24211d; --muted:#6f675d; --soft:#9a9187; --line:#e7dfd2; --trav:#f6f1e8; --trav2:#ece3d4;
-        --sand:#b08a58; --sandd:#80633b; --onyx:#1f1c19; --sage:#eef3ec; --saged:#45603f; --ph:#f3e6cf; }
+@page { size: A4; margin: 14mm 16mm 16mm 16mm; }
+:root { --ink:#24211d; --muted:#6f675d; --soft:#9a9187; --line:#e7dfd2; --trav:#f6f1e8; --sand:#b08a58; --sandd:#80633b; --onyx:#1f1c19; --ph:#f3e6cf; }
 * { box-sizing: border-box; }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { margin: 0; font-family: Inter, "DejaVu Sans", sans-serif; font-size: 8.8pt; line-height: 1.4; color: var(--ink); }
+body { margin: 0; font-family: Inter, "DejaVu Sans", sans-serif; font-size: 9.2pt; line-height: 1.45; color: var(--ink); }
 p { margin: 0; } b { font-weight: 600; }
-h1, h2, h3 { font-family: "Bitstream Charter", Georgia, serif; color: var(--onyx); margin: 0; font-weight: 700; }
-.page { position: relative; width: 210mm; height: 296.8mm; overflow: hidden; break-after: page; }
-.page:last-child { break-after: auto; }
-.inner { position: absolute; top: 12mm; left: 15mm; right: 15mm; bottom: 14mm; overflow: hidden; }
-.foot { position: absolute; left: 15mm; right: 15mm; bottom: 7mm; display: flex; justify-content: space-between;
-        font-size: 7.2pt; color: var(--soft); border-top: 1px solid var(--line); padding-top: 1.6mm; }
-.ph { background: var(--ph); border-radius: 3px; padding: 0 .7mm; }
-.top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4mm; }
-.kicker { font: 600 7.6pt Inter, sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--sandd); }
-.tagline { font: italic 9pt "Bitstream Charter", Georgia, serif; color: var(--soft); }
-h1 { font-size: 23pt; line-height: 1.1; margin-bottom: 2.4mm; }
-.lead { font-size: 10pt; color: #4f483f; margin-bottom: 1.6mm; }
-.club { font-size: 8.6pt; color: var(--muted); margin-bottom: 4mm; }
-.hero { background: var(--onyx); border-radius: 10px; padding: 3.4mm 5mm 4mm; margin-bottom: 4.2mm; }
-.hero .cap { font: 600 6.9pt Inter, sans-serif; letter-spacing: .18em; text-transform: uppercase; color: var(--sand); margin-bottom: 1.4mm; }
-.hero h3 { color: #fff; font-size: 13pt; margin-bottom: 1.6mm; }
-.hero p { color: #e9e3d9; font-size: 9pt; line-height: 1.45; }
-h2 { font-size: 13pt; margin: 0 0 2.4mm; }
-.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 3mm; margin-bottom: 4mm; }
-.card { display: grid; grid-template-columns: 6mm 1fr; gap: 1.6mm; background: var(--trav); border-radius: 8px; padding: 2mm 3mm; }
-.card .no { font: 700 12pt "Bitstream Charter", Georgia, serif; color: var(--sand); line-height: 1.1; }
-.card b { display: block; font-size: 8.8pt; color: var(--onyx); margin-bottom: .5mm; }
-.card p { font-size: 8.3pt; color: #3d3730; line-height: 1.36; }
-.img { border: 1.2px dashed #c9bba5; border-radius: 8px; padding: 2mm 3mm; font-size: 7.7pt; color: var(--muted); background: #fcfaf6; }
-.img b { font: 600 6.6pt Inter, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--sandd); margin-right: 1.5mm; }
-.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.4mm; margin-bottom: 4mm; }
-.step { background: var(--trav); border-radius: 8px; padding: 2.2mm 2.6mm; }
-.step .n { font: 700 15pt "Bitstream Charter", Georgia, serif; color: var(--sand); line-height: 1; }
-.step b { display: block; margin: 1mm 0 .6mm; font-size: 9pt; }
-.step p { font-size: 8pt; color: #3d3730; line-height: 1.35; }
-table.k { width: 100%; border-collapse: collapse; margin-bottom: 4mm; font-size: 8.4pt; }
-table.k td { padding: 1.35mm 2mm; border-bottom: 1px solid var(--line); vertical-align: top; }
-table.k td:first-child { width: 37%; font-weight: 600; color: var(--onyx); }
-table.k tr:first-child td { border-top: 1px solid var(--line); }
-.two { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 3mm; margin-bottom: 4mm; }
-.g { border-left: 2.5px solid var(--sand); padding: .6mm 0 .6mm 2.6mm; }
-.g b { display: block; font-size: 8.6pt; } .g p { font-size: 8.1pt; color: #3d3730; line-height: 1.35; }
-.vs { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin-bottom: 4mm; }
-.vs > div { border-radius: 8px; padding: 2.4mm 3mm; }
-.vs .r { background: #f4f2ef; } .vs .b { background: var(--sage); }
-.vs .l { font: 600 6.8pt Inter, sans-serif; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 1mm; }
-.vs .r .l { color: var(--soft); } .vs .b .l { color: var(--saged); }
-.vs b { display: block; font-size: 9pt; margin-bottom: .6mm; } .vs p { font-size: 8.1pt; color: #3d3730; }
-.vsnote { font-size: 8.1pt; color: var(--muted); margin: -2.6mm 0 4mm; }
-.gr { background: var(--trav2); border-radius: 8px; padding: 2.6mm 3.4mm; font-size: 8.4pt; margin-bottom: 4mm; }
-.gr b { color: var(--sandd); }
-.close { font: 11.5pt/1.4 "Bitstream Charter", Georgia, serif; color: var(--onyx); border-top: 1px solid var(--line);
-         border-bottom: 1px solid var(--line); padding: 2.6mm 0; margin-bottom: 4mm; }
-.who { font-size: 8.6pt; color: var(--muted); margin-bottom: 1.6mm; }
-.who b { color: var(--onyx); }
-.aus { font-size: 8.6pt; background: #f4f2ef; border-radius: 8px; padding: 2mm 3mm; margin-bottom: 3mm; }
-.comic { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
-.panel { border: 1.4px solid var(--onyx); border-radius: 6px; padding: 2.2mm 2.6mm 2.4mm; display: flex; flex-direction: column; gap: 1.5mm; }
-.panel .h { display: flex; gap: 2mm; align-items: baseline; }
-.panel .pn { font: 700 11pt "Bitstream Charter", Georgia, serif; color: var(--sand); }
-.panel .ze { font: 600 7pt Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--sandd); }
-.panel .img { min-height: 36mm; }
-.panel .tx { font-size: 8.4pt; line-height: 1.38; }
-.bub { position: relative; align-self: flex-start; background: #fff; border: 1.2px solid var(--onyx); border-radius: 12px;
-       padding: 1.2mm 2.8mm; font: italic 8.6pt "Bitstream Charter", Georgia, serif; margin-left: 3mm; }
-.bub::before { content: ""; position: absolute; left: -2.2mm; top: 1.6mm; border: 1.1mm solid transparent; border-right-color: var(--onyx); }
-.res { margin-bottom: 4mm; } .res .eb { margin-top: 2.6mm; }
-table.e { width: 100%; border-collapse: collapse; font-size: 8.5pt; }
-table.e td { padding: 1.5mm 2mm; border-bottom: 1px solid var(--line); }
-table.e td:first-child { width: 52%; } table.e td:last-child { text-align: right; font-weight: 600; }
-table.e tr:last-child td { border-bottom: 2px solid var(--onyx); }
-.eb { font: 11pt/1.42 "Bitstream Charter", Georgia, serif; color: var(--onyx); }
-.small { font-size: 7.4pt; color: var(--soft); margin-top: 1.4mm; }
-.hint { font-size: 7.8pt; color: #6b4b1f; background: #fbf1df; border-radius: 6px; padding: 1.8mm 2.6mm; margin-bottom: 4mm; }
-.cta { background: var(--onyx); color: #fff; border-radius: 10px; padding: 3.4mm 5mm; }
-.cta .cap { font: 600 6.9pt Inter, sans-serif; letter-spacing: .18em; text-transform: uppercase; color: var(--sand); margin-bottom: 1.2mm; }
-.cta p { font-size: 9pt; color: #e9e3d9; } .cta h3 { color: #fff; font-size: 12.5pt; margin-bottom: 1.2mm; }
-.cta .ph { color: var(--onyx); }
-.mb { margin-bottom: 4mm; }
+.ph { background: var(--ph); border-radius: 3px; padding: 0 .6mm; }
+.doc { border-bottom: 2px solid var(--onyx); padding-bottom: 3mm; margin-bottom: 4mm; }
+.doc .k { font: 600 7.6pt Inter, sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--sandd); }
+.doc h1 { font: 700 19pt/1.15 "Bitstream Charter", Georgia, serif; margin: 1mm 0 1.5mm; }
+.doc p { color: var(--muted); font-size: 8.6pt; }
+.sec { break-before: page; }
+.sec:first-of-type { break-before: auto; }
+.band { background: var(--onyx); color: #fff; border-radius: 6px; padding: 2mm 4mm; font: 600 8.4pt Inter, sans-serif;
+        letter-spacing: .14em; text-transform: uppercase; margin-bottom: 2.5mm; }
+.row { display: grid; grid-template-columns: 36mm 1fr; gap: 4mm; padding: 2mm 0; border-bottom: 1px solid var(--line); break-inside: avoid; }
+.lab { font: 600 7.2pt Inter, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--sandd); padding-top: .6mm; }
+.h1 { font: 700 15pt/1.2 "Bitstream Charter", Georgia, serif; color: var(--onyx); }
+.h2 { font: 700 12pt/1.25 "Bitstream Charter", Georgia, serif; color: var(--onyx); }
+.h3 { font: 700 10.5pt/1.3 "Bitstream Charter", Georgia, serif; color: var(--sandd); }
+.quote { font: italic 10pt/1.45 "Bitstream Charter", Georgia, serif; }
+.note { color: var(--muted); font-size: 8.4pt; font-style: italic; }
+ul, ol { margin: 0; padding-left: 4.5mm; } li { margin-bottom: .8mm; }
+ol.c li b { color: var(--onyx); }
+table { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+td { padding: .9mm 1.5mm .9mm 0; border-bottom: 1px dotted var(--line); vertical-align: top; }
+td:first-child { width: 52%; font-weight: 600; }
+td:last-child { text-align: right; }
+.pan { background: var(--trav); border-radius: 6px; padding: 2mm 3mm; }
+.pan .z { font: 600 7.4pt Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--sandd); margin-bottom: 1mm; }
+.pan dl { display: grid; grid-template-columns: 24mm 1fr; gap: .8mm 3mm; margin: 0; }
+.pan dt { font-size: 7.8pt; color: var(--muted); } .pan dd { margin: 0; }
+.pan dd.b { font: italic 9.6pt "Bitstream Charter", Georgia, serif; }
 """
 
 
-def page(inner, n, nische):
-    return (f'<section class="page"><div class="inner">{inner}</div>'
-            f'<div class="foot"><span>Lunora · Broschüre {t(nische["name"])} · Skript-Entwurf v1 · Stand {STAND}</span>'
-            f'<span>Seite {n} von 4</span></div></section>')
-
-
-def img(txt, label='Bild-Platzhalter'):
-    return f'<div class="img"><b>{label}</b>{t(txt)}</div>'
-
-
-def seite1(n):
-    cards = ''.join(f'<div class="card"><div class="no">{i}</div><div><b>{t(a)}</b><p>{t(b)}</p></div></div>'
-                    for i, (a, b) in enumerate(n['args'], 1))
-    return (f'<div class="top"><div class="kicker">Lunora · {t(n["fuer"])}</div><div class="tagline">Curated with Intention</div></div>'
-            f'<h1>{t(n["titel"])}</h1><p class="lead">{t(n["unter"])}</p><p class="club">{t(GRUNDLAGE["club"])}</p>'
-            f'<div class="hero"><div class="cap">Ihr größter Vorteil</div><h3>{t(n["top"][0])}</h3><p>{t(n["top"][1])}</p></div>'
-            f'<h2>Was Lunora Ihnen bringt</h2><div class="cards">{cards}</div>' + img(n['bild1']).replace('class="img"', 'class="img" style="min-height:48mm"'))
-
-
-def seite2(n):
-    arzt = n['kond'] == 'arzt'
-    steps = ''.join(f'<div class="step"><div class="n">{i}</div><b>{t(a)}</b><p>{t(b)}</p></div>'
-                    for i, (a, b) in enumerate(SO_GEHTS_ARZT if arzt else SO_GEHTS, 1))
-    kond = ''.join(f'<tr><td>{t(a)}</td><td>{t(b)}</td></tr>' for a, b in KOND[n['kond']])
-    gar = ''.join(f'<div class="g"><b>{t(a)}</b><p>{t(b)}</p></div>' for a, b in (GARANTIEN_ARZT if arzt else GARANTIEN))
-    if n['bonus_rabatt']:
-        (r1, r2), (b1, b2) = n['bonus_rabatt']
-        vs = (f'<h2>Rabatt oder Bonus – Sie entscheiden</h2><div class="vs">'
-              f'<div class="r"><div class="l">Rabatt</div><b>{t(r1)}</b><p>{t(r2)}</p></div>'
-              f'<div class="b"><div class="l">Bonus – unsere Empfehlung</div><b>{t(b1)}</b><p>{t(b2)}</p></div></div>'
-              f'<p class="vsnote">Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest. '
-              f'Rabatt geht auch – wir empfehlen den Bonus, weil Ihr Preis dann im Kopf bleibt.</p>')
-        gr = GRUENDUNG
-        close = GRUNDLAGE['abschluss']
-    else:
-        vs = ('<h2>Keine Rabatte, keine Werbung</h2><div class="vs"><div class="b"><div class="l">So bleibt es seriös</div>'
-              '<b>Ihre Honorare bleiben unberührt</b><p>Lunora bewirbt bei Ärzt:innen keine Preise, keine Nachlässe und keine '
-              'verschreibungspflichtigen Mittel. Sichtbar ist ein sachliches Profil – nur für die Stufen, die Sie wählen.</p></div>'
-              '<div class="r"><div class="l">Was Sie bestimmen</div><b>Welche Termine, für wen, wann</b><p>Sie geben nur frei, was Sie '
-              'freigeben wollen: z. B. kurzfristig abgesagte Erstberatungen, sichtbar ab Onyx.</p></div></div>')
-        gr = ('Höchstens [2] Praxen pro Fachrichtung und Stadt. Die ersten Praxen behalten ihre Monatsgebühr für immer '
-              'und bestimmen mit, wie der Ärzte-Bereich aussieht. Hinweis: Der Stufen-Filter für Ärzt:innen ist in Arbeit – '
-              'Start [Monat Jahr].')
-        close = ('Im besten Fall füllen Sie abgesagte Termine mit Patientinnen, die Sie sich wünschen. '
-                 'Im schlechtesten Fall kündigen Sie nach einem Monat.')
-    return (f'<h2>So funktioniert es</h2><div class="steps">{steps}</div>'
-            f'<h2>Ihre Konditionen</h2><table class="k">{kond}</table>'
-            f'<h2>Unsere Garantien</h2><div class="two">{gar}</div>{vs}'
-            f'<div class="gr"><b>Gründungsplätze. </b>{t(gr)}</div><p class="close">{t(close)}</p>' + img(n['bild2']))
-
-
-def seite3(n):
-    f = n['fall']
-    pan = ''.join(f'<div class="panel"><div class="h"><span class="pn">{i}</span><span class="ze">{t(z)}</span></div>'
-                  f'{img(b, "Bild")}<p class="tx">{t(x)}</p><div class="bub">{t(s)}</div></div>'
-                  for i, (z, b, x, s) in enumerate(COMIC[n['nr']], 1))
-    return (f'<div class="top"><div class="kicker">Fallbeispiel – als Comic</div><div class="tagline">So sieht das in der Praxis aus</div></div>'
-            f'<h1 style="font-size:19pt">{t(f["titel"])}</h1><p class="who">{t(f["personen"])}</p>'
-            f'<div class="aus"><b>Ausgangslage: </b>{t(f["ausgang"])}</div><div class="comic">{pan}</div>'
-            f'<p class="small">Comic-Stil: {t(STIL)}</p>')
-
-
-def seite4(n):
-    f = n['fall']
-    erg = ''.join(f'<tr><td>{t(a)}</td><td>{t(b)}</td></tr>' for a, b in f['ergebnis'])
-    warum = ''.join(f'<div class="card"><div class="no">{i}</div><div><b>{t(a)}</b><p>{t(b)}</p></div></div>'
-                    for i, (a, b) in enumerate(f['warum'], 1))
-    ang = ''.join(f'<div class="g"><b>{t(a)}</b><p>{t(b)}</p></div>' for a, b in f['angebot'])
-    hint = f'<div class="hint"><b>Hinweis: </b>{t(f["hinweis"])}</div>' if f.get('hinweis') else ''
-    return (f'<div class="kicker" style="margin-bottom:4mm">Fallbeispiel – was das für Sie bedeutet</div>'
-            f'<h2>Das Ergebnis für Sie</h2><div class="res"><div><table class="e">{erg}</table>'
-            f'<p class="small">Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab.</p></div>'
-            f'<p class="eb">{t(f["ergebnis_text"])}</p></div>'
-            f'<h2>Warum es wirkt</h2><div class="cards">{warum}</div>'
-            f'<h2>Ihr Angebot – Sie entscheiden</h2><div class="two" style="grid-template-columns:1fr 1fr 1fr">{ang}</div>{hint}'
-            f'<div class="cta"><div class="cap">Nächster Schritt</div><h3>15 Minuten – und Sie sind dabei.</h3>'
-            f'<p>Wir kommen vorbei, richten alles ein und legen mit Ihnen Ihr erstes Angebot an. '
-            f'{t("[Name] · [Telefon] · [E-Mail] · [Website]")}</p></div>')
+def render_el(art, c):
+    if art in ('txt', 'h1', 'h2', 'h3', 'quote', 'note'):
+        return f'<p class="{art}">{t(c)}</p>'
+    if art == 'list':
+        return '<ul>' + ''.join(f'<li>{t(x)}</li>' for x in c) + '</ul>'
+    if art == 'cards':
+        return '<ol class="c">' + ''.join(f'<li><b>{t(a)}</b> – {t(b)}</li>' for a, b in c) + '</ol>'
+    if art == 'table':
+        return '<table>' + ''.join(f'<tr><td>{t(a)}</td><td>{t(b)}</td></tr>' for a, b in c) + '</table>'
+    if art == 'panel':
+        z, b, x, s = c
+        return (f'<div class="pan"><div class="z">{t(z)}</div><dl><dt>Bild</dt><dd>{t(b)}</dd>'
+                f'<dt>Text</dt><dd>{t(x)}</dd><dt>Sprechblase</dt><dd class="b">{t(s)}</dd></dl></div>')
+    raise ValueError(art)
 
 
 def build_html(n):
-    pages = [seite1(n), seite2(n), seite3(n), seite4(n)]
-    body = ''.join(page(p, i, n) for i, p in enumerate(pages, 1))
-    return (f'<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Lunora – Broschüre {t(n["name"])} '
-            f'(Skript-Entwurf v1)</title><style>{CSS}</style></head><body>{body}</body></html>')
+    body = (f'<div class="doc"><div class="k">Lunora · Broschüren-Skript · Entwurf v2 · Stand {STAND}</div>'
+            f'<h1>{t(n["name"])}</h1><p>Text für 4 Broschüren-Seiten: Seite 1–2 Vorteile und Angebot, Seite 3–4 Comic. '
+            f'Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschreibt, was gezeichnet werden soll. '
+            f'<span class="ph">[Eckige Klammern]</span> = Platzhalter.</p></div>')
+    for titel, els in teile(n):
+        body += f'<section class="sec"><div class="band">{t(titel)}</div>'
+        body += ''.join(f'<div class="row"><div class="lab">{t(lab)}</div><div>{render_el(art, c)}</div></div>'
+                        for lab, art, c in els)
+        body += '</section>'
+    return (f'<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Lunora – Broschüren-Skript {t(n["name"])}</title>'
+            f'<style>{CSS}</style></head><body>{body}</body></html>')
+
+
+# ----------------------------------------------------------------------------- Markdown
+def md_el(lab, art, c):
+    if art in ('txt', 'quote', 'note'):
+        return [f'**{lab}:** {c}', '']
+    if art in ('h1', 'h2', 'h3'):
+        return [f'**{lab}:** **{c}**', '']
+    if art == 'list':
+        return [f'**{lab}:**'] + [f'- {x}' for x in c] + ['']
+    if art == 'cards':
+        return [f'**{lab}:**'] + [f'{i}. **{a}** – {b}' for i, (a, b) in enumerate(c, 1)] + ['']
+    if art == 'table':
+        return [f'**{lab}:**', '', '| | |', '|---|---|'] + [f'| {a} | {b} |' for a, b in c] + ['']
+    if art == 'panel':
+        z, b, x, s = c
+        return [f'**{lab} – {z}**', f'- Bild: {b}', f'- Text: {x}', f'- Sprechblase: {s}', '']
 
 
 def md(n):
-    f = n['fall']
-    L = [f'# Lunora – Broschüre {n["name"]}', f'*{n["fuer"]} · Skript-Entwurf v1 · Stand {STAND}*', '',
-         '## Seite 1 – Vorteile', '', f'**Kicker:** Lunora · {n["fuer"]}  ·  **Tagline:** Curated with Intention', '',
-         f'### {n["titel"]}', '', n['unter'], '', GRUNDLAGE['club'], '',
-         f'**Ihr größter Vorteil – {n["top"][0]}**', '', n['top'][1], '', '**Was Lunora Ihnen bringt**', '']
-    L += [f'{i}. **{a}** – {b}' for i, (a, b) in enumerate(n['args'], 1)]
-    L += ['', f'> Bild-Platzhalter: {n["bild1"]}', '', '## Seite 2 – So funktioniert es', '']
-    arzt = n['kond'] == 'arzt'
-    L += [f'{i}. **{a}** – {b}' for i, (a, b) in enumerate(SO_GEHTS_ARZT if arzt else SO_GEHTS, 1)]
-    L += ['', '**Ihre Konditionen**', '', '| | |', '|---|---|'] + [f'| {a} | {b} |' for a, b in KOND[n['kond']]]
-    L += ['', '**Unsere Garantien**', ''] + [f'- **{a}** – {b}' for a, b in (GARANTIEN_ARZT if arzt else GARANTIEN)]
-    if n['bonus_rabatt']:
-        (r1, r2), (b1, b2) = n['bonus_rabatt']
-        L += ['', '**Rabatt oder Bonus – Sie entscheiden**', '', f'- Rabatt: {r1} – {r2}', f'- Bonus (Empfehlung): {b1} – {b2}',
-              '- Was es als Bonus gibt und wie viele Punkte dafür nötig sind, legen Sie selbst fest.', '',
-              f'**Gründungsplätze.** {GRUENDUNG}', '', f'*{GRUNDLAGE["abschluss"]}*']
-    else:
-        L += ['', '**Keine Rabatte, keine Werbung** – Honorare bleiben unberührt; sachliches Profil nur für gewählte Stufen; '
-              'Sie geben nur frei, was Sie freigeben wollen.', '',
-              '**Gründungsphase:** höchstens [2] Praxen pro Fachrichtung und Stadt; Monatsgebühr für immer; Stufen-Filter in Arbeit – Start [Monat Jahr].',
-              '', '*Im besten Fall füllen Sie abgesagte Termine mit Patientinnen, die Sie sich wünschen. Im schlechtesten Fall kündigen Sie nach einem Monat.*']
-    L += ['', f'> Bild-Platzhalter: {n["bild2"]}', '', f'## Seite 3 – Fallbeispiel als Comic: {f["titel"]}', '',
-          f'*{f["personen"]}*', '', f'**Ausgangslage:** {f["ausgang"]}', '', f'*Comic-Stil: {STIL}*', '']
-    for i, (z, b, x, s) in enumerate(COMIC[n['nr']], 1):
-        L += [f'**Panel {i} – {z}**', f'- Bild: {b}', f'- Text: {x}', f'- Sprechblase: {s}', '']
-    L += ['## Seite 4 – Was das für Sie bedeutet', '', '**Das Ergebnis für Sie** (Beispielwerte)', '', '| | |', '|---|---|']
-    L += [f'| {a} | {b} |' for a, b in f['ergebnis']] + ['', f['ergebnis_text'], '', '**Warum es wirkt**', '']
-    L += [f'{i}. **{a}** – {b}' for i, (a, b) in enumerate(f['warum'], 1)]
-    L += ['', '**Ihr Angebot – Sie entscheiden**', ''] + [f'- **{a}** – {b}' for a, b in f['angebot']]
-    if f.get('hinweis'):
-        L += ['', f'> Hinweis: {f["hinweis"]}']
-    L += ['', '**Nächster Schritt:** 15 Minuten – und Sie sind dabei. Wir kommen vorbei, richten alles ein und legen mit Ihnen '
-          'Ihr erstes Angebot an. [Name] · [Telefon] · [E-Mail] · [Website]', '']
-    return '\n'.join(L)
+    L = [f'# Lunora – Broschüren-Skript {n["name"]}', '']
+    for titel, els in teile(n):
+        L += [f'## {titel}', '']
+        for lab, art, c in els:
+            L += md_el(lab, art, c)
+    return L
+
+
+# ----------------------------------------------------------------------------- Leitfaden
+PRINZIPIEN = [
+    ('Persönliche Einladung, Vorab-Einstimmung', 'Cialdini (Pre-Suasion, Sympathie)', 'S. 1: Kicker „Persönliche Einladung“ und ehrlicher, konkreter Grund, warum genau dieser Betrieb'),
+    ('Zugehörigkeit (Unity)', 'Cialdini', '„Club der besten Adressen“, „Gründungspartner“, Plakette „Handverlesen“'),
+    ('Mit dem Warum beginnen', 'Sinek (Golden Circle)', 'S. 1: „Wir glauben: Die besten Adressen sollten nicht mit Rabatten kämpfen müssen …“'),
+    ('Kunde als Held, Problem als Gegner, klarer Plan', 'Miller (StoryBrand)', 'S. 1: „Kennen Sie das?“ · S. 2: „So einfach sind Sie dabei“ in 3 Schritten'),
+    ('Beim bekannten Problem abholen', 'Schwartz (Bewusstseinsstufen)', 'Die Betriebe kennen ihr Problem (leere Termine, Rabattkunden) – darum Problem vor Lösung'),
+    ('Wert-Gleichung', 'Hormozi ($100M Offers)', 'Überschrift = Traumergebnis · Studien und Garantien = Wahrscheinlichkeit · „15 Minuten, 30 Sekunden“ = wenig Aufwand und Zeit'),
+    ('Wert-Stapel und Preisanker', 'Hormozi; Kahneman & Tversky (Anker)', 'S. 2: Gründungspaket mit Gesamtwert → „Ihr Preis: 0 €“ · Hotels: Portal-Vergleich 12–20 %'),
+    ('Risikoumkehr durch Garantien', 'Hormozi', 'S. 2: „Das Risiko liegt bei uns“ · S. 4: „Im schlechtesten Fall … nichts bezahlt“'),
+    ('Null-Preis-Effekt', 'Shampanier, Mazar & Ariely (2007)', '„0 € Fixkosten“ · Bonus „gratis“ statt Rabatt'),
+    ('Verlustaversion', 'Kahneman & Tversky', '„Das Geld ist weg“ · Leerstands-Rechnung · P.S.: „danach nicht mehr“'),
+    ('Echte Knappheit', 'Cialdini; Greene (Gesetz 16)', 'Höchstens 3 pro Bereich und Bezirk · „[X] von 3 Plätzen frei“ – nur, wenn es stimmt (UWG)'),
+    ('Autorität durch Belege', 'Cialdini; Nunes & Drèze (2006); Kivetz u. a. (2006)', '„34 % statt 19 %“ (Vorsprung-Effekt) · „je näher die Belohnung, desto öfter kommen sie“ (Zielgradient)'),
+    ('Einfachheit und richtiger Moment', 'Fogg (B = MAP)', '15 Minuten Einrichtung, 30 Sekunden Scan · im Comic: Anstoß genau beim „Pass voll“'),
+    ('Etwas zum Herzeigen', 'Berger (STEPPS: Social Currency)', 'Plakette „Handverlesen von Lunora“ · „nur für Onyx sichtbar“'),
+    ('Umdeuten', 'Sutherland (Alchemy)', 'Bonus statt Rabatt · Nebensaison als Privileg · Stufe als Signal, das man nicht fälschen kann'),
+    ('Einwände vorwegnehmen', 'Voss (Accusation Audit)', 'S. 3: „Sie fragen sich vielleicht …“ – wir sprechen die Bedenken aus, bevor sie kommen'),
+    ('Frage, bei der „Nein“ Zustimmung heißt', 'Voss (No-oriented Questions)', 'S. 4: „Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen …?“'),
+    ('Erst geben, dann fragen', 'Cialdini (Reziprozität)', 'S. 4: Leerstands-Rechnung als Geschenk – auch ohne Zusage'),
+    ('„Sie entscheiden“', 'But-you-are-free-Technik (Meta-Analyse 2020: mittlerer Effekt)', 'S. 4: „Ob Sie dabei sind, entscheiden natürlich Sie.“'),
+    ('Selbst gestalten bindet', 'Norton, Mochon & Ariely (IKEA-Effekt); Cialdini (Commitment)', 'S. 2: „Ihr Angebot – Sie bestimmen“: Bonus, Punkte und Stufe legt der Betrieb selbst fest'),
+    ('Souverän auftreten', 'Greene (Gesetz 34)', 'Selbstbewusster Ton, Auswahl statt Bitte: „Wir nehmen höchstens 3 pro Bezirk“'),
+]
+
+
+def leitfaden():
+    rows = ''.join(f'<tr><td>{t(a)}</td><td>{t(b)}</td><td>{t(c)}</td></tr>' for a, b, c in PRINZIPIEN)
+    css = CSS + 'td:first-child{width:28%} td:nth-child(2){width:26%;font-weight:400;color:#6f675d} td:last-child{text-align:left}'
+    return (f'<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Lunora – Leitfaden Überzeugungspsychologie</title>'
+            f'<style>{css}</style></head><body><div class="doc"><div class="k">Lunora · Broschüren-Skripte · Entwurf v2 · Stand {STAND}</div>'
+            f'<h1>Warum die Texte so geschrieben sind</h1><p>Interner Leitfaden – nicht drucken. Welche Prinzipien aus Marketing und '
+            f'Psychologie in den Broschüren stecken und wo. Studien (Cialdini, Kahneman, Ariely, Nunes & Drèze, Kivetz) sind gut belegt; '
+            f'Sinek und Greene sind Denkmodelle, keine Forschung.</p></div>'
+            f'<table><tr><td><b>Prinzip</b></td><td><b>Quelle</b></td><td><b>Wo in der Broschüre</b></td></tr>{rows}</table>'
+            f'<div class="row" style="margin-top:4mm"><div class="lab">Grenzen</div><div><ul>'
+            f'<li>Knappheit, Partnernamen und Wert-Angaben nur verwenden, wenn sie stimmen – sonst irreführend nach UWG und schlecht für das Vertrauen.</li>'
+            f'<li>Die persönliche Zeile muss ehrlich und konkret sein. Ein erfundenes Kompliment wirkt gegenteilig.</li>'
+            f'<li>Ärzte und Retreats: keine Provision, keine Punkte und keine Rabatte auf ärztliche Leistungen; vor dem Start rechtlich prüfen.</li>'
+            f'<li>Ein „Nein“ lässt sich nie ausschließen. Ziel ist, dass Ja das Vernünftigste ist: hoher Wert, kein Risiko, wenig Aufwand.</li>'
+            f'</ul></div></div></body></html>')
 
 
 if __name__ == '__main__':
-    alle = ['# Lunora – Broschüren-Skripte je Nische', '', f'Skript-Entwurf v1 · Stand {STAND} · 9 Nischen · je 4 Seiten', '',
-            'Aufbau: Seite 1–2 Vorteile, Seite 3 Fallbeispiel als Comic (6 Panels), Seite 4 Ergebnis, Psychologie, Angebot.',
-            '[Eckige Klammern] = Platzhalter. Alle Zahlen im Fallbeispiel sind Beispielwerte.', '']
-    for n in NISCHEN:
+    alle = ['# Lunora – Broschüren-Skripte je Nische', '', f'Entwurf v2 · Stand {STAND} · 9 Nischen · je 4 Broschüren-Seiten',
+            '', 'Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschreibt, was gezeichnet werden soll. '
+            '[Eckige Klammern] = Platzhalter.', '']
+    open(os.path.join(OUT, '00_Leitfaden_Psychologie.html'), 'w').write(leitfaden())
+    alle += ['## Leitfaden: Warum die Texte so geschrieben sind', '', '| Prinzip | Quelle | Wo |', '|---|---|---|']
+    alle += [f'| {a} | {b} | {c} |' for a, b, c in PRINZIPIEN] + ['']
+    for n in I.NISCHEN:
         fn = f'{n["nr"]}_{n["slug"]}'
-        open(os.path.join(OUT_HTML, fn + '.html'), 'w').write(build_html(n))
-        alle += ['---', '', md(n)]
+        open(os.path.join(OUT, fn + '.html'), 'w').write(build_html(n))
+        alle += ['---', ''] + md(n)
         print(fn)
     open(os.path.join(ROOT, 'Lunora_Broschueren_Skripte.md'), 'w').write('\n'.join(alle))
