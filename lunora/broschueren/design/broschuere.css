@@ -72,7 +72,7 @@ h1.mega{font-size:40pt;line-height:.98;letter-spacing:-.04em;margin-top:13mm;max
 .invite .is{display:block;font-size:7pt}
 
 /* ---------------------------------------------------------------- 2 Warum Sie */
-.wide{margin-top:8mm;height:112mm;border-radius:16px;overflow:hidden}
+.wide{margin-top:8mm;height:119mm;border-radius:16px;overflow:hidden}
 .wide img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:9mm;margin-top:9mm}
 .state b{display:block;font-size:23pt;line-height:1.04;letter-spacing:-.032em}

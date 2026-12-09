@@ -6,8 +6,8 @@ Leitidee: wenig Text, viel Bild – jede Seite trägt genau eine Botschaft und l
   1 Einladung        Nicht jeder Salon bekommt diese Broschüre.
   2 Warum Sie        Ausgewählt, nicht zufällig: unsere Mitglieder, Gesundheit als Statussymbol
   3 Lunora           So funktioniert es in 3 Schritten + eine App, die versteht
-  4 Beispiel Julia   Ihre Stammkundin bucht mehr (Comic – Texte unverändert aus v2)
-  5 Beispiel Mira    Eine neue Kundin kommt und bleibt (Comic – Texte unverändert aus v2)
+  4 Beispiel Julia   Ihre Stammkundin bucht mehr (Comic, Gedanken unverändert aus v2)
+  5 Beispiel Mira    Eine neue Kundin kommt und bleibt (Comic, Gedanken unverändert aus v2)
   6 Statt Werbung    Lunora im Vergleich mit Anzeigen und UGC-Videos
   7 Gut für alle     Kundinnen, Salons und Studios + Bonus oder Rabatt (Sie entscheiden)
   8 Start            3 Schritte, Versprechen, Gespräch
@@ -18,7 +18,7 @@ Aufruf aus lunora/broschueren:  python3 design/build_friseur.py && node design/r
 import html, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-NAME = 'Lunora_Broschuere_01_Friseur_v3.2'   # v2, v3 und v3.1 bleiben als eigene PDFs erhalten
+NAME = 'Lunora_Broschuere_01_Friseur_v3.3'   # v2, v3, v3.1 und v3.2 bleiben als eigene PDFs erhalten
 SALON = 'Salon Muster'          # Beispielname für die Test-Broschüre
 STADT = 'Graz'
 KAPITEL = ['Einladung', 'Warum Sie', 'Lunora', 'Beispiel Julia', 'Beispiel Mira', 'Statt Werbung', 'Gut für alle', 'Start']
@@ -38,32 +38,32 @@ def t(s):
 # Panel: Titel, Ort, Bild, Bildausschnitt, Bildtext, Gedanke, Denkblase (Stil, Punkte), Lunora-Karte
 JULIA = [
     dict(titel='Die Einladung', ort='Zu Hause', img='j1.jpg', pos='50% 50%',
-         text='Julia ist auf eine Hochzeit eingeladen. Bis dahin will sie zur Farbe – und die Augenbrauen machen lassen.',
+         text='Julia ist auf eine Hochzeit eingeladen – und hat zwei Wünsche.',
          denkt='Bis zur Hochzeit will ich frische Farbe – und schöne Augenbrauen.',
          bub=('left:3mm;top:3mm;width:37mm', ('right:-3.2mm;top:7mm', 'right:-6mm;top:10.5mm'))),
     dict(titel='Sie sieht Ihr Angebot', ort='Auf Lunora', img='j2.jpg', pos='50% 35%',
-         text='Den Farbtermin bei Ihnen wollte sie sowieso buchen. Auf Lunora sieht sie: Mit einem Glossing dazu bekommt sie 70 Punkte.',
+         text='Die Farbe bucht sie sowieso – mit Glossing gibt es auf Lunora 70 Punkte.',
          denkt='Glossing wollte ich schon lange probieren. Mit Punkten erst recht!',
          bub=('left:3mm;top:3mm;width:27mm', ('right:-3.2mm;top:7mm', 'right:-5.4mm;top:10.2mm')),
          karte=dict(c1=SALON, c2='Farbe + Glossing', pills=[('Bringt 70 Punkte', 'creme')], style='right:3mm;top:3mm')),
     dict(titel='Sie findet ein zweites Angebot', ort='Auf Lunora', img='j3.jpg', pos='50% 50%',
-         text='In ihrem Kosmetikstudio fühlt sie sich nur wie eine Nummer. Auf Lunora findet sie ein anderes: Brow-Lifting statt Zupfen – mit ihren Punkten.',
+         text='Im alten Studio ist sie nur eine Nummer. Auf Lunora findet sie ein neues.',
          denkt='Brow-Lifting zum Preis vom Zupfen? Perfekt für die Hochzeit!',
          bub=('left:3mm;top:3mm;width:36mm', ('right:-3.2mm;top:7mm', 'right:-6mm;top:10.5mm')),
          karte=dict(c1='Kosmetikstudio ums Eck', c2='Brow-Lifting statt Zupfen', pills=[('Mit deinen Punkten', 'black')],
                     style='left:3mm;bottom:3mm')),
     dict(titel='Sie kommt zu Ihnen', ort='Bei Ihnen', img='j4.jpg', pos='50% 50%',
-         text='Bei Ihnen nimmt Julia das Glossing dazu – zum vollen Preis. Ihr Team scannt ihren Code: Die 70 Punkte sind sofort auf ihrem Konto.',
+         text='Julia nimmt das Glossing zum vollen Preis dazu. Ihr Team scannt – fertig.',
          denkt='Dieser Glanz! Das Glossing nehme ich ab jetzt jedes Mal.',
          bub=('left:3mm;top:3mm;width:33mm', ('right:-3.2mm;top:9mm', 'right:-6mm;top:12.5mm')),
          karte=dict(big='+70 Punkte', c2=f'{SALON} · gutgeschrieben', pills=[], style='left:3mm;bottom:3mm')),
     dict(titel='Sie geht zum Brow-Lifting', ort='Kosmetikstudio', img='j5.jpg', pos='50% 20%',
-         text='Ein paar Tage später im neuen Studio: Julia zahlt nur den Preis fürs Zupfen. Das Brow-Lifting bekommt sie für ihre Punkte.',
+         text='Im neuen Studio zahlt sie nur das Zupfen – das Brow-Lifting zahlen die Punkte.',
          denkt='Hier nimmt sich endlich jemand Zeit für mich.',
          bub=('left:3mm;top:3mm;width:30mm', ('right:-3.2mm;top:9mm', 'right:-6mm;top:12.5mm')),
          karte=dict(c1='Punkte eingelöst', c2='Brow-Lifting statt Zupfen', pills=[], check=True, style='left:3mm;bottom:3mm')),
     dict(titel='Sie bucht gleich wieder', ort='Kosmetikstudio', img='j6.jpg', pos='50% 50%',
-         text='Jetzt weiß Julia: Das Glossing und das Brow-Lifting tun ihr wirklich gut. Den nächsten Termin bucht sie gleich.',
+         text='Jetzt weiß Julia: Glossing und Brow-Lifting tun ihr wirklich gut.',
          denkt='Hier komme ich auf jeden Fall wieder!',
          bub=('left:3mm;top:3mm;width:24.5mm', ('right:-3mm;top:6mm', 'right:-5.4mm;top:9mm')),
          karte=dict(c1='Nächster Termin', c2='in 6 Wochen · gebucht', pills=[], check=True, style='left:3mm;bottom:3mm')),
@@ -71,17 +71,17 @@ JULIA = [
 
 MIRA = [
     dict(titel='Sie sieht Ihr Angebot', ort='Auf Lunora', img='m1.jpg', pos='50% 50%',
-         text='Auf Lunora sieht Mira Ihren Salon: Schnitt mit Glossing und Kopfmassage – das Upgrade gibt es für ihre Punkte.',
+         text='Auf Lunora entdeckt Mira Ihren Salon – das Upgrade gibt es für ihre Punkte.',
          denkt='Glossing und Kopfmassage zum Schnitt? Das probiere ich!',
          bub=('left:2.5mm;top:3mm;width:33mm', ('right:-3.2mm;top:10mm', 'right:-6mm;top:13.5mm')),
          karte=dict(c1=SALON, c2='Schnitt + Glossing + Kopfmassage', pills=[('Mit deinen Punkten', 'black')],
                     style='left:2.5mm;bottom:2.5mm;width:31mm')),
     dict(titel='Sie kommt zu Ihnen', ort='Bei Ihnen', img='m2.jpg', pos='50% 30%',
-         text='Mira zahlt den Schnitt. Glossing und Kopfmassage bekommt sie für ihre Punkte – Lunora schreibt sie Ihnen gut.',
+         text='Mira zahlt den Schnitt, das Upgrade übernehmen ihre Punkte. Lunora schreibt sie Ihnen gut.',
          denkt='So viel Zeit hat sich lange niemand für mich genommen.',
          bub=('left:2.5mm;bottom:2.5mm;width:40mm', ('right:15mm;top:-3.2mm', 'right:13mm;top:-6mm'))),
     dict(titel='Sie bucht wieder', ort='Bei Ihnen', img='m3.jpg', pos='40% 50%',
-         text='Mira bucht gleich den nächsten Termin: Farbe mit Glossing, zum vollen Preis. Sie ist Ihre neue Stammkundin.',
+         text='Der nächste Termin: Farbe mit Glossing, zum vollen Preis. Mira ist Ihre neue Stammkundin.',
          denkt='Die nächste Farbe mache ich hier.',
          bub=('right:2.5mm;bottom:2.5mm;width:30mm', ('left:5mm;top:-3.2mm', 'left:2mm;top:-6mm')),
          karte=dict(c1='Nächster Termin gebucht', c2='Farbe + Glossing · in 7 Wochen', pills=[], check=True,
@@ -202,8 +202,8 @@ def seite1():
 
 
 def seite2():
-    trio = [('Ausgewählte Salons', 'Nur ein Bruchteil der Salons kommt für uns in Frage – unsere Community soll genau '
-                                   'das finden, wonach sie sucht. Sie haben unser Auswahlverfahren bestanden.'),
+    trio = [('Ausgewählte Salons', 'Nur ein Bruchteil der Salons kommt in Frage – damit unsere Community findet, '
+                                   'wonach sie sucht. Sie haben unser Auswahlverfahren bestanden.'),
             ('Ihre Wunschkundinnen', 'Jedes Mitglied ist eine Kundin, wie Sie sie sich wünschen.'),
             ('Sie prägen Lunora', 'Ihr Salon zeigt, wofür wir stehen. Darum ist uns Ihre Mitgliedschaft wichtig.')]
     trio = ''.join(f'<div><span class="tn">0{i + 1}</span><h3>{t(a)}</h3><p>{t(b)}</p></div>' for i, (a, b) in enumerate(trio))
@@ -214,8 +214,8 @@ def seite2():
   <div class="wide"><img src="img/zielgruppe.jpg"></div>
   <div class="split">
     <div class="state"><b>Seinem Körper etwas Gutes zu tun, wird immer beliebter.</b>
-      <small>Für immer mehr Menschen gehört Wellness zu dem, wer sie sind. McKinsey, Future of Wellness</small></div>
-    <div class="body"><p>{t('Gesundheit ist das Schönste, was man sich schenken kann. Immer mehr Frauen nehmen sich bewusst Zeit für ihren Körper – für Pflege, Bewegung und Momente nur für sich.')}</p>
+      <small>Für immer mehr Menschen ist Wellness Teil ihrer Identität. McKinsey, Future of Wellness</small></div>
+    <div class="body"><p>{t('Gesundheit ist das schönste Geschenk an sich selbst. Immer mehr Frauen nehmen sich Zeit für Pflege, Bewegung und Momente nur für sich.')}</p>
       <p>{t('Dafür suchen sie Adressen, denen sie vertrauen. Genau diese Frauen bringt Lunora zu Ihnen.')}</p></div>
   </div>
   <div class="trio">{trio}</div>
@@ -251,7 +251,7 @@ def seite3():
 
 
 def seite4():
-    pans = ''.join(panel(i + 1, p, 'Julia', '45.6mm') for i, p in enumerate(JULIA))
+    pans = ''.join(panel(i + 1, p, 'Julia', '48.2mm') for i, p in enumerate(JULIA))
     box = stats('Das bringt Ihnen Julia', [
         ('+245 €', 'mehr Umsatz im Jahr – nur durchs Glossing'),
         ('30 Sekunden', 'pro Besuch: Ihr Team scannt'),
@@ -264,7 +264,7 @@ def seite4():
   <div class="chead">
     <div><div class="lab">Beispiel 1 · Ihre Stammkundin</div>
       <h2 class="big">Ihre Stammkundin Julia bucht mehr.</h2>
-      <p class="intro">{t('Julia, 34, ist seit zwei Jahren Stammkundin bei Ihnen und kommt alle sieben Wochen zur Farbe.')}</p></div>
+      <p class="intro">{t('Julia, 34, kommt seit zwei Jahren alle sieben Wochen zu Ihnen zur Farbe.')}</p></div>
     <div class="figs">{figur('julia', 'Julia, 34', 'Ihre Stammkundin')}{figur('daniel', 'Daniel', 'Ihr Salon')}</div>
   </div>
   <div class="grid2">{pans}</div>
@@ -274,10 +274,10 @@ def seite4():
 
 
 def seite5():
-    pans = ''.join(panel(i + 1, p, 'Mira', '118mm') for i, p in enumerate(MIRA))
+    pans = ''.join(panel(i + 1, p, 'Mira', '121mm') for i, p in enumerate(MIRA))
     box = stats('Das bringt Ihnen Mira', [
-        ('+1.960 €', 'Umsatz im ersten Jahr: 7 Farbtermine mit Glossing'),
-        ('Nur bei Erfolg', 'Sie zahlen nur, wenn eine neue Kundin kommt'),
+        ('+1.960 €', 'Erstes Jahr: 7 Farbtermine mit Glossing'),
+        ('Nur bei Erfolg', 'Sie zahlen nur für neue Kundinnen'),
         ('0 € fürs Upgrade', 'Lunora schreibt Ihnen die Punkte gut'),
     ], 'Beispielrechnung',
         '<div class="next">Einmal erlebt, will sie nicht mehr zurück. <b>Darum bleibt Mira.</b></div>')
@@ -287,7 +287,7 @@ def seite5():
   <div class="chead">
     <div><div class="lab">Beispiel 2 · Ihre neue Kundin</div>
       <h2 class="big">Mira wird Ihre neue Kundin – und bleibt.</h2>
-      <p class="intro">{t('Mira, 41, war noch nie bei Ihnen. Sie ist Stammkundin im Kosmetikstudio ums Eck – mit ihrem Friseur ist sie unzufrieden.')}</p></div>
+      <p class="intro">{t('Mira, 41, ist Stammkundin im Kosmetikstudio ums Eck – und mit ihrem Friseur unzufrieden.')}</p></div>
     <div class="figs">{figur('mira', 'Mira, 41', 'Neue Kundin')}{figur('daniel', 'Daniel', 'Ihr Salon')}</div>
   </div>
   <div class="grid3">{pans}</div>
@@ -324,10 +324,10 @@ def seite6():
 
 def seite7():
     vorteile = ''.join(f'<li>{CHECK}<span>{t(v)}</span></li>' for v in [
-        'Der Wert Ihrer Arbeit bleibt erhalten.',
-        'Kundinnen warten nicht auf die nächste Aktion.',
+        'Ihre Arbeit behält ihren Wert.',
+        'Niemand wartet auf die nächste Aktion.',
         'Ihre Kundin fühlt sich beschenkt – nicht rabattiert.',
-        'Sie lernt Neues kennen und bucht es wieder.'])
+        'Sie entdeckt Neues – und bucht es wieder.'])
     who = ''.join(f'<div class="wc"><img src="img/{img}" style="object-position:{pos}"><div><h3>{t(a)}</h3><p>{t(b)}</p></div></div>'
                   for img, pos, a, b in FUER_ALLE)
     return f'''
@@ -339,7 +339,7 @@ def seite7():
   <div class="bonus">
     <div class="bhead"><div class="lab">Bonus oder Rabatt?</div>
       <h3 class="xl">Sie entscheiden selbst über Ihr Angebot.</h3>
-      <p class="klein">{t('Sie wählen Bonus oder Rabatt – oder kombinieren beides: z. B. einen größeren Bonus und darauf einen Rabatt, den es sonst nicht gibt.')}</p>
+      <p class="klein">{t('Bonus, Rabatt oder beides – z. B. ein größerer Bonus plus ein Rabatt, den es sonst nicht gibt.')}</p>
       <div class="lab vt">Was ein Bonus bringt</div>
       <ul class="vorteile">{vorteile}</ul></div>
     <div class="vs">
