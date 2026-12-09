@@ -248,3 +248,17 @@ figcaption{font-size:7.5pt;line-height:1.38;margin-top:1.5mm;color:var(--ink2)}
 .cfoot .frei{margin-left:auto;font-style:italic;color:rgba(255,255,255,.7)}
 .close .ph{background:rgba(255,255,255,.12);color:#fff}
 .ps{margin-top:10mm;font-size:9.6pt;color:var(--ink);font-style:italic;padding-left:2.8mm;border-left:.5mm solid var(--ink)}
+
+/* v3.4: Seite 2 nur Salons, Seite 3 Endkundinnen */
+.p2 h2.big{font-size:34pt}
+.p2 .wide{height:128mm;margin-top:11mm}
+.p2 .trio{margin-top:13mm}
+.p2 .trio>div{padding:8mm 6.4mm 10mm}
+.p2 .trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+.p2 .trio h3{font-size:15pt;line-height:1.08;margin:3mm 0 2.4mm}
+.p2 .trio p{font-size:10.6pt}
+.p3 .src{font-size:6.8pt;color:var(--ink3);margin-top:3mm}
+.p3 .stage{height:144mm}
+.p3 .exp{padding:11mm 12mm}
+.p6 .adimg{height:114mm}
+.p7 .wc img{height:105mm}
