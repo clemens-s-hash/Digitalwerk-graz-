@@ -15,7 +15,7 @@ html,body{background:var(--bg)}
 body{font-family:'Inter Tight','Inter',system-ui,sans-serif;color:var(--ink2);font-size:8.4pt;line-height:1.42;
   -webkit-print-color-adjust:exact;print-color-adjust:exact;font-feature-settings:"ss01","cv11"}
 b,h1,h2,h3,h4{color:var(--ink);font-weight:600}
-.page{width:210mm;height:297mm;padding:11mm 13mm 0;position:relative;overflow:hidden;page-break-after:always;background:var(--bg)}
+.page{width:210mm;height:297mm;padding:10mm 13mm 0;position:relative;overflow:hidden;page-break-after:always;background:var(--bg)}
 .page:last-child{page-break-after:auto}
 .foot{position:absolute;left:13mm;right:13mm;bottom:7mm;display:flex;justify-content:space-between;font-size:6.6pt;color:var(--ink3);
   border-top:.25mm solid var(--line);padding-top:2mm}
@@ -23,8 +23,8 @@ b,h1,h2,h3,h4{color:var(--ink);font-weight:600}
 .lab{font-size:6.4pt;font-weight:500;text-transform:uppercase;letter-spacing:.1em;color:var(--ink3);margin-bottom:1.6mm}
 .ph{background:var(--t1);color:var(--ink);border-radius:2px;padding:0 1mm}
 h1{font-size:24pt;line-height:1.03;letter-spacing:-.028em}
-h2.big{font-size:17pt;line-height:1.08;letter-spacing:-.024em;margin-bottom:4mm}
-h2.sec{font-size:12pt;letter-spacing:-.02em;margin:4.4mm 0 2.4mm}
+h2.big{font-size:17pt;line-height:1.08;letter-spacing:-.024em}
+h2.sec{font-size:12pt;letter-spacing:-.02em;margin:5mm 0 2.6mm}
 h3{font-size:9.6pt;letter-spacing:-.01em;line-height:1.2}
 h4{font-size:8.4pt;letter-spacing:-.005em;line-height:1.25}
 .pill{display:inline-flex;align-items:center;border-radius:999px;padding:.7mm 2.4mm;font-size:6.6pt;font-weight:500;white-space:nowrap;line-height:1.3}
@@ -34,23 +34,34 @@ h4{font-size:8.4pt;letter-spacing:-.005em;line-height:1.25}
 .btn{display:inline-flex;align-items:center;background:var(--ink);color:#fff;border-radius:999px;padding:2.2mm 5mm;font-size:8pt;font-weight:500}
 .btn.light{background:#fff;color:var(--ink)}
 .num{font-size:7pt;font-weight:500;color:var(--ink3);letter-spacing:.04em}
+.bn{display:inline-flex;align-items:center;justify-content:center;width:5.4mm;height:5.4mm;border-radius:999px;background:var(--ink);color:#fff;
+  font-size:7.4pt;font-weight:600;margin-bottom:1.8mm}
+
+/* ---------------------------------------------------------------- Kopf mit Seiten-Navigation */
+.top{display:flex;justify-content:space-between;align-items:center;padding-bottom:2.8mm;border-bottom:.25mm solid var(--line)}
+.logo{font-size:13pt;font-weight:600;color:var(--ink);letter-spacing:-.03em}
+.nav{display:flex;gap:1.4mm}
+.nav span{display:inline-flex;align-items:center;gap:1.3mm;border-radius:999px;background:var(--creme);color:var(--ink3);
+  font-size:6.6pt;font-weight:500;padding:.8mm 2.6mm .8mm .9mm}
+.nav i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:3.6mm;height:3.6mm;border-radius:999px;
+  background:#fff;color:var(--ink);font-size:5.8pt;font-weight:600}
+.nav span.on{background:var(--ink);color:#fff}
+.nav span.on i{background:rgba(255,255,255,.2);color:#fff}
 
 /* ---------------------------------------------------------------- Seite 1 */
-.top{display:flex;justify-content:space-between;align-items:center;padding-bottom:3mm;border-bottom:.25mm solid var(--line)}
-.logo{font-size:13pt;font-weight:600;color:var(--ink);letter-spacing:-.03em}
-.topr{font-size:7pt;color:var(--ink3);display:flex;gap:2.5mm;align-items:center}
-.hero{display:grid;grid-template-columns:88mm 1fr;gap:0;margin-top:5mm;height:121mm}
+.hero{display:grid;grid-template-columns:88mm 1fr;margin-top:5mm;height:127mm}
 .htxt{display:flex;flex-direction:column;padding-right:4mm}
-.kick{font-size:8.4pt;color:var(--ink);font-style:italic;margin-bottom:4mm;padding-left:2.6mm;border-left:.5mm solid var(--ink)}
-.lead{font-size:8.9pt;color:var(--ink2);margin-top:3.6mm;line-height:1.43}
-.cta{display:flex;align-items:center;gap:3mm;margin-top:5mm}
+.tags{display:flex;gap:1.4mm;margin-bottom:3.6mm}
+.kick{font-size:8.4pt;color:var(--ink);font-style:italic;margin-bottom:3.6mm;padding-left:2.6mm;border-left:.5mm solid var(--ink)}
+.lead{font-size:8.8pt;color:var(--ink2);margin-top:3.4mm;line-height:1.43}
+.cta{display:flex;align-items:center;gap:3mm;margin-top:4.4mm}
 .ctas{font-size:7pt;color:var(--ink3)}
-.pains{margin-top:auto;padding-top:5mm}
+.pains{margin-top:auto;padding-top:4mm}
 .pains ol{list-style:none}
-.pains li{display:grid;grid-template-columns:7mm 1fr;padding:1.3mm 0;border-top:.25mm solid var(--line);font-size:8pt}
+.pains li{display:grid;grid-template-columns:7mm 1fr;padding:1.2mm 0;border-top:.25mm solid var(--line);font-size:7.9pt}
 .pains li span{font-size:6.8pt;color:var(--ink3);padding-top:.3mm}
 .hvis{position:relative}
-.cover{position:absolute;right:0;top:0;width:84mm;height:121mm;object-fit:cover;object-position:50% 30%;border-radius:12px}
+.cover{position:absolute;right:0;top:0;width:84mm;height:127mm;object-fit:cover;object-position:50% 30%;border-radius:12px}
 /* Wallet-Handy wie auf der Website */
 .phone{position:absolute;left:-1mm;bottom:-5mm;width:41mm;height:84mm;background:#0E0D0C;border-radius:7.5mm;padding:1.3mm;
   box-shadow:0 10px 26px rgba(23,22,20,.28),0 2px 6px rgba(23,22,20,.18)}
@@ -74,32 +85,98 @@ h4{font-size:8.4pt;letter-spacing:-.005em;line-height:1.25}
 .wrow b{display:block;font-size:5pt}
 .wrow span{color:var(--ink3);font-size:4.6pt}
 .wrow em{font-style:normal;font-weight:600;color:var(--ink)}
-.warum{margin-top:8mm;background:var(--creme);border-radius:12px;padding:3.8mm 6mm;font-size:9.9pt;line-height:1.38;color:var(--ink);letter-spacing:-.008em}
-.motors{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
-.motor{border-top:.3mm solid var(--ink);padding-top:2.6mm}
-.motor h3{margin:1mm 0 1.2mm;font-size:10pt}
-.args{display:grid;grid-template-columns:repeat(3,1fr);column-gap:5mm;row-gap:2.6mm}
-.arg{border-top:.25mm solid var(--line);padding-top:2mm}
-.arg h4{margin-bottom:.8mm}
-.arg p{font-size:7.5pt;line-height:1.37}
+/* So funktioniert es */
+.p1 h2.sec{margin-top:8mm}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:7mm}
+.hw{position:relative;border-top:.3mm solid var(--ink);padding-top:2.6mm}
+.hw:not(:last-child)::after{content:'→';position:absolute;right:-5.4mm;top:3.2mm;font-size:10pt;color:var(--ink3)}
+.hw h3{margin-bottom:1mm}
+.hw p{font-size:7.8pt}
+.sws{display:flex;gap:2.4mm;margin-top:1.6mm}
+.sw{display:flex;align-items:center;gap:1mm;font-size:6.6pt;color:var(--ink)}
+.sw i{width:4.4mm;height:4.4mm;border-radius:3px;background-size:cover;box-shadow:inset 0 0 0 .2mm rgba(10,10,10,.12)}
+.sw.sand i{background-image:url(img/tex_sand.jpg)}
+.sw.trav i{background-image:url(img/tex_travertin.jpg)}
+.sw.marm i{background-image:url(img/tex_marmor.jpg)}
+.sw.onyx i{background-image:url(img/tex_onyx.jpg)}
+/* Ihr Nutzen */
+.gain{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.gc{display:grid;grid-template-columns:19mm 1fr;gap:3.6mm;background:var(--creme);border-radius:12px;padding:3.4mm}
+.gc img{width:19mm;height:25mm;object-fit:cover;object-position:50% 12%;border-radius:8px}
+.gc h3{margin:.6mm 0 1mm}
+.gc p{font-size:7.7pt}
+.go{margin-top:1.6mm;font-size:7pt;font-weight:600;color:var(--ink)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:4mm}
+.rab,.bon{border-radius:12px;padding:3.4mm 4mm}
+.rab{background:var(--t3)}
+.rab h4{text-decoration:line-through;text-decoration-thickness:.25mm;color:var(--ink2)}
+.bon{background:var(--onyx);color:rgba(255,255,255,.78)}
+.bon h4{color:#fff}
+.bon .lab{color:rgba(255,255,255,.6)}
+.rab p,.bon p{margin-top:1mm;font-size:7.7pt}
 
-/* ---------------------------------------------------------------- Seite 2 */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm}
-.step{border-top:.3mm solid var(--ink);padding-top:2.4mm}
-.step h3{margin:1.2mm 0 1mm}
-.ladder{display:grid;grid-template-columns:1fr 100mm;gap:6mm;margin-top:6mm;align-items:end;background:var(--creme);border-radius:12px;padding:4.5mm 4.5mm 4.5mm 5.5mm}
-.ltxt h3{font-size:13pt;letter-spacing:-.02em;margin-bottom:2.4mm}
-.ltxt ul{list-style:none}
-.ltxt li{padding:1.1mm 0;border-top:.25mm solid var(--line);font-size:7.9pt}
-.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:2mm;align-items:end}
-.tier{border-radius:8px;background-size:cover;background-position:center;position:relative;box-shadow:inset 0 0 0 .2mm rgba(10,10,10,.08)}
-.tier span{position:absolute;left:2mm;bottom:1.8mm;font-size:7.6pt;font-weight:600;color:var(--ink);background:rgba(255,255,255,.82);border-radius:999px;padding:.5mm 2mm}
-.tier.sand{background-image:url(img/tex_sand.jpg)}
-.tier.trav{background-image:url(img/tex_travertin.jpg)}
-.tier.marm{background-image:url(img/tex_marmor.jpg)}
-.tier.onyx{background-image:url(img/tex_onyx.jpg)}
-.tier.onyx span{background:rgba(23,22,20,.75);color:#fff}
-.deal{display:grid;grid-template-columns:1fr 1.12fr;gap:5mm;margin-top:5.5mm}
+/* ---------------------------------------------------------------- Comic-Seiten */
+.chead{display:grid;grid-template-columns:1fr 40mm;gap:8mm;align-items:end;margin-top:4.6mm}
+.intro{font-size:8.3pt;margin-top:2mm;color:var(--ink2)}
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:2mm}
+.fig img{width:100%;height:17mm;object-fit:cover;object-position:50% 12%;border-radius:8px;display:block}
+.fig span{display:block;font-size:5.8pt;line-height:1.25;margin-top:1mm;color:var(--ink3)}
+.fig b{display:block;font-size:6.6pt}
+.grid2{display:grid;grid-template-columns:1fr 1fr;column-gap:5mm;row-gap:3.4mm;margin-top:4.2mm}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:4.2mm}
+.pan{margin:0}
+.phd{display:flex;align-items:center;gap:1.8mm;margin-bottom:1.5mm}
+.phd .n{display:inline-flex;align-items:center;justify-content:center;width:4.8mm;height:4.8mm;border-radius:999px;background:var(--ink);
+  color:#fff;font-size:6.8pt;font-weight:600;flex:none}
+.phd b{font-size:8.6pt;letter-spacing:-.01em}
+.phd em{margin-left:auto;font-style:normal;font-size:5.8pt;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--ink2);
+  background:var(--creme);border-radius:999px;padding:.5mm 2mm;white-space:nowrap}
+.pimg{position:relative;border-radius:12px;overflow:hidden;background:var(--t1)}
+.pimg img{width:100%;height:100%;object-fit:cover;display:block}
+figcaption{font-size:7.5pt;line-height:1.38;margin-top:1.5mm;color:var(--ink2)}
+/* Denkblase */
+.bub{position:absolute;background:rgba(255,255,255,.96);border-radius:14px;padding:2mm 2.6mm 2.2mm;color:var(--ink);font-size:7.2pt;line-height:1.33;
+  box-shadow:0 4px 14px rgba(23,22,20,.14),0 1px 3px rgba(23,22,20,.08);letter-spacing:-.003em}
+.bl{font-size:5.4pt;text-transform:uppercase;letter-spacing:.1em;color:var(--ink3);font-weight:500;margin-bottom:.7mm}
+.bub i{position:absolute;background:rgba(255,255,255,.96);border-radius:999px;box-shadow:0 2px 6px rgba(23,22,20,.12)}
+.bub .d1{width:2.6mm;height:2.6mm}
+.bub .d2{width:1.6mm;height:1.6mm}
+/* Lunora-Karte wie in der App */
+.chip{position:absolute;background:rgba(255,255,255,.97);border-radius:9px;padding:1.5mm 2.3mm 1.7mm;font-size:6.4pt;line-height:1.3;color:var(--ink2);
+  box-shadow:0 4px 12px rgba(23,22,20,.18)}
+.chip .ct{font-size:4.8pt;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--ink3);margin-bottom:.5mm}
+.chip .c1{display:flex;align-items:center;gap:1mm;font-weight:600;color:var(--ink);font-size:7pt}
+.chip .c1 .ck{width:3mm;height:3mm}
+.chip .cbig{display:flex;align-items:center;gap:1.2mm;font-weight:600;color:var(--ink);font-size:10pt;letter-spacing:-.02em;line-height:1.1}
+.ck{width:3.6mm;height:3.6mm;fill:var(--ink);flex:none}
+.chip .cp{display:flex;gap:1mm;margin-top:.9mm}
+.chip .cp:empty{display:none}
+.chip .pill{font-size:5.6pt;padding:.4mm 1.8mm}
+/* Ergebnis-Box */
+.gainbox{margin-top:4.4mm;background:var(--creme);border-radius:12px;padding:3.4mm 4.6mm 3.6mm}
+.gh{display:flex;justify-content:space-between;align-items:baseline}
+.gh small{font-size:6.2pt;color:var(--ink3)}
+.sts{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:.6mm}
+.st b{display:block;font-size:15pt;letter-spacing:-.025em;line-height:1.1}
+.st span{display:block;font-size:7.3pt;margin-top:.6mm}
+.next{margin-top:2.6mm;padding-top:2.2mm;border-top:.25mm solid var(--line);font-size:7.7pt;color:var(--ink)}
+/* Warum es wirkt, Fragen */
+.wks{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm}
+.wk{border-top:.3mm solid var(--ink);padding-top:2mm}
+.wk h4{margin-bottom:.7mm}
+.wk p{font-size:7.4pt;line-height:1.37}
+.ews{display:grid;grid-template-columns:repeat(3,1fr);column-gap:5mm;row-gap:2.4mm}
+.ew{border-top:.25mm solid var(--line);padding-top:1.8mm}
+.ew h4{font-size:7.8pt;margin-bottom:.6mm}
+.ew p{font-size:7.3pt;line-height:1.37}
+
+/* ---------------------------------------------------------------- Seite 4 */
+.p4 h2.big{margin-top:4.4mm;margin-bottom:3.2mm}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm}
+.step{border-top:.3mm solid var(--ink);padding-top:2.6mm}
+.step h3{margin-bottom:1mm}
+.step p{font-size:7.8pt}
+.deal{display:grid;grid-template-columns:1fr 1.12fr;gap:5mm;margin-top:5mm}
 .kv,.sv,.sum{display:grid;grid-template-columns:27mm 1fr;gap:2mm;padding:1.25mm 0;border-top:.25mm solid var(--line);font-size:7.6pt;line-height:1.35}
 .kv span{color:var(--ink3)}
 .kv b,.sv b{font-weight:500;color:var(--ink)}
@@ -114,75 +191,16 @@ h4{font-size:8.4pt;letter-spacing:-.005em;line-height:1.25}
 .gi{width:5mm;height:5mm;border-radius:999px;background:var(--sand);color:var(--ink);font-weight:600;font-size:7pt;display:flex;align-items:center;justify-content:center;margin-bottom:1.6mm}
 .gar h4{margin-bottom:.8mm}
 .gar p{font-size:7.6pt}
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:5.5mm}
-.rab,.bon{border-radius:12px;padding:3.6mm 4mm}
-.rab{background:var(--t3)}
-.rab h4{text-decoration:line-through;text-decoration-thickness:.25mm;color:var(--ink2)}
-.bon{background:var(--onyx);color:rgba(255,255,255,.78)}
-.bon h4{color:#fff}
-.bon .lab{color:rgba(255,255,255,.6)}
-.rab p,.bon p{margin-top:1mm;font-size:7.8pt}
-.vsnote{grid-column:1/3;font-size:7.4pt;color:var(--ink3)}
-.hand{display:grid;grid-template-columns:22mm 1fr;gap:5mm;align-items:center;margin-top:5mm}
-.seal{width:22mm;height:22mm;border-radius:999px;background:url(img/tex_travertin.jpg) center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;
-  box-shadow:inset 0 0 0 1.2mm rgba(255,255,255,.55),inset 0 0 0 1.45mm rgba(10,10,10,.18);text-align:center}
-.seal span{font-size:7pt;font-weight:600;color:var(--ink);letter-spacing:-.01em;line-height:1.05}
-.seal small{font-size:5.6pt;color:var(--ink2);margin-top:.6mm}
-.hand h3{font-size:12pt;letter-spacing:-.02em;margin-bottom:1.2mm}
-
-/* ---------------------------------------------------------------- Comic */
-.chead{display:grid;grid-template-columns:1fr 66mm;gap:6mm;align-items:end}
-.chead h2.big{margin-bottom:0}
-.figs{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm}
-.fig img{width:100%;height:24mm;object-fit:cover;object-position:50% 12%;border-radius:8px;display:block}
-.fig span{display:block;font-size:5.8pt;line-height:1.25;margin-top:1mm;color:var(--ink3)}
-.fig b{display:block;font-size:6.6pt}
-.reihe{display:flex;align-items:center;gap:2.6mm;margin:4.4mm 0 2.4mm;font-size:10.5pt;font-weight:600;color:var(--ink);letter-spacing:-.015em}
-.reihe span{font-size:6.4pt;font-weight:500;text-transform:uppercase;letter-spacing:.1em;background:var(--sand);border-radius:999px;padding:.7mm 2.4mm;color:var(--ink)}
-.pan{margin:0}
-.pimg{position:relative;border-radius:12px;overflow:hidden;background:var(--t1)}
-.pimg img{width:100%;height:100%;object-fit:cover;display:block}
-figcaption{font-size:7.6pt;line-height:1.38;margin-top:1.8mm;color:var(--ink2)}
-.time{display:inline-block;font-size:6.2pt;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--ink);margin-right:1.6mm}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:4mm}
-.three{display:grid;grid-template-columns:repeat(3,1fr);gap:3.5mm}
-/* Denkblase */
-.bub{position:absolute;background:rgba(255,255,255,.96);border-radius:14px;padding:2.2mm 2.7mm 2.4mm;color:var(--ink);font-size:7.1pt;line-height:1.34;
-  box-shadow:0 4px 14px rgba(23,22,20,.14),0 1px 3px rgba(23,22,20,.08);letter-spacing:-.003em}
-.bl{font-size:5.5pt;text-transform:uppercase;letter-spacing:.1em;color:var(--ink3);font-weight:500;margin-bottom:.8mm}
-.bub i{position:absolute;background:rgba(255,255,255,.96);border-radius:999px;box-shadow:0 2px 6px rgba(23,22,20,.12)}
-.bub .d1{width:2.6mm;height:2.6mm}
-.bub .d2{width:1.6mm;height:1.6mm}
-/* UI-Karte wie im Wallet */
-.chip{position:absolute;background:rgba(255,255,255,.95);border-radius:9px;padding:1.6mm 2.2mm;font-size:6.4pt;line-height:1.3;color:var(--ink2);
-  box-shadow:0 4px 12px rgba(23,22,20,.16)}
-.chip .c1{font-weight:600;color:var(--ink)}
-.chip .cp{display:flex;gap:1mm;margin-top:.8mm}
-.chip .cp:empty{display:none}
-.chip .pill{font-size:5.6pt;padding:.4mm 1.8mm}
-.why{margin-top:4mm;background:var(--creme);border-radius:10px;padding:2.6mm 4mm;font-size:7.8pt;color:var(--ink2)}
-.why b{font-size:6.4pt;text-transform:uppercase;letter-spacing:.1em;font-weight:600;margin-right:2mm}
-.ews{display:grid;grid-template-columns:repeat(3,1fr);column-gap:5mm;row-gap:2mm}
-.ew{border-top:.25mm solid var(--line);padding-top:1.8mm}
-.ew h4{font-size:7.8pt;margin-bottom:.6mm}
-.ew p{font-size:7.3pt;line-height:1.37}
-.p3 h2.sec{margin-top:4mm}
-.p3 .why{margin-top:3.4mm}
-
-/* ---------------------------------------------------------------- Seite 4 */
-.p4 .reihe{margin-top:0}
-.res{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin-top:5mm}
-.er{display:grid;grid-template-columns:1fr auto;gap:3mm;padding:1.5mm 0;border-top:.25mm solid var(--line);font-size:7.9pt}
-.er b{font-weight:600;color:var(--ink)}
-.erg p{margin-top:2mm;font-size:7.8pt;color:var(--ink)}
-.ang{background:var(--creme);border-radius:12px;padding:4mm 4.5mm}
-.an{margin-top:2.2mm}
-.an span{font-size:7.6pt;font-weight:600;color:var(--ink)}
-.an .line{border-bottom:.3mm dashed rgba(10,10,10,.3);padding:3.2mm 0 .8mm;font-size:7.2pt;color:var(--ink3);font-style:italic}
-.close{margin-top:8mm;background:var(--onyx);border-radius:14px;padding:6mm 7mm;color:rgba(255,255,255,.78);position:relative;overflow:hidden}
+.close{margin-top:6mm;background:var(--onyx);border-radius:14px;padding:6mm 7mm;color:rgba(255,255,255,.78);position:relative;overflow:hidden}
 .close h2{color:#fff;font-size:15pt;line-height:1.12;letter-spacing:-.022em;max-width:150mm}
 .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:3.6mm;font-size:8pt}
 .cfoot{display:flex;align-items:center;gap:4mm;margin-top:4.5mm;padding-top:3.6mm;border-top:.25mm solid rgba(255,255,255,.16);font-size:7.4pt}
 .cfoot .frei{margin-left:auto;font-style:italic;color:rgba(255,255,255,.7)}
 .close .ph{background:rgba(255,255,255,.12);color:#fff}
-.ps{margin-top:1.6mm;font-size:8pt;color:var(--ink);font-style:italic}
+.hand{display:grid;grid-template-columns:20mm 1fr;gap:4mm;align-items:center;margin-top:5mm;background:var(--creme);border-radius:12px;padding:3.4mm}
+.hand p{font-size:7.5pt;color:var(--ink)}
+.seal{width:20mm;height:20mm;border-radius:999px;background:url(img/tex_travertin.jpg) center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  box-shadow:inset 0 0 0 1.2mm rgba(255,255,255,.55),inset 0 0 0 1.45mm rgba(10,10,10,.18);text-align:center}
+.seal span{font-size:7pt;font-weight:600;color:var(--ink);letter-spacing:-.01em;line-height:1.05}
+.seal small{font-size:5.6pt;color:var(--ink2);margin-top:.6mm}
+.ps{margin-top:4.5mm;font-size:8.4pt;color:var(--ink);font-style:italic;padding-left:2.6mm;border-left:.5mm solid var(--ink)}

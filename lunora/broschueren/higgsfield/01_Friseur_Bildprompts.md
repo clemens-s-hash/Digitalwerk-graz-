@@ -3,7 +3,7 @@
 Stand 9. Dezember 2026 · gehört zu `design/Lunora_Broschuere_01_Friseur.pdf`
 
 Modell: **Nano Banana Pro** (Higgsfield), Szenen in 4K, Figuren-Referenzen in 2K. Texturen mit dem Standardmodell.
-Verbrauch für die ganze Test-Broschüre: rund 130 Credits (inklusive verworfener Varianten).
+Verbrauch für die ganze Test-Broschüre: rund 180 Credits (inklusive verworfener Varianten).
 
 ## Stil
 
@@ -34,17 +34,25 @@ Designer-Taschen, die echten Modellen ähneln**. Räume: Travertin, helle Eiche,
 
 ## Die Bilder
 
-| Datei | Szene | Format |
-|---|---|---|
-| `cover.jpg` | Julia nach dem Farbtermin, hebt eine glänzende Strähne; Daniel hinter dem Empfang | 4:5 |
-| `p1.jpg` | Julia im Stuhl hält das Tablet, Daniel schaut über ihre Schulter | 16:9 |
-| `p2.jpg` | Julia zu Hause auf dem Sofa mit dem Handy, Hochzeits-Einladung auf dem Tisch | 4:3 |
-| `p3.jpg` | Julia im Kosmetikstudio, die Augenbrauen werden geformt | 4:3 |
-| `p4.jpg` | Mira nach der Behandlung auf der Liege, schaut aufs Handy | 4:5 |
-| `p5.jpg` | Mira im Stuhl, Daniel gibt eine Kopfmassage | 4:5 |
-| `p6.jpg` | Mira am Empfang, hat gerade gebucht, lächelt Daniel an | 4:5 |
-| `fig_*.jpg` | Figuren-Kacheln Julia, Mira, Daniel | 3:4 |
-| `tex_*.jpg` | Materialien der Stufen: Sand, Travertin, Marmor, Onyx | 3:2 |
+Der Comic folgt einem festen Ablauf: **Situation → sieht das Angebot auf Lunora → geht hin → ist begeistert → bucht gleich wieder.**
+
+| Datei | Seite · Schritt | Szene | Format |
+|---|---|---|---|
+| `cover.jpg` | 1 · Titel | Julia nach dem Farbtermin, hebt eine glänzende Strähne; Daniel hinter dem Empfang | 4:5 |
+| `j1.jpg` | 2 · Die Einladung | Julia zu Hause, hält die Hochzeits-Einladung (Schleife, Trockenblumen) | 16:9 |
+| `j2.jpg` | 2 · Sie sieht Ihr Angebot | Julia auf dem Sofa mit dem Handy, Einladung auf dem Couchtisch | 4:3 |
+| `j3.jpg` | 2 · Sie findet ein zweites Angebot | Julia am Abend am Esstisch mit Tee und Handy, Einladung an der Vase | 16:9 |
+| `j4.jpg` | 2 · Sie kommt zu Ihnen | Julia im Salonstuhl, zeigt ihr glänzendes Haar; Daniel hinter dem Stuhl | 16:9 |
+| `j5.jpg` | 2 · Sie geht zum Brow-Lifting | Julia im Kosmetikstudio, die Augenbrauen werden geformt | 4:3 |
+| `j6.jpg` | 2 · Sie bucht gleich wieder | Julia am Empfang des Kosmetikstudios, bekommt eine leere Terminkarte | 16:9 |
+| `m1.jpg` | 3 · Sie sieht Ihr Angebot | Mira auf der Liege im Kosmetikstudio, schaut aufs Handy | 4:5 |
+| `m2.jpg` | 3 · Sie kommt zu Ihnen | Mira im Stuhl, Daniel gibt eine Kopfmassage | 4:5 |
+| `m3.jpg` | 3 · Sie bucht wieder | Mira am Empfang, hat gerade gebucht, lächelt Daniel an | 4:5 |
+| `fig_*.jpg` | 2, 3 · Figuren | Figuren-Kacheln Julia, Mira, Daniel | 3:4 |
+| `tex_*.jpg` | 1, 4 · Stufen | Materialien der Stufen: Sand, Travertin, Marmor, Onyx | 3:2 |
+
+Referenzen für neue Szenen: Figuren-Blatt Julia/Mira, Figuren-Blatt Daniel, dazu das Bild des Raums
+(`j2` für die Wohnung, `cover` für den Salon, `j5` für das Kosmetikstudio), damit Räume und Kosmetikerin gleich bleiben.
 
 Verworfen wurden die erste Serie mit Spiegeln (Handspiegel, Spiegel im Spiegel), ein Handy mit dem Bildschirm
 zur falschen Seite, Folien wie Haarschleifen auf fertigem Haar, ein Kalender mit englischen Wochentagen und
