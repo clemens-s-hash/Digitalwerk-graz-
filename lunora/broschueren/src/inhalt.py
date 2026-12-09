@@ -39,7 +39,7 @@ PERS_BSP = {
     '09': '„Ihre Lagenweine stehen in den besten Restaurants von Graz“',
 }
 
-MITGLIED = ('So funktioniert es für Ihre {k}: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · '
+MITGLIED = ('So funktioniert es für Ihre {k}: Sie zahlen ganz normal · sammeln bei jedem Besuch Punkte (in der Gründungsphase doppelt) · '
             'steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.')
 
 PLAN = [
@@ -56,20 +56,18 @@ PLAN_ARZT = [
 KOND_STUDIO = [
     ('Fixkosten & Einrichtung', '0 € – wir richten alles in 15 Minuten ein'),
     ('Laufzeit', 'monatlich kündbar'),
-    ('Ihre {st}', '0 %, bis wir Ihnen 10 {neu} gebracht haben – danach 3 %'),
     ('{Neu} über Lunora', '12 %, nur in den ersten 12 Monaten – danach 3 %'),
-    ('{K} von vor Lunora', 'nie 12 % – egal, wo sie sich anmelden'),
+    ('{K} von vor Lunora', 'gelten nie als Neuzugang – egal, wo sie sich anmelden'),
     ('Netzwerk-Provision', '+2 % für Sie, wenn Ihre {k} bei anderen Partnern neu buchen'),
-    ('Eingelöste Punkte', 'schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent'),
+    ('Eingelöste Punkte', 'schreibt Lunora Ihnen gut'),
 ]
 KOND_HOTEL = [
     ('Fixkosten & Einrichtung', '0 € – wir richten alles in 15 Minuten ein'),
     ('Laufzeit', 'monatlich kündbar'),
-    ('Ihre Stammgäste', '0 %, bis wir Ihnen 10 neue Gäste gebracht haben – danach 3 %'),
     ('Neue Gäste über Lunora', '12 %, nur 12 Monate lang – danach 3 %. Gebucht wird direkt bei Ihnen.'),
     ('Zum Vergleich', 'Buchungsportale in Österreich: meist 12 bis über 20 % – bei jeder Buchung, ohne Ende'),
-    ('Gäste von vor Lunora', 'nie 12 % – wir gleichen Ihre Gästeliste verschlüsselt ab'),
-    ('Eingelöste Punkte', 'schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent'),
+    ('Gäste von vor Lunora', 'gelten nie als Neuzugang – wir gleichen Ihre Gästeliste verschlüsselt ab'),
+    ('Eingelöste Punkte', 'schreibt Lunora Ihnen gut'),
 ]
 KOND_ARZT = [
     ('Kosten', 'feste Monatsgebühr [ ] € – sonst nichts'),
@@ -84,9 +82,8 @@ KOND_RETREAT = [
     ('Fixkosten & Einrichtung', '0 € – wir richten alles ein'),
     ('Laufzeit', 'monatlich kündbar'),
     ('Aufenthalt (Hotelanteil)', '12 % für neue Gäste, nur 12 Monate – danach 3 %'),
-    ('Ihre Stammgäste', '0 %, bis wir 10 neue Gäste gebracht haben – danach 3 %'),
     ('Ärztliche Leistungen', 'keine Provision, keine Punkte, keine Rabatte'),
-    ('Eingelöste Punkte', 'schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent'),
+    ('Eingelöste Punkte', 'schreibt Lunora Ihnen gut'),
 ]
 
 STACK = [
@@ -98,7 +95,7 @@ STACK = [
     ('Ihre Gründungskonditionen – für immer festgeschrieben', 'für immer'),
 ]
 STACK_SUMME = ('Gesamtwert', '[2.660] €')
-STACK_PREIS = 'Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue {k}, die wirklich kommen.'
+STACK_PREIS = 'Ihr Preis als Gründungspartner: 0 € Fixkosten, 0 € Einrichtung. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.'
 STACK_ARZT = [
     ('Einrichtung, sachliches Profil mit professionellen Fotos', '[690] €'),
     ('Bevorzugte Platzierung für Onyx und Noir, 12 Monate', '[1.200] €'),
@@ -110,8 +107,8 @@ STACK_SUMME_ARZT = ('Gesamtwert', '[2.140] €')
 STACK_PREIS_ARZT = 'Ihr Preis: nur die feste Monatsgebühr von [ ] € – keine Provision, monatlich kündbar.'
 
 GARANTIEN = [
-    ('0 % auf Ihre {st}', 'Auf Ihre {st} zahlen Sie keine Provision, bis wir Ihnen 10 {neu} gebracht haben.'),
-    ('Bestandskunden-Schutz', 'Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.'),
+    ('Monatlich kündbar', 'Kein Vertrag mit Laufzeit. Bringt Lunora Ihnen nichts, hören Sie einfach auf.'),
+    ('Bestandskunden-Schutz', 'Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.'),
     ('Gäste-Garantie (optional)', 'Mit dem Marketing-Pool (350 €/Monat): [10] {neu} in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.'),
 ]
 GARANTIEN_ARZT = [
@@ -133,8 +130,8 @@ GRUENDUNG_ARZT = ('Wir arbeiten nur mit ausgewählten Praxen, die zu unseren Mit
 EINWAENDE = [
     ('„Noch eine App, um die sich mein Team kümmern muss.“', 'Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.'),
     ('„Da kommen doch nur Schnäppchenjäger.“', 'Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.'),
-    ('„Dann zahle ich für meine eigenen {st}.“', 'Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.'),
-    ('„Und wenn es nichts bringt?“', 'Dann zahlen Sie nichts – und kündigen mit einem Klick.'),
+    ('„Was bringt mir das bei meinen {st}?“', 'Sie buchen mehr: Lunora zeigt ihnen, welches Extra sie zur nächsten Stufe bringt – und das buchen sie bei Ihnen.'),
+    ('„Und wenn es nichts bringt?“', 'Dann kündigen Sie mit einem Klick. Keine Fixkosten, keine Laufzeit.'),
 ]
 EINWAENDE_ARZT = [
     ('„Ist das berufsrechtlich zulässig?“', 'Sachliches Profil, feste Monatsgebühr, keine Provision und keine Rabatte auf ärztliche Leistungen. [Vor dem Start rechtlich geprüft.]'),
@@ -149,7 +146,7 @@ CLOSE = {
     'frage': 'Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?',
     'geschenk': ('Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in {frei} liegt. '
                  'Die gehört Ihnen, auch wenn Sie nicht mitmachen.'),
-    'fall': ('Im besten Fall gewinnen Sie neue {st} und zahlen nur für diese. '
+    'fall': ('Im besten Fall buchen Ihre {st} mehr, und neue kommen dazu. '
              'Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.'),
     'frei': 'Ob Sie dabei sind, entscheiden natürlich Sie.',
 }
@@ -168,9 +165,8 @@ PS = ('P.S. Sie sind unsere erste Wahl für [{bereich}] in [{gebiet_name}]. Die 
 def _basis(w, gebiet, bonus_bsp, mehrzahl):
     """Gemeinsame Argument-Karten (S. 1), angepasst an Ansprache und Nische."""
     return {
-        'ergebnis': ('Sie zahlen nur für Ergebnisse',
-                     f'0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre {w["st"]} 0 %, bis wir Ihnen 10 {w["neu"]} '
-                     f'gebracht haben. 12 % nur auf {w["neu"]} – und nur 12 Monate lang.'),
+        'ergebnis': ('Keine Fixkosten',
+                     '0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.'),
         'bonus': ('Bonus statt Rabatt',
                   f'Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – {bonus_bsp} – und wie viele Punkte es kostet. '
                   f'Eingelöste Punkte schreibt Lunora Ihnen gut.'),
@@ -178,7 +174,7 @@ def _basis(w, gebiet, bonus_bsp, mehrzahl):
                    'Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre '
                    'Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.'),
         'schutz': (f'Ihre {w["st"]} sind geschützt',
-                   f'Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.'),
+                   'Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang – egal, wo die Anmeldung passiert.'),
         'hand': ('Handverlesen – mit Plakette',
                  f'Wir arbeiten nur mit ausgewählten {mehrzahl}, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren {w["k"]}: '
                  f'Hier sind Sie bei den Besten.'),
@@ -346,7 +342,7 @@ dict(
  motor2=('Neue Gäste kommen über Punkte',
          'Onyx- und Noir-Mitglieder lernen Sie über eine Kurzauszeit mit Upgrade kennen – und buchen danach das volle Programm.'),
  args=[
-  ('Sie zahlen nur für Ergebnisse', '0 € Fixkosten, monatlich kündbar. Provision nur auf den Aufenthalt neuer Gäste: 12 % im ersten Jahr, danach 3 %.'),
+  ('Keine Fixkosten', '0 € Fixkosten, monatlich kündbar. Provision nur auf den Aufenthalt – nie auf ärztliche Leistungen.'),
   ('Persönliche Empfehlung', 'Die Noir-Concierge empfiehlt Ihr Haus im richtigen Moment – per WhatsApp, persönlich, diskret.'),
   ('Bonus statt Rabatt', 'Seezimmer, Spa-Abend, Late-Checkout statt Nachlass. Ihr Kurpreis bleibt. Eingelöste Punkte schreibt Lunora Ihnen gut.'),
   ('Nur Onyx und Noir', 'Ihr Profil ist für alle anderen unsichtbar. Keine Masse, keine Preisvergleiche.'),

@@ -57,11 +57,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Neue Kundinnen kommen über Punkte** – Mitglieder lösen ihre Punkte bei Ihnen für ein Upgrade ein, das Sie festlegen – und buchen danach die größere Leistung zum vollen Preis.
 
 **Warum Lunora funktioniert:**
-1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre Stammkundinnen 0 %, bis wir Ihnen 10 neue Kundinnen gebracht haben. 12 % nur auf neue Kundinnen – und nur 12 Monate lang.
+1. **Keine Fixkosten** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 2. **Leere Termine füllen** – Freie Slots am Dienstagvormittag geben Sie als Last-Minute-Termin frei – nur für die Stufen, die Sie wählen.
 3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Glossing, Kopfmassage, Pflege-Treatment – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
-5. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
+5. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang – egal, wo die Anmeldung passiert.
 6. **Handverlesen – mit Plakette** – Wir arbeiten nur mit ausgewählten Salons, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kundinnen: Hier sind Sie bei den Besten.
 
 **Tagline:** Curated with Intention
@@ -77,7 +77,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
 3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
 
-**Für Ihre Kundinnen:** So funktioniert es für Ihre Kundinnen: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+**Für Ihre Kundinnen:** So funktioniert es für Ihre Kundinnen: Sie zahlen ganz normal · sammeln bei jedem Besuch Punkte (in der Gründungsphase doppelt) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
 
 **Ihre Konditionen:**
 
@@ -85,11 +85,10 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 |---|---|
 | Fixkosten & Einrichtung | 0 € – wir richten alles in 15 Minuten ein |
 | Laufzeit | monatlich kündbar |
-| Ihre Stammkundinnen | 0 %, bis wir Ihnen 10 neue Kundinnen gebracht haben – danach 3 % |
 | Neue Kundinnen über Lunora | 12 %, nur in den ersten 12 Monaten – danach 3 % |
-| Kundinnen von vor Lunora | nie 12 % – egal, wo sie sich anmelden |
+| Kundinnen von vor Lunora | gelten nie als Neuzugang – egal, wo sie sich anmelden |
 | Netzwerk-Provision | +2 % für Sie, wenn Ihre Kundinnen bei anderen Partnern neu buchen |
-| Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
+| Eingelöste Punkte | schreibt Lunora Ihnen gut |
 
 **Ihr Gründungspaket:**
 
@@ -103,11 +102,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
 | Gesamtwert | [2.660] € |
 
-**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Kundinnen, die wirklich kommen.
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € Fixkosten, 0 € Einrichtung. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 
 **Das Risiko liegt bei uns:**
-1. **0 % auf Ihre {st}** – Auf Ihre Stammkundinnen zahlen Sie keine Provision, bis wir Ihnen 10 neue Kundinnen gebracht haben.
-2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+1. **Monatlich kündbar** – Kein Vertrag mit Laufzeit. Bringt Lunora Ihnen nichts, hören Sie einfach auf.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Kundinnen in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
 **Rabatt oder Bonus – Sie entscheiden:**
@@ -153,8 +152,8 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Sie fragen sich vielleicht …:**
 1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
 2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
-3. **„Dann zahle ich für meine eigenen Stammkundinnen.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
-4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+3. **„Was bringt mir das bei meinen Stammkundinnen?“** – Sie buchen mehr: Lunora zeigt ihnen, welches Extra sie zur nächsten Stufe bringt – und das buchen sie bei Ihnen.
+4. **„Und wenn es nichts bringt?“** – Dann kündigen Sie mit einem Klick. Keine Fixkosten, keine Laufzeit.
 5. **„Meine Kundinnen gehen dann zur Konkurrenz.“** – Wir nehmen nur ausgewählte Salons auf. Und ihre Punkte lösen Ihre Kundinnen vor allem in anderen Bereichen ein: Kosmetik, Spa, Hotel.
 6. **„Für Extras haben wir keine Zeit.“** – Sie wählen Extras, die in Ihren Ablauf passen – etwa ein Treatment während der Einwirkzeit. Oder Sie vergeben Bonus-Termine dann, wenn in Ihrem Salon mehr Luft ist: So sind 5 bis 10 Minuten mehr kein Problem.
 
@@ -184,18 +183,17 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | | |
 |---|---|
 | Julia: Glossing bei jedem Termin | +35 € × 7 = 245 € im Jahr |
-| Provision auf Julia | 0 %, bis 10 neue Gäste da sind – danach 3 % |
 | Mira: neue Stammkundin, 7 Farbtermine | ca. 1.900 € im Jahr |
 | Provision 12 % auf Mira (nur 1. Jahr) | −228 € |
-| Gutschrift für 1.000 eingelöste Punkte | +10 € |
+| Eingelöste Punkte | schreibt Lunora Ihnen gut |
 
-**Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihre Stammkundin gibt mehr aus, eine neue kommt dazu – ohne Werbebudget und ohne Rabatt. Bezahlt haben Sie nur für Mira, und nur im ersten Jahr 12 %.
+**Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihre Stammkundin gibt mehr aus, eine neue kommt dazu – ohne Werbebudget und ohne Rabatt. Für Mira fallen 12 % an – und nur im ersten Jahr.
 
 **Abschluss: Frage:** **Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?**
 
 **Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in leeren Terminen liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
 
-**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammkundinnen und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
+**Abschluss: bester/schlechtester Fall:** Im besten Fall buchen Ihre Stammkundinnen mehr, und neue kommen dazu. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
 
 **Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
 
@@ -229,11 +227,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Neue Kundinnen kommen über Punkte** – Mitglieder anderer Partner lösen ihre Punkte bei Ihnen für ein Upgrade ein – und bleiben bei der großen Behandlung.
 
 **Warum Lunora funktioniert:**
-1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre Stammkundinnen 0 %, bis wir Ihnen 10 neue Kundinnen gebracht haben. 12 % nur auf neue Kundinnen – und nur 12 Monate lang.
+1. **Keine Fixkosten** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 2. **Absagen in Minuten füllen** – Sagt jemand ab, stellen Sie den Termin ein. Lunora zeigt ihn sofort passenden Mitgliedern in der Nähe – Marmor und Onyx zuerst.
 3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – LED-Maske, 60 statt 30 Minuten – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
-5. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
+5. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang – egal, wo die Anmeldung passiert.
 6. **Handverlesen – mit Plakette** – Wir arbeiten nur mit ausgewählten Studios, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kundinnen: Hier sind Sie bei den Besten.
 
 **Tagline:** Curated with Intention
@@ -249,7 +247,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
 3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
 
-**Für Ihre Kundinnen:** So funktioniert es für Ihre Kundinnen: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+**Für Ihre Kundinnen:** So funktioniert es für Ihre Kundinnen: Sie zahlen ganz normal · sammeln bei jedem Besuch Punkte (in der Gründungsphase doppelt) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
 
 **Ihre Konditionen:**
 
@@ -257,11 +255,10 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 |---|---|
 | Fixkosten & Einrichtung | 0 € – wir richten alles in 15 Minuten ein |
 | Laufzeit | monatlich kündbar |
-| Ihre Stammkundinnen | 0 %, bis wir Ihnen 10 neue Kundinnen gebracht haben – danach 3 % |
 | Neue Kundinnen über Lunora | 12 %, nur in den ersten 12 Monaten – danach 3 % |
-| Kundinnen von vor Lunora | nie 12 % – egal, wo sie sich anmelden |
+| Kundinnen von vor Lunora | gelten nie als Neuzugang – egal, wo sie sich anmelden |
 | Netzwerk-Provision | +2 % für Sie, wenn Ihre Kundinnen bei anderen Partnern neu buchen |
-| Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
+| Eingelöste Punkte | schreibt Lunora Ihnen gut |
 
 **Ihr Gründungspaket:**
 
@@ -275,11 +272,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
 | Gesamtwert | [2.660] € |
 
-**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Kundinnen, die wirklich kommen.
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € Fixkosten, 0 € Einrichtung. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 
 **Das Risiko liegt bei uns:**
-1. **0 % auf Ihre {st}** – Auf Ihre Stammkundinnen zahlen Sie keine Provision, bis wir Ihnen 10 neue Kundinnen gebracht haben.
-2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+1. **Monatlich kündbar** – Kein Vertrag mit Laufzeit. Bringt Lunora Ihnen nichts, hören Sie einfach auf.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Kundinnen in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
 **Rabatt oder Bonus – Sie entscheiden:**
@@ -325,8 +322,8 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Sie fragen sich vielleicht …:**
 1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
 2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
-3. **„Dann zahle ich für meine eigenen Stammkundinnen.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
-4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+3. **„Was bringt mir das bei meinen Stammkundinnen?“** – Sie buchen mehr: Lunora zeigt ihnen, welches Extra sie zur nächsten Stufe bringt – und das buchen sie bei Ihnen.
+4. **„Und wenn es nichts bringt?“** – Dann kündigen Sie mit einem Klick. Keine Fixkosten, keine Laufzeit.
 5. **„Ich will meine Preise nicht verwässern.“** – Müssen Sie nicht. Bonus statt Rabatt: Ihr Preis bleibt, das Upgrade bestimmen Sie.
 6. **„Last-Minute ist mir zu hektisch.“** – Sie geben nur frei, was Sie wollen – und nur für die Stufen, die Sie wählen.
 
@@ -356,18 +353,17 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | | |
 |---|---|
 | Anna: 5er-Kur statt Einzeltermin | 650 € auf einmal statt 140 € |
-| Provision auf Anna | 0 %, bis 10 neue Gäste da sind – danach 3 % |
 | Lisa: neue Stammkundin, Hydrafacial monatlich | ca. 1.700 € im Jahr |
 | Provision 12 % auf Lisa (nur 1. Jahr) | −204 € |
-| Gutschrift für 1.500 eingelöste Punkte | +15 € |
+| Eingelöste Punkte | schreibt Lunora Ihnen gut |
 
-**Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Anna hat sich für fünf Monate festgelegt, Lisa ist neu dazugekommen – ohne Werbung und ohne Rabatt. Provision fällt nur für Lisa an, und nur im ersten Jahr.
+**Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Anna hat sich für fünf Monate festgelegt, Lisa ist neu dazugekommen – ohne Werbung und ohne Rabatt. Die 12 % für Lisa fallen nur im ersten Jahr an.
 
 **Abschluss: Frage:** **Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?**
 
 **Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in abgesagten und freien Terminen liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
 
-**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammkundinnen und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
+**Abschluss: bester/schlechtester Fall:** Im besten Fall buchen Ihre Stammkundinnen mehr, und neue kommen dazu. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
 
 **Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
 
@@ -401,11 +397,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Neue Kundinnen kommen über Punkte** – Kundinnen von Massage-, Kosmetik- und Spa-Partnern lösen ihre Punkte bei Ihnen ein – Probestunde mit Privat-Korrektur – und kaufen danach einen Block.
 
 **Warum Lunora funktioniert:**
-1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre Stammkundinnen 0 %, bis wir Ihnen 10 neue Kundinnen gebracht haben. 12 % nur auf neue Kundinnen – und nur 12 Monate lang.
+1. **Keine Fixkosten** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 2. **Randzeiten füllen** – Leere Plätze um 6:30 oder 13:00 geben Sie gezielt frei – mit einem Bonus statt Rabatt.
 3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Privat-Korrektur, Grip-Socken – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
-5. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
+5. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang – egal, wo die Anmeldung passiert.
 6. **Handverlesen – mit Plakette** – Wir arbeiten nur mit ausgewählten Studios, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kundinnen: Hier sind Sie bei den Besten.
 
 **Tagline:** Curated with Intention
@@ -421,7 +417,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
 3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
 
-**Für Ihre Kundinnen:** So funktioniert es für Ihre Kundinnen: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+**Für Ihre Kundinnen:** So funktioniert es für Ihre Kundinnen: Sie zahlen ganz normal · sammeln bei jedem Besuch Punkte (in der Gründungsphase doppelt) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
 
 **Ihre Konditionen:**
 
@@ -429,11 +425,10 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 |---|---|
 | Fixkosten & Einrichtung | 0 € – wir richten alles in 15 Minuten ein |
 | Laufzeit | monatlich kündbar |
-| Ihre Stammkundinnen | 0 %, bis wir Ihnen 10 neue Kundinnen gebracht haben – danach 3 % |
 | Neue Kundinnen über Lunora | 12 %, nur in den ersten 12 Monaten – danach 3 % |
-| Kundinnen von vor Lunora | nie 12 % – egal, wo sie sich anmelden |
+| Kundinnen von vor Lunora | gelten nie als Neuzugang – egal, wo sie sich anmelden |
 | Netzwerk-Provision | +2 % für Sie, wenn Ihre Kundinnen bei anderen Partnern neu buchen |
-| Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
+| Eingelöste Punkte | schreibt Lunora Ihnen gut |
 
 **Ihr Gründungspaket:**
 
@@ -447,11 +442,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
 | Gesamtwert | [2.660] € |
 
-**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Kundinnen, die wirklich kommen.
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € Fixkosten, 0 € Einrichtung. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 
 **Das Risiko liegt bei uns:**
-1. **0 % auf Ihre {st}** – Auf Ihre Stammkundinnen zahlen Sie keine Provision, bis wir Ihnen 10 neue Kundinnen gebracht haben.
-2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+1. **Monatlich kündbar** – Kein Vertrag mit Laufzeit. Bringt Lunora Ihnen nichts, hören Sie einfach auf.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Kundinnen in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
 **Rabatt oder Bonus – Sie entscheiden:**
@@ -497,8 +492,8 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Sie fragen sich vielleicht …:**
 1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
 2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
-3. **„Dann zahle ich für meine eigenen Stammkundinnen.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
-4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+3. **„Was bringt mir das bei meinen Stammkundinnen?“** – Sie buchen mehr: Lunora zeigt ihnen, welches Extra sie zur nächsten Stufe bringt – und das buchen sie bei Ihnen.
+4. **„Und wenn es nichts bringt?“** – Dann kündigen Sie mit einem Klick. Keine Fixkosten, keine Laufzeit.
 5. **„Ich habe schon ein Buchungssystem.“** – Das bleibt. Lunora ersetzt nichts – ein Scan beim Blockkauf reicht.
 6. **„Meine Kundinnen lösen ihre Punkte dann woanders ein.“** – Genau das hält sie bei Ihnen: Für das nächste Ziel trainieren sie weiter – in Ihrem Studio.
 
@@ -528,10 +523,9 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | | |
 |---|---|
 | Lena: 20er statt 10er-Block | [560] € statt 300 € auf einmal |
-| Provision auf Lena | 0 %, bis 10 neue Gäste da sind – danach 3 % |
 | Sophie: neue Stammkundin | ca. [2.000] € im ersten Jahr |
 | Provision 12 % auf Sophie (nur 1. Jahr) | ca. −[240] € |
-| Ihr Bonus: 15 Min. Privat-Korrektur | Zeit Ihrer Trainerin · +5 € Gutschrift |
+| Ihr Bonus: 15 Min. Privat-Korrektur | Zeit Ihrer Trainerin · Lunora schreibt die Punkte gut |
 
 **Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihre Stammkundin kauft größer und bleibt dran. Eine neue Kundin kommt über Punkte und kauft zum vollen Preis. Das Massage-Studio ums Eck hat dasselbe erlebt – nur in die andere Richtung.
 
@@ -539,7 +533,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in leeren Plätzen und Randzeiten liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
 
-**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammkundinnen und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
+**Abschluss: bester/schlechtester Fall:** Im besten Fall buchen Ihre Stammkundinnen mehr, und neue kommen dazu. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
 
 **Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
 
@@ -740,11 +734,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Neue Gäste kommen über Punkte** – Mitglieder lösen ihre Punkte für ein Upgrade ein – etwa Junior-Suite statt Classic – und buchen beim nächsten Mal direkt die größere Kategorie.
 
 **Warum Lunora funktioniert:**
-1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre Stammgäste 0 %, bis wir Ihnen 10 neue Gäste gebracht haben. 12 % nur auf neue Gäste – und nur 12 Monate lang.
+1. **Keine Fixkosten** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 2. **Günstiger als Portale** – Lunora: 12 % nur im ersten Jahr, danach 3 %. Gebucht wird direkt bei Ihnen – die Beziehung gehört Ihnen.
 3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Junior-Suite statt Classic, Late-Checkout – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
-5. **Ihre Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
+5. **Ihre Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang – egal, wo die Anmeldung passiert.
 6. **Handverlesen – mit Plakette** – Wir arbeiten nur mit ausgewählten Hotels, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Gäste: Hier sind Sie bei den Besten.
 
 **Tagline:** Curated with Intention
@@ -760,7 +754,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
 3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
 
-**Für Ihre Gäste:** So funktioniert es für Ihre Gäste: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+**Für Ihre Gäste:** So funktioniert es für Ihre Gäste: Sie zahlen ganz normal · sammeln bei jedem Besuch Punkte (in der Gründungsphase doppelt) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
 
 **Ihre Konditionen:**
 
@@ -768,11 +762,10 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 |---|---|
 | Fixkosten & Einrichtung | 0 € – wir richten alles in 15 Minuten ein |
 | Laufzeit | monatlich kündbar |
-| Ihre Stammgäste | 0 %, bis wir Ihnen 10 neue Gäste gebracht haben – danach 3 % |
 | Neue Gäste über Lunora | 12 %, nur 12 Monate lang – danach 3 %. Gebucht wird direkt bei Ihnen. |
 | Zum Vergleich | Buchungsportale in Österreich: meist 12 bis über 20 % – bei jeder Buchung, ohne Ende |
-| Gäste von vor Lunora | nie 12 % – wir gleichen Ihre Gästeliste verschlüsselt ab |
-| Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
+| Gäste von vor Lunora | gelten nie als Neuzugang – wir gleichen Ihre Gästeliste verschlüsselt ab |
+| Eingelöste Punkte | schreibt Lunora Ihnen gut |
 
 **Ihr Gründungspaket:**
 
@@ -786,11 +779,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
 | Gesamtwert | [2.660] € |
 
-**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Gäste, die wirklich kommen.
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € Fixkosten, 0 € Einrichtung. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 
 **Das Risiko liegt bei uns:**
-1. **0 % auf Ihre {st}** – Auf Ihre Stammgäste zahlen Sie keine Provision, bis wir Ihnen 10 neue Gäste gebracht haben.
-2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+1. **Monatlich kündbar** – Kein Vertrag mit Laufzeit. Bringt Lunora Ihnen nichts, hören Sie einfach auf.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Gäste in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
 **Rabatt oder Bonus – Sie entscheiden:**
@@ -836,8 +829,8 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Sie fragen sich vielleicht …:**
 1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
 2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
-3. **„Dann zahle ich für meine eigenen Stammgäste.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
-4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+3. **„Was bringt mir das bei meinen Stammgäste?“** – Sie buchen mehr: Lunora zeigt ihnen, welches Extra sie zur nächsten Stufe bringt – und das buchen sie bei Ihnen.
+4. **„Und wenn es nichts bringt?“** – Dann kündigen Sie mit einem Klick. Keine Fixkosten, keine Laufzeit.
 5. **„Wir haben schon Booking.com.“** – Behalten Sie es. Lunora bringt Gäste, die direkt bei Ihnen buchen – und ab dem 2. Jahr nur 3 % kosten.
 6. **„Upgrades verschenken wir nicht.“** – Sie geben nur, was sonst leer bliebe – und Lunora schreibt Ihnen die Punkte gut.
 
@@ -867,9 +860,8 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | | |
 |---|---|
 | Martina: Zusatznacht, Partner, Abendessen | +[420] € |
-| Provision auf Martina | 0 %, bis 10 neue Gäste da sind – danach 3 % |
 | Lena: neuer Gast, erstes Wochenende | 640 € · 12 % = −76,80 € |
-| Gutschrift für 2.500 eingelöste Punkte | +25 € |
+| Eingelöste Punkte | schreibt Lunora Ihnen gut |
 | Lena im Herbst: Junior-Suite direkt | [720] € zum vollen Preis |
 
 **Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihr Stammgast bleibt länger, ein neuer Gast kommt über Punkte und bucht beim zweiten Mal direkt die Suite. Kein Rabatt, kein Portal – und die Suite wäre an diesem Wochenende ohnehin leer gewesen.
@@ -878,7 +870,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in leeren Zimmern und ruhigen Spa-Zeiten liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
 
-**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
+**Abschluss: bester/schlechtester Fall:** Im besten Fall buchen Ihre Stammgäste mehr, und neue kommen dazu. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
 
 **Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
 
@@ -912,11 +904,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Neue Gäste kommen über Punkte** – Mitglieder aus der Stadt lösen ihre Punkte in Ihrer Nebensaison ein – Upgrade statt Rabatt – und kommen zur Hauptsaison wieder.
 
 **Warum Lunora funktioniert:**
-1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre Stammgäste 0 %, bis wir Ihnen 10 neue Gäste gebracht haben. 12 % nur auf neue Gäste – und nur 12 Monate lang.
+1. **Keine Fixkosten** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 2. **Kontingente nur für hohe Stufen** – Sie bestimmen Zimmer, Zeitraum und Stufe. Ein Zähler zeigt: „Noch 3 von 12 Zimmern.“
 3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Suite statt Doppelzimmer, Spa-Ritual – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
-5. **Ihre Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
+5. **Ihre Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang – egal, wo die Anmeldung passiert.
 6. **Handverlesen – mit Plakette** – Wir arbeiten nur mit ausgewählten Resorts, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Gäste: Hier sind Sie bei den Besten.
 
 **Tagline:** Curated with Intention
@@ -932,7 +924,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
 3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
 
-**Für Ihre Gäste:** So funktioniert es für Ihre Gäste: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+**Für Ihre Gäste:** So funktioniert es für Ihre Gäste: Sie zahlen ganz normal · sammeln bei jedem Besuch Punkte (in der Gründungsphase doppelt) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
 
 **Ihre Konditionen:**
 
@@ -940,11 +932,10 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 |---|---|
 | Fixkosten & Einrichtung | 0 € – wir richten alles in 15 Minuten ein |
 | Laufzeit | monatlich kündbar |
-| Ihre Stammgäste | 0 %, bis wir Ihnen 10 neue Gäste gebracht haben – danach 3 % |
 | Neue Gäste über Lunora | 12 %, nur 12 Monate lang – danach 3 %. Gebucht wird direkt bei Ihnen. |
 | Zum Vergleich | Buchungsportale in Österreich: meist 12 bis über 20 % – bei jeder Buchung, ohne Ende |
-| Gäste von vor Lunora | nie 12 % – wir gleichen Ihre Gästeliste verschlüsselt ab |
-| Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
+| Gäste von vor Lunora | gelten nie als Neuzugang – wir gleichen Ihre Gästeliste verschlüsselt ab |
+| Eingelöste Punkte | schreibt Lunora Ihnen gut |
 
 **Ihr Gründungspaket:**
 
@@ -958,11 +949,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
 | Gesamtwert | [2.660] € |
 
-**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Gäste, die wirklich kommen.
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € Fixkosten, 0 € Einrichtung. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 
 **Das Risiko liegt bei uns:**
-1. **0 % auf Ihre {st}** – Auf Ihre Stammgäste zahlen Sie keine Provision, bis wir Ihnen 10 neue Gäste gebracht haben.
-2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+1. **Monatlich kündbar** – Kein Vertrag mit Laufzeit. Bringt Lunora Ihnen nichts, hören Sie einfach auf.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Gäste in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
 **Rabatt oder Bonus – Sie entscheiden:**
@@ -1008,8 +999,8 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Sie fragen sich vielleicht …:**
 1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
 2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
-3. **„Dann zahle ich für meine eigenen Stammgäste.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
-4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+3. **„Was bringt mir das bei meinen Stammgäste?“** – Sie buchen mehr: Lunora zeigt ihnen, welches Extra sie zur nächsten Stufe bringt – und das buchen sie bei Ihnen.
+4. **„Und wenn es nichts bringt?“** – Dann kündigen Sie mit einem Klick. Keine Fixkosten, keine Laufzeit.
 5. **„Wir sind in der Hauptsaison ohnehin voll.“** – Genau. Lunora füllt die Wochen, in denen Sie es nicht sind.
 6. **„Unsere Gäste kommen von weiter her.“** – Lunora bringt zusätzlich Städter aus Österreich – für Kurzurlaube und die Nebensaison.
 
@@ -1039,9 +1030,8 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | | |
 |---|---|
 | Hubers: 7 statt 5 Nächte | +[1.100] € |
-| Provision auf die Hubers | 0 %, bis 10 neue Gäste da sind – danach 3 % |
 | Clara & Markus: November, neue Gäste | 1.900 € · 12 % = −228 € |
-| Gutschrift für 4.000 eingelöste Punkte | +40 € |
+| Eingelöste Punkte | schreibt Lunora Ihnen gut |
 | Folgebuchung Februar, Suite | [4.200] € zum vollen Preis |
 
 **Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihre Stammgäste bleiben länger, neue Gäste füllen die Nebensaison und kommen in der Hauptsaison wieder – in der größeren Kategorie. Die Suite wäre im November ohnehin leer gewesen.
@@ -1050,7 +1040,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in leeren Zimmern der Nebensaison liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
 
-**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
+**Abschluss: bester/schlechtester Fall:** Im besten Fall buchen Ihre Stammgäste mehr, und neue kommen dazu. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
 
 **Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
 
@@ -1084,7 +1074,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Neue Gäste kommen über Punkte** – Onyx- und Noir-Mitglieder lernen Sie über eine Kurzauszeit mit Upgrade kennen – und buchen danach das volle Programm.
 
 **Warum Lunora funktioniert:**
-1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, monatlich kündbar. Provision nur auf den Aufenthalt neuer Gäste: 12 % im ersten Jahr, danach 3 %.
+1. **Keine Fixkosten** – 0 € Fixkosten, monatlich kündbar. Provision nur auf den Aufenthalt – nie auf ärztliche Leistungen.
 2. **Persönliche Empfehlung** – Die Noir-Concierge empfiehlt Ihr Haus im richtigen Moment – per WhatsApp, persönlich, diskret.
 3. **Bonus statt Rabatt** – Seezimmer, Spa-Abend, Late-Checkout statt Nachlass. Ihr Kurpreis bleibt. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Nur Onyx und Noir** – Ihr Profil ist für alle anderen unsichtbar. Keine Masse, keine Preisvergleiche.
@@ -1104,7 +1094,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
 3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
 
-**Für Ihre Gäste:** So funktioniert es für Ihre Gäste: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+**Für Ihre Gäste:** So funktioniert es für Ihre Gäste: Sie zahlen ganz normal · sammeln bei jedem Besuch Punkte (in der Gründungsphase doppelt) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
 
 **Ihre Konditionen:**
 
@@ -1113,9 +1103,8 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | Fixkosten & Einrichtung | 0 € – wir richten alles ein |
 | Laufzeit | monatlich kündbar |
 | Aufenthalt (Hotelanteil) | 12 % für neue Gäste, nur 12 Monate – danach 3 % |
-| Ihre Stammgäste | 0 %, bis wir 10 neue Gäste gebracht haben – danach 3 % |
 | Ärztliche Leistungen | keine Provision, keine Punkte, keine Rabatte |
-| Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
+| Eingelöste Punkte | schreibt Lunora Ihnen gut |
 
 **Ihr Gründungspaket:**
 
@@ -1129,11 +1118,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
 | Gesamtwert | [2.660] € |
 
-**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Gäste, die wirklich kommen.
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € Fixkosten, 0 € Einrichtung. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 
 **Das Risiko liegt bei uns:**
-1. **0 % auf Ihre {st}** – Auf Ihre Stammgäste zahlen Sie keine Provision, bis wir Ihnen 10 neue Gäste gebracht haben.
-2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+1. **Monatlich kündbar** – Kein Vertrag mit Laufzeit. Bringt Lunora Ihnen nichts, hören Sie einfach auf.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Gäste in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
 **Rabatt oder Bonus – Sie entscheiden:**
@@ -1179,8 +1168,8 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Sie fragen sich vielleicht …:**
 1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
 2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
-3. **„Dann zahle ich für meine eigenen Stammgäste.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
-4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+3. **„Was bringt mir das bei meinen Stammgäste?“** – Sie buchen mehr: Lunora zeigt ihnen, welches Extra sie zur nächsten Stufe bringt – und das buchen sie bei Ihnen.
+4. **„Und wenn es nichts bringt?“** – Dann kündigen Sie mit einem Klick. Keine Fixkosten, keine Laufzeit.
 5. **„Unsere Gäste wollen Diskretion.“** – Ihr Profil sehen nur Onyx und Noir. Keine öffentliche Werbung.
 6. **„Ärztliches darf nicht rabattiert werden.“** – Wird es nicht. Punkte und Bonus gelten nur für den Aufenthalt.
 
@@ -1210,7 +1199,6 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | | |
 |---|---|
 | Thomas: 10 statt 7 Nächte, zu zweit | +[3.500] € |
-| Provision auf Thomas | 0 %, bis 10 neue Gäste da sind – danach 3 % |
 | Sarah: Kurzauszeit, neuer Gast | [1.350] € |
 | Sarah im Herbst: 7 Nächte, Seezimmer | [4.600] € zum vollen Preis |
 | Provision | nur auf den Aufenthalt, nie auf Ärztliches |
@@ -1223,7 +1211,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in freien Plätzen der Vorsaison liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
 
-**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
+**Abschluss: bester/schlechtester Fall:** Im besten Fall buchen Ihre Stammgäste mehr, und neue kommen dazu. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
 
 **Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
 
@@ -1257,11 +1245,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Neue Gäste kommen über Punkte** – Mitglieder von Pilates- und Kosmetik-Partnern lösen Punkte bei Ihnen ein – Massage-Upgrade an ruhigen Tagen – und kommen wieder.
 
 **Warum Lunora funktioniert:**
-1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre Stammgäste 0 %, bis wir Ihnen 10 neue Gäste gebracht haben. 12 % nur auf neue Gäste – und nur 12 Monate lang.
+1. **Keine Fixkosten** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 2. **Pakete mit anderen Partnern** – Neujahrs-Reset, Glow-Wochenende, Ball-Ready: Ihr Spa wird Teil der Lunora-Pakete – andere Partner schicken Ihnen Gäste.
 3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Massage 60 statt 30 Minuten, Peeling-Ritual – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
-5. **Ihre Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
+5. **Ihre Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang – egal, wo die Anmeldung passiert.
 6. **Handverlesen – mit Plakette** – Wir arbeiten nur mit ausgewählten Day-Spas, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Gäste: Hier sind Sie bei den Besten.
 
 **Tagline:** Curated with Intention
@@ -1277,7 +1265,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
 3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
 
-**Für Ihre Gäste:** So funktioniert es für Ihre Gäste: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+**Für Ihre Gäste:** So funktioniert es für Ihre Gäste: Sie zahlen ganz normal · sammeln bei jedem Besuch Punkte (in der Gründungsphase doppelt) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
 
 **Ihre Konditionen:**
 
@@ -1285,11 +1273,10 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 |---|---|
 | Fixkosten & Einrichtung | 0 € – wir richten alles in 15 Minuten ein |
 | Laufzeit | monatlich kündbar |
-| Ihre Stammgäste | 0 %, bis wir Ihnen 10 neue Gäste gebracht haben – danach 3 % |
 | Neue Gäste über Lunora | 12 %, nur in den ersten 12 Monaten – danach 3 % |
-| Gäste von vor Lunora | nie 12 % – egal, wo sie sich anmelden |
+| Gäste von vor Lunora | gelten nie als Neuzugang – egal, wo sie sich anmelden |
 | Netzwerk-Provision | +2 % für Sie, wenn Ihre Gäste bei anderen Partnern neu buchen |
-| Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
+| Eingelöste Punkte | schreibt Lunora Ihnen gut |
 
 **Ihr Gründungspaket:**
 
@@ -1303,11 +1290,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
 | Gesamtwert | [2.660] € |
 
-**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Gäste, die wirklich kommen.
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € Fixkosten, 0 € Einrichtung. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 
 **Das Risiko liegt bei uns:**
-1. **0 % auf Ihre {st}** – Auf Ihre Stammgäste zahlen Sie keine Provision, bis wir Ihnen 10 neue Gäste gebracht haben.
-2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+1. **Monatlich kündbar** – Kein Vertrag mit Laufzeit. Bringt Lunora Ihnen nichts, hören Sie einfach auf.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Gäste in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
 **Rabatt oder Bonus – Sie entscheiden:**
@@ -1353,8 +1340,8 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Sie fragen sich vielleicht …:**
 1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
 2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
-3. **„Dann zahle ich für meine eigenen Stammgäste.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
-4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+3. **„Was bringt mir das bei meinen Stammgäste?“** – Sie buchen mehr: Lunora zeigt ihnen, welches Extra sie zur nächsten Stufe bringt – und das buchen sie bei Ihnen.
+4. **„Und wenn es nichts bringt?“** – Dann kündigen Sie mit einem Klick. Keine Fixkosten, keine Laufzeit.
 5. **„Unter der Woche kommt ohnehin niemand.“** – Doch: Mitglieder in Karenz, im Homeoffice, mit freien Tagen. Lunora zeigt ihnen Ihre ruhigen Zeiten.
 6. **„Zehnerkarten haben wir schon.“** – Lunora sorgt dafür, dass sie öfter gekauft werden – im richtigen Moment.
 
@@ -1384,10 +1371,9 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | | |
 |---|---|
 | Marie: 10er-Karte statt Einzeltickets | [790] € auf einmal |
-| Provision auf Marie | 0 %, bis 10 neue Gäste da sind – danach 3 % |
 | Lena: neue Stammkundin, Di–Do | ca. [2.400] € im Jahr |
 | Provision 12 % auf Lena (nur 1. Jahr) | ca. −[288] € |
-| Gutschrift für 800 eingelöste Punkte | +8 € |
+| Eingelöste Punkte | schreibt Lunora Ihnen gut |
 
 **Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihre Stammkundin kauft auf Vorrat und kommt öfter. Eine neue Kundin füllt Ihren ruhigsten Vormittag – zum vollen Preis. Ihr Ticketpreis bleibt, wie er ist.
 
@@ -1395,7 +1381,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in ruhigen Wochentagen liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
 
-**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammgäste und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
+**Abschluss: bester/schlechtester Fall:** Im besten Fall buchen Ihre Stammgäste mehr, und neue kommen dazu. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
 
 **Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
 
@@ -1429,11 +1415,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Neue Kunden kommen über Punkte** – Mitglieder aus der Stadt lösen Punkte für ein Erlebnis bei Ihnen ein – Kellerführung statt Standard-Verkostung – und kaufen danach ein.
 
 **Warum Lunora funktioniert:**
-1. **Sie zahlen nur für Ergebnisse** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Auf Ihre Stammkunden 0 %, bis wir Ihnen 10 neue Kunden gebracht haben. 12 % nur auf neue Kunden – und nur 12 Monate lang.
+1. **Keine Fixkosten** – 0 € Fixkosten, 0 € Einrichtung, monatlich kündbar. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 2. **Genuss-Pakete mit Hotels** – Verkostung, Spa und Nacht im Weingartenhotel als fertiges Paket – das senkt die Hürde für den Ausflug.
 3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Kellerführung statt Standard-Verkostung, Magnum ab 12 Flaschen – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
-5. **Ihre Stammkunden sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
+5. **Ihre Stammkunden sind geschützt** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang – egal, wo die Anmeldung passiert.
 6. **Handverlesen – mit Plakette** – Wir arbeiten nur mit ausgewählten Weingüter, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kunden: Hier sind Sie bei den Besten.
 
 **Tagline:** Curated with Intention
@@ -1449,7 +1435,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Sie legen Ihren Bonus fest** – Welches Upgrade es gibt, wie viele Punkte es kostet und ab welcher Stufe es sichtbar ist.
 3. **Ihr Team scannt** – Bei jedem Besuch den Lunora-Code – 30 Sekunden. Alles andere macht Lunora.
 
-**Für Ihre Kunden:** So funktioniert es für Ihre Kunden: Sie zahlen ganz normal · sammeln 1 Punkt pro Euro (in der Gründungsphase 2) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
+**Für Ihre Kunden:** So funktioniert es für Ihre Kunden: Sie zahlen ganz normal · sammeln bei jedem Besuch Punkte (in der Gründungsphase doppelt) · steigen auf von Sand über Travertin und Marmor bis Onyx · lösen Punkte bei Partnern für Boni ein.
 
 **Ihre Konditionen:**
 
@@ -1457,11 +1443,10 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 |---|---|
 | Fixkosten & Einrichtung | 0 € – wir richten alles in 15 Minuten ein |
 | Laufzeit | monatlich kündbar |
-| Ihre Stammkunden | 0 %, bis wir Ihnen 10 neue Kunden gebracht haben – danach 3 % |
 | Neue Kunden über Lunora | 12 %, nur in den ersten 12 Monaten – danach 3 % |
-| Kunden von vor Lunora | nie 12 % – egal, wo sie sich anmelden |
+| Kunden von vor Lunora | gelten nie als Neuzugang – egal, wo sie sich anmelden |
 | Netzwerk-Provision | +2 % für Sie, wenn Ihre Kunden bei anderen Partnern neu buchen |
-| Eingelöste Punkte | schreibt Lunora Ihnen gut – 1 Punkt = 1 Cent |
+| Eingelöste Punkte | schreibt Lunora Ihnen gut |
 
 **Ihr Gründungspaket:**
 
@@ -1475,11 +1460,11 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | Ihre Gründungskonditionen – für immer festgeschrieben | für immer |
 | Gesamtwert | [2.660] € |
 
-**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Kunden, die wirklich kommen.
+**Ihr Preis:** Ihr Preis als Gründungspartner: 0 € Fixkosten, 0 € Einrichtung. Provision fällt nur an, wenn Lunora-Mitglieder bei Ihnen kaufen.
 
 **Das Risiko liegt bei uns:**
-1. **0 % auf Ihre {st}** – Auf Ihre Stammkunden zahlen Sie keine Provision, bis wir Ihnen 10 neue Kunden gebracht haben.
-2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
+1. **Monatlich kündbar** – Kein Vertrag mit Laufzeit. Bringt Lunora Ihnen nichts, hören Sie einfach auf.
+2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, gilt nie als Neuzugang. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Kunden in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
 **Rabatt oder Bonus – Sie entscheiden:**
@@ -1525,8 +1510,8 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Sie fragen sich vielleicht …:**
 1. **„Noch eine App, um die sich mein Team kümmern muss.“** – Ein Scan, 30 Sekunden. Profil, Fotos und Angebote richten wir ein.
 2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
-3. **„Dann zahle ich für meine eigenen Stammkunden.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
-4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
+3. **„Was bringt mir das bei meinen Stammkunden?“** – Sie buchen mehr: Lunora zeigt ihnen, welches Extra sie zur nächsten Stufe bringt – und das buchen sie bei Ihnen.
+4. **„Und wenn es nichts bringt?“** – Dann kündigen Sie mit einem Klick. Keine Fixkosten, keine Laufzeit.
 5. **„Wir sind kein Beauty-Betrieb.“** – Eben. Ihre Gäste sind Menschen, die sich Genuss leisten – Lunora bringt sie aus der Stadt zu Ihnen.
 6. **„Verkostungen machen wir ohnehin.“** – Lunora bringt die Gäste dazu – unter der Woche und mit Anlass.
 
@@ -1556,10 +1541,9 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | | |
 |---|---|
 | Herr Berger: 12 statt 6 Flaschen + Edition | +[240] € pro Bestellung |
-| Provision auf Herrn Berger | 0 %, bis 10 neue Gäste da sind – danach 3 % |
 | Eva & Paul: erster Besuch + Weinabo | 420 € + [640] € im Jahr |
 | Provision 12 % (nur 1. Jahr) | ca. −[127] € |
-| Gutschrift für 1.200 eingelöste Punkte | +12 € |
+| Eingelöste Punkte | schreibt Lunora Ihnen gut |
 
 **Unter der Tabelle:** Beispielwerte. Ihre Zahlen hängen von Ihren Preisen und Ihrem Bonus ab. Ihr Stammkunde kauft die Kiste statt der Flaschen, neue Kunden kommen an einem ruhigen Donnerstag und bleiben per Abo. Ihre Preise bleiben unberührt.
 
@@ -1567,7 +1551,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Abschluss: Geschenk:** Wir bringen ein Geschenk mit: Ihre Leerstands-Rechnung – wie viel Umsatz jeden Monat in ruhigen Wochentagen liegt. Die gehört Ihnen, auch wenn Sie nicht mitmachen.
 
-**Abschluss: bester/schlechtester Fall:** Im besten Fall gewinnen Sie neue Stammkunden und zahlen nur für diese. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
+**Abschluss: bester/schlechtester Fall:** Im besten Fall buchen Ihre Stammkunden mehr, und neue kommen dazu. Im schlechtesten Fall kommt niemand – und Sie haben nichts bezahlt.
 
 **Abschluss: Freiheit:** Ob Sie dabei sind, entscheiden natürlich Sie.
 
