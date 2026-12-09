@@ -5,7 +5,7 @@
 Leitidee: wenig Text, viel Bild – jede Seite trägt genau eine Botschaft und lässt sich in Sekunden erfassen.
   1 Einladung        Nicht jeder Salon bekommt diese Broschüre.
   2 Warum Sie        Seite für die Salons: ausgewählt, Wunschkundinnen, Sie prägen Lunora
-  3 Ihre Kundinnen   Seite für die Endkundinnen: Wellness-Trend, App in 3 Schritten, 71 %
+  3 Ihre Kundinnen   Seite für die Endkundinnen: Wellness-Feld aus v3.3, App in 3 Schritten neben dem Handy, 71 %
   4 Beispiel Julia   Ihre Stammkundin bucht mehr (Comic, Gedanken unverändert aus v2)
   5 Beispiel Mira    Eine neue Kundin kommt und bleibt (Comic, Gedanken unverändert aus v2)
   6 Statt Werbung    Lunora im Vergleich mit Anzeigen und UGC-Videos
@@ -18,7 +18,7 @@ Aufruf aus lunora/broschueren:  python3 design/build_friseur.py && node design/r
 import html, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-NAME = 'Lunora_Broschuere_01_Friseur_v3.4'   # v2 bis v3.3 bleiben als eigene PDFs erhalten
+NAME = 'Lunora_Broschuere_01_Friseur_v3.5'   # v2 bis v3.4 bleiben als eigene PDFs erhalten
 SALON = 'Salon Muster'          # Beispielname für die Test-Broschüre
 STADT = 'Graz'
 KAPITEL = ['Einladung', 'Warum Sie', 'Ihre Kundinnen', 'Beispiel Julia', 'Beispiel Mira', 'Statt Werbung', 'Gut für alle', 'Start']
@@ -225,14 +225,20 @@ def seite3():
                 ('Sie gönnt sich ein Upgrade.', 'Lunora schreibt dem Partner die Punkte gut.', '')]
     schritte = ''.join(f'<div class="ls"><span class="bn">{i + 1}</span><div><h3>{t(a)}</h3><p>{t(b)}</p>{x}</div></div>'
                        for i, (a, b, x) in enumerate(schritte))
-    chip = karte(dict(c1='Passt zu dir', c2=f'{SALON} · Balayage', pills=[], check=True, style='left:4mm;bottom:9mm'))
+    chip = karte(dict(c1='Passt zu dir', c2=f'{SALON} · Balayage', pills=[], check=True, style='left:4mm;bottom:22mm'))
     return f'''
 <section class="page p3">
   {top(3)}
-  <h2 class="big">Seinem Körper etwas Gutes zu tun,<br>wird immer beliebter.</h2>
-  <p class="src">Für immer mehr Menschen ist Wellness Teil ihrer Identität. McKinsey, Future of Wellness</p>
-  <div class="lgrid">
-    <div class="lsteps">{schritte}</div>
+  <div class="kgrid">
+    <div class="kleft">
+      <div class="kintro">
+        <h2 class="big">Seinem Körper etwas Gutes zu tun, wird immer beliebter.</h2>
+        <p class="src">Für immer mehr Menschen ist Wellness Teil ihrer Identität. McKinsey, Future of Wellness</p>
+        <div class="body"><p>{t('Gesundheit ist das schönste Geschenk an sich selbst. Immer mehr Frauen nehmen sich Zeit für Pflege, Bewegung und Momente nur für sich.')}</p>
+          <p>{t('Dafür suchen sie Adressen, denen sie vertrauen. Genau diese Frauen bringt Lunora zu Ihnen.')}</p></div>
+      </div>
+      <div class="lsteps">{schritte}</div>
+    </div>
     <div class="stage">{wallet()}{chip}</div>
   </div>
   <div class="exp">

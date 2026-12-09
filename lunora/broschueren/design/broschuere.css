@@ -257,8 +257,18 @@ figcaption{font-size:7.5pt;line-height:1.38;margin-top:1.5mm;color:var(--ink2)}
 .p2 .trio{grid-template-columns:repeat(3,minmax(0,1fr))}
 .p2 .trio h3{font-size:15pt;line-height:1.08;margin:3mm 0 2.4mm}
 .p2 .trio p{font-size:10.6pt}
-.p3 .src{font-size:6.8pt;color:var(--ink3);margin-top:3mm}
-.p3 .stage{height:144mm}
-.p3 .exp{padding:11mm 12mm}
 .p6 .adimg{height:114mm}
 .p7 .wc img{height:105mm}
+/* v3.5: Seite 3 – Wellness-Feld und Schritte links, Handy rechts über die ganze Höhe */
+.kgrid{display:grid;grid-template-columns:1fr 86mm;gap:11mm;margin-top:12mm}
+.kleft{display:flex;flex-direction:column;justify-content:space-between;gap:10mm}
+.p3 .kintro h2.big{font-size:28pt;line-height:1.03}
+.p3 .src{font-size:6.6pt;color:var(--ink3);margin-top:3mm;line-height:1.35}
+.p3 .body{margin-top:7mm}
+.p3 .body p{font-size:11pt;line-height:1.48}
+.p3 .lsteps{gap:7.5mm;justify-content:flex-end}
+.p3 .ls h3{font-size:14pt}
+.p3 .ls p{font-size:10.2pt}
+.p3 .stage{height:180mm}
+.p3 .phone{transform:translate(-50%,-50%) scale(1.6)}
+.p3 .exp{margin-top:11mm;padding:10mm 12mm}
