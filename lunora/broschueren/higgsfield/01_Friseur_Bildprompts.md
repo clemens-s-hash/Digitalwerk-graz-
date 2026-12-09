@@ -53,7 +53,7 @@ Seitenangaben beziehen sich auf die v3.
 | `m2.jpg` | 5 · Sie kommt zu Ihnen (auch 7) | Mira im Stuhl, Daniel gibt eine Kopfmassage | 4:5 |
 | `m3.jpg` | 5 · Sie bucht wieder (auch 8) | Mira am Empfang, hat gerade gebucht, lächelt Daniel an | 4:5 |
 | `creator.jpg` | 6 · Statt Werbung | Content-Dreh im Salon: Julia zeigt ihr Haar, Daniel präsentiert, eine Creatorin filmt – Handy von der Seite, Kameras zu den beiden | 16:9 |
-| `spa.jpg` | 7 · Hotels | Mira im Bademantel mit Tee im Ruheraum eines Hotel-Spas (Travertin, Oberlicht, Olivenbaum) | 4:3 |
+| `spa.jpg` | 7 · Hotels (nur v3; ab v3.1 entfernt, Hotels bekommen eine eigene Broschüre) | Mira im Bademantel mit Tee im Ruheraum eines Hotel-Spas (Travertin, Oberlicht, Olivenbaum) | 4:3 |
 | `fig_*.jpg` | 4, 5 · Figuren | Figuren-Kacheln Julia, Mira, Daniel | 3:4 |
 | `tex_*.jpg` | 1, 3 · Stufen | Materialien der Stufen: Sand, Travertin, Marmor, Onyx | 3:2 |
 

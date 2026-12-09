@@ -9,7 +9,7 @@ Leitidee: wenig Text, viel Bild – jede Seite trägt genau eine Botschaft und l
   4 Beispiel Julia   Ihre Stammkundin bucht mehr (Comic – Texte unverändert aus v2)
   5 Beispiel Mira    Eine neue Kundin kommt und bleibt (Comic – Texte unverändert aus v2)
   6 Statt Werbung    Lunora im Vergleich mit Anzeigen und UGC-Videos
-  7 Gut für alle     Kundinnen, Salons und Studios, Hotels + Bonus oder Rabatt (Sie entscheiden)
+  7 Gut für alle     Kundinnen, Salons und Studios + Bonus oder Rabatt (Sie entscheiden)
   8 Start            3 Schritte, Versprechen, Gespräch
 
 Das genaue Angebot (Provision, Pakete, Preise) steht bewusst nicht in der Broschüre – es kommt ins Erstgespräch.
@@ -18,7 +18,7 @@ Aufruf aus lunora/broschueren:  python3 design/build_friseur.py && node design/r
 import html, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-NAME = 'Lunora_Broschuere_01_Friseur_v3'   # v2 bleibt als Lunora_Broschuere_01_Friseur.pdf erhalten
+NAME = 'Lunora_Broschuere_01_Friseur_v3.1'   # v2 und v3 bleiben als eigene PDFs erhalten
 SALON = 'Salon Muster'          # Beispielname für die Test-Broschüre
 STADT = 'Graz'
 KAPITEL = ['Einladung', 'Warum Sie', 'Lunora', 'Beispiel Julia', 'Beispiel Mira', 'Statt Werbung', 'Gut für alle', 'Start']
@@ -102,17 +102,15 @@ FUER_ALLE = [   # Bild, Bildausschnitt, Titel, Text
      'Fühlen sich verstanden, sammeln Punkte, steigen auf. Gratis – oder Premium für mehr.'),
     ('j4.jpg', '85% 30%', 'Salons und Studios',
      'Stammkundinnen buchen mehr, neue kommen dazu. Sie zahlen nur bei Erfolg.'),
-    ('spa.jpg', '75% 40%', 'Hotels',
-     'Gäste, die Qualität suchen: Mitglieder lösen Punkte für Spa und Übernachtung ein.'),
 ]
 
 START = [
-    ('Wir kommen vorbei', '15 Minuten. Profil, Fotos und Scan richten wir für Sie ein.'),
+    ('Wir richten Ihr Profil ein und beraten Sie', '15 Minuten. Profil, Fotos und Scan richten wir für Sie ein.'),
     ('Sie wählen Ihr Angebot', 'Bonus, Rabatt oder z. B. ein 10er-Block. Wir zeigen Ihnen, was wirkt.'),
     ('Ihr Team scannt', '30 Sekunden pro Besuch. Fertig.'),
 ]
 
-VERSPRECHEN = ['Keine Fixkosten', 'Zahlen nur bei Erfolg', 'Monatlich kündbar', 'Stammkundinnen geschützt']
+VERSPRECHEN = ['Keine Fixkosten', 'Bezahlung nur bei Erfolg', 'Monatlich kündbar', 'Stammkundinnen geschützt']
 
 
 # ----------------------------------------------------------------------------- Bausteine
@@ -194,31 +192,31 @@ def seite1():
     return f'''
 <section class="page p1">
   <header class="top"><div class="logo">lunoracare</div>{pill('Persönliche Einladung', 'sand')}</header>
-  <h1 class="mega">Nicht jeder Salon bekommt diese Broschüre.</h1>
-  <p class="sub">Sie schon – und das hat einen Grund.</p>
+  <h1 class="mega">Wir stellen uns vor.</h1>
+  <p class="sub">Und zeigen Ihnen, wofür lunoracare steht.</p>
   <div class="cvis"><img src="img/cover.jpg">
-    <div class="invite"><span class="it">Persönliche Einladung</span><b>{SALON}</b>
-      <span class="is">{STADT} · ausgewählt von lunoracare</span></div>
+    <div class="invite"><b>Persönliche Einladung</b>
+      <span class="is">Sie sind ein ausgewählter Salon von lunoracare.</span></div>
   </div>
 </section>'''
 
 
 def seite2():
-    trio = [('Nur ein Bruchteil', 'der Salons kommt für Lunora in Frage. Ihrer gehört dazu.'),
+    trio = [('Ausgewählte Salons', 'Nur ein Bruchteil der Salons kommt für uns in Frage – unsere Community soll genau '
+                                   'das finden, wonach sie sucht. Sie haben unser Auswahlverfahren bestanden.'),
             ('Ihre Wunschkundinnen', 'Jedes Mitglied ist eine Kundin, wie Sie sie sich wünschen.'),
             ('Sie prägen Lunora', 'Ihr Salon zeigt, wofür wir stehen. Darum ist uns Ihre Mitgliedschaft wichtig.')]
     trio = ''.join(f'<div><span class="tn">0{i + 1}</span><h3>{t(a)}</h3><p>{t(b)}</p></div>' for i, (a, b) in enumerate(trio))
     return f'''
 <section class="page p2">
   {top(2)}
-  <div class="lab first">Nicht durch Zufall</div>
   <h2 class="big">Unsere Mitglieder sind wählerisch.<br>Darum sind wir es auch.</h2>
   <div class="wide"><img src="img/zielgruppe.jpg"></div>
   <div class="split">
-    <div class="state"><b>Gesundheit ist das neue Statussymbol.</b>
-      <small>Wellness zeigt Identität – wie früher Luxusgüter. McKinsey</small></div>
-    <div class="body"><p>{t('Lunora-Mitglieder sind Frauen zwischen 20 und 55, denen Gesundheit, Schönheit und Wohlbefinden viel bedeuten.')}</p>
-      <p>{t('Wir sehen es seit Jahren: Geld allein zeigt nicht mehr, wer man ist. Sich Zeit für sich zu nehmen, schon.')}</p></div>
+    <div class="state"><b>Seinem Körper etwas Gutes zu tun, wird immer beliebter.</b>
+      <small>Für immer mehr Menschen gehört Wellness zu dem, wer sie sind. McKinsey, Future of Wellness</small></div>
+    <div class="body"><p>{t('Gesundheit ist das Schönste, was man sich schenken kann. Immer mehr Frauen nehmen sich bewusst Zeit für ihren Körper – für Pflege, Bewegung und Momente nur für sich.')}</p>
+      <p>{t('Dafür suchen sie Adressen, denen sie vertrauen. Genau diese Frauen bringt Lunora zu Ihnen.')}</p></div>
   </div>
   <div class="trio">{trio}</div>
   {foot(2)}
@@ -244,9 +242,8 @@ def seite3():
     <div class="stage">{wallet()}{chip}</div>
   </div>
   <div class="exp">
-    <div><div class="lab">Eine App, die versteht</div>
-      <h3 class="xl">Jede Kundin sieht nur, was wirklich zu ihr passt.</h3>
-      <p>{t('Kuratiert statt Werbeflut – so fühlt sie sich verstanden.')}</p></div>
+    <div><h3 class="xl">Ausgewählte Salons für ausgewählte Kundinnen.</h3>
+      <p>{t('Wir achten darauf, dass unsere Salons genau den Wünschen unserer Kundinnen entsprechen. So erreichen Sie auf Lunora nur Menschen, die wirklich Ihre Zielgruppe sind.')}</p></div>
     <div class="bigstat"><b>71&nbsp;%</b><span>{t('erwarten persönliche Angebote. 76 % ärgern sich, wenn sie fehlen.')}</span>
       <small>McKinsey, Next in Personalization 2021</small></div>
   </div>
@@ -267,8 +264,8 @@ def seite4():
   {top(4)}
   <div class="chead">
     <div><div class="lab">Beispiel 1 · Ihre Stammkundin</div>
-      <h2 class="big">Julia bucht mehr.</h2>
-      <p class="intro">{t('Julia, 34, kommt seit zwei Jahren alle sieben Wochen zur Farbe.')}</p></div>
+      <h2 class="big">Ihre Stammkundin Julia bucht mehr.</h2>
+      <p class="intro">{t('Julia, 34, ist seit zwei Jahren Stammkundin bei Ihnen und kommt alle sieben Wochen zur Farbe.')}</p></div>
     <div class="figs">{figur('julia', 'Julia, 34', 'Ihre Stammkundin')}{figur('daniel', 'Daniel', 'Ihr Salon')}</div>
   </div>
   <div class="grid2">{pans}</div>
@@ -290,8 +287,8 @@ def seite5():
   {top(5)}
   <div class="chead">
     <div><div class="lab">Beispiel 2 · Ihre neue Kundin</div>
-      <h2 class="big">Mira kommt – und bleibt.</h2>
-      <p class="intro">{t('Mira, 41, ist Stammkundin im Kosmetikstudio ums Eck. Mit ihrem Friseur ist sie unzufrieden.')}</p></div>
+      <h2 class="big">Mira wird Ihre neue Kundin – und bleibt.</h2>
+      <p class="intro">{t('Mira, 41, war noch nie bei Ihnen. Sie ist Stammkundin im Kosmetikstudio ums Eck – mit ihrem Friseur ist sie unzufrieden.')}</p></div>
     <div class="figs">{figur('mira', 'Mira, 41', 'Neue Kundin')}{figur('daniel', 'Daniel', 'Ihr Salon')}</div>
   </div>
   <div class="grid3">{pans}</div>
@@ -327,6 +324,11 @@ def seite6():
 
 
 def seite7():
+    vorteile = ''.join(f'<li>{CHECK}<span>{t(v)}</span></li>' for v in [
+        'Der Wert Ihrer Arbeit bleibt erhalten.',
+        'Kundinnen warten nicht auf die nächste Aktion.',
+        'Ihre Kundin fühlt sich beschenkt – nicht rabattiert.',
+        'Sie lernt Neues kennen und bucht es wieder.'])
     who = ''.join(f'<div class="wc"><img src="img/{img}" style="object-position:{pos}"><div><h3>{t(a)}</h3><p>{t(b)}</p></div></div>'
                   for img, pos, a, b in FUER_ALLE)
     return f'''
@@ -337,8 +339,10 @@ def seite7():
   <div class="who">{who}</div>
   <div class="bonus">
     <div class="bhead"><div class="lab">Bonus oder Rabatt?</div>
-      <h3 class="xl">Sie entscheiden. Unser Tipp: ein&nbsp;Bonus.</h3>
-      <p>{t('Ein Rabatt senkt den Wert Ihrer Arbeit: Kundinnen warten auf die nächste Aktion – und fragen sich, wofür sie sonst bezahlen. Ein Bonus schenkt etwas dazu.')}</p></div>
+      <h3 class="xl">Sie entscheiden selbst über Ihr Angebot.</h3>
+      <p class="klein">{t('Sie wählen Bonus oder Rabatt – oder kombinieren beides: z. B. einen größeren Bonus und darauf einen Rabatt, den es sonst nicht gibt.')}</p>
+      <div class="lab vt">Was ein Bonus bringt</div>
+      <ul class="vorteile">{vorteile}</ul></div>
     <div class="vs">
       <div class="rab"><div class="lab">Rabatt</div><h4>{t('Balayage 196 € statt 245 €')}</h4>
         <p>{t('Die Kundin merkt sich 196 €.')}</p></div>
@@ -371,7 +375,6 @@ def seite8():
       <span class="contact">{t('[Ihr Ansprechpartner] · [Telefon] · [E-Mail]')}</span>
       <span class="frei">Ob Sie dabei sind, entscheiden natürlich Sie.</span></div>
   </div>
-  <p class="ps">{t('P.S. Für Friseursalons in Ihrem Bezirk sind Sie unsere erste Wahl. Darum fragen wir Sie zuerst.')}</p>
   {foot(8)}
 </section>'''
 

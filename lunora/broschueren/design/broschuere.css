@@ -23,6 +23,7 @@ img{display:block}
 .foot b{font-weight:600;color:var(--ink)}
 .lab{font-size:6.6pt;font-weight:500;text-transform:uppercase;letter-spacing:.12em;color:var(--ink3);margin-bottom:1.8mm}
 .lab.first{margin-top:12mm}
+.top + h2.big{margin-top:13mm}
 .ph{background:var(--t1);color:var(--ink);border-radius:2px;padding:0 1mm}
 h2.big{font-size:26pt;line-height:1.03;letter-spacing:-.032em}
 h3{font-size:10pt;letter-spacing:-.012em;line-height:1.2}
@@ -62,16 +63,16 @@ h4{font-size:8.6pt;letter-spacing:-.005em;line-height:1.25}
 .p1 .top{border-bottom:none}
 h1.mega{font-size:40pt;line-height:.98;letter-spacing:-.04em;margin-top:13mm;max-width:178mm}
 .sub{font-size:13pt;color:var(--ink);margin-top:5mm;font-style:italic;letter-spacing:-.01em}
-.cvis{position:absolute;left:13mm;right:13mm;top:82mm;bottom:13mm;border-radius:16px;overflow:hidden}
+.cvis{position:absolute;left:13mm;right:13mm;top:64mm;bottom:13mm;border-radius:16px;overflow:hidden}
 .cvis img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
 .invite{position:absolute;right:6mm;bottom:6mm;width:70mm;border-radius:4mm;padding:5mm 5.4mm;color:rgba(255,255,255,.75);
   background:var(--onyx) url(img/tex_onyx.jpg) center/cover;box-shadow:0 14px 34px rgba(23,22,20,.35),0 3px 8px rgba(23,22,20,.2)}
 .invite .it{display:block;font-size:6.2pt;text-transform:uppercase;letter-spacing:.14em;font-weight:500}
-.invite b{display:block;color:#fff;font-size:17pt;letter-spacing:-.025em;line-height:1.1;margin:3mm 0 1.4mm}
+.invite b{display:block;color:#fff;font-size:17pt;letter-spacing:-.025em;line-height:1.1;margin:0 0 1.6mm}
 .invite .is{display:block;font-size:7pt}
 
 /* ---------------------------------------------------------------- 2 Warum Sie */
-.wide{margin-top:8mm;height:118mm;border-radius:16px;overflow:hidden}
+.wide{margin-top:8mm;height:112mm;border-radius:16px;overflow:hidden}
 .wide img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:9mm;margin-top:9mm}
 .state b{display:block;font-size:23pt;line-height:1.04;letter-spacing:-.032em}
@@ -130,6 +131,7 @@ h1.mega{font-size:40pt;line-height:.98;letter-spacing:-.04em;margin-top:13mm;max
 
 /* ---------------------------------------------------------------- 4, 5 Comic-Seiten */
 .chead{display:grid;grid-template-columns:1fr 40mm;gap:8mm;align-items:end;margin-top:7mm}
+.chead h2.big{font-size:21pt}
 .intro{font-size:9.2pt;margin-top:2.2mm;color:var(--ink2)}
 .figs{display:grid;grid-template-columns:1fr 1fr;gap:2mm}
 .fig img{width:100%;height:17mm;object-fit:cover;object-position:50% 12%;border-radius:8px}
@@ -197,14 +199,18 @@ figcaption{font-size:7.5pt;line-height:1.38;margin-top:1.5mm;color:var(--ink2)}
 .note{margin-top:9mm;font-size:9.2pt;color:rgba(255,255,255,.7);padding-left:2.8mm;border-left:.5mm solid rgba(255,255,255,.5)}
 
 /* ---------------------------------------------------------------- 7 Gut für alle */
-.who{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:9mm}
+.who{display:grid;grid-template-columns:repeat(2,1fr);gap:5mm;margin-top:9mm}
 .wc{background:var(--creme);border-radius:16px;overflow:hidden}
 .wc img{width:100%;height:94mm;object-fit:cover}
 .wc div{padding:5mm 5mm 6mm}
 .wc h3{font-size:13.5pt;margin-bottom:1.2mm;letter-spacing:-.02em}
 .wc p{font-size:9.6pt;line-height:1.42}
 .bonus{display:grid;grid-template-columns:1fr 1fr;gap:9mm;margin-top:12mm;padding-top:8mm;border-top:.3mm solid var(--ink)}
-.bhead p{font-size:10pt;margin-top:2.6mm;line-height:1.45}
+.bhead p.klein{font-size:8.6pt;color:var(--ink3);margin-top:2.6mm;line-height:1.45}
+.lab.vt{margin-top:4.4mm}
+.vorteile{list-style:none;display:flex;flex-direction:column;gap:1.8mm}
+.vorteile li{display:flex;gap:2mm;align-items:flex-start;font-size:9.6pt;color:var(--ink)}
+.vorteile .ck{margin-top:.5mm}
 .vs{display:flex;flex-direction:column;gap:3.6mm}
 .rab,.bon{border-radius:14px;padding:5.4mm 5.6mm}
 .rab{background:var(--t3)}
@@ -226,12 +232,12 @@ figcaption{font-size:7.5pt;line-height:1.38;margin-top:1.5mm;color:var(--ink2)}
 .step{display:grid;grid-template-columns:10mm 1fr;border-top:.3mm solid var(--ink);padding-top:3.2mm}
 .step h3{font-size:14pt;letter-spacing:-.02em}
 .step p{font-size:10pt;margin-top:1.2mm}
-.simg{margin-top:12mm;border-radius:16px;overflow:hidden;height:134mm}
+.simg{margin-top:12mm;border-radius:16px;overflow:hidden;height:146mm}
 .simg img{width:100%;height:100%;object-fit:cover;object-position:40% 50%}
 .proms{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:2.4mm;margin-top:10mm}
 .prom{display:inline-flex;align-items:center;gap:1.6mm;background:#fff;border-radius:999px;padding:1.8mm 3.6mm 1.8mm 2mm;font-size:8.4pt;
   font-weight:500;color:var(--ink);box-shadow:0 1px 3px rgba(23,22,20,.06)}
-.close{margin-top:11mm;background:var(--onyx);border-radius:16px;padding:9mm 9mm;color:rgba(255,255,255,.75)}
+.close{margin-top:13mm;background:var(--onyx);border-radius:16px;padding:9mm 9mm;color:rgba(255,255,255,.75)}
 .close h2{color:#fff;font-size:18pt;line-height:1.12;letter-spacing:-.024em;max-width:160mm}
 .close p{margin-top:3.6mm;font-size:9.8pt;max-width:150mm}
 .cfoot{display:flex;align-items:center;gap:4mm;margin-top:5mm;padding-top:4mm;border-top:.25mm solid rgba(255,255,255,.16);font-size:7.6pt}
