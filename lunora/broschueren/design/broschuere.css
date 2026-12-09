@@ -63,7 +63,7 @@ h4{font-size:8.6pt;letter-spacing:-.005em;line-height:1.25}
 .p1 .top{border-bottom:none}
 h1.mega{font-size:40pt;line-height:.98;letter-spacing:-.04em;margin-top:13mm;max-width:178mm}
 .sub{font-size:13pt;color:var(--ink);margin-top:5mm;font-style:italic;letter-spacing:-.01em}
-.cvis{position:absolute;left:13mm;right:13mm;top:64mm;bottom:13mm;border-radius:16px;overflow:hidden}
+.cvis{position:absolute;left:13mm;right:13mm;top:70.5mm;bottom:13mm;border-radius:16px;overflow:hidden}
 .cvis img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
 .invite{position:absolute;right:6mm;bottom:6mm;width:70mm;border-radius:4mm;padding:5mm 5.4mm;color:rgba(255,255,255,.75);
   background:var(--onyx) url(img/tex_onyx.jpg) center/cover;box-shadow:0 14px 34px rgba(23,22,20,.35),0 3px 8px rgba(23,22,20,.2)}
@@ -123,7 +123,11 @@ h1.mega{font-size:40pt;line-height:.98;letter-spacing:-.04em;margin-top:13mm;max
 .wrow b{display:block;font-size:5pt}
 .wrow span{color:var(--ink3);font-size:4.6pt}
 .wrow em{font-style:normal;font-weight:600;color:var(--ink)}
-.exp{display:grid;grid-template-columns:1fr 62mm;gap:10mm;margin-top:11mm;background:var(--creme);border-radius:16px;padding:9mm 9mm;align-items:center}
+.exp{display:grid;grid-template-columns:auto 1fr;gap:12mm;margin-top:13mm;background:var(--creme);border-radius:16px;padding:13mm 12mm;align-items:center}
+.exp .hero{display:block;font-size:108pt;font-weight:600;letter-spacing:-.05em;line-height:.9}
+.exp .bigstat span{font-size:15.5pt;line-height:1.35;margin-top:0;color:var(--ink2)}
+.exp .bigstat span b{display:inline;font-size:inherit;letter-spacing:-.01em;line-height:inherit;font-weight:500;color:var(--ink)}
+.exp .bigstat small{font-size:7.4pt;margin-top:3.2mm}
 .exp p{font-size:10.2pt;margin-top:2.8mm}
 .bigstat b{display:block;font-size:50pt;letter-spacing:-.045em;line-height:.95}
 .bigstat span{display:block;font-size:9.6pt;line-height:1.38;margin-top:2mm;color:var(--ink)}

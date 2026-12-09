@@ -4,7 +4,7 @@ Stand 9. Dezember 2026 · gehört zu `design/Lunora_Broschuere_01_Friseur_v3.pdf
 `design/Lunora_Broschuere_01_Friseur.pdf` daneben)
 
 Modell: **Nano Banana Pro** (Higgsfield), Szenen in 4K, Figuren-Referenzen in 2K. Texturen mit dem Standardmodell.
-Verbrauch für die ganze Test-Broschüre: rund 216 Credits (inklusive verworfener Varianten; v3 brachte 3 neue Szenen zu je 3 Varianten).
+Verbrauch für die ganze Test-Broschüre: rund 240 Credits (inklusive verworfener Varianten; v3 brachte 3 neue Szenen zu je 3 Varianten, v3.2 j5 und j6 neu mit je 3 Varianten).
 
 ## Stil
 
@@ -47,8 +47,8 @@ Seitenangaben beziehen sich auf die v3.
 | `j2.jpg` | 4 · Sie sieht Ihr Angebot | Julia auf dem Sofa mit dem Handy, Einladung auf dem Couchtisch | 4:3 |
 | `j3.jpg` | 4 · Sie findet ein zweites Angebot | Julia am Abend am Esstisch mit Tee und Handy, Einladung an der Vase | 16:9 |
 | `j4.jpg` | 4 · Sie kommt zu Ihnen (auch 7) | Julia im Salonstuhl, zeigt ihr glänzendes Haar; Daniel hinter dem Stuhl | 16:9 |
-| `j5.jpg` | 4 · Sie geht zum Brow-Lifting | Julia im Kosmetikstudio, die Augenbrauen werden geformt | 4:3 |
-| `j6.jpg` | 4 · Sie bucht gleich wieder | Julia am Empfang des Kosmetikstudios, bekommt eine leere Terminkarte | 16:9 |
+| `j5.jpg` | 4 · Sie geht zum Brow-Lifting | Julia im Kosmetikstudio, die Augenbrauen werden geformt. Ab v3.2 eigener Look, damit es klar ein anderer Betrieb als der Salon ist: salbeigrüne Kalkwand, Rundbogen-Nische mit Messingbord, altrosa Samtliege, Terrakotta-Vasen mit Olivenzweigen, Rattanleuchte | 4:3 |
+| `j6.jpg` | 4 · Sie bucht gleich wieder | Julia am Empfang desselben Kosmetikstudios (Theke aus geriffeltem Terrakotta-Putz mit Nussholzplatte), bekommt eine leere Terminkarte | 16:9 |
 | `m1.jpg` | 5 · Sie sieht Ihr Angebot | Mira auf der Liege im Kosmetikstudio, schaut aufs Handy | 4:5 |
 | `m2.jpg` | 5 · Sie kommt zu Ihnen (auch 7) | Mira im Stuhl, Daniel gibt eine Kopfmassage | 4:5 |
 | `m3.jpg` | 5 · Sie bucht wieder (auch 8) | Mira am Empfang, hat gerade gebucht, lächelt Daniel an | 4:5 |
@@ -59,6 +59,7 @@ Seitenangaben beziehen sich auf die v3.
 
 Referenzen für neue Szenen: Figuren-Blatt Julia/Mira, Figuren-Blatt Daniel, dazu das Bild des Raums
 (`j2` für die Wohnung, `cover` für den Salon, `j5` für das Kosmetikstudio), damit Räume und Kosmetikerin gleich bleiben.
+Das Kosmetikstudio bleibt bewusst in Salbei, Altrosa und Terrakotta, der Salon in Beige und Travertin.
 
 Verworfen wurden die erste Serie mit Spiegeln (Handspiegel, Spiegel im Spiegel), ein Handy mit dem Bildschirm
 zur falschen Seite, Folien wie Haarschleifen auf fertigem Haar, ein Kalender mit englischen Wochentagen und

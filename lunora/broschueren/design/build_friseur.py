@@ -18,7 +18,7 @@ Aufruf aus lunora/broschueren:  python3 design/build_friseur.py && node design/r
 import html, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-NAME = 'Lunora_Broschuere_01_Friseur_v3.1'   # v2 und v3 bleiben als eigene PDFs erhalten
+NAME = 'Lunora_Broschuere_01_Friseur_v3.2'   # v2, v3 und v3.1 bleiben als eigene PDFs erhalten
 SALON = 'Salon Muster'          # Beispielname für die Test-Broschüre
 STADT = 'Graz'
 KAPITEL = ['Einladung', 'Warum Sie', 'Lunora', 'Beispiel Julia', 'Beispiel Mira', 'Statt Werbung', 'Gut für alle', 'Start']
@@ -63,9 +63,9 @@ JULIA = [
          bub=('left:3mm;top:3mm;width:30mm', ('right:-3.2mm;top:9mm', 'right:-6mm;top:12.5mm')),
          karte=dict(c1='Punkte eingelöst', c2='Brow-Lifting statt Zupfen', pills=[], check=True, style='left:3mm;bottom:3mm')),
     dict(titel='Sie bucht gleich wieder', ort='Kosmetikstudio', img='j6.jpg', pos='50% 50%',
-         text='Julia ist begeistert und bucht gleich den nächsten Termin. Das Kosmetikstudio hat eine neue Stammkundin.',
+         text='Jetzt weiß Julia: Das Glossing und das Brow-Lifting tun ihr wirklich gut. Den nächsten Termin bucht sie gleich.',
          denkt='Hier komme ich auf jeden Fall wieder!',
-         bub=('left:3mm;top:3mm;width:24.5mm', ('right:-3mm;top:1.5mm', 'right:-5.6mm;top:-.5mm')),
+         bub=('left:3mm;top:3mm;width:24.5mm', ('right:-3mm;top:6mm', 'right:-5.4mm;top:9mm')),
          karte=dict(c1='Nächster Termin', c2='in 6 Wochen · gebucht', pills=[], check=True, style='left:3mm;bottom:3mm')),
 ]
 
@@ -193,7 +193,7 @@ def seite1():
 <section class="page p1">
   <header class="top"><div class="logo">lunoracare</div>{pill('Persönliche Einladung', 'sand')}</header>
   <h1 class="mega">Wir stellen uns vor.</h1>
-  <p class="sub">Und zeigen Ihnen, wofür lunoracare steht.</p>
+  <p class="sub">Und zeigen Ihnen, wofür lunoracare steht –<br>und warum es Ihnen eine einzigartige Möglichkeit bietet.</p>
   <div class="cvis"><img src="img/cover.jpg">
     <div class="invite"><b>Persönliche Einladung</b>
       <span class="is">Sie sind ein ausgewählter Salon von lunoracare.</span></div>
@@ -242,9 +242,8 @@ def seite3():
     <div class="stage">{wallet()}{chip}</div>
   </div>
   <div class="exp">
-    <div><h3 class="xl">Ausgewählte Salons für ausgewählte Kundinnen.</h3>
-      <p>{t('Wir achten darauf, dass unsere Salons genau den Wünschen unserer Kundinnen entsprechen. So erreichen Sie auf Lunora nur Menschen, die wirklich Ihre Zielgruppe sind.')}</p></div>
-    <div class="bigstat"><b>71&nbsp;%</b><span>{t('erwarten persönliche Angebote. 76 % ärgern sich, wenn sie fehlen.')}</span>
+    <b class="hero">71&nbsp;%</b>
+    <div class="bigstat"><span><b>{t('erwarten persönliche Angebote.')}</b><br>{t('76 % ärgern sich, wenn sie fehlen.')}</span>
       <small>McKinsey, Next in Personalization 2021</small></div>
   </div>
   {foot(3)}
