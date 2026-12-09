@@ -4,7 +4,7 @@
 
 Leitidee: wenig Text, viel Bild – jede Seite trägt genau eine Botschaft und lässt sich in Sekunden erfassen.
   1 Einladung        Nicht jeder Salon bekommt diese Broschüre.
-  2 Warum Sie        Seite für die Salons: ausgewählt, Wunschkundinnen, Sie prägen Lunora
+  2 Warum Sie        Seite für die Salons: ausgewählt, Wunschkundinnen, Sie prägen Lunora (alle 9 Nischen)
   3 Ihre Kundinnen   Seite für die Endkundinnen: Wellness-Feld aus v3.3, App in 3 Schritten neben dem Handy, 71 %
   4 Beispiel Julia   Ihre Stammkundin bucht mehr (Comic, Gedanken unverändert aus v2)
   5 Beispiel Mira    Eine neue Kundin kommt und bleibt (Comic, Gedanken unverändert aus v2)
@@ -18,7 +18,7 @@ Aufruf aus lunora/broschueren:  python3 design/build_friseur.py && node design/r
 import html, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-NAME = 'Lunora_Broschuere_01_Friseur_v3.5'   # v2 bis v3.4 bleiben als eigene PDFs erhalten
+NAME = 'Lunora_Broschuere_01_Friseur_v3.6'   # v2 bis v3.5 bleiben als eigene PDFs erhalten
 SALON = 'Salon Muster'          # Beispielname für die Test-Broschüre
 STADT = 'Graz'
 KAPITEL = ['Einladung', 'Warum Sie', 'Ihre Kundinnen', 'Beispiel Julia', 'Beispiel Mira', 'Statt Werbung', 'Gut für alle', 'Start']
@@ -112,6 +112,9 @@ START = [
 
 VERSPRECHEN = ['Keine Fixkosten', 'Bezahlung nur bei Erfolg', 'Monatlich kündbar', 'Stammkundinnen geschützt']
 
+NISCHEN = ['Friseur', 'Beauty & Kosmetik', 'Pilates & Yoga', 'Ästhetik & Privatmedizin', 'Hotels',
+           'Spa- & Wellnessresorts', 'Medical Retreats', 'Day-Spa & Thermen', 'Weingüter & Manufakturen']
+
 
 # ----------------------------------------------------------------------------- Bausteine
 def pill(txt, kind='creme'):
@@ -202,17 +205,20 @@ def seite1():
 
 
 def seite2():
-    trio = [('Ausgewählte|Salons', 'Nur ein Bruchteil kommt in Frage. Sie haben unser Auswahlverfahren bestanden.'),
-            ('Ihre|Wunschkundinnen', 'Jedes Mitglied ist eine Kundin, wie Sie sie sich wünschen.'),
-            ('Sie prägen|Lunora', 'Ihr Salon zeigt, wofür wir stehen.')]
-    trio = ''.join(f'<div><span class="tn">0{i + 1}</span><h3>{"<br>".join(t(x) for x in a.split("|"))}</h3><p>{t(b)}</p></div>'
-                   for i, (a, b) in enumerate(trio))
+    duo = [('Ausgewählte Salons', 'Nur ein Bruchteil kommt in Frage. Sie haben unser Auswahlverfahren bestanden.'),
+           ('Ihre Wunschkundinnen', 'Jedes Mitglied ist eine Kundin, wie Sie sie sich wünschen.')]
+    duo = ''.join(f'<div><span class="tn">0{i + 1}</span><h3>{t(a)}</h3><p>{t(b)}</p></div>' for i, (a, b) in enumerate(duo))
+    nischen = ' <i>·</i> '.join(f'<span>{t(n)}</span>' for n in NISCHEN)
     return f'''
 <section class="page p2">
   {top(2)}
   <h2 class="big">Unsere Mitglieder sind wählerisch.<br>Darum sind wir es auch.</h2>
   <div class="wide"><img src="img/zielgruppe.jpg"></div>
-  <div class="trio">{trio}</div>
+  <div class="trio">{duo}
+    <div class="t3"><span class="tn">03</span><h3>Sie prägen Lunora</h3>
+      <p>{t('Ihr Salon zeigt, wofür wir stehen – gemeinsam mit unseren Partnern aus neun Bereichen:')}</p>
+      <p class="nl">{nischen}</p></div>
+  </div>
   {foot(2)}
 </section>'''
 
