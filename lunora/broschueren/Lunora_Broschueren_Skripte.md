@@ -1,6 +1,6 @@
 # Lunora – Broschüren-Skripte je Nische
 
-Entwurf v2 · Stand 8. Dezember 2026 · 9 Nischen · je 4 Broschüren-Seiten
+Entwurf v3 · Stand 9. Dezember 2026 · 9 Nischen · je 4 Broschüren-Seiten
 
 Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschreibt, was gezeichnet werden soll. [Eckige Klammern] = Platzhalter.
 
@@ -18,7 +18,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | Risikoumkehr durch Garantien | Hormozi | S. 2: „Das Risiko liegt bei uns“ · S. 4: „Im schlechtesten Fall … nichts bezahlt“ |
 | Null-Preis-Effekt | Shampanier, Mazar & Ariely (2007) | „0 € Fixkosten“ · Bonus „gratis“ statt Rabatt |
 | Verlustaversion | Kahneman & Tversky | „Das Geld ist weg“ · Leerstands-Rechnung · P.S.: „danach nicht mehr“ |
-| Echte Knappheit | Cialdini; Greene (Gesetz 16) | Höchstens 3 pro Bereich und Bezirk · „[X] von 3 Plätzen frei“ – nur, wenn es stimmt (UWG) |
+| Auswahl und Exklusivität | Cialdini (Knappheit); Greene (Gesetz 16) | „Nur ausgewählte Partner, die in unser Portfolio passen“ · P.S.: „Sie sind unsere erste Wahl“ · Gründungskonditionen nur für die ersten Partner |
 | Autorität durch Belege | Cialdini; Nunes & Drèze (2006); Kivetz u. a. (2006) | „34 % statt 19 %“ (Vorsprung-Effekt) · „je näher die Belohnung, desto öfter kommen sie“ (Zielgradient) |
 | Einfachheit und richtiger Moment | Fogg (B = MAP) | 15 Minuten Einrichtung, 30 Sekunden Scan · im Comic: Anstoß genau beim „Pass voll“ |
 | Etwas zum Herzeigen | Berger (STEPPS: Social Currency) | Plakette „Handverlesen von Lunora“ · „nur für Onyx sichtbar“ |
@@ -28,7 +28,8 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 | Erst geben, dann fragen | Cialdini (Reziprozität) | S. 4: Leerstands-Rechnung als Geschenk – auch ohne Zusage |
 | „Sie entscheiden“ | But-you-are-free-Technik (Meta-Analyse 2020: mittlerer Effekt) | S. 4: „Ob Sie dabei sind, entscheiden natürlich Sie.“ |
 | Selbst gestalten bindet | Norton, Mochon & Ariely (IKEA-Effekt); Cialdini (Commitment) | S. 2: „Ihr Angebot – Sie bestimmen“: Bonus, Punkte und Stufe legt der Betrieb selbst fest |
-| Souverän auftreten | Greene (Gesetz 34) | Selbstbewusster Ton, Auswahl statt Bitte: „Wir nehmen höchstens 3 pro Bezirk“ |
+| Mitfühlen statt Mitlesen | Green & Brock 2000 (Narrative Transportation) | S. 3–4: Denkblasen zeigen, was die Kundin fühlt. Wer in eine Geschichte eintaucht, prüft weniger kritisch und lässt sich eher überzeugen |
+| Souverän auftreten | Greene (Gesetz 34) | Selbstbewusster Ton, Auswahl statt Bitte: „Wir arbeiten nur mit ausgewählten Partnern“ |
 
 ---
 
@@ -42,7 +43,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Überschrift:** **Ihre Stammkundinnen buchen mehr. Neue kommen dazu – und bleiben.**
 
-**Unterzeile:** Lunora bringt Ihnen Frauen, die regelmäßig in sich investieren. Einrichtung in 15 Minuten, ein Scan dauert 30 Sekunden – und Sie zahlen erst, wenn wir liefern.
+**Unterzeile:** Lunora bringt Ihnen Kundinnen und Kunden, die regelmäßig in sich investieren. Einrichtung in 15 Minuten, ein Scan dauert 30 Sekunden.
 
 **Unser Warum:** Wir glauben: Die besten Adressen sollten nicht mit Rabatten um Kundschaft kämpfen müssen. Wer Qualität liefert, verdient Stammgäste – keine Schnäppchenjäger. Darum gibt es Lunora: den Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs.
 
@@ -61,7 +62,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Glossing, Kopfmassage, Pflege-Treatment – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
 5. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
-6. **Handverlesen – mit Plakette** – Höchstens 3 Salons pro Bezirk. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kundinnen: Hier sind Sie bei den Besten.
+6. **Handverlesen – mit Plakette** – Wir arbeiten nur mit ausgewählten Salons, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kundinnen: Hier sind Sie bei den Besten.
 
 **Tagline:** Curated with Intention
 
@@ -105,7 +106,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Kundinnen, die wirklich kommen.
 
 **Das Risiko liegt bei uns:**
-1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammkundinnen, bis wir Ihnen 10 neue Kundinnen gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+1. **0 % auf Ihre {st}** – Auf Ihre Stammkundinnen zahlen Sie keine Provision, bis wir Ihnen 10 neue Kundinnen gebracht haben.
 2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Kundinnen in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
@@ -120,7 +121,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Punkte dafür · sichtbar ab Stufe** – z. B. 1.000 Punkte · ab Travertin
 3. **Mein Willkommens-Upgrade** – z. B. Pflege-Treatment beim ersten Besuch
 
-**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
+**Ausgewählte Partner:** Wir arbeiten nur mit ausgewählten Partnern, die in unser Portfolio passen: Adressen, die sich unsere Mitglieder wünschen und die zu Lunora passen. Wer in der Gründungsphase dabei ist, behält seine Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
 
 ## Seite 3 – Comic, Teil 1
 
@@ -128,24 +129,24 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Figuren:** Julia, 34, Ihre Stammkundin seit 2 Jahren · Mira, 41, Stammkundin eines Kosmetikstudios  |  Ihr Salon in Graz
 
-**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe. Die Gedanken der Kundin / des Kunden stehen in Denkblasen – ehrlich, persönlich, mit Gefühl.
 
 **Reihe 1:** **Ihre Stammkundin bucht mehr – und entdeckt eine Partnerin**
 
 **Panel 1 – Farbtermin**
 - Bild: Julia im Stuhl; Tablet an der Kassa: „Mit Glossing heute erreichst du Marmor.“
 - Text: Julia kommt alle 7 Wochen zur Farbe. Heute zeigt Lunora: Mit Glossing erreicht sie Marmor. Sie bucht es dazu – und ab jetzt jedes Mal.
-- Sprechblase: Julia: „Dann gleich mit Glossing.“
+- Sprechblase (Gedanke): Julia denkt: „Glossing wollte ich schon so lange probieren. Und dann bin ich auch noch Marmor? Ich arbeite so viel – heute gönne ich mir das.“
 
 **Panel 2 – Vor der Hochzeit**
 - Bild: Julia vor dem Spiegel, Einladung am Kühlschrank; Handy: „Kosmetikstudio [X]: Zupfen 20 → Brow-Lifting 45 Min. · 900 Punkte“.
 - Text: Eine Hochzeit steht an. Mit ihren Punkten bekommt Julia im Kosmetikstudio ums Eck statt Zupfen ein Brow-Lifting.
-- Sprechblase: Julia: „Perfekt für die Hochzeit.“
+- Sprechblase (Gedanke): Julia denkt: „Auf den Fotos von der letzten Hochzeit habe ich mich nicht gemocht. Diesmal will ich mich schön finden – und das Brow-Lifting zahlen meine Punkte.“
 
 **Panel 3 – Seitdem**
 - Bild: Julia im Kosmetikstudio; Kalender „alle 6 Wochen“.
 - Text: Julia geht jetzt auch dort regelmäßig hin. Ihre Kundin hat einer Partnerin eine Stammkundin gebracht – und umgekehrt passiert dasselbe.
-- Sprechblase: Julia: „Mein neuer Fixtermin.“
+- Sprechblase (Gedanke): Julia denkt: „Alle fragen, was ich anders mache. Ganz ehrlich? Ich nehme mir endlich Zeit für mich. Diesen Termin gebe ich nicht mehr her.“
 
 **Randnotiz: Darum wirkt es:** Kurz vor einem Ziel sagen Menschen leichter Ja: Kund:innen kaufen nachweislich schneller, je näher die Belohnung ist.
 
@@ -154,8 +155,8 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **„Da kommen doch nur Schnäppchenjäger.“** – Lunora kennt keine Rabatte, nur Boni. Und Sie sehen bei jeder Anfrage die Stufe.
 3. **„Dann zahle ich für meine eigenen Stammkundinnen.“** – Nie 12 %. Wir gleichen verschlüsselt ab, und 90 Tage lang gibt es den Knopf „Kenne ich schon“.
 4. **„Und wenn es nichts bringt?“** – Dann zahlen Sie nichts – und kündigen mit einem Klick.
-5. **„Meine Kundinnen gehen dann zur Konkurrenz.“** – Höchstens 3 Salons pro Bezirk. Punkte lösen Ihre Kundinnen vor allem bei Kosmetik, Spa und Hotel ein.
-6. **„Für Extras haben wir keine Zeit.“** – Sie wählen Extras, die in Ihren Ablauf passen – etwa ein Treatment während der Einwirkzeit.
+5. **„Meine Kundinnen gehen dann zur Konkurrenz.“** – Wir nehmen nur ausgewählte Salons auf. Und ihre Punkte lösen Ihre Kundinnen vor allem in anderen Bereichen ein: Kosmetik, Spa, Hotel.
+6. **„Für Extras haben wir keine Zeit.“** – Sie wählen Extras, die in Ihren Ablauf passen – etwa ein Treatment während der Einwirkzeit. Oder Sie vergeben Bonus-Termine dann, wenn in Ihrem Salon mehr Luft ist: So sind 5 bis 10 Minuten mehr kein Problem.
 
 ## Seite 4 – Comic, Teil 2 und Abschluss
 
@@ -164,17 +165,17 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Panel 4 – Und umgekehrt**
 - Bild: Mira auf der Liege im Kosmetikstudio; Handy: Ihr Salon „Schnitt → Schnitt + Glossing + Kopfmassage · 1.000 Punkte“.
 - Text: Mira ist seit Jahren Stammkundin im Kosmetikstudio – mit ihrem Friseur ist sie unzufrieden. In Lunora sieht sie Ihr Upgrade.
-- Sprechblase: Mira: „Glossing und Kopfmassage? Probiere ich.“
+- Sprechblase (Gedanke): Mira denkt: „Bei meinem Friseur bin ich seit Langem nur eine Nummer. Glossing und Kopfmassage zum Schnitt … vielleicht ist das mein Zeichen, endlich zu wechseln.“
 
 **Panel 5 – Samstag, 9:00**
 - Bild: Mira bei Ihnen am Waschbecken mit Kopfmassage, entspannt.
 - Text: Mira bucht einen Schnitt zum normalen Preis – und bekommt das volle Pflege-Programm.
-- Sprechblase: Mira: „So fühlen sich meine Haare also an.“
+- Sprechblase (Gedanke): Mira denkt: „Ich hatte vergessen, wie es ist, wenn sich jemand wirklich Zeit für mich nimmt. Und meine Haare glänzen wie seit Jahren nicht.“
 
 **Panel 6 – An der Kassa**
 - Bild: Mira bucht am Tablet: „Farbe + Glossing in 7 Wochen“.
 - Text: Mira wechselt zu Ihnen – Farbe mit Glossing, zum vollen Preis. Eine neue Stammkundin ohne Werbung und ohne Rabatt.
-- Sprechblase: Mira: „Ab jetzt nur noch hier.“
+- Sprechblase (Gedanke): Mira denkt: „Warum habe ich so lange gewartet? Hier fühle ich mich gesehen. Die nächste Farbe mache ich hier – Glossing gleich mit.“
 
 **Randnotiz: Darum wirkt es:** Wer einmal die bessere Leistung erlebt hat, will nicht zurück. Und „gratis“ senkt die Hürde, Neues zu probieren.
 
@@ -200,7 +201,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
 
-**P.S.:** P.S. In [Bezirk] sind für [Friseur] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Friseur] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
+**P.S.:** P.S. Sie sind unsere erste Wahl für [Friseur] in [Bezirk]. Die Gründungskonditionen gelten nur für die ersten Partner – wer später dazukommt, bekommt sie nicht mehr.
 
 ---
 
@@ -214,7 +215,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Überschrift:** **Kuren statt Einzeltermine. Neue Stammkundinnen. Kein Cent Rabatt.**
 
-**Unterzeile:** Lunora füllt Ihren Kalender mit Frauen, die gern in ihre Haut investieren. Einrichtung in 15 Minuten, ein Scan dauert 30 Sekunden – und Sie zahlen erst, wenn wir liefern.
+**Unterzeile:** Lunora füllt Ihren Kalender mit Kundinnen und Kunden, die gern in ihre Haut investieren. Einrichtung in 15 Minuten, ein Scan dauert 30 Sekunden.
 
 **Unser Warum:** Wir glauben: Die besten Adressen sollten nicht mit Rabatten um Kundschaft kämpfen müssen. Wer Qualität liefert, verdient Stammgäste – keine Schnäppchenjäger. Darum gibt es Lunora: den Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs.
 
@@ -233,7 +234,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – LED-Maske, 60 statt 30 Minuten – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
 5. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
-6. **Handverlesen – mit Plakette** – Höchstens 3 Studios pro Bezirk. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kundinnen: Hier sind Sie bei den Besten.
+6. **Handverlesen – mit Plakette** – Wir arbeiten nur mit ausgewählten Studios, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kundinnen: Hier sind Sie bei den Besten.
 
 **Tagline:** Curated with Intention
 
@@ -277,7 +278,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Kundinnen, die wirklich kommen.
 
 **Das Risiko liegt bei uns:**
-1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammkundinnen, bis wir Ihnen 10 neue Kundinnen gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+1. **0 % auf Ihre {st}** – Auf Ihre Stammkundinnen zahlen Sie keine Provision, bis wir Ihnen 10 neue Kundinnen gebracht haben.
 2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Kundinnen in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
@@ -292,7 +293,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Punkte dafür · sichtbar ab Stufe** – z. B. 1.500 Punkte · ab Marmor
 3. **Meine Kur zur nächsten Stufe** – z. B. 5er-Kur Hydrafacial
 
-**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
+**Ausgewählte Partner:** Wir arbeiten nur mit ausgewählten Partnern, die in unser Portfolio passen: Adressen, die sich unsere Mitglieder wünschen und die zu Lunora passen. Wer in der Gründungsphase dabei ist, behält seine Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
 
 ## Seite 3 – Comic, Teil 1
 
@@ -300,24 +301,24 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Figuren:** Anna, 31, Ihre Stammkundin · Lisa, 27, Stammkundin eines Nagelstudios  |  Ihr Kosmetikstudio in Wien 1070
 
-**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe. Die Gedanken der Kundin / des Kunden stehen in Denkblasen – ehrlich, persönlich, mit Gefühl.
 
 **Reihe 1:** **Ihre Stammkundin bucht mehr – und entdeckt eine Partnerin**
 
 **Panel 1 – Monatstermin**
 - Bild: Anna nach dem Facial an der Kassa; Tablet: „Mit der 5er-Kur erreichst du heute Marmor.“
 - Text: Anna kommt jeden Monat. Lunora zeigt: Mit der 5er-Hydrafacial-Kur erreicht sie heute Marmor. Sie kauft die Kur statt des Einzeltermins.
-- Sprechblase: Anna: „Dann gleich die Kur.“
+- Sprechblase (Gedanke): Anna denkt: „So gut wie seit ich hier bin, war meine Haut noch nie. Mit der Kur bin ich Marmor? Dann ziehe ich das jetzt richtig durch.“
 
 **Panel 2 – Vor dem Urlaub**
 - Bild: Anna mit Sonnenhut und Koffer; Handy: „Nagelstudio [X]: Maniküre 30 → Spa-Maniküre + Pediküre 75 Min. · 1.200 Punkte“.
 - Text: Anna fliegt ans Meer. Mit ihren Punkten bekommt sie im Nagelstudio ums Eck statt der Maniküre das volle Spa-Programm.
-- Sprechblase: Anna: „Hände und Füße – urlaubsfertig.“
+- Sprechblase (Gedanke): Anna denkt: „Eine Woche Meer – und ich mit eingerissenen Nägeln? Nicht dieses Jahr. Das volle Spa-Programm für meine Punkte: Mein Urlaub beginnt heute.“
 
 **Panel 3 – Seitdem**
 - Bild: Anna im Nagelstudio; Kalender „alle 3 Wochen“.
 - Text: Anna geht seitdem alle drei Wochen ins Nagelstudio. Ihre Kundin hat einer Partnerin eine Stammkundin gebracht – und umgekehrt passiert dasselbe.
-- Sprechblase: Anna: „Hier bin ich jetzt fix.“
+- Sprechblase (Gedanke): Anna denkt: „Früher habe ich meine Nägel irgendwie zwischendurch gemacht. Jetzt sind diese drei Wochen meine kleine Pause – die lasse ich mir nicht mehr nehmen.“
 
 **Randnotiz: Darum wirkt es:** Kurz vor einem Ziel wählen Menschen eher das größere Paket. Und wer sich für fünf Termine festlegt, kommt fünfmal.
 
@@ -336,17 +337,17 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Panel 4 – Und umgekehrt**
 - Bild: Lisa im Nagelstudio mit Handy: Ihr Studio „Express-Facial 30 → Hydrafacial 60 Min. · 1.500 Punkte“.
 - Text: Lisa ist Stammkundin im Nagelstudio – eine Kosmetikerin hatte sie nie. In Lunora sieht sie Ihr Upgrade.
-- Sprechblase: Lisa: „60 Minuten Hydrafacial? Her damit.“
+- Sprechblase (Gedanke): Lisa denkt: „Seit Jahren creme ich irgendetwas drauf und hoffe das Beste. 60 Minuten Hydrafacial, einfach so dazu? Wenn nicht jetzt, wann dann?“
 
 **Panel 5 – Donnerstag, 17:00**
 - Bild: Lisa entspannt unter der LED-Lampe bei Ihnen.
 - Text: Lisa bucht ein Express-Facial und bekommt das ganze Hydrafacial. Danach kauft sie ein Serum um 65 €.
-- Sprechblase: Lisa: „So sah meine Haut noch nie aus.“
+- Sprechblase (Gedanke): Lisa denkt: „Ist das wirklich meine Haut? So frisch habe ich seit Jahren nicht ausgesehen. Das Serum nehme ich mit – dieses Gefühl will ich behalten.“
 
 **Panel 6 – Vier Wochen später**
 - Bild: Lisa wieder bei Ihnen, ohne Punkte; Kalender „jeden Monat“.
 - Text: Lisa bucht das Hydrafacial jetzt jeden Monat – zum vollen Preis. Aus einem Upgrade wurde eine Stammkundin.
-- Sprechblase: Lisa: „Wie immer, bitte.“
+- Sprechblase (Gedanke): Lisa denkt: „Meine Freundinnen fragen, was ich mache. Ich sage nur: Eine Stunde im Monat gehört mir. Und meine Haut dankt es mir.“
 
 **Randnotiz: Darum wirkt es:** Nach 60 Minuten wirken 30 zu wenig: Das Upgrade macht die große Behandlung zum neuen Standard.
 
@@ -372,7 +373,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
 
-**P.S.:** P.S. In [Bezirk] sind für [Kosmetik] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Kosmetik] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
+**P.S.:** P.S. Sie sind unsere erste Wahl für [Kosmetik] in [Bezirk]. Die Gründungskonditionen gelten nur für die ersten Partner – wer später dazukommt, bekommt sie nicht mehr.
 
 ---
 
@@ -386,7 +387,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Überschrift:** **Größere Blöcke, weniger Pausen – und neue Kundinnen, die bleiben.**
 
-**Unterzeile:** Mit Lunora bringt jede Stunde in Ihrem Studio Punkte und eine höhere Stufe. Einrichtung in 15 Minuten, ein Scan beim Blockkauf reicht – und Sie zahlen erst, wenn wir liefern.
+**Unterzeile:** Mit Lunora bringt jede Stunde in Ihrem Studio Punkte und eine höhere Stufe. Einrichtung in 15 Minuten, ein Scan beim Blockkauf reicht.
 
 **Unser Warum:** Wir glauben: Die besten Adressen sollten nicht mit Rabatten um Kundschaft kämpfen müssen. Wer Qualität liefert, verdient Stammgäste – keine Schnäppchenjäger. Darum gibt es Lunora: den Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs.
 
@@ -405,7 +406,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Privat-Korrektur, Grip-Socken – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
 5. **Ihre Stammkundinnen sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
-6. **Handverlesen – mit Plakette** – Höchstens 3 Studios pro Bezirk. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kundinnen: Hier sind Sie bei den Besten.
+6. **Handverlesen – mit Plakette** – Wir arbeiten nur mit ausgewählten Studios, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kundinnen: Hier sind Sie bei den Besten.
 
 **Tagline:** Curated with Intention
 
@@ -449,7 +450,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Kundinnen, die wirklich kommen.
 
 **Das Risiko liegt bei uns:**
-1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammkundinnen, bis wir Ihnen 10 neue Kundinnen gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+1. **0 % auf Ihre {st}** – Auf Ihre Stammkundinnen zahlen Sie keine Provision, bis wir Ihnen 10 neue Kundinnen gebracht haben.
 2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Kundinnen in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
@@ -464,7 +465,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Punkte dafür · sichtbar ab Stufe** – z. B. 500 Punkte · ab Sand
 3. **Mein Block zur nächsten Stufe** – z. B. 20er-Block
 
-**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
+**Ausgewählte Partner:** Wir arbeiten nur mit ausgewählten Partnern, die in unser Portfolio passen: Adressen, die sich unsere Mitglieder wünschen und die zu Lunora passen. Wer in der Gründungsphase dabei ist, behält seine Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
 
 ## Seite 3 – Comic, Teil 1
 
@@ -472,24 +473,24 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Figuren:** Lena, 29, Ihre Stammkundin · Sophie, 36, Stammkundin eines Massage-Studios  |  Ihr Reformer-Studio in Graz
 
-**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe. Die Gedanken der Kundin / des Kunden stehen in Denkblasen – ehrlich, persönlich, mit Gefühl.
 
 **Reihe 1:** **Ihre Stammkundin kauft größer – und entdeckt eine Partnerin**
 
 **Panel 1 – Pass voll**
 - Bild: Lena an Ihrer Rezeption; Handy: „10er-Block voll! Mit dem 20er erreichst du Marmor.“
 - Text: Lena trainiert seit einem Jahr bei Ihnen. Ihr 10er-Block ist voll. Lunora zeigt: Mit dem 20er erreicht sie Marmor. Sie kauft den 20er.
-- Sprechblase: Lena: „Dann gleich den 20er.“
+- Sprechblase (Gedanke): Lena denkt: „Zehn Stunden – ich habe wirklich durchgezogen! Ich bin richtig stolz. Mit dem 20er bin ich Marmor … jetzt höre ich sicher nicht auf.“
 
 **Panel 2 – Eine Woche später**
 - Bild: Lena greift sich nach dem Reformer an die Schulter; Handy: „Massage-Studio [X]: 30 → 60 Minuten · 800 Punkte“.
 - Text: Dreimal Reformer pro Woche – die Schultern sind verspannt. Mit ihren Punkten wird im Massage-Studio ums Eck aus 30 Minuten eine ganze Stunde.
-- Sprechblase: Lena: „Genau das brauche ich jetzt.“
+- Sprechblase (Gedanke): Lena denkt: „Meine Schultern brennen. Eine ganze Stunde Massage statt dreißig Minuten – für meine Punkte? Genau das habe ich mir verdient.“
 
 **Panel 3 – Seitdem**
 - Bild: Lena entspannt auf der Massageliege; Kalender „jeden Monat: Massage 60 Min.“.
 - Text: Nach einer Stunde will Lena nicht mehr zurück zu 30 Minuten. Sie bucht jetzt jeden Monat 60 – zum vollen Preis. Das Massage-Studio hat eine neue Stammkundin.
-- Sprechblase: Lena: „Pilates und Massage – mein Ritual.“
+- Sprechblase (Gedanke): Lena denkt: „Pilates macht mich stark, die Massage macht mich wieder weich. Nach dieser Stunde bin ich ein neuer Mensch. Auf beides verzichte ich nicht mehr.“
 
 **Randnotiz: Darum wirkt es:** Ein voller Pass ist ein Entscheidungsmoment. Genau dann zeigt Lunora, was der größere Block bringt: die nächste Stufe.
 
@@ -508,17 +509,17 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Panel 4 – Und umgekehrt**
 - Bild: Sophie auf der Massageliege, die Masseurin spricht mit ihr; Handy: Ihr Studio „Probestunde + 15 Min. Privat-Korrektur · 500 Punkte“.
 - Text: Sophie ist seit Jahren Stammkundin im Massage-Studio. Ihr Rücken braucht Kraft. In Lunora sieht sie Ihr Studio – mit Upgrade für ihre Punkte.
-- Sprechblase: Masseurin: „Pilates würde dir guttun.“
+- Sprechblase (Gedanke): Sophie denkt: „Meine Masseurin sagt seit Monaten, ich soll meinen Rücken stärken. Eine Probestunde mit Privat-Korrektur, einfach dazu … vielleicht ist das jetzt mein Zeichen.“
 
 **Panel 5 – Dienstag, 18:00**
 - Bild: Sophie auf dem Reformer, Ihre Trainerin korrigiert ihre Haltung.
 - Text: Probestunde mit 15 Minuten Privat-Korrektur. Sophie merkt sofort, was ihrem Rücken gefehlt hat.
-- Sprechblase: Sophie: „Warum habe ich das nicht früher gemacht?“
+- Sprechblase (Gedanke): Sophie denkt: „Fünfzehn Minuten – und sie sieht, was mir seit Jahren keiner gezeigt hat. Mein Rücken fühlt sich zum ersten Mal leicht an. Warum erst jetzt?“
 
 **Panel 6 – An der Rezeption**
 - Bild: Sophie kauft einen 10er-Block; im Hintergrund winkt Lena vom Reformer.
 - Text: Sophie kauft einen 10er-Block zum vollen Preis. Lena trainiert mehr, Sophie ist neu – ohne Rabatt und ohne Werbekosten.
-- Sprechblase: Sophie: „Den 10er, bitte.“
+- Sprechblase (Gedanke): Sophie denkt: „Dieses Gefühl gebe ich nicht mehr her. Den 10er nehme ich – das bin ich meinem Rücken schuldig.“
 
 **Randnotiz: Darum wirkt es:** Ein Angebot wirkt am stärksten, wenn es ein Problem löst, das man gerade spürt – und eine Empfehlung von der eigenen Masseurin wiegt mehr als jede Werbung.
 
@@ -544,7 +545,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
 
-**P.S.:** P.S. In [Bezirk] sind für [Pilates] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Pilates] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
+**P.S.:** P.S. Sie sind unsere erste Wahl für [Pilates] in [Bezirk]. Die Gründungskonditionen gelten nur für die ersten Partner – wer später dazukommt, bekommt sie nicht mehr.
 
 ---
 
@@ -577,7 +578,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 3. **Berufsrechtlich sauber** – Sachliches Profil statt Werbung. Feste Monatsgebühr statt Provision. Keine Werbung für verschreibungspflichtige Mittel.
 4. **Diskret statt öffentlich** – Ihr Profil sehen nur die Stufen, die Sie wählen. Keine Preise, keine Aktionen.
 5. **Kein Aufwand** – Profil und Fotos richten wir ein. Ihre Assistenz gibt freie Termine mit einem Klick frei.
-6. **Exklusiv** – Höchstens [2] Praxen pro Fachrichtung und Stadt. Die ersten behalten ihre Monatsgebühr für immer.
+6. **Ausgewählt** – Wir arbeiten nur mit Praxen, die zu unseren Mitgliedern und zu Lunora passen. Die ersten behalten ihre Monatsgebühr für immer.
 
 **Tagline:** Curated with Intention
 
@@ -629,7 +630,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Für wen sichtbar?** – z. B. nur Onyx und Noir
 3. **Upgrade im Kosmetik-Bereich** – z. B. Facial → Medical-Facial mit Hautanalyse
 
-**Gründungsplätze:** Höchstens [2] Praxen pro Fachrichtung und Stadt. Die ersten Praxen behalten ihre Monatsgebühr für immer und gestalten den Ärzte-Bereich mit. Der Stufen-Filter für Praxen startet [Monat Jahr].
+**Ausgewählte Partner:** Wir arbeiten nur mit ausgewählten Praxen, die zu unseren Mitgliedern und zu Lunora passen. Die ersten Praxen behalten ihre Monatsgebühr für immer und gestalten den Ärzte-Bereich mit. Der Stufen-Filter für Praxen startet [Monat Jahr].
 
 ## Seite 3 – Comic, Teil 1
 
@@ -637,24 +638,24 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Figuren:** Claudia, 45, Ihre Stammpatientin · Sophie, 38, Stammkundin eines Day-Spas, erreicht gerade Onyx  |  Ihre Privatpraxis mit Kosmetik-Team, Wien 1010
 
-**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe. Die Gedanken der Kundin / des Kunden stehen in Denkblasen – ehrlich, persönlich, mit Gefühl.
 
 **Reihe 1:** **Ihre Stammpatientin bucht mehr – im Kosmetik-Bereich**
 
 **Panel 1 – Nach der Kontrolle**
 - Bild: Claudia am Empfang der Praxis; Tablet: „Kosmetik-Team: Mit der 4er-Pflegekur erreichst du Onyx.“
 - Text: Claudia ist seit Jahren Ihre Patientin. Punkte gibt es bei Ihnen nur im Kosmetik-Bereich. Mit der 4er-Pflegekur erreicht sie Onyx – sie bucht die Kur.
-- Sprechblase: Claudia: „Dann mache ich die Kur bei Ihnen.“
+- Sprechblase (Gedanke): Claudia denkt: „Diesem Team vertraue ich seit Jahren meine Haut an. Warum soll ich für die Pflege woanders hingehen? Die Kur mache ich hier – und Onyx gibt es dazu.“
 
 **Panel 2 – Ein Monat später**
 - Bild: Claudia gestresst am Laptop; Handy: „Day-Spa [X]: Massage 30 → 60 Min. · 800 Punkte“.
 - Text: Stressige Wochen. Mit ihren Punkten wird im Day-Spa in der Nähe aus 30 Minuten Massage eine Stunde.
-- Sprechblase: Claudia: „Eine Stunde nur für mich.“
+- Sprechblase (Gedanke): Claudia denkt: „Diese Wochen haben mich aufgefressen. Eine ganze Stunde, in der niemand etwas von mir will … das habe ich mir mehr als verdient.“
 
 **Panel 3 – Seitdem**
 - Bild: Claudia mit Tee im Ruhebereich des Day-Spas; Kalender „jeden Monat“.
 - Text: Claudia geht jetzt jeden Monat ins Day-Spa. Ihre Patientin hat einem Partner eine Stammkundin gebracht – und umgekehrt passiert dasselbe.
-- Sprechblase: Claudia: „Mein Monats-Ritual.“
+- Sprechblase (Gedanke): Claudia denkt: „Früher hatte ich ein schlechtes Gewissen, wenn ich mir Zeit für mich nehme. Heute ist diese Stunde fix – und alle merken, wie viel ruhiger ich bin.“
 
 **Randnotiz: Darum wirkt es:** Kurz vor einem Ziel entscheiden sich Menschen eher für das größere Paket – hier ausschließlich bei nicht-ärztlichen Leistungen.
 
@@ -673,17 +674,17 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Panel 4 – Und umgekehrt**
 - Bild: Sophie im Day-Spa; Handy: „Willkommen bei Onyx – neu für dich: Kosmetik-Team der Privatpraxis [X], Facial 30 → Medical-Facial mit Hautanalyse 60 Min. · 1.500 Punkte“.
 - Text: Sophie, Stammkundin im Day-Spa, erreicht Onyx. Neu freigeschaltet: Ihre Praxis. Sie kennt Ihren Namen – einen Termin hat sie nie bekommen.
-- Sprechblase: Sophie: „Endlich komme ich da rein.“
+- Sprechblase (Gedanke): Sophie denkt: „Onyx! Und plötzlich steht da diese Praxis, von der alle reden. Nie habe ich dort einen Termin bekommen – und jetzt ist die Tür offen?“
 
 **Panel 5 – Donnerstag, 9:00**
 - Bild: Ihr Kosmetik-Team bei der Hautanalyse; Bildschirm: „Fr 10:00 – Erstberatung frei, nur Onyx“.
 - Text: Nach der Hautanalyse empfiehlt Ihr Team eine ärztliche Beratung. Am nächsten Tag ist eine Erstberatung frei geworden – nur für Onyx sichtbar. Sophie bucht.
-- Sprechblase: Sophie: „Morgen schon? Gern!“
+- Sprechblase (Gedanke): Sophie denkt: „Endlich schaut sich jemand meine Haut wirklich genau an. Und eine ärztliche Beratung schon morgen? Ich glaube, hier bin ich richtig.“
 
 **Panel 6 – Ab jetzt**
 - Bild: Ruhiges Beratungsgespräch mit der Ärztin; daneben Kalender mit Kosmetik-Terminen.
 - Text: Sophie zahlt die Erstberatung ganz normal – ohne Punkte, ohne Rabatt. Sie wird Ihre Patientin und kommt regelmäßig zu Ihrem Kosmetik-Team.
-- Sprechblase: Sophie: „Hier bin ich gut aufgehoben.“
+- Sprechblase (Gedanke): Sophie denkt: „So lange habe ich nach jemandem gesucht, dem ich wirklich vertraue. Jetzt habe ich meine Praxis gefunden – und hier bleibe ich.“
 
 **Randnotiz: Darum wirkt es:** Erst kennenlernen, dann vertrauen: Ein Facial ist ein leichter Einstieg. Und was man sich mit Onyx verdient hat, schätzt man mehr.
 
@@ -711,7 +712,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
 
-**P.S.:** P.S. In [Stadt] sind für [Fachrichtung] noch [X] von [2] Gründungsplätzen frei. Sind sie vergeben, ist [Fachrichtung] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
+**P.S.:** P.S. Sie sind unsere erste Wahl für [Fachrichtung] in [Stadt]. Die Gründungskonditionen gelten nur für die ersten Partner – wer später dazukommt, bekommt sie nicht mehr.
 
 ---
 
@@ -725,7 +726,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Überschrift:** **Stammgäste, die länger bleiben. Neue Gäste, die direkt buchen.**
 
-**Unterzeile:** Lunora bringt Ihnen Gäste, die das ganze Jahr bei Premium-Adressen Punkte sammeln. Einrichtung in 15 Minuten – und Sie zahlen erst, wenn wir liefern.
+**Unterzeile:** Lunora bringt Ihnen Gäste, die das ganze Jahr bei Premium-Adressen Punkte sammeln. Einrichtung in 15 Minuten, ein Scan an der Rezeption dauert 30 Sekunden.
 
 **Unser Warum:** Wir glauben: Die besten Adressen sollten nicht mit Rabatten um Kundschaft kämpfen müssen. Wer Qualität liefert, verdient Stammgäste – keine Schnäppchenjäger. Darum gibt es Lunora: den Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs.
 
@@ -744,7 +745,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Junior-Suite statt Classic, Late-Checkout – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
 5. **Ihre Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
-6. **Handverlesen – mit Plakette** – Höchstens 3 Hotels pro Bezirk. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Gäste: Hier sind Sie bei den Besten.
+6. **Handverlesen – mit Plakette** – Wir arbeiten nur mit ausgewählten Hotels, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Gäste: Hier sind Sie bei den Besten.
 
 **Tagline:** Curated with Intention
 
@@ -788,7 +789,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Gäste, die wirklich kommen.
 
 **Das Risiko liegt bei uns:**
-1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+1. **0 % auf Ihre {st}** – Auf Ihre Stammgäste zahlen Sie keine Provision, bis wir Ihnen 10 neue Gäste gebracht haben.
 2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Gäste in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
@@ -803,7 +804,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Punkte · Stufe · Zeitraum** – z. B. 2.500 Punkte · ab Marmor · Wochenenden außerhalb der Saison
 3. **Mein Extra zur nächsten Stufe** – z. B. Zusatznacht mit Spa-Zugang
 
-**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
+**Ausgewählte Partner:** Wir arbeiten nur mit ausgewählten Partnern, die in unser Portfolio passen: Adressen, die sich unsere Mitglieder wünschen und die zu Lunora passen. Wer in der Gründungsphase dabei ist, behält seine Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
 
 ## Seite 3 – Comic, Teil 1
 
@@ -811,24 +812,24 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Figuren:** Martina, 48, Ihr Stammgast (4× im Jahr geschäftlich) · Lena, 29, Pilates-Stammkundin aus Graz  |  Ihr Boutique-Hotel mit Spa, Wien 1010
 
-**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe. Die Gedanken der Kundin / des Kunden stehen in Denkblasen – ehrlich, persönlich, mit Gefühl.
 
 **Reihe 1:** **Ihr Stammgast bleibt länger – und entdeckt einen Partner**
 
 **Panel 1 – Buchung im Mai**
 - Bild: Martina bucht am Laptop; Hinweis: „Mit einer Nacht übers Wochenende erreichst du Onyx.“
 - Text: Martina kommt viermal im Jahr geschäftlich. Lunora zeigt: Mit einer Nacht übers Wochenende erreicht sie Onyx. Sie bleibt bis Samstag – ihr Mann kommt nach.
-- Sprechblase: Martina: „Dann bleiben wir übers Wochenende.“
+- Sprechblase (Gedanke): Martina denkt: „Immer nur Meetings und Hotelzimmer, nie die Stadt. Eine Nacht mehr, mein Mann kommt nach – und Onyx obendrauf? Diesmal gehört Wien auch uns.“
 
 **Panel 2 – Freitagnachmittag**
 - Bild: Martina im Zimmer, Abendkleid am Bügel; Handy: „Salon [X] ums Eck: Föhnen 30 → Hochsteckfrisur 60 Min. · 1.000 Punkte“.
 - Text: Am Abend ist ein Ball. Mit ihren Punkten wird im Salon zwei Straßen weiter aus Föhnen eine Hochsteckfrisur.
-- Sprechblase: Martina: „Perfekt für heute Abend.“
+- Sprechblase (Gedanke): Martina denkt: „Heute Abend Ball – und meine Haare sehen nach drei Tagen Meetings aus. Eine Hochsteckfrisur statt nur Föhnen: Heute Abend will ich strahlen.“
 
 **Panel 3 – Seitdem**
 - Bild: Martina im Salon; Kalender „bei jedem Wien-Besuch“.
 - Text: Martina geht bei jedem Wien-Aufenthalt in diesen Salon. Ihr Gast hat einem Partner eine Stammkundin gebracht – und umgekehrt passiert dasselbe.
-- Sprechblase: Martina: „Wien ohne meinen Salon? Nie wieder.“
+- Sprechblase (Gedanke): Martina denkt: „Früher war Wien für mich nur Arbeit. Jetzt freue ich mich schon im Zug auf meinen Salon. Das ist mein kleines Stück Wien.“
 
 **Randnotiz: Darum wirkt es:** Eine Nacht bis zur nächsten Stufe: Kurz vor einem Ziel verlängern Gäste gern – ganz ohne Rabatt.
 
@@ -847,17 +848,17 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Panel 4 – Und umgekehrt**
 - Bild: Lena in Graz nach dem Pilates; Handy: Ihr Hotel „Classic → Junior-Suite ab 2 Nächten · 2.500 Punkte · ab Marmor“.
 - Text: Lena sammelt in Graz bei Pilates, Kosmetik und Friseur. Ein Wien-Wochenende wollte sie ohnehin machen. Ihr Upgrade gibt den Ausschlag.
-- Sprechblase: Lena: „Junior-Suite? Das wird mein Hotel.“
+- Sprechblase (Gedanke): Lena denkt: „So lange wollte ich mir schon ein Wien-Wochenende gönnen. Und dann gleich die Junior-Suite? Jetzt weiß ich, wofür ich das ganze Jahr gesammelt habe.“
 
 **Panel 5 – Das Wochenende**
 - Bild: Lena in der Junior-Suite am Fenster mit Frühstück, Blick über die Dächer.
 - Text: Lena bucht direkt bei Ihnen zwei Nächte Classic – und wohnt in der Junior-Suite, die sonst leer geblieben wäre. Dazu Abendessen und Spa: 640 €.
-- Sprechblase: Lena: „So ein Wochenende hatte ich lange nicht.“
+- Sprechblase (Gedanke): Lena denkt: „Bademantel, Blick über die Dächer, niemand will etwas von mir. So ein Wochenende hatte ich seit Jahren nicht. Ich will gar nicht mehr heim.“
 
 **Panel 6 – Im Herbst**
 - Bild: Lena checkt wieder ein, mit einer Freundin; Schlüsselkarte „Junior-Suite“.
 - Text: Lena kommt wieder – direkt, ohne Punkte, und bucht gleich die Junior-Suite zum vollen Preis.
-- Sprechblase: Lena: „Die Suite wie letztes Mal, bitte.“
+- Sprechblase (Gedanke): Lena denkt: „Classic? Nie wieder. Ich weiß jetzt, wie sich die Suite anfühlt – und genau dieses Gefühl buche ich mir wieder.“
 
 **Randnotiz: Darum wirkt es:** Wer einmal Suite geschlafen hat, bucht nicht mehr Classic. Der Bonus verkauft die größere Kategorie für die Zukunft.
 
@@ -883,7 +884,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
 
-**P.S.:** P.S. In [Bezirk] sind für [Hotel] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Hotel] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
+**P.S.:** P.S. Sie sind unsere erste Wahl für [Hotel] in [Bezirk]. Die Gründungskonditionen gelten nur für die ersten Partner – wer später dazukommt, bekommt sie nicht mehr.
 
 ---
 
@@ -916,7 +917,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Suite statt Doppelzimmer, Spa-Ritual – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
 5. **Ihre Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
-6. **Handverlesen – mit Plakette** – Höchstens 3 Resorts pro Region. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Gäste: Hier sind Sie bei den Besten.
+6. **Handverlesen – mit Plakette** – Wir arbeiten nur mit ausgewählten Resorts, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Gäste: Hier sind Sie bei den Besten.
 
 **Tagline:** Curated with Intention
 
@@ -960,7 +961,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Gäste, die wirklich kommen.
 
 **Das Risiko liegt bei uns:**
-1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+1. **0 % auf Ihre {st}** – Auf Ihre Stammgäste zahlen Sie keine Provision, bis wir Ihnen 10 neue Gäste gebracht haben.
 2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Gäste in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
@@ -975,7 +976,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Kontingent · Stufe · Zeitraum** – z. B. 12 Zimmer · nur Marmor & Onyx · November So–Do
 3. **Mein Extra zur nächsten Stufe** – z. B. 2 Zusatznächte mit Spa-Ritual
 
-**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Region. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
+**Ausgewählte Partner:** Wir arbeiten nur mit ausgewählten Partnern, die in unser Portfolio passen: Adressen, die sich unsere Mitglieder wünschen und die zu Lunora passen. Wer in der Gründungsphase dabei ist, behält seine Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
 
 ## Seite 3 – Comic, Teil 1
 
@@ -983,24 +984,24 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Figuren:** Familie Huber, Ihre Stammgäste jeden Sommer · Clara, 41, aus Wien, Stufe Onyx  |  Ihr Spa-Resort in Tirol
 
-**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe. Die Gedanken der Kundin / des Kunden stehen in Denkblasen – ehrlich, persönlich, mit Gefühl.
 
 **Reihe 1:** **Ihre Stammgäste bleiben länger – und entdecken einen Partner**
 
 **Panel 1 – Buchung im März**
 - Bild: Katrin Huber am Küchentisch; Hinweis: „Mit 7 statt 5 Nächten erreicht ihr Onyx.“
 - Text: Die Hubers kommen seit Jahren jeden Sommer. Lunora zeigt: Mit sieben statt fünf Nächten erreichen sie Onyx. Sie buchen die ganze Woche.
-- Sprechblase: Katrin: „Dann gleich die ganze Woche.“
+- Sprechblase (Gedanke): Katrin denkt: „Jedes Jahr sind fünf Nächte zu kurz – am vierten Tag kommen wir gerade erst an. Zwei Nächte mehr und Onyx? Diesmal bleiben wir, bis wir wirklich erholt sind.“
 
 **Panel 2 – Zurück in Wien**
 - Bild: Katrin müde im Büro; Handy: „Day-Spa [X] in Wien: Massage 30 → 60 Min. · 800 Punkte“.
 - Text: Der Alltag ist zurück. Mit ihren Punkten bekommt Katrin in einem Day-Spa in Wien eine Stunde Massage statt einer halben.
-- Sprechblase: Katrin: „Ein Stück Urlaub mitten in Wien.“
+- Sprechblase (Gedanke): Katrin denkt: „Zwei Tage zurück, und der Stress ist schon wieder da. Eine ganze Stunde Massage – für einen Moment ist es wieder wie im Urlaub.“
 
 **Panel 3 – Seitdem**
 - Bild: Katrin im Ruhebereich des Day-Spas; Kalender „jeden Monat“.
 - Text: Katrin geht jetzt jeden Monat dorthin. Ihre Gäste bringen Partnern in der Stadt Stammkundinnen – und deren Mitglieder kommen zu Ihnen.
-- Sprechblase: Katrin: „So halte ich bis zum Sommer durch.“
+- Sprechblase (Gedanke): Katrin denkt: „Einmal im Monat ein Stück Urlaub mitten in der Stadt. So halte ich durch, bis wir im Sommer wieder dort sind.“
 
 **Randnotiz: Darum wirkt es:** Zwei Nächte bis Onyx: Gäste, die ohnehin kommen, bleiben gern länger, wenn ein Ziel in Reichweite ist.
 
@@ -1019,17 +1020,17 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Panel 4 – Und umgekehrt**
 - Bild: Clara in Wien mit Handy: Ihr Resort „November: Doppelzimmer → Suite ab 3 Nächten · 4.000 Punkte · nur Marmor & Onyx · noch 3 von 12“.
 - Text: Clara sammelt in Wien bei Friseur, Kosmetik und Pilates – seit Monaten spart sie auf etwas Großes. Jetzt sieht sie Ihr Angebot.
-- Sprechblase: Clara: „Markus! Schau mal!“
+- Sprechblase (Gedanke): Clara denkt: „Seit Monaten sammle ich für etwas Großes. Und jetzt das: Suite, Abendessen, Spa – für uns zwei. Markus wird Augen machen.“
 
 **Panel 5 – November**
 - Bild: Clara und Markus in der Suite am Panoramafenster, Nebel über dem Tal.
 - Text: Vier Nächte, Sonntag bis Donnerstag, gebucht als Doppelzimmer – gewohnt in der Suite. Dazu Abendessen, Wein und Behandlungen.
-- Sprechblase: Markus: „Warum waren wir nie im November hier?“
+- Sprechblase (Gedanke): Clara denkt: „So entspannt habe ich Markus seit Wochen nicht lachen gehört. Warum fahren wir eigentlich nur im Sommer weg? Der November kann so schön sein.“
 
 **Panel 6 – Check-out**
 - Bild: Rezeption, Clara unterschreibt; Kalenderblatt „Februar – Suite“.
 - Text: Beim Check-out buchen die beiden eine Woche im Februar – direkt, ohne Punkte, und gleich wieder die Suite.
-- Sprechblase: Clara: „Die Suite für die Skiwoche, bitte.“
+- Sprechblase (Gedanke): Clara denkt: „Ich will nicht, dass dieses Gefühl endet. Wenn wir jetzt buchen, haben wir den ganzen Winter etwas, worauf wir uns freuen.“
 
 **Randnotiz: Darum wirkt es:** „Noch 3 von 12 Zimmern“ ist echte Knappheit – und nach vier Nächten Suite bucht man keine Standard-Kategorie mehr.
 
@@ -1055,7 +1056,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
 
-**P.S.:** P.S. In [Region] sind für [Resort] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Resort] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
+**P.S.:** P.S. Sie sind unsere erste Wahl für [Resort] in [Region]. Die Gründungskonditionen gelten nur für die ersten Partner – wer später dazukommt, bekommt sie nicht mehr.
 
 ---
 
@@ -1088,7 +1089,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 3. **Bonus statt Rabatt** – Seezimmer, Spa-Abend, Late-Checkout statt Nachlass. Ihr Kurpreis bleibt. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Nur Onyx und Noir** – Ihr Profil ist für alle anderen unsichtbar. Keine Masse, keine Preisvergleiche.
 5. **Ärztliches bleibt unberührt** – Auf ärztliche Leistungen: keine Provision, keine Punkte, keine Rabatte.
-6. **Handverlesen** – In der Gründungsphase nur eine Handvoll Häuser in ganz Österreich.
+6. **Handverlesen** – Wir arbeiten nur mit ausgewählten Häusern, die zu unseren Mitgliedern und zu Lunora passen.
 
 **Tagline:** Curated with Intention
 
@@ -1131,7 +1132,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Gäste, die wirklich kommen.
 
 **Das Risiko liegt bei uns:**
-1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+1. **0 % auf Ihre {st}** – Auf Ihre Stammgäste zahlen Sie keine Provision, bis wir Ihnen 10 neue Gäste gebracht haben.
 2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Gäste in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
@@ -1146,7 +1147,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Kontingent · Stufe** – z. B. 2 Plätze pro Monat · nur Onyx und Noir
 3. **Mein Bonus für Verlängerer** – z. B. Private-Spa-Abend ab 10 Nächten
 
-**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Region. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
+**Ausgewählte Partner:** Wir arbeiten nur mit ausgewählten Partnern, die in unser Portfolio passen: Adressen, die sich unsere Mitglieder wünschen und die zu Lunora passen. Wer in der Gründungsphase dabei ist, behält seine Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
 
 ## Seite 3 – Comic, Teil 1
 
@@ -1154,24 +1155,24 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Figuren:** Thomas, 52, Ihr Stammgast (Noir) · Sarah, 44, Unternehmerin, Stufe Onyx  |  Ihr Medical Retreat in Kärnten
 
-**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe. Die Gedanken der Kundin / des Kunden stehen in Denkblasen – ehrlich, persönlich, mit Gefühl.
 
 **Reihe 1:** **Ihr Stammgast bleibt länger – und entdeckt einen Partner**
 
 **Panel 1 – Jänner**
 - Bild: Thomas tippt auf seinem Handy; WhatsApp mit der Noir-Concierge.
 - Text: Thomas kommt jeden März für sieben Nächte. Die Concierge schlägt zehn vor – mit Private-Spa-Abend als Bonus. Er verlängert, seine Frau kommt mit.
-- Sprechblase: Concierge: „Diesmal 10 Nächte – mit Spa-Abend für euch beide?“
+- Sprechblase (Gedanke): Thomas denkt: „Am siebten Tag fühle ich mich jedes Mal erst richtig erholt – und dann muss ich heim. Zehn Nächte, mit Spa-Abend für uns beide … diesmal nehme ich mir die Zeit.“
 
 **Panel 2 – Zurück in Wien**
 - Bild: Thomas im Büro; Handy: „Pilates-Studio [X]: Probestunde → Privat-Session 60 Min. · 1.000 Punkte“.
 - Text: Zurück im Alltag will Thomas dranbleiben. Mit seinen Punkten wird im Pilates-Studio in seiner Nähe aus der Probestunde eine Privat-Session.
-- Sprechblase: Thomas: „Dranbleiben – genau das.“
+- Sprechblase (Gedanke): Thomas denkt: „Zwei Wochen zurück, und schon schleicht sich der alte Trott ein. Diesmal nicht. Was ich am See gelernt habe, will ich behalten.“
 
 **Panel 3 – Seitdem**
 - Bild: Thomas beim Privat-Training; Kalender „jeden Dienstag“.
 - Text: Thomas trainiert jetzt jede Woche dort. Ihr Gast hat einem Partner einen Stammkunden gebracht – und Ihr Programm wirkt länger nach.
-- Sprechblase: Thomas: „Bis März halte ich das Niveau.“
+- Sprechblase (Gedanke): Thomas denkt: „So stark habe ich mich seit Jahren nicht gefühlt. Und wenn ich im März wiederkomme, fange ich nicht bei null an.“
 
 **Randnotiz: Darum wirkt es:** Eine Empfehlung von jemandem, der einen kennt, wirkt stärker als jede Anzeige – auch bei der Verlängerung.
 
@@ -1190,17 +1191,17 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Panel 4 – Und umgekehrt**
 - Bild: Sarah nach dem Pilates in Wien; Handy: Ihr Haus „Kurzauszeit 3 Nächte: Upgrade ins Seezimmer + Spa-Abend · 5.000 Punkte · nur Onyx & Noir“.
 - Text: Sarah sammelt bei Pilates, Kosmetik und Friseur – eine Kur hat sie nie gemacht. Ihr Angebot macht den Einstieg leicht.
-- Sprechblase: Sarah: „Drei Nächte am See? Das schaffe ich.“
+- Sprechblase (Gedanke): Sarah denkt: „Eine Kur war für mich immer etwas für später, irgendwann. Drei Nächte am See … die kann ich mir wirklich nehmen. Vielleicht brauche ich genau das.“
 
 **Panel 5 – April**
 - Bild: Sarah im Seezimmer am Fenster, Morgennebel über dem See.
 - Text: Drei Nächte zum Kennenlernen – gebucht als Standardzimmer, gewohnt im Seezimmer, mit Private-Spa-Abend.
-- Sprechblase: Sarah: „So erholt war ich seit Jahren nicht.“
+- Sprechblase (Gedanke): Sarah denkt: „Drei Nächte durchgeschlafen. Ich wusste gar nicht mehr, wie sich das anfühlt. Warum habe ich mir das so lange nicht erlaubt?“
 
 **Panel 6 – Beim Check-out**
 - Bild: Sarah an der Rezeption; Kalender „Oktober – 7 Nächte, Seezimmer“.
 - Text: Sarah bucht für den Herbst das volle Programm mit sieben Nächten – direkt, ohne Punkte, im Seezimmer.
-- Sprechblase: Sarah: „Im Herbst die ganze Woche.“
+- Sprechblase (Gedanke): Sarah denkt: „Drei Nächte haben mir gezeigt, was möglich ist. Im Herbst schenke ich mir die ganze Woche – das bin ich mir wert.“
 
 **Randnotiz: Darum wirkt es:** Drei Nächte sind leichter zu entscheiden als eine ganze Kur. Wer den ersten Schritt macht, macht auch den zweiten.
 
@@ -1228,7 +1229,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
 
-**P.S.:** P.S. In [Region] sind für [Retreat] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Retreat] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
+**P.S.:** P.S. Sie sind unsere erste Wahl für [Retreat] in [Region]. Die Gründungskonditionen gelten nur für die ersten Partner – wer später dazukommt, bekommt sie nicht mehr.
 
 ---
 
@@ -1242,7 +1243,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Überschrift:** **Volle Wochentage. Zehnerkarten statt Einzeltickets. Ihr Preis bleibt.**
 
-**Unterzeile:** Lunora füllt Ihre ruhigen Zeiten mit Gästen, die regelmäßig in Wellness investieren. Einrichtung in 15 Minuten, ein Scan dauert 30 Sekunden – und Sie zahlen erst, wenn wir liefern.
+**Unterzeile:** Lunora füllt Ihre ruhigen Zeiten mit Gästen, die regelmäßig in Wellness investieren. Einrichtung in 15 Minuten, ein Scan dauert 30 Sekunden.
 
 **Unser Warum:** Wir glauben: Die besten Adressen sollten nicht mit Rabatten um Kundschaft kämpfen müssen. Wer Qualität liefert, verdient Stammgäste – keine Schnäppchenjäger. Darum gibt es Lunora: den Club der besten Beauty-, Wellness- und Gesundheitsadressen Österreichs.
 
@@ -1261,7 +1262,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Massage 60 statt 30 Minuten, Peeling-Ritual – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
 5. **Ihre Stammgäste sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
-6. **Handverlesen – mit Plakette** – Höchstens 3 Day-Spas pro Bezirk. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Gäste: Hier sind Sie bei den Besten.
+6. **Handverlesen – mit Plakette** – Wir arbeiten nur mit ausgewählten Day-Spas, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Gäste: Hier sind Sie bei den Besten.
 
 **Tagline:** Curated with Intention
 
@@ -1305,7 +1306,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Gäste, die wirklich kommen.
 
 **Das Risiko liegt bei uns:**
-1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammgäste, bis wir Ihnen 10 neue Gäste gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+1. **0 % auf Ihre {st}** – Auf Ihre Stammgäste zahlen Sie keine Provision, bis wir Ihnen 10 neue Gäste gebracht haben.
 2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Gäste in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
@@ -1320,7 +1321,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Punkte dafür · sichtbar ab Stufe** – z. B. 800 Punkte · ab Sand
 3. **Meine Karte zur nächsten Stufe** – z. B. 10er-Karte
 
-**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Bezirk. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
+**Ausgewählte Partner:** Wir arbeiten nur mit ausgewählten Partnern, die in unser Portfolio passen: Adressen, die sich unsere Mitglieder wünschen und die zu Lunora passen. Wer in der Gründungsphase dabei ist, behält seine Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
 
 ## Seite 3 – Comic, Teil 1
 
@@ -1328,24 +1329,24 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Figuren:** Marie, 33, Ihre Stammkundin · Lena, 29, Pilates-Stammkundin  |  Ihr Day-Spa in Graz
 
-**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe. Die Gedanken der Kundin / des Kunden stehen in Denkblasen – ehrlich, persönlich, mit Gefühl.
 
 **Reihe 1:** **Ihre Stammkundin kauft mehr – und entdeckt eine Partnerin**
 
 **Panel 1 – Samstag**
 - Bild: Marie an Ihrer Rezeption; Tablet: „Mit der 10er-Karte erreichst du heute Marmor.“
 - Text: Marie kommt jeden Monat. Lunora zeigt: Mit der 10er-Karte statt des Einzeltickets erreicht sie Marmor. Sie kauft die Karte – und kommt jetzt öfter, auch unter der Woche.
-- Sprechblase: Marie: „Dann die 10er-Karte.“
+- Sprechblase (Gedanke): Marie denkt: „Ich komme sowieso jeden Monat – warum zahle ich jedes Mal einzeln? Mit der 10er-Karte bin ich Marmor. Mein Spa-Tag ist mir das wert.“
 
 **Panel 2 – Vor dem Geburtstag**
 - Bild: Marie vor dem Spiegel; Handy: „Kosmetikstudio [X]: Express-Facial 30 → Hydrafacial 60 Min. · 1.500 Punkte“.
 - Text: Ihr Geburtstag steht an. Mit ihren Punkten wird im Kosmetikstudio in der Nähe aus dem Express-Facial ein ganzes Hydrafacial.
-- Sprechblase: Marie: „Das schenke ich mir selbst.“
+- Sprechblase (Gedanke): Marie denkt: „Dieses Jahr feiere ich nicht nur die anderen, sondern auch mich. Ein ganzes Facial statt Express – mein Geschenk an mich.“
 
 **Panel 3 – Seitdem**
 - Bild: Marie im Kosmetikstudio; Kalender „jeden Monat“.
 - Text: Marie geht jetzt jeden Monat dorthin. Ihre Stammkundin hat einer Partnerin eine Stammkundin gebracht – und umgekehrt passiert dasselbe.
-- Sprechblase: Marie: „Spa und Facial – mein Monat ist komplett.“
+- Sprechblase (Gedanke): Marie denkt: „Spa, Facial, ein bisschen Zeit nur für mich. Nie hätte ich gedacht, dass mir das so viel Ruhe gibt. Jetzt ist mein Monat komplett.“
 
 **Randnotiz: Darum wirkt es:** Mit der Zehnerkarte erreicht Marie sofort Marmor – kurz vor dem Ziel wählen Menschen eher das größere Paket.
 
@@ -1364,17 +1365,17 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Panel 4 – Und umgekehrt**
 - Bild: Lena nach dem Reformer, Hand an der Schulter; Handy: Ihr Spa „Ticket + Massage 30 → 60 Min., Di–Do · 800 Punkte“.
 - Text: Lena trainiert dreimal pro Woche Pilates, die Schultern sind verspannt. In Lunora sieht sie Ihr Angebot – genau für Ihre ruhigen Tage.
-- Sprechblase: Lena: „Genau das brauche ich.“
+- Sprechblase (Gedanke): Lena denkt: „Dreimal Reformer die Woche – ich bin stärker als je zuvor, aber mein Nacken ist hart wie Stein. Eine ganze Stunde Massage? Genau das brauche ich.“
 
 **Panel 5 – Mittwoch, 11:00**
 - Bild: Lena auf der Massageliege in Ihrem Spa, danach mit Tee im Ruhebereich.
 - Text: Ticket zum vollen Preis, 30 Minuten Massage gebucht, 60 bekommen – an einem Vormittag, an dem Ihr Spa sonst halb leer ist.
-- Sprechblase: Lena: „Warum war ich nie unter der Woche hier?“
+- Sprechblase (Gedanke): Lena denkt: „Das Becken fast für mich allein, eine ganze Stunde Massage, kein Gedränge. Warum war ich nie unter der Woche hier?“
 
 **Panel 6 – Ab jetzt**
 - Bild: Lena kauft an Ihrer Rezeption eine 10er-Karte und bucht „Massage 60 Min.“.
 - Text: Lena kommt jetzt alle zwei Wochen mittwochs – mit 60 Minuten Massage, zum vollen Preis.
-- Sprechblase: Lena: „Mittwoch ist jetzt mein Spa-Tag.“
+- Sprechblase (Gedanke): Lena denkt: „Der Mittwochvormittag gehört jetzt mir. Danach bin ich ein anderer Mensch – im Training und im Büro.“
 
 **Randnotiz: Darum wirkt es:** Verspannt nach dem Training – und genau dann ein Massage-Upgrade an Ihrem ruhigsten Tag. Nach 60 Minuten bucht man keine 30 mehr.
 
@@ -1400,7 +1401,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
 
-**P.S.:** P.S. In [Bezirk] sind für [Day-Spa] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Day-Spa] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
+**P.S.:** P.S. Sie sind unsere erste Wahl für [Day-Spa] in [Bezirk]. Die Gründungskonditionen gelten nur für die ersten Partner – wer später dazukommt, bekommt sie nicht mehr.
 
 ---
 
@@ -1433,7 +1434,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 3. **Bonus statt Rabatt** – Ihr Preis bleibt Ihr Preis. Sie bestimmen das Upgrade – Kellerführung statt Standard-Verkostung, Magnum ab 12 Flaschen – und wie viele Punkte es kostet. Eingelöste Punkte schreibt Lunora Ihnen gut.
 4. **Ein Treueprogramm mit Studienbeleg** – Jedes Mitglied startet mit 200 Punkten Vorsprung. In einer Studie lösten Kund:innen mit Vorsprung ihre Treuekarte fast doppelt so oft ein: 34 % statt 19 %. Und je näher die Belohnung, desto öfter kommen sie.
 5. **Ihre Stammkunden sind geschützt** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.
-6. **Handverlesen – mit Plakette** – Höchstens 3 Weingüter pro Region. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kunden: Hier sind Sie bei den Besten.
+6. **Handverlesen – mit Plakette** – Wir arbeiten nur mit ausgewählten Weingüter, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren Kunden: Hier sind Sie bei den Besten.
 
 **Tagline:** Curated with Intention
 
@@ -1477,7 +1478,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Ihr Preis:** Ihr Preis als Gründungspartner: 0 € – Sie zahlen nur Provision auf neue Kunden, die wirklich kommen.
 
 **Das Risiko liegt bei uns:**
-1. **Erst liefern, dann kassieren** – 0 % auf Ihre Stammkunden, bis wir Ihnen 10 neue Kunden gebracht haben. Ohne Ergebnis zahlen Sie nichts.
+1. **0 % auf Ihre {st}** – Auf Ihre Stammkunden zahlen Sie keine Provision, bis wir Ihnen 10 neue Kunden gebracht haben.
 2. **Bestandskunden-Schutz** – Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.
 3. **Gäste-Garantie (optional)** – Mit dem Marketing-Pool (350 €/Monat): [10] neue Kunden in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.
 
@@ -1492,7 +1493,7 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 2. **Punkte · Tage** – z. B. 1.200 Punkte · nur Mo–Do
 3. **Mein Bonus zur nächsten Stufe** – z. B. Magnum ab 12 Flaschen
 
-**Gründungsplätze:** 25 Gründungspartner je Stadt, höchstens 3 pro Bereich und Region. Gründungspartner behalten ihre Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
+**Ausgewählte Partner:** Wir arbeiten nur mit ausgewählten Partnern, die in unser Portfolio passen: Adressen, die sich unsere Mitglieder wünschen und die zu Lunora passen. Wer in der Gründungsphase dabei ist, behält seine Konditionen für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].
 
 ## Seite 3 – Comic, Teil 1
 
@@ -1500,24 +1501,24 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Figuren:** Herr Berger, 58, Ihr Stammkunde · Eva, 45, und Paul aus Graz, Stufe Marmor  |  Ihr Weingut in der Südsteiermark
 
-**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe.
+**Stil:** Comic in feiner Linienzeichnung (wie die Lunora-Skizze „Curated with Intention“), viel Weißraum, Handy-Screens im Lunora-Design, eine Akzentfarbe. Die Gedanken der Kundin / des Kunden stehen in Denkblasen – ehrlich, persönlich, mit Gefühl.
 
 **Reihe 1:** **Ihr Stammkunde kauft mehr – und entdeckt einen Partner**
 
 **Panel 1 – Frühjahrsbestellung**
 - Bild: Herr Berger am Ab-Hof-Verkauf; Tablet: „Mit 12 statt 6 Flaschen: Marmor + Magnum gratis.“
 - Text: Herr Berger kauft seit Jahren zweimal im Jahr sechs Flaschen. Mit zwölf erreicht er Marmor und bekommt Ihre Magnum dazu. Er nimmt zwölf – und Ihre Frühjahrsedition.
-- Sprechblase: Herr Berger: „Dann gleich die ganze Kiste.“
+- Sprechblase (Gedanke): Herr Berger denkt: „Die sechs Flaschen sind sowieso immer zu schnell weg. Eine ganze Kiste, Marmor und die Magnum dazu? Dann reicht es endlich bis zum Herbst.“
 
 **Panel 2 – Im Sommer**
 - Bild: Die Bergers mit Handy: „Weingartenhotel [X]: Upgrade ins Zimmer mit Weinbergblick · 2.000 Punkte“.
 - Text: Zum Hochzeitstag lösen die Bergers ihre Punkte im Weingartenhotel nebenan ein – Upgrade ins Zimmer mit Weinbergblick.
-- Sprechblase: Frau Berger: „Endlich übernachten statt heimfahren.“
+- Sprechblase (Gedanke): Frau Berger denkt: „Jedes Jahr fahren wir nach dem Essen heim, und einer darf nichts trinken. Heuer bleiben wir – mit Blick auf die Weinberge. Das wollte ich so lange.“
 
 **Panel 3 – Seitdem**
 - Bild: Die Bergers auf der Hotelterrasse; Kalender „jeden Herbst“.
 - Text: Die Bergers kommen jetzt jeden Herbst ins Hotel. Ihr Stammkunde hat einem Partner Stammgäste gebracht – und dessen Gäste kommen zu Ihnen.
-- Sprechblase: Herr Berger: „Lese-Wochenende – fix im Kalender.“
+- Sprechblase (Gedanke): Herr Berger denkt: „Das Lese-Wochenende ist jetzt unser Ritual. Meine Frau freut sich das ganze Jahr darauf. Und ganz ehrlich: ich auch.“
 
 **Randnotiz: Darum wirkt es:** Zwölf Flaschen bringen Marmor und eine Magnum – ein guter Grund für die ganze Kiste statt der halben.
 
@@ -1536,17 +1537,17 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 **Panel 4 – Und umgekehrt**
 - Bild: Eva in Graz am Küchentisch; Handy: Ihr Weingut „Verkostung 3 Weine → Kellerführung + 6 Lagenweine, Mo–Do · 1.200 Punkte“.
 - Text: Eva sammelt in Graz bei Friseur, Kosmetik und Therme. Für den Hochzeitstag sucht sie etwas Besonderes – und findet Ihr Angebot.
-- Sprechblase: Eva: „Paul, wir fahren in die Südsteiermark.“
+- Sprechblase (Gedanke): Eva denkt: „Letztes Jahr hat Paul alles organisiert. Diesmal überrasche ich ihn: ein Tag beim Winzer in der Südsteiermark, nur für uns. Er wird es lieben.“
 
 **Panel 5 – Donnerstag, 16:00**
 - Bild: Sie führen Eva und Paul durch den Keller, Fässer, warmes Licht.
 - Text: Gebucht war die kleine Verkostung, bekommen haben sie die Kellerführung mit Ihnen persönlich. Danach kaufen sie 18 Flaschen um 420 €.
-- Sprechblase: Winzer: „Diese Lage hat mein Großvater gepflanzt.“
+- Sprechblase (Gedanke): Eva denkt: „Er erzählt von seinem Großvater, und Paul hört zu wie ein kleiner Bub. Diese Weine haben eine Geschichte – die nehmen wir mit nach Hause.“
 
 **Panel 6 – Ab jetzt**
 - Bild: Paul am Handy, Weihnachtsdeko im Hintergrund; Bestätigung „Weinabo · 4× im Jahr“.
 - Text: Eva und Paul abonnieren Ihr Weinpaket – viermal im Jahr, zum vollen Preis. Aus einem Ausflug wurden Stammkunden.
-- Sprechblase: Paul: „Die Lagenweine nehmen wir jetzt immer.“
+- Sprechblase (Gedanke): Paul denkt: „Jedes Mal, wenn ein Paket kommt, sitzen wir wieder in diesem Keller. Die Lagenweine nehmen wir jetzt immer.“
 
 **Randnotiz: Darum wirkt es:** Wer eine persönliche Kellerführung geschenkt bekommt, kauft nicht zwei Flaschen, sondern achtzehn.
 
@@ -1572,4 +1573,4 @@ Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschr
 
 **Kontakt:** [Name] · [Telefon] · [E-Mail] · [Website]
 
-**P.S.:** P.S. In [Region] sind für [Weingut] noch [X] von 3 Gründungsplätzen frei. Sind sie vergeben, ist [Weingut] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.
+**P.S.:** P.S. Sie sind unsere erste Wahl für [Weingut] in [Region]. Die Gründungskonditionen gelten nur für die ersten Partner – wer später dazukommt, bekommt sie nicht mehr.

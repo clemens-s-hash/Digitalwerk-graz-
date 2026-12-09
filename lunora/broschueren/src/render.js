@@ -17,7 +17,7 @@ const path = require('path');
       path: path.join(root, name), preferCSSPageSize: true, printBackground: true, tagged: true,
       displayHeaderFooter: true, headerTemplate: '<div></div>',
       footerTemplate: `<div style="font:7px Inter,sans-serif;color:#9a9187;width:100%;padding:0 16mm;display:flex;justify-content:space-between">` +
-        `<span>${title} · Entwurf v2</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`,
+        `<span>${title} · Entwurf v3</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`,
     });
     console.log(name);
   }

@@ -1,4 +1,4 @@
-# Lunora – Broschüren-Texte je Nische (Entwurf v2, 8. Dezember 2026)
+# Lunora – Broschüren-Texte je Nische (Entwurf v3, 9. Dezember 2026)
 #
 # Überzeugungs-Architektur (je Broschüre 4 Seiten):
 #   S. 1  Persönliche Einladung (Cialdini: Pre-Suasion, Sympathie, Unity) → Warum (Sinek)
@@ -6,14 +6,14 @@
 #         → 6 Gründe mit Belegen (Autorität, Studien)
 #   S. 2  Plan in 3 Schritten (StoryBrand, Fogg: Einfachheit) → Konditionen (Ariely: 0 €)
 #         → Gründungspaket mit Wert (Hormozi: Value Stack, Anker) → Risiko liegt bei uns
-#         (Hormozi: Garantien) → Bonus statt Rabatt → echte Knappheit (Cialdini, Greene)
+#         (Hormozi: Garantien) → Bonus statt Rabatt → Auswahl: nur ausgewählte Partner (Cialdini, Greene)
 #   S. 3  Fallbeispiel als Comic: Upselling der Stammkundin + neue Kundin über Punkte
 #   S. 4  Ergebnis in Euro → vorweggenommene Einwände (Voss: Accusation Audit)
 #         → eigenes Angebot ausfüllen (IKEA-Effekt, Commitment) → Abschluss mit No-Frage (Voss),
 #         Geschenk vorab (Reziprozität), „Sie entscheiden“ (But-you-are-free) → P.S. Knappheit
 #
 # [Eckige Klammern] = Platzhalter: vor dem Einsatz mit echten Werten füllen.
-# Knappheit, Partnernamen und Wert-Angaben nur verwenden, wenn sie stimmen (UWG).
+# Partnernamen und Wert-Angaben nur verwenden, wenn sie stimmen (UWG).
 
 W_STUDIO = dict(k='Kundinnen', k1='Kundin', st='Stammkundinnen', neu='neue Kundinnen')
 W_GAST = dict(k='Gäste', k1='Gast', st='Stammgäste', neu='neue Gäste')
@@ -110,7 +110,7 @@ STACK_SUMME_ARZT = ('Gesamtwert', '[2.140] €')
 STACK_PREIS_ARZT = 'Ihr Preis: nur die feste Monatsgebühr von [ ] € – keine Provision, monatlich kündbar.'
 
 GARANTIEN = [
-    ('Erst liefern, dann kassieren', '0 % auf Ihre {st}, bis wir Ihnen 10 {neu} gebracht haben. Ohne Ergebnis zahlen Sie nichts.'),
+    ('0 % auf Ihre {st}', 'Auf Ihre {st} zahlen Sie keine Provision, bis wir Ihnen 10 {neu} gebracht haben.'),
     ('Bestandskunden-Schutz', 'Wer schon vor Lunora bei Ihnen war, kostet nie 12 %. 90 Tage lang gibt es zusätzlich den Knopf „Kenne ich schon“.'),
     ('Gäste-Garantie (optional)', 'Mit dem Marketing-Pool (350 €/Monat): [10] {neu} in 60 Tagen – sonst ist der nächste Monat gratis und wir arbeiten weiter.'),
 ]
@@ -124,9 +124,10 @@ BONUS_NOTIZ = ('Was es als Bonus gibt und wie viele Punkte dafür nötig sind, l
                'wir empfehlen den Bonus: Studien zeigen, dass „gratis“ stärker wirkt als ein gleich großer Preisnachlass, '
                'und Ihr Preis bleibt im Kopf.')
 
-GRUENDUNG = ('25 Gründungspartner je Stadt, höchstens 3 pro Bereich und {gebiet}. Gründungspartner behalten ihre Konditionen '
-             'für immer. Bereits dabei in [Stadt]: [nur echte Partner nennen].')
-GRUENDUNG_ARZT = ('Höchstens [2] Praxen pro Fachrichtung und Stadt. Die ersten Praxen behalten ihre Monatsgebühr für immer '
+GRUENDUNG = ('Wir arbeiten nur mit ausgewählten Partnern, die in unser Portfolio passen: Adressen, die sich unsere Mitglieder '
+             'wünschen und die zu Lunora passen. Wer in der Gründungsphase dabei ist, behält seine Konditionen für immer. '
+             'Bereits dabei in [Stadt]: [nur echte Partner nennen].')
+GRUENDUNG_ARZT = ('Wir arbeiten nur mit ausgewählten Praxen, die zu unseren Mitgliedern und zu Lunora passen. Die ersten Praxen behalten ihre Monatsgebühr für immer '
                   'und gestalten den Ärzte-Bereich mit. Der Stufen-Filter für Praxen startet [Monat Jahr].')
 
 EINWAENDE = [
@@ -160,8 +161,8 @@ CLOSE_ARZT = {
              'Im schlechtesten Fall kündigen Sie nach einem Monat.'),
     'frei': 'Ob Sie dabei sind, entscheiden natürlich Sie.',
 }
-PS = ('P.S. In [{gebiet_name}] sind für [{bereich}] noch [X] von {max} Gründungsplätzen frei. Sind sie vergeben, ist '
-      '[{bereich}] dort geschlossen – und die Gründungskonditionen gibt es danach nicht mehr.')
+PS = ('P.S. Sie sind unsere erste Wahl für [{bereich}] in [{gebiet_name}]. Die Gründungskonditionen gelten nur für die '
+      'ersten Partner – wer später dazukommt, bekommt sie nicht mehr.')
 
 
 def _basis(w, gebiet, bonus_bsp, mehrzahl):
@@ -179,7 +180,7 @@ def _basis(w, gebiet, bonus_bsp, mehrzahl):
         'schutz': (f'Ihre {w["st"]} sind geschützt',
                    f'Wer schon vor Lunora bei Ihnen war, kostet nie 12 % – egal, wo die Anmeldung passiert.'),
         'hand': ('Handverlesen – mit Plakette',
-                 f'Höchstens 3 {mehrzahl} pro {gebiet}. Die Plakette „Handverlesen von Lunora“ zeigt Ihren {w["k"]}: '
+                 f'Wir arbeiten nur mit ausgewählten {mehrzahl}, die zu Lunora passen. Die Plakette „Handverlesen von Lunora“ zeigt Ihren {w["k"]}: '
                  f'Hier sind Sie bei den Besten.'),
     }
 
@@ -195,8 +196,8 @@ dict(
  nr='01', slug='Friseur', name='Friseur', fuer='Friseursalons', kond='studio', w=W_STUDIO,
  gebiet='Bezirk', gebiet_name='Bezirk', bereich='Friseur', frei='leeren Terminen',
  titel='Ihre Stammkundinnen buchen mehr. Neue kommen dazu – und bleiben.',
- unter=('Lunora bringt Ihnen Frauen, die regelmäßig in sich investieren. Einrichtung in 15 Minuten, '
-        'ein Scan dauert 30 Sekunden – und Sie zahlen erst, wenn wir liefern.'),
+ unter=('Lunora bringt Ihnen Kundinnen und Kunden, die regelmäßig in sich investieren. Einrichtung in 15 Minuten, '
+        'ein Scan dauert 30 Sekunden.'),
  schmerz=['Neue Kundinnen kommen über Aktionen – und ziehen beim nächsten Rabatt weiter.',
           'Ihre Stammkundinnen buchen seit Jahren dasselbe: Farbe, Schnitt, fertig.',
           'Werbung kostet jeden Monat – egal, ob jemand kommt.'],
@@ -210,8 +211,8 @@ dict(
             ('Leere Termine füllen', 'Freie Slots am Dienstagvormittag geben Sie als Last-Minute-Termin frei – nur für die Stufen, die Sie wählen.')),
  bonus_rabatt=(('Balayage 196 € statt 245 € (−20 %)', 'Die Kundin merkt sich 196 €. Beim nächsten Mal wirken 245 € teuer.'),
                ('Balayage 245 € + Glossing gratis (Wert 35 €)', 'Die Kundin merkt sich 245 € – und will das Glossing wieder.')),
- einwaende=[('„Meine Kundinnen gehen dann zur Konkurrenz.“', 'Höchstens 3 Salons pro Bezirk. Punkte lösen Ihre Kundinnen vor allem bei Kosmetik, Spa und Hotel ein.'),
-            ('„Für Extras haben wir keine Zeit.“', 'Sie wählen Extras, die in Ihren Ablauf passen – etwa ein Treatment während der Einwirkzeit.')],
+ einwaende=[('„Meine Kundinnen gehen dann zur Konkurrenz.“', 'Wir nehmen nur ausgewählte Salons auf. Und ihre Punkte lösen Ihre Kundinnen vor allem in anderen Bereichen ein: Kosmetik, Spa, Hotel.'),
+            ('„Für Extras haben wir keine Zeit.“', 'Sie wählen Extras, die in Ihren Ablauf passen – etwa ein Treatment während der Einwirkzeit. Oder Sie vergeben Bonus-Termine dann, wenn in Ihrem Salon mehr Luft ist: So sind 5 bis 10 Minuten mehr kein Problem.')],
  bild1='Salon-Atmosphäre: Kundin im Spiegel nach dem Färben, Lunora-Karte im Wallet am Handy daneben.',
 ),
 # ===================================================================== 02 BEAUTY
@@ -219,8 +220,8 @@ dict(
  nr='02', slug='Beauty_Kosmetik', name='Beauty & Kosmetik', fuer='Kosmetik-, Nagel-, Lash- und Brow-Studios', kond='studio', w=W_STUDIO,
  gebiet='Bezirk', gebiet_name='Bezirk', bereich='Kosmetik', frei='abgesagten und freien Terminen',
  titel='Kuren statt Einzeltermine. Neue Stammkundinnen. Kein Cent Rabatt.',
- unter=('Lunora füllt Ihren Kalender mit Frauen, die gern in ihre Haut investieren. Einrichtung in 15 Minuten, '
-        'ein Scan dauert 30 Sekunden – und Sie zahlen erst, wenn wir liefern.'),
+ unter=('Lunora füllt Ihren Kalender mit Kundinnen und Kunden, die gern in ihre Haut investieren. Einrichtung in 15 Minuten, '
+        'ein Scan dauert 30 Sekunden.'),
  schmerz=['Neue Kundinnen kommen einmal – und probieren dann das nächste Studio.',
           'Stammkundinnen buchen Einzeltermine statt Kuren.',
           'Abgesagte Termine bleiben leer – und das Geld ist weg.'],
@@ -242,7 +243,7 @@ dict(
  gebiet='Bezirk', gebiet_name='Bezirk', bereich='Pilates', frei='leeren Plätzen und Randzeiten',
  titel='Größere Blöcke, weniger Pausen – und neue Kundinnen, die bleiben.',
  unter=('Mit Lunora bringt jede Stunde in Ihrem Studio Punkte und eine höhere Stufe. Einrichtung in 15 Minuten, '
-        'ein Scan beim Blockkauf reicht – und Sie zahlen erst, wenn wir liefern.'),
+        'ein Scan beim Blockkauf reicht.'),
  schmerz=['Kundinnen kaufen den kleinsten Block – und machen dann Pause.',
           'Probestunden-Rabatte bringen Kundinnen, die nach einem Monat weg sind.',
           'Um 6:30 und 13:00 bleiben Plätze leer.'],
@@ -280,7 +281,7 @@ dict(
   ('Berufsrechtlich sauber', 'Sachliches Profil statt Werbung. Feste Monatsgebühr statt Provision. Keine Werbung für verschreibungspflichtige Mittel.'),
   ('Diskret statt öffentlich', 'Ihr Profil sehen nur die Stufen, die Sie wählen. Keine Preise, keine Aktionen.'),
   ('Kein Aufwand', 'Profil und Fotos richten wir ein. Ihre Assistenz gibt freie Termine mit einem Klick frei.'),
-  ('Exklusiv', 'Höchstens [2] Praxen pro Fachrichtung und Stadt. Die ersten behalten ihre Monatsgebühr für immer.'),
+  ('Ausgewählt', 'Wir arbeiten nur mit Praxen, die zu unseren Mitgliedern und zu Lunora passen. Die ersten behalten ihre Monatsgebühr für immer.'),
  ],
  bonus_rabatt=None, einwaende=[],
  bild1='Ruhige, hochwertige Ordination: Empfang mit Marmor, Blumen, keine Patient:innen im Bild.',
@@ -290,8 +291,8 @@ dict(
  nr='05', slug='Hotels', name='Hotels', fuer='Stadt- und Boutique-Hotels', kond='hotel', w=W_GAST,
  gebiet='Bezirk', gebiet_name='Bezirk', bereich='Hotel', frei='leeren Zimmern und ruhigen Spa-Zeiten',
  titel='Stammgäste, die länger bleiben. Neue Gäste, die direkt buchen.',
- unter=('Lunora bringt Ihnen Gäste, die das ganze Jahr bei Premium-Adressen Punkte sammeln. Einrichtung in 15 Minuten – '
-        'und Sie zahlen erst, wenn wir liefern.'),
+ unter=('Lunora bringt Ihnen Gäste, die das ganze Jahr bei Premium-Adressen Punkte sammeln. Einrichtung in 15 Minuten, '
+        'ein Scan an der Rezeption dauert 30 Sekunden.'),
  schmerz=['Buchungsportale nehmen in Österreich meist 12 bis über 20 % – bei jeder Buchung, Jahr für Jahr.',
           'Stammgäste buchen immer dasselbe Zimmer, nur unter der Woche.',
           'An manchen Wochenenden bleiben Zimmer und Spa leer.'],
@@ -350,7 +351,7 @@ dict(
   ('Bonus statt Rabatt', 'Seezimmer, Spa-Abend, Late-Checkout statt Nachlass. Ihr Kurpreis bleibt. Eingelöste Punkte schreibt Lunora Ihnen gut.'),
   ('Nur Onyx und Noir', 'Ihr Profil ist für alle anderen unsichtbar. Keine Masse, keine Preisvergleiche.'),
   ('Ärztliches bleibt unberührt', 'Auf ärztliche Leistungen: keine Provision, keine Punkte, keine Rabatte.'),
-  ('Handverlesen', 'In der Gründungsphase nur eine Handvoll Häuser in ganz Österreich.'),
+  ('Handverlesen', 'Wir arbeiten nur mit ausgewählten Häusern, die zu unseren Mitgliedern und zu Lunora passen.'),
  ],
  bonus_rabatt=(('Kur −10 %', 'Der Gast vergleicht Preise und wartet auf das nächste Angebot.'),
                ('Kur + Upgrade ins Seezimmer und Spa-Abend', 'Der Gast bleibt bei Ihrem Preis – und fühlt sich als besonderer Gast.')),
@@ -364,7 +365,7 @@ dict(
  gebiet='Bezirk', gebiet_name='Bezirk', bereich='Day-Spa', frei='ruhigen Wochentagen',
  titel='Volle Wochentage. Zehnerkarten statt Einzeltickets. Ihr Preis bleibt.',
  unter=('Lunora füllt Ihre ruhigen Zeiten mit Gästen, die regelmäßig in Wellness investieren. Einrichtung in 15 Minuten, '
-        'ein Scan dauert 30 Sekunden – und Sie zahlen erst, wenn wir liefern.'),
+        'ein Scan dauert 30 Sekunden.'),
  schmerz=['Am Wochenende ist es voll, Dienstag bis Donnerstag fast leer.',
           'Stammgäste kaufen Einzeltickets – und kommen, wenn sie gerade daran denken.',
           'Aktionspreise holen Gäste, die nur zur Aktion kommen.'],
