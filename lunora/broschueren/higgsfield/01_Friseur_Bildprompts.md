@@ -1,48 +1,51 @@
-# Lunora – Test-Broschüre Friseur: Bild-Prompts für Higgsfield
+# Lunora – Test-Broschüre Friseur: Bilder mit Higgsfield
 
-Stand 9. Dezember 2026 · gehört zu `Lunora_Skript_01_Friseur.pdf` (Entwurf v3)
+Stand 9. Dezember 2026 · gehört zu `design/Lunora_Broschuere_01_Friseur.pdf`
 
-Ziel: **eine** Test-Broschüre (Friseur) mit 7 Bildern – 1 Titelbild (Seite 1) und 6 Comic-Panels (Seite 3–4).
-Budget: **1.200 Credits**. Zuerst ein einzelnes Testbild erzeugen, den Credit-Verbrauch prüfen, dann den Rest.
+Modell: **Nano Banana Pro** (Higgsfield), Szenen in 4K, Figuren-Referenzen in 2K. Texturen mit dem Standardmodell.
+Verbrauch für die ganze Test-Broschüre: rund 130 Credits (inklusive verworfener Varianten).
 
-## Regeln für alle Bilder
+## Stil
 
-- **Kein Text im Bild.** Sprechblasen, Handy-Inhalte und Überschriften setzt Jonas später im Design.
-  KI-Modelle schreiben deutschen Text oft fehlerhaft.
-- **Handy- und Tablet-Screens leer lassen** (heller, leerer Screen), damit die Lunora-Oberfläche später eingesetzt werden kann.
-- **Gleicher Stil in allen 7 Bildern**: feine Linienzeichnung wie die Lunora-Skizze „Curated with Intention“, viel Weißraum, eine Akzentfarbe.
-- **Gleiche Figuren**: Julia und Mira in jedem Panel gleich beschreiben (siehe unten). Wenn Higgsfield ein Referenzbild
-  oder eine Figuren-Funktion anbietet: das erste gelungene Bild von Julia bzw. Mira als Referenz verwenden.
-- Prompts auf Englisch (die meisten Bildmodelle verstehen Englisch am besten).
+Stilisierte 3D-Figuren wie aus einem Animationsfilm – keine echten Menschen, keine Fotos.
+Kleidung „Quiet Luxury“ mit Glamour: Kaschmir, Seide, Trenchcoat, Goldschmuck – **ohne Logos und ohne
+Designer-Taschen, die echten Modellen ähneln**. Räume: Travertin, helle Eiche, Limewash, warmes Tageslicht.
 
-**Stil-Block** (an jeden Prompt anhängen):
+**Figuren** (Referenzbilder zuerst erzeugen, dann bei jeder Szene als `image_references` mitgeben):
 
-> elegant fine-line ink illustration, minimal editorial sketch style, thin black hand-drawn lines on warm off-white paper,
-> generous white space, single muted sand-gold accent colour (#B08A58) used sparingly, calm luxurious atmosphere,
-> no text, no letters, no logos, no watermark
+- **Julia, 34** – lange, wellige kastanienbraune Haare, Creme-Cardigan aus Kaschmir, Seiden-Top in Champagner,
+  weite Hose in Camel, goldene Creolen, feine Goldketten
+- **Mira, 41** – platinblonder Bob, schwarzer Rollkragen, sandfarbener Trenchcoat mit Gürtel, goldene Armreifen,
+  Sonnenbrille im Haar
+- **Daniel** – Friseur (steht für „Ihr Salon“), schwarzes Hemd mit hochgekrempelten Ärmeln, nach hinten frisierte schwarze Haare
 
-**Figuren:**
+## Regeln gegen KI-Fehler (an jeden Prompt anhängen)
 
-- **Julia** – woman, 34, shoulder-length wavy brunette hair, warm smile, elegant casual clothes
-- **Mira** – woman, 41, short platinum-blonde bob, slim, calm expression, minimalist style
+> Physically plausible: correct perspective, anatomically correct hands with exactly five fingers, objects held correctly.
+> No mirrors and no reflective glass anywhere in the frame. No text, no letters, no numbers, no logos, no watermark.
 
-## Die 7 Bilder
+- **Keine Spiegel.** Spiegelbilder stimmen fast nie (falsche Seite, Spiegel im Spiegel, Handspiegel mit falschem Bild).
+- **Handy und Tablet:** Der Bildschirm zeigt zur Person, die draufschaut – im Bild sieht man nur die Rückseite.
+  Was auf dem Bildschirm steht, zeigt die Broschüre als eigene Karte neben dem Gerät.
+- **Kein Text im Bild** (auch kein Kalender). Denkblasen und Handy-Inhalte setzt das Layout.
+- **Einfache Handlungen:** Kopfmassage im Stuhl statt am Waschbecken (Kopf, Becken und Wasser gehen oft schief).
+- **Freie Fläche einplanen** („calm empty wall in the upper left“), damit die Denkblase kein Gesicht verdeckt.
+- Je Szene 3 Varianten erzeugen und jede in voller Größe prüfen: Hände, Blickrichtung, Bildschirm, Gegenstände.
 
-| # | Wo | Format | Prompt (plus Stil-Block) |
-|---|---|---|---|
-| 1 | Seite 1 – Titelbild | 4:5 hoch | A client in a premium hair salon in Graz looks at her freshly coloured glossy hair in a large mirror, the stylist smiles behind her; on the counter beside her a smartphone with a blank bright screen; soft daylight, plants, refined interior |
-| 2 | Panel 1 – Farbtermin | 1:1 | Julia (woman, 34, shoulder-length wavy brunette hair) sits in a salon chair with foils in her hair, happily surprised, looking at a tablet with a blank screen that the stylist holds out to her |
-| 3 | Panel 2 – Vor der Hochzeit | 1:1 | Julia (woman, 34, shoulder-length wavy brunette hair) at home in front of a mirror, looking at her eyebrows thoughtfully but hopeful; a wedding invitation card pinned on the fridge behind her; smartphone with blank screen in her hand |
-| 4 | Panel 3 – Seitdem | 1:1 | Julia (woman, 34, shoulder-length wavy brunette hair) relaxed on a treatment chair in a calm beauty studio, a cosmetician shaping her brows; a small wall calendar with circled dates in the background |
-| 5 | Panel 4 – Und umgekehrt | 1:1 | Mira (woman, 41, short platinum-blonde bob) lies on a treatment bed in a beauty studio with a face mask, holding up a smartphone with a blank screen, curious and slightly excited expression |
-| 6 | Panel 5 – Samstag, 9:00 | 1:1 | Mira (woman, 41, short platinum-blonde bob) leans back at a salon wash basin, eyes closed, deeply relaxed, while a hairdresser gives her a head massage; morning light |
-| 7 | Panel 6 – An der Kassa | 1:1 | Mira (woman, 41, short platinum-blonde bob) at the salon reception, smiling, her hair shiny, booking her next appointment on a tablet with a blank screen; the stylist smiles back |
+## Die Bilder
 
-## Ablauf (Vorschlag)
+| Datei | Szene | Format |
+|---|---|---|
+| `cover.jpg` | Julia nach dem Farbtermin, hebt eine glänzende Strähne; Daniel hinter dem Empfang | 4:5 |
+| `p1.jpg` | Julia im Stuhl hält das Tablet, Daniel schaut über ihre Schulter | 16:9 |
+| `p2.jpg` | Julia zu Hause auf dem Sofa mit dem Handy, Hochzeits-Einladung auf dem Tisch | 4:3 |
+| `p3.jpg` | Julia im Kosmetikstudio, die Augenbrauen werden geformt | 4:3 |
+| `p4.jpg` | Mira nach der Behandlung auf der Liege, schaut aufs Handy | 4:5 |
+| `p5.jpg` | Mira im Stuhl, Daniel gibt eine Kopfmassage | 4:5 |
+| `p6.jpg` | Mira am Empfang, hat gerade gebucht, lächelt Daniel an | 4:5 |
+| `fig_*.jpg` | Figuren-Kacheln Julia, Mira, Daniel | 3:4 |
+| `tex_*.jpg` | Materialien der Stufen: Sand, Travertin, Marmor, Onyx | 3:2 |
 
-1. Bild 1 (Titelbild) erzeugen → Credit-Verbrauch notieren → Stil mit dem Nutzer abstimmen.
-2. Panel 1 und Panel 4 erzeugen → das sind die Referenzen für Julia und Mira.
-3. Panels 2, 3, 5, 6 mit denselben Figuren erzeugen.
-4. Bilder im Ordner `lunora/broschueren/higgsfield/01_Friseur/` speichern (`01_titel.png`, `02_panel1.png` …).
-5. Danach: Test-Broschüre Friseur als PDF mit Bildern, Texten aus `src/inhalt.py` und `src/comic.py`
-   (Sprechblasen = Gedanken der Kundin, als Denkblasen über die Bilder gelegt).
+Verworfen wurden die erste Serie mit Spiegeln (Handspiegel, Spiegel im Spiegel), ein Handy mit dem Bildschirm
+zur falschen Seite, Folien wie Haarschleifen auf fertigem Haar, ein Kalender mit englischen Wochentagen und
+eine Waschbecken-Szene, in der der Kopf neben dem Becken lag.
