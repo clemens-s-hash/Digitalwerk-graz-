@@ -18,7 +18,8 @@ Aufruf aus lunora/broschueren:  python3 design/build_friseur.py && node design/r
 import html, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-NAME = 'Lunora_Broschuere_01_Friseur_v3.7'   # v2 bis v3.6 bleiben als eigene PDFs erhalten
+NAME = 'Lunora_Broschuere_01_Friseur_v3.8'   # v2 bis v3.7 bleiben als eigene PDFs erhalten
+BILDER = 'img_foto'   # v3.8: fotorealistische Fassungen der Comic-Bilder (v3.7 und älter: img/)
 SALON = 'Salon Muster'          # Beispielname für die Test-Broschüre
 STADT = 'Graz'
 KAPITEL = ['Einladung', 'Warum Sie', 'Ihre Kundinnen', 'Beispiel Julia', 'Beispiel Mira', 'Statt Werbung', 'Gut für alle', 'Start']
@@ -175,13 +176,13 @@ def karte(k):
 
 def panel(i, p, name, h):
     return (f'<figure class="pan"><div class="phd"><span class="n">{i}</span><b>{t(p["titel"])}</b><em>{t(p["ort"])}</em></div>'
-            f'<div class="pimg" style="height:{h}"><img src="img/{p["img"]}" style="object-position:{p["pos"]}">'
+            f'<div class="pimg" style="height:{h}"><img src="{BILDER}/{p["img"]}" style="object-position:{p["pos"]}">'
             f'{bubble(name, p["denkt"], p["bub"])}{karte(p.get("karte"))}</div>'
             f'<figcaption>{t(p["text"])}</figcaption></figure>')
 
 
 def figur(k, name, rolle):
-    return f'<div class="fig"><img src="img/fig_{k}.jpg"><span><b>{name}</b>{rolle}</span></div>'
+    return f'<div class="fig"><img src="{BILDER}/fig_{k}.jpg"><span><b>{name}</b>{rolle}</span></div>'
 
 
 def stats(titel, rows, notiz, extra=''):
@@ -197,7 +198,7 @@ def seite1():
   <header class="top"><div class="logo">lunoracare</div></header>
   <h1 class="mega">Wir stellen uns vor.</h1>
   <p class="sub">Wofür wir stehen – und Ihre<br>einzigartige Möglichkeit.</p>
-  <div class="cvis"><img src="img/cover.jpg">
+  <div class="cvis"><img src="{BILDER}/cover.jpg">
     <div class="invite"><b>Persönliche Einladung</b>
       <span class="is">Sie sind ein ausgewählter Salon.</span></div>
   </div>
@@ -213,7 +214,7 @@ def seite2():
 <section class="page p2">
   {top(2)}
   <h2 class="big">Unsere Mitglieder sind wählerisch.<br>Darum sind wir es auch.</h2>
-  <div class="wide"><img src="img/zielgruppe.jpg"></div>
+  <div class="wide"><img src="{BILDER}/zielgruppe.jpg"></div>
   <div class="trio">{duo}
     <div class="t3"><span class="tn">03</span><h3>Sie prägen Lunora</h3>
       <p>{t('Sie zeigen, wofür wir stehen – mit Partnern aus neun Bereichen:')}</p>
@@ -316,7 +317,7 @@ def seite6():
   {top(6)}
   <h2 class="big">Werbung wird weggewischt.<br>Empfehlungen nicht.</h2>
   <div class="adtop">
-    <div class="adimg"><img src="img/creator.jpg"></div>
+    <div class="adimg"><img src="{BILDER}/creator.jpg"></div>
     <div class="bigstat"><b>83&nbsp;%</b><span>{t('vertrauen Empfehlungen aus ihrem Umfeld.')}</span>
       <small>Nielsen, Global Trust in Advertising 2015</small></div>
   </div>
@@ -332,7 +333,7 @@ def seite7():
         'Keiner wartet auf Aktionen.',
         'Beschenkt statt rabattiert.',
         'Neues entdecken – und wieder buchen.'])
-    who = ''.join(f'<div class="wc"><img src="img/{img}" style="object-position:{pos}"><div><h3>{t(a)}</h3><p>{t(b)}</p></div></div>'
+    who = ''.join(f'<div class="wc"><img src="{BILDER}/{img}" style="object-position:{pos}"><div><h3>{t(a)}</h3><p>{t(b)}</p></div></div>'
                   for img, pos, a, b in FUER_ALLE)
     return f'''
 <section class="page p7">
@@ -366,7 +367,7 @@ def seite8():
     <div>
       <h2 class="big">Drei Schritte.<br>Den Rest machen wir.</h2>
       <div class="steps">{steps}</div></div>
-    <div class="simg"><img src="img/m3.jpg"></div>
+    <div class="simg"><img src="{BILDER}/m3.jpg"></div>
   </div>
   <div class="proms">{proms}</div>
   <div class="close">
