@@ -5,7 +5,7 @@ Inhalte aus Lunora_Angebote_und_Comics_v4.md (Fassung 2); Seitenaufbau in nische
   4 Beispiel Laura  Stammkundin vergleicht Massage-Studios, ihr fehlen 200 Punkte → kauft bei Ihnen den 10er-Block jetzt
   5 Beispiel Ella   neue Kundin vergleicht Reformer-Studios → wählt Sie wegen der Schnupperstunde zum 10er-Block
 Bilder: design/img_pilates (Higgsfield, fotorealistisch, KI-generiert, fiktive Personen).
-Aufruf aus lunora/broschueren:  python3 design/build_pilates.py && node design/render.js Lunora_Broschuere_03_Pilates_Yoga_v1.0"""
+Aufruf aus lunora/broschueren:  python3 design/build_pilates.py && node design/render.js Lunora_Broschuere_03_Pilates_Yoga_v1.1"""
 from nischen import build
 
 STUDIO = 'Studio Muster'          # Beispielname für die Test-Broschüre
@@ -48,7 +48,7 @@ LAURA = [
                     style='left:3mm;bottom:3mm')),
     dict(titel='Zurück bei Ihnen', ort='Bei Ihnen', img='l6.jpg', pos='50% 40%',
          text='Ab jetzt nimmt sie den 20er – und kommt dreimal statt zweimal die Woche.',
-         denkt='Mit jeder Stunde bin ich der nächsten Massage näher.',
+         denkt='Dreimal die Woche – hätte ich schon längst machen sollen.',
          bub=('left:3mm;top:3mm;width:33mm', ('right:-3.2mm;top:7mm', 'right:-6mm;top:10.5mm')),
          karte=dict(c1='20er-Block gekauft', c2=STUDIO, pills=[('Bringt 600 Punkte', 'creme')], check=True,
                     style='left:3mm;bottom:3mm')),
@@ -69,7 +69,7 @@ ELLA = [
                   style='left:3mm;bottom:3mm;width:40mm')),
     dict(titel='Die Schnupperstunde', ort='Bei Ihnen', img='e3.jpg', pos='50% 40%',
          text='Ella kauft den Block zum vollen Preis. In der Schnupperstunde lernt sie jeden Handgriff.',
-         denkt='Ich hab mir das viel schwerer vorgestellt.',
+         denkt='Ich habe mir das viel leichter vorgestellt.',
          bub=('left:3mm;top:3mm;width:30mm', ('right:-3.2mm;top:6mm', 'right:-5.6mm;top:9mm')),
          karte=dict(c1='10er-Block gekauft', c2='+ private Schnupperstunde', pills=[], check=True,
                     style='left:3mm;bottom:3mm')),
@@ -95,7 +95,7 @@ START = [
 ]
 
 INHALT = dict(
-    name='Lunora_Broschuere_03_Pilates_Yoga_v1.0', titel='Lunora – Einladung für Pilates- und Yoga-Studios',
+    name='Lunora_Broschuere_03_Pilates_Yoga_v1.1', titel='Lunora – Einladung für Pilates- und Yoga-Studios',
     bilder='img_pilates', betrieb=STUDIO, stadt='Graz',
     einladung='Sie sind ein ausgewähltes Studio.', ausgewaehlt='Ausgewählte Studios',
     wallet=dict(tip=f'{STUDIO}: 10er-Block', pill='Bringt 250 Punkte',

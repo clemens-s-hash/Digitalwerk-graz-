@@ -153,7 +153,7 @@ Jede Geschichte zeigt, wie Kundinnen heute wirklich buchen:
 
 # 03 Pilates & Yoga
 
-**Umgesetzt:** `design/Lunora_Broschuere_03_Pilates_Yoga_v1.0.pdf` (Builder `design/build_pilates.py`, gemeinsame Vorlage `design/nischen.py`)
+**Umgesetzt:** `design/Lunora_Broschuere_03_Pilates_Yoga_v1.1.pdf` (Builder `design/build_pilates.py`, gemeinsame Vorlage `design/nischen.py`)
 
 **Betrieb:** Reformer-Studio in Graz · **Figuren:** Laura, 26, Ihre Stammkundin · Ella, 23, neue Kundin · Sophie, Ihre Trainerin
 **Preise (Beispiel):** Gruppenstunde 29 € · 10er-Block 270 € · 20er-Block 520 €
@@ -207,7 +207,7 @@ Jede Geschichte zeigt, wie Kundinnen heute wirklich buchen:
 **6 · Zurück bei Ihnen** · Bei Ihnen
 - Bild: Laura sitzt nach der Stunde auf dem Reformer und lacht mit Sophie.
 - Text: Ab jetzt nimmt sie den 20er – und kommt dreimal statt zweimal die Woche.
-- Denkt: „Mit jeder Stunde bin ich der nächsten Massage näher.“
+- Denkt: „Dreimal die Woche – hätte ich schon längst machen sollen.“
 - Karte: 20er-Block gekauft · [Studio] · Bringt 600 Punkte
 
 **Das bringt Ihnen Laura**
@@ -237,7 +237,7 @@ Jede Geschichte zeigt, wie Kundinnen heute wirklich buchen:
 **3 · Die Schnupperstunde** · Bei Ihnen
 - Bild: Ella kniet auf dem Reformer, Sophie erklärt ihr die Federn, beide lachen.
 - Text: Ella kauft den Block zum vollen Preis. In der Schnupperstunde lernt sie jeden Handgriff.
-- Denkt: „Ich hab mir das viel schwerer vorgestellt.“
+- Denkt: „Ich habe mir das viel leichter vorgestellt.“
 - Karte: 10er-Block gekauft · + private Schnupperstunde
 
 **4 · Sie bleibt** · Bei Ihnen
