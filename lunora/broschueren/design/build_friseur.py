@@ -18,8 +18,8 @@ Aufruf aus lunora/broschueren:  python3 design/build_friseur.py && node design/r
 import html, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-NAME = 'Lunora_Broschuere_01_Friseur_v3.8'   # v2 bis v3.7 bleiben als eigene PDFs erhalten
-BILDER = 'img_foto'   # v3.8: fotorealistische Fassungen der Comic-Bilder (v3.7 und älter: img/)
+NAME = 'Lunora_Broschuere_01_Friseur_v3.9'   # v2 bis v3.8 bleiben als eigene PDFs erhalten
+BILDER = 'img_foto_jung'   # v3.9: Fotos mit Frauen von 21–28 (v3.8: img_foto/, v3.7 und älter: img/)
 SALON = 'Salon Muster'          # Beispielname für die Test-Broschüre
 STADT = 'Graz'
 KAPITEL = ['Einladung', 'Warum Sie', 'Ihre Kundinnen', 'Beispiel Julia', 'Beispiel Mira', 'Statt Werbung', 'Gut für alle', 'Start']
@@ -196,8 +196,8 @@ def seite1():
     return f'''
 <section class="page p1">
   <header class="top"><div class="logo">lunoracare</div></header>
-  <h1 class="mega">Wir stellen uns vor.</h1>
-  <p class="sub">Wofür wir stehen – und Ihre<br>einzigartige Möglichkeit.</p>
+  <h1 class="mega">Das ist Lunora.</h1>
+  <p class="sub">Wofür wir stehen – und warum es Ihnen<br>eine einzigartige Möglichkeit bietet.</p>
   <div class="cvis"><img src="{BILDER}/cover.jpg">
     <div class="invite"><b>Persönliche Einladung</b>
       <span class="is">Sie sind ein ausgewählter Salon.</span></div>
@@ -272,7 +272,7 @@ def seite4():
     <div>
       <h2 class="big">Ihre Stammkundin Julia bucht mehr.</h2>
       <p class="intro">{t('Seit zwei Jahren alle sieben Wochen zur Farbe.')}</p></div>
-    <div class="figs">{figur('julia', 'Julia, 34', 'Ihre Stammkundin')}{figur('daniel', 'Daniel', 'Ihr Salon')}</div>
+    <div class="figs">{figur('julia', 'Julia, 25', 'Ihre Stammkundin')}{figur('daniel', 'Daniel', 'Ihr Salon')}</div>
   </div>
   <div class="grid2">{pans}</div>
   {box}
@@ -294,7 +294,7 @@ def seite5():
     <div>
       <h2 class="big">Mira wird Ihre neue Kundin – und bleibt.</h2>
       <p class="intro">{t('Stammkundin im Kosmetikstudio ums Eck – mit ihrem Friseur unzufrieden.')}</p></div>
-    <div class="figs">{figur('mira', 'Mira, 41', 'Neue Kundin')}{figur('daniel', 'Daniel', 'Ihr Salon')}</div>
+    <div class="figs">{figur('mira', 'Mira, 27', 'Neue Kundin')}{figur('daniel', 'Daniel', 'Ihr Salon')}</div>
   </div>
   <div class="grid3">{pans}</div>
   {box}
