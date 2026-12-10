@@ -494,7 +494,9 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 
 # 06 Spa- & Wellnessresorts
 
-**Betrieb:** Spa-Resort in Tirol · **Figuren:** Katharina, 27, Ihr Stammgast, mit Jonas · Pia, 24, neuer Gast, mit ihrer besten Freundin
+**Umgesetzt:** `design/Lunora_Broschuere_06_Spa_Wellnessresorts_v1.0.pdf` (Builder `design/build_spa.py`, gemeinsame Vorlage `design/nischen.py` – „Gäste“ statt „Kundinnen“ wie bei Hotels)
+
+**Betrieb:** Spa-Resort in Tirol · **Figuren:** Katharina, 27, Ihr Stammgast, mit Jonas · Pia, 24, neuer Gast, mit ihrer besten Freundin · Lena, Ihre Rezeption
 **Preise (Beispiel):** Doppelzimmer mit Halbpension 380 € pro Nacht für zwei (Nebensaison 330 €)
 
 ## Top-Angebote
@@ -504,7 +506,7 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 - Für Sie: eine Nacht mehr zum vollen Preis. 380 € Umsatz bei ca. 65 € Kosten (Verpflegung, Reinigung). Weniger Wechsel, weniger Aufwand.
 
 **2. Nebensaison: Suite zum Preis vom Doppelzimmer · mit deinen Punkten** – für neue Gäste
-- Für den Gast: Suite mit Panoramafenster in der ruhigsten Zeit des Jahres.
+- Für den Gast: Suite mit Panoramablick in der ruhigsten Zeit des Jahres.
 - Für Sie: Die Suite stünde leer – Lunora schreibt die Punkte gut. Sie füllen den November mit Gästen, die wiederkommen.
 
 **3. Beim Check-out fürs nächste Jahr buchen: Wunschzimmer garantiert · bringt 200 Punkte**
@@ -513,73 +515,75 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 
 ## Comic Teil 1 – „Ihr Stammgast Katharina bleibt länger.“
 
-**Einleitung:** Jeden Winter drei Nächte bei Ihnen.
+**Einleitung:** Jeden Winter drei Nächte bei Ihnen – mit ihrem Freund Jonas.
 
 **1 · Die Trauzeugin** · Zu Hause
-- Bild: Katharina hält die Hochzeitseinladung ihrer besten Freundin, darauf „Trauzeugin“.
+- Bild: Katharina hält die Hochzeitseinladung ihrer besten Freundin (Karte ohne Schrift, gepresste Blüte), Hand am Herz.
 - Text: Im März heiratet Katharinas beste Freundin – Katharina ist Trauzeugin.
 - Denkt: „Frisur und Make-up müssen perfekt sitzen.“
 
 **2 · Sie vergleicht** · Auf dem Sofa
-- Bild: Handy mit drei Friseursalons: Sterne, Hochsteckfrisur um 85–95 €.
+- Bild: Katharina mit dem Handy (von hinten). Karte „Hochsteckfrisur · in der Nähe“: Salon Linde 4,8 · 89 € / Haarwerk 4,7 · 85 € / Studio Belle 4,9 · 95 €.
 - Text: Drei Salons, alle gut bewertet, alle ähnlich teuer.
 - Denkt: „Wem vertraue ich so einen Tag an?“
 
 **3 · Sie checkt Lunora** · Auf Lunora
-- Bild: Dieselben drei Salons in Lunora – einer leuchtet mit Angebot.
-- Text: Bei einem gibt es zur Hochsteckfrisur das Make-up gratis. Ihr fehlen noch 300 Punkte.
-- Denkt: „Frisur und Make-up in einem? Das ist es.“
-- Karte: Salon [X] · Hochsteckfrisur + Make-up · Mit deinen Punkten · 1.000 Punkte
+- Bild: Katharina im Café, lacht überrascht aufs Handy. Dieselben drei Salons in Lunora – einer leuchtet mit Angebot.
+- Text: Auf Lunora hat einer der drei ein Angebot. Ihr fehlen noch 300 Punkte.
+- Denkt: „Frisur und Make-up in einem? Genau das.“
+- Karte: Studio Belle · Hochsteckfrisur + Make-up · Mit deinen Punkten · Noch 300 Punkte
 
-**4 · Sie bucht bei Ihnen** · Auf Lunora
-- Bild: Katharina und Jonas am Laptop, Ihr Resort im Schnee auf dem Bildschirm.
-- Text: Den Winterurlaub bei Ihnen buchen sie sowieso – statt drei Nächten nehmen sie vier. Das bringt 400 Punkte.
-- Denkt: „Eine Nacht mehr – und mit den Punkten steigen wir auch noch auf. Dann warten noch bessere Angebote.“
-- Karte: [Resort] · Ab 4 Nächten · Bringt 400 Punkte
+**4 · Sie bucht bei Ihnen** · Am Laptop
+- Bild: Katharina und Jonas am Laptop (von hinten), sie zeigt auf den Bildschirm.
+- Text: Statt drei Nächten bei Ihnen nehmen sie vier – das bringt 400 Punkte.
+- Denkt: „Eine Nacht mehr – und wir steigen auf. Dann warten noch bessere Angebote.“
+- Karte: [Resort] · Winterurlaub · ab 4 Nächten · Bringt 400 Punkte
 
 **5 · Die vierte Nacht** · Im Spa
-- Bild: Katharina und Jonas am Abend in der Sauna-Lounge, Schnee vor dem Fenster.
+- Bild: Katharina und Jonas im Bademantel am Kamin, die Holztüren zur Terrasse offen, draußen Schnee.
 - Text: Die vierte Nacht zahlen sie zum vollen Preis – und sie ist die schönste.
 - Denkt: „Erst am vierten Tag kommen wir richtig an.“
+- Karte: 400 Punkte gesammelt · Vierte Nacht · 380 €
 
 **6 · Die Hochzeit** · Bei der Feier
 - Bild: Katharina mit Hochsteckfrisur neben der Braut, beide strahlen.
-- Text: Frisur und Make-up sitzen. Den nächsten Winter haben die beiden schon gebucht – wieder mit vier Nächten.
-- Denkt: „Vier Nächte sind ab jetzt unser Minimum.“
+- Text: Frisur und Make-up sitzen. Der nächste Winter bei Ihnen ist schon gebucht.
+- Denkt: „Heute sitzt einfach alles.“
 - Karte: Nächster Urlaub gebucht · 4 Nächte · Februar
 
 **Das bringt Ihnen Katharina**
 
 | | |
 |---|---|
-| Umsatz | +440 € – vierte Nacht 380 €, Bar und Spa [60] € |
+| Umsatz | +440 € – vierte Nacht 380 €, Bar und Spa 60 € |
 | Ihre Kosten | ca. 85 € – Verpflegung, Reinigung, Wareneinsatz |
-| Provision | 0 € – die beiden sind Ihre Stammgäste |
-| **Bleibt Ihnen** | **+355 €** – und das nächste Jahr ist gebucht |
+| Provision | 0 € – Katharina ist Ihr Stammgast |
+| **Bleibt Ihnen** | **+355 €** – und der nächste Winter ist gebucht |
 
 ## Comic Teil 2 – „Pia wählt Ihr Resort – und kommt wieder.“
 
 **Einleitung:** Aus Wien. Im November will sie mit ihrer besten Freundin raus aus dem Grau.
 
-**1 · Sie vergleicht** · An der Haltestelle
-- Bild: Pia im Regen, Handy mit drei Wellnesshotels in Tirol, alle um 165 € pro Person.
-- Text: Drei Wellnesshotels, alle traumhaft, alle ähnlich teuer.
-- Denkt: „Welches nehmen wir?“
+**1 · Sie vergleicht** · Im Regen
+- Bild: Pia unter dem Schirm im Wiener Novemberregen, Handy (von hinten). Karte „Tirol · DZ mit Halbpension“: Talblick Resort 4,8 · 340 € / Almlicht Spa 4,7 · 320 € / [Resort] 4,8 · 330 €.
+- Text: Drei Wellnesshotels in Tirol, alle traumhaft, alle ähnlich teuer.
+- Denkt: „Hauptsache raus aus dem Grau.“
 
 **2 · Sie checkt Lunora** · Auf Lunora
-- Bild: Dieselben drei Hotels – Ihres leuchtet mit Angebot.
-- Text: Bei Ihnen gibt es im November die Suite zum Preis vom Doppelzimmer – mit ihren Punkten.
+- Bild: Pia auf dem Sofa, strahlt aufs Handy. Dieselben drei Hotels – Ihres leuchtet mit Angebot.
+- Text: Bei Ihnen gibt es im November die Suite zum Preis vom Doppelzimmer.
 - Denkt: „Eine Suite für uns zwei? Entschieden.“
-- Karte: [Resort] · November: Suite zum Preis vom Doppelzimmer · Mit deinen Punkten
+- Karte: [Resort] · November: Suite zum Preis vom DZ · Mit deinen Punkten
 
 **3 · November** · In der Suite
-- Bild: Pia und ihre Freundin im Bademantel am Panoramafenster, Nebel über dem Tal.
-- Text: Pia zahlt das Doppelzimmer, die Suite übernehmen ihre Punkte. Dazu buchen beide eine Behandlung.
+- Bild: Pia und ihre Freundin im Bademantel mit Tee, die Balkontüren offen, Nebel über dem Tal.
+- Text: Die Suite übernehmen ihre Punkte. Dazu buchen beide eine Behandlung.
 - Denkt: „Draußen Nebel, drinnen Ruhe – perfekt.“
+- Karte: Zwei Behandlungen gebucht · voller Preis · 190 €
 
 **4 · Sie kommt wieder** · Rezeption
-- Bild: Pia beim Check-out, auf dem Tresen ein Kalenderblatt „April“.
-- Text: Für den April bucht sie gleich wieder – zum vollen Preis, diesmal mit ihrem Freund.
+- Bild: Pia beim Check-out, Lena lacht hinter dem Lärchenholz-Tresen.
+- Text: Für April bucht Pia gleich wieder – zum vollen Preis, mit ihrem Freund.
 - Denkt: „Die Nebensaison ist ab jetzt unsere Saison.“
 - Karte: Nächster Aufenthalt gebucht · April · 3 Nächte
 
@@ -592,7 +596,9 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 | Provision | −142 € (12 %, nur im 1. Jahr) |
 | **Bleibt Ihnen** | **+833 €** – dazu die Buchung im April über [1.400] € |
 
-**Band:** **+1.188 € bleiben Ihnen** – Katharina und Pia, ohne die Folgebuchungen. Ohne Werbekosten. *Beispielrechnung*
+**Band:** **+1.188 € bleiben Ihnen** – Katharina und Pia. Ohne Werbekosten, ohne Folgebuchungen. *Beispielrechnung*
+
+**Seite 7:** Rabatt „4 Nächte 1.216 € statt 1.520 €“ (im Kopf: 1.216 €) gegen Bonus „4 Nächte 1.520 € + Suite-Upgrade gratis“ (im Kopf: 1.520 €).
 
 ---
 
