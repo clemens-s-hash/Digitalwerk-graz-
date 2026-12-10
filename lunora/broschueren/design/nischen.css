@@ -1,0 +1,25 @@
+/* Zusatz für die Nischen-Broschüren 02–09 (gleiches Design wie Friseur v4.0, wird nach broschuere.css geladen).
+   Neu: Vergleichskarte – drei Anbieter mit Sternen und Preis; in Lunora leuchtet einer mit seinem Angebot hervor. */
+.vgl{position:absolute;background:rgba(255,255,255,.97);border-radius:9px;padding:1.4mm 1.8mm 1.5mm;font-size:6pt;line-height:1.25;
+  color:var(--ink2);box-shadow:0 4px 12px rgba(23,22,20,.18)}
+.vgl .ct{display:flex;align-items:center;gap:.9mm;font-size:4.8pt;font-weight:600;text-transform:uppercase;letter-spacing:.12em;
+  color:var(--ink3);margin:0 0 .7mm .4mm}
+.vgl .ct svg{width:2.1mm;height:2.1mm}
+.vgl .vr{display:grid;grid-template-columns:1fr auto auto;column-gap:1.8mm;align-items:center;padding:.75mm 1mm;border-radius:5px}
+.vgl .vr+.vr{border-top:.2mm solid var(--line)}
+.vgl .vr b{font-size:6.1pt;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vgl .sr{display:inline-flex;align-items:center;gap:.4mm;color:var(--ink3);font-size:5.6pt}
+.vgl .sr svg{width:1.9mm;height:1.9mm;fill:#C29B4E}
+.vgl .vr em{font-style:normal;font-weight:600;color:var(--ink);font-size:6.1pt;white-space:nowrap}
+.vgl .vr em s{font-weight:400;color:var(--ink3);margin-right:.7mm}
+/* Lunora-Ansicht: die anderen treten zurück, Ihr Angebot leuchtet */
+.vgl.lu .vr{opacity:.4}
+.vgl.lu .vr.on{opacity:1;background:var(--creme);box-shadow:inset 0 0 0 .3mm var(--ink);margin:.5mm 0;row-gap:.5mm}
+.vgl .vr.on+.vr,.vgl .vr+.vr.on{border-top-color:transparent}
+.vgl .vo{grid-column:1/-1;font-size:6.3pt;font-weight:600;color:var(--ink);letter-spacing:-.005em}
+.vgl .vp{grid-column:1/-1;display:flex;gap:1mm;margin-top:.2mm}
+.vgl .pill{font-size:5.3pt;padding:.35mm 1.6mm}
+
+/* Seite 5 mit vier Panels (2 × 2): der Vergleich braucht Platz */
+.p5 .grid2{margin-top:5mm;row-gap:3.4mm}
+.p5 .intro b{font-weight:600;color:var(--ink)}

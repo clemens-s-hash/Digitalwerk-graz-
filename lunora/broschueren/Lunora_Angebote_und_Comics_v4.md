@@ -47,7 +47,9 @@ Jede Geschichte zeigt, wie Kundinnen heute wirklich buchen:
 
 # 02 Beauty & Kosmetik
 
-**Betrieb:** Kosmetikstudio in Graz · **Figuren:** Hannah, 26, Ihre Stammkundin · Selin, 24, neue Kundin
+**Umgesetzt:** `design/Lunora_Broschuere_02_Beauty_Kosmetik_v1.0.pdf` (Builder `design/build_kosmetik.py`)
+
+**Betrieb:** Kosmetikstudio in Graz · **Figuren:** Hannah, 26, Ihre Stammkundin · Selin, 24, neue Kundin · Vanessa, Ihre Kosmetikerin
 **Preise (Beispiel):** Gesichtsbehandlung 95 € · Glow-Finish 49 € · Lash-Lifting 65 € · Wimpern färben 18 €
 
 ## Top-Angebote
@@ -80,13 +82,13 @@ Jede Geschichte zeigt, wie Kundinnen heute wirklich buchen:
 
 **3 · Sie checkt Lunora** · Auf Lunora
 - Bild: Dieselben drei Studios in Lunora – eines leuchtet mit Angebot.
-- Text: Eines der drei hat ein Angebot: Gel zum Preis vom Lack, French gratis. Ihr fehlen noch 80 Punkte.
+- Text: Auf Lunora hat eines der drei ein Angebot. Ihr fehlen nur noch 80 Punkte.
 - Denkt: „Damit ist klar, wohin ich gehe.“
 - Karte: Nagelstudio ums Eck · Gel zum Preis vom Lack + French · Mit deinen Punkten · 300 Punkte
 
 **4 · Sie bucht bei Ihnen** · Auf Lunora
 - Bild: Hannah tippt auf Ihr Studio.
-- Text: Die Gesichtsbehandlung bucht sie sowieso – mit dem Glow-Finish bringt sie genau die fehlenden 80 Punkte.
+- Text: Die Gesichtsbehandlung bucht sie sowieso – das Glow-Finish bringt 80 Punkte.
 - Denkt: „Perfekt – und mit den Punkten steige ich auch noch auf. Dann warten noch bessere Angebote.“
 - Karte: [Studio] · Gesichtsbehandlung + Glow-Finish · Bringt 80 Punkte
 
@@ -97,7 +99,7 @@ Jede Geschichte zeigt, wie Kundinnen heute wirklich buchen:
 
 **6 · Die Sponsion** · In der Aula
 - Bild: Hannah mit Urkunde und Blumen, ihre Schwester fotografiert.
-- Text: Frische Haut, schöne Nägel – auf jedem Foto. Das Glow-Finish bucht sie jetzt immer dazu.
+- Text: Frische Haut, schöne Nägel – auf jedem Foto.
 - Denkt: „Das Glow-Finish gehört ab jetzt dazu.“
 - Karte: Nächster Termin gebucht · Gesichtsbehandlung + Glow-Finish · in 6 Wochen
 
@@ -131,7 +133,7 @@ Jede Geschichte zeigt, wie Kundinnen heute wirklich buchen:
 - Denkt: „Ich wache auf und sehe aus wie geschminkt.“
 
 **4 · Sie bleibt** · Bei Ihnen
-- Bild: Selin lacht in den Handspiegel.
+- Bild: Selin prüft ihre Wimpern mit der Handykamera und lacht, die Kosmetikerin daneben (kein Spiegel im Bild).
 - Text: Selin kommt jetzt alle sieben Wochen – zum vollen Preis. Dazu einmal die Gesichtsbehandlung.
 - Denkt: „Endlich habe ich meine Kosmetikerin.“
 - Karte: Nächster Termin gebucht · Lash-Lifting · in 7 Wochen
