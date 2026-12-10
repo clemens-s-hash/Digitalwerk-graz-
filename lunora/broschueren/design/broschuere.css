@@ -247,6 +247,10 @@ figcaption{font-size:7.5pt;line-height:1.38;margin-top:1.5mm;color:var(--ink2)}
 .cfoot{display:flex;align-items:center;gap:4mm;margin-top:5mm;padding-top:4mm;border-top:.25mm solid rgba(255,255,255,.16);font-size:7.6pt}
 .cfoot .frei{margin-left:auto;font-style:italic;color:rgba(255,255,255,.7)}
 .close .ph{background:rgba(255,255,255,.12);color:#fff}
+/* v4.0: QR-Code zu www.lunoracare.com unten rechts im Abschlussfeld (oben bündig mit dem Absatz, unten mit der Button-Zeile) */
+.close.mitqr{position:relative}
+.close.mitqr .cfoot{margin-right:29.2mm}
+.close .qr{position:absolute;right:9mm;bottom:9mm;width:23.2mm;height:23.2mm;box-sizing:border-box;padding:2.2mm;background:#fff;border-radius:2.4mm}
 .ps{margin-top:10mm;font-size:9.6pt;color:var(--ink);font-style:italic;padding-left:2.8mm;border-left:.5mm solid var(--ink)}
 
 /* v3.4: Seite 2 nur Salons, Seite 3 Endkundinnen */

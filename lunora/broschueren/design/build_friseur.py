@@ -18,7 +18,7 @@ Aufruf aus lunora/broschueren:  python3 design/build_friseur.py && node design/r
 import html, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-NAME = 'Lunora_Broschuere_01_Friseur_v3.9'   # v2 bis v3.8 bleiben als eigene PDFs erhalten
+NAME = 'Lunora_Broschuere_01_Friseur_v4.0'   # v2 bis v3.9 bleiben als eigene PDFs erhalten
 BILDER = 'img_foto_jung'   # v3.9: Fotos mit Frauen von 21–28 (v3.8: img_foto/, v3.7 und älter: img/)
 SALON = 'Salon Muster'          # Beispielname für die Test-Broschüre
 STADT = 'Graz'
@@ -370,11 +370,12 @@ def seite8():
     <div class="simg"><img src="{BILDER}/m3.jpg"></div>
   </div>
   <div class="proms">{proms}</div>
-  <div class="close">
+  <div class="close mitqr">
     <h2>{t('Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?')}</h2>
     <p>{t('Geschenkt, auch ohne Teilnahme: Ihre Leerstands-Rechnung – was leere Termine kosten.')}</p>
     <div class="cfoot"><span class="btn light">Gespräch vereinbaren</span>
       <span class="contact">{t('[Ihr Ansprechpartner] · [Telefon] · [E-Mail]')}</span></div>
+    <img class="qr" src="img/qr_lunoracare.svg" alt="QR-Code: www.lunoracare.com">
   </div>
   {foot(8)}
 </section>'''
