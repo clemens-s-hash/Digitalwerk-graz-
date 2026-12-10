@@ -18,7 +18,7 @@ Aufruf aus lunora/broschueren:  python3 design/build_friseur.py && node design/r
 import html, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-NAME = 'Lunora_Broschuere_01_Friseur_v3.6'   # v2 bis v3.5 bleiben als eigene PDFs erhalten
+NAME = 'Lunora_Broschuere_01_Friseur_v3.7'   # v2 bis v3.6 bleiben als eigene PDFs erhalten
 SALON = 'Salon Muster'          # Beispielname für die Test-Broschüre
 STADT = 'Graz'
 KAPITEL = ['Einladung', 'Warum Sie', 'Ihre Kundinnen', 'Beispiel Julia', 'Beispiel Mira', 'Statt Werbung', 'Gut für alle', 'Start']
@@ -92,20 +92,20 @@ MIRA = [
 # ----------------------------------------------------------------------------- Texte der übrigen Seiten
 VERGLEICH = [   # Zeile, Anzeigen, UGC-Video, Lunora
     ('Sie zahlen', 'für Klicks, auch ohne Kundin', 'fürs Video, auch ohne Kundin', 'nur bei Erfolg'),
-    ('Ihr Video läuft', 'solange Sie zahlen', 'auf Ihrem Account', 'bei Ihnen und auf allen Lunora-Kanälen'),
-    ('Es spricht', 'eine Anzeige', 'eine Creatorin', 'Creatorinnen aus Ihrer Zielgruppe'),
+    ('Ihr Video läuft', 'solange Sie zahlen', 'bei Ihnen', 'bei Ihnen und allen Lunora-Kanälen'),
+    ('Wer spricht', 'Anzeige', 'Creatorin', 'Creatorinnen aus Ihrer Zielgruppe'),
     ('Danach', 'Klick – und weg', 'Video – und vorbei', 'Punkte bringen sie wieder'),
 ]
 
 FUER_ALLE = [   # Bild, Bildausschnitt, Titel, Text
     ('m2.jpg', '50% 25%', 'Kundinnen',
-     'Fühlen sich verstanden, sammeln Punkte, steigen auf – gratis oder mit Premium.'),
+     'Fühlen sich verstanden, steigen auf. Gratis oder Premium.'),
     ('j4.jpg', '85% 30%', 'Salons und Studios',
-     'Stammkundinnen buchen mehr, neue kommen dazu – Bezahlung nur bei Erfolg.'),
+     'Stammkundinnen buchen mehr, neue kommen dazu.'),
 ]
 
 START = [
-    ('Wir richten Ihr Profil ein und beraten Sie', 'In 15 Minuten – samt Fotos und Scan.'),
+    ('Wir übernehmen Profil und Beratung', '15 Minuten, samt Fotos und Scan.'),
     ('Sie wählen Ihr Angebot', 'Bonus, Rabatt oder 10er-Block – wir zeigen, was wirkt.'),
     ('Ihr Team scannt', '30 Sekunden pro Besuch. Fertig.'),
 ]
@@ -194,19 +194,19 @@ def stats(titel, rows, notiz, extra=''):
 def seite1():
     return f'''
 <section class="page p1">
-  <header class="top"><div class="logo">lunoracare</div>{pill('Persönliche Einladung', 'sand')}</header>
+  <header class="top"><div class="logo">lunoracare</div></header>
   <h1 class="mega">Wir stellen uns vor.</h1>
-  <p class="sub">Und zeigen Ihnen, wofür lunoracare steht –<br>und warum es Ihnen eine einzigartige Möglichkeit bietet.</p>
+  <p class="sub">Wofür wir stehen – und Ihre<br>einzigartige Möglichkeit.</p>
   <div class="cvis"><img src="img/cover.jpg">
     <div class="invite"><b>Persönliche Einladung</b>
-      <span class="is">Sie sind ein ausgewählter Salon von lunoracare.</span></div>
+      <span class="is">Sie sind ein ausgewählter Salon.</span></div>
   </div>
 </section>'''
 
 
 def seite2():
-    duo = [('Ausgewählte Salons', 'Nur ein Bruchteil kommt in Frage. Sie haben unser Auswahlverfahren bestanden.'),
-           ('Ihre Wunschkundinnen', 'Jedes Mitglied ist eine Kundin, wie Sie sie sich wünschen.')]
+    duo = [('Ausgewählte Salons', 'Nur wenige bestehen unser Auswahlverfahren.'),
+           ('Ihre Wunschkundinnen', 'Kundinnen, wie Sie sie sich wünschen.')]
     duo = ''.join(f'<div><span class="tn">0{i + 1}</span><h3>{t(a)}</h3><p>{t(b)}</p></div>' for i, (a, b) in enumerate(duo))
     nischen = ' <i>·</i> '.join(f'<span>{t(n)}</span>' for n in NISCHEN)
     return f'''
@@ -216,7 +216,7 @@ def seite2():
   <div class="wide"><img src="img/zielgruppe.jpg"></div>
   <div class="trio">{duo}
     <div class="t3"><span class="tn">03</span><h3>Sie prägen Lunora</h3>
-      <p>{t('Ihr Salon zeigt, wofür wir stehen – gemeinsam mit unseren Partnern aus neun Bereichen:')}</p>
+      <p>{t('Sie zeigen, wofür wir stehen – mit Partnern aus neun Bereichen:')}</p>
       <p class="nl">{nischen}</p></div>
   </div>
   {foot(2)}
@@ -239,9 +239,9 @@ def seite3():
     <div class="kleft">
       <div class="kintro">
         <h2 class="big">Seinem Körper etwas Gutes zu tun, wird immer beliebter.</h2>
-        <p class="src">Für immer mehr Menschen ist Wellness Teil ihrer Identität. McKinsey, Future of Wellness</p>
-        <div class="body"><p>{t('Gesundheit ist das schönste Geschenk an sich selbst. Immer mehr Frauen nehmen sich Zeit für Pflege, Bewegung und Momente nur für sich.')}</p>
-          <p>{t('Dafür suchen sie Adressen, denen sie vertrauen. Genau diese Frauen bringt Lunora zu Ihnen.')}</p></div>
+        <p class="src">Wellness wird Teil der Identität. McKinsey, Future of Wellness</p>
+        <div class="body"><p>{t('Gesundheit ist das schönste Geschenk: Zeit für Pflege, Bewegung und sich selbst.')}</p>
+          <p>{t('Dafür suchen Frauen Adressen ihres Vertrauens – Lunora bringt sie zu Ihnen.')}</p></div>
       </div>
       <div class="lsteps">{schritte}</div>
     </div>
@@ -259,18 +259,18 @@ def seite3():
 def seite4():
     pans = ''.join(panel(i + 1, p, 'Julia', '48.2mm') for i, p in enumerate(JULIA))
     box = stats('Das bringt Ihnen Julia', [
-        ('+245 €', 'im Jahr – nur durchs Glossing'),
+        ('+245 €', 'jährlich, nur durchs Glossing'),
         ('30 Sekunden', 'Aufwand pro Besuch'),
-        ('0 € Werbung', 'Lunora zeigt ihr das Extra'),
+        ('0 € Werbung', 'Lunora zeigt das Extra'),
     ], 'Beispielrechnung: 7 Farbtermine, Glossing à 35 €',
-        '<div class="next">Und umgekehrt? Kundinnen anderer Partner kommen zu Ihnen – wie Mira. <b>Seite 5 →</b></div>')
+        '<div class="next">Umgekehrt kommen Kundinnen anderer Partner zu Ihnen. <b>→</b></div>')
     return f'''
 <section class="page p4">
   {top(4)}
   <div class="chead">
-    <div><div class="lab">Beispiel 1</div>
+    <div>
       <h2 class="big">Ihre Stammkundin Julia bucht mehr.</h2>
-      <p class="intro">{t('Seit zwei Jahren kommt sie alle sieben Wochen zur Farbe.')}</p></div>
+      <p class="intro">{t('Seit zwei Jahren alle sieben Wochen zur Farbe.')}</p></div>
     <div class="figs">{figur('julia', 'Julia, 34', 'Ihre Stammkundin')}{figur('daniel', 'Daniel', 'Ihr Salon')}</div>
   </div>
   <div class="grid2">{pans}</div>
@@ -280,26 +280,25 @@ def seite4():
 
 
 def seite5():
-    pans = ''.join(panel(i + 1, p, 'Mira', '121mm') for i, p in enumerate(MIRA))
+    pans = ''.join(panel(i + 1, p, 'Mira', '125mm') for i, p in enumerate(MIRA))
     box = stats('Das bringt Ihnen Mira', [
         ('+1.960 €', 'Erstes Jahr: 7 Farbtermine mit Glossing'),
-        ('Nur bei Erfolg', 'Sie zahlen nur für neue Kundinnen'),
-        ('0 € fürs Upgrade', 'Lunora schreibt Ihnen die Punkte gut'),
-    ], 'Beispielrechnung',
-        '<div class="next">Einmal erlebt, will sie nicht mehr zurück. <b>Darum bleibt Mira.</b></div>')
+        ('Nur bei Erfolg', 'nur für Neukundinnen'),
+        ('0 € fürs Upgrade', 'Lunora schreibt die Punkte gut'),
+    ], 'Beispielrechnung')
     return f'''
 <section class="page p5">
   {top(5)}
   <div class="chead">
-    <div><div class="lab">Beispiel 2</div>
+    <div>
       <h2 class="big">Mira wird Ihre neue Kundin – und bleibt.</h2>
       <p class="intro">{t('Stammkundin im Kosmetikstudio ums Eck – mit ihrem Friseur unzufrieden.')}</p></div>
     <div class="figs">{figur('mira', 'Mira, 41', 'Neue Kundin')}{figur('daniel', 'Daniel', 'Ihr Salon')}</div>
   </div>
   <div class="grid3">{pans}</div>
   {box}
-  <div class="band"><b>+2.205&nbsp;€</b><p><strong>Julia und Mira zusammen – im ersten Jahr.</strong><br>
-    {t('Ohne einen Cent für Werbung.')}<small>Beispielrechnung von Seite 4 und 5</small></p></div>
+  <div class="band"><b>+2.205&nbsp;€</b><p><strong>Julia und Mira im ersten Jahr.</strong><br>
+    {t('Ohne Werbekosten.')}<small>Beispielrechnung, Seite 4–5</small></p></div>
   {foot(5)}
 </section>'''
 
@@ -318,11 +317,11 @@ def seite6():
   <h2 class="big">Werbung wird weggewischt.<br>Empfehlungen nicht.</h2>
   <div class="adtop">
     <div class="adimg"><img src="img/creator.jpg"></div>
-    <div class="bigstat"><b>83&nbsp;%</b><span>{t('vertrauen Empfehlungen von Menschen, die sie kennen.')}</span>
+    <div class="bigstat"><b>83&nbsp;%</b><span>{t('vertrauen Empfehlungen aus ihrem Umfeld.')}</span>
       <small>Nielsen, Global Trust in Advertising 2015</small></div>
   </div>
   <div class="cmp">{kopf}{zeilen}</div>
-  <p class="note">{t('Video und Creatorinnen gibt es im Marketingpaket – Details im Gespräch.')}</p>
+  <p class="note">{t('Video und Creatorinnen: im Marketingpaket.')}</p>
   {foot(6)}
 </section>'''
 
@@ -330,9 +329,9 @@ def seite6():
 def seite7():
     vorteile = ''.join(f'<li>{CHECK}<span>{t(v)}</span></li>' for v in [
         'Ihre Arbeit behält ihren Wert.',
-        'Niemand wartet auf die nächste Aktion.',
-        'Ihre Kundin fühlt sich beschenkt – nicht rabattiert.',
-        'Sie entdeckt Neues – und bucht es wieder.'])
+        'Keiner wartet auf Aktionen.',
+        'Beschenkt statt rabattiert.',
+        'Neues entdecken – und wieder buchen.'])
     who = ''.join(f'<div class="wc"><img src="img/{img}" style="object-position:{pos}"><div><h3>{t(a)}</h3><p>{t(b)}</p></div></div>'
                   for img, pos, a, b in FUER_ALLE)
     return f'''
@@ -341,15 +340,15 @@ def seite7():
   <h2 class="big">Alle gewinnen.<br>Darum funktioniert es.</h2>
   <div class="who">{who}</div>
   <div class="bonus">
-    <div class="bhead"><h3 class="xl">Sie entscheiden selbst über Ihr Angebot.</h3>
-      <p class="klein">{t('Bonus, Rabatt oder beides – z. B. ein großer Bonus plus ein exklusiver Rabatt.')}</p>
+    <div class="bhead"><h3 class="xl">Ihr Angebot bestimmen Sie.</h3>
+      <p class="klein">{t('Kombinierbar: großer Bonus plus exklusiver Rabatt.')}</p>
       <div class="lab vt">Was ein Bonus bringt</div>
       <ul class="vorteile">{vorteile}</ul></div>
     <div class="vs">
       <div class="rab"><div class="lab">Rabatt</div><h4>{t('Balayage 196 € statt 245 €')}</h4>
-        <p>{t('Die Kundin merkt sich 196 €.')}</p></div>
+        <p>{t('Im Kopf: 196 €.')}</p></div>
       <div class="bon"><div class="lab">Bonus</div><h4>{t('Balayage 245 € + Glossing gratis')}</h4>
-        <p>{t('Die Kundin merkt sich 245 €.')}</p></div>
+        <p>{t('Im Kopf: 245 €.')}</p></div>
     </div>
   </div>
   {foot(7)}
@@ -364,7 +363,7 @@ def seite8():
 <section class="page p8">
   {top(8)}
   <div class="sgrid">
-    <div><div class="lab first">So einfach geht's</div>
+    <div>
       <h2 class="big">Drei Schritte.<br>Den Rest machen wir.</h2>
       <div class="steps">{steps}</div></div>
     <div class="simg"><img src="img/m3.jpg"></div>
@@ -372,10 +371,9 @@ def seite8():
   <div class="proms">{proms}</div>
   <div class="close">
     <h2>{t('Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?')}</h2>
-    <p>{t('Unser Geschenk: Ihre Leerstands-Rechnung – wie viel Umsatz in leeren Terminen liegt. Auch wenn Sie nicht mitmachen.')}</p>
+    <p>{t('Geschenkt, auch ohne Teilnahme: Ihre Leerstands-Rechnung – was leere Termine kosten.')}</p>
     <div class="cfoot"><span class="btn light">Gespräch vereinbaren</span>
-      <span class="contact">{t('[Ihr Ansprechpartner] · [Telefon] · [E-Mail]')}</span>
-      <span class="frei">Ob Sie dabei sind, entscheiden natürlich Sie.</span></div>
+      <span class="contact">{t('[Ihr Ansprechpartner] · [Telefon] · [E-Mail]')}</span></div>
   </div>
   {foot(8)}
 </section>'''
