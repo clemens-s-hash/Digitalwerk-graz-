@@ -1,97 +1,104 @@
 # Lunora – Top-Angebote und neue Comic-Szenen
 
-Stand 10. Dezember 2026 · Nischen 02–09 · ersetzt die Comic-Teile aus `Lunora_Broschueren_Skripte.md` (v3). Der Friseur bleibt so, wie er in der Broschüre v4.0 steht.
+Fassung 2 · Stand 10. Dezember 2026 · Nischen 02–09 · ersetzt die Comic-Teile aus `Lunora_Broschueren_Skripte.md` (v3). Der Friseur bleibt so, wie er in der Broschüre v4.0 steht.
 
-Alle Preise sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem Druck mit dem Betrieb abstimmen. Jede Comic-Geschichte passt in das Layout der Friseur-Broschüre: Seite 4 mit 6 Panels (Stammkundin), Seite 5 mit 3 Panels (neue Kundin), darunter jeweils das Ergebnis.
+Alle Preise und Punkte sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem Druck mit dem Betrieb abstimmen.
+
+**Layout:** Seite 4 – Stammkundin, 6 Panels (wie Friseur). Seite 5 – neue Kundin, **4 Panels** (2 × 2 statt 3 nebeneinander, damit der Vergleich Platz hat). Darunter jeweils das Ergebnis.
 
 ---
 
-## Was Lunora bietet – die Bausteine für jedes Angebot
+## Das Wichtigste: Kundinnen vergleichen – Lunora entscheidet
 
-- Mitglieder zahlen ganz normal und sammeln bei jedem Besuch Punkte – bei allen Partnern.
-- Punkte lösen sie bei Partnern für Upgrades ein. **Eingelöste Punkte schreibt Lunora dem Betrieb gut** – das Upgrade kostet ihn nichts.
-- Der Betrieb bestimmt sein Angebot selbst: Extra, Upgrade, Bonus, Paket oder Rabatt – und wann es gilt.
-- Provision: 12 % nur auf neue Kundinnen über Lunora, nur im ersten Jahr, danach 3 %. Stammkundinnen: keine Provision. +2 % Netzwerk-Provision, wenn eigene Kundinnen bei anderen Partnern neu buchen.
-- Mitglieder steigen mit ihren Punkten auf und sehen dann bessere Angebote. **In den Comics kommt das nur nebenbei vor: ein Gedanke pro Broschüre.**
+Jede Geschichte zeigt, wie Kundinnen heute wirklich buchen:
 
-## Drei Prüffragen – jedes Angebot muss alle drei bestehen
+1. **Sie braucht etwas** – eine Massage, ein Hotel, ein Facial.
+2. **Sie vergleicht** – drei Anbieter, ähnliche Preise, alle gut bewertet. Sie kann sich nicht entscheiden.
+3. **Sie checkt Lunora** – und sieht: Bei einem der drei gibt es Angebot X.
+4. **Die Entscheidung ist klar** – sie bucht genau dort.
 
-1. **Verdient der Betrieb daran?** Der Preis bleibt voll. Das Extra kostet wenig: Material um ein paar Euro, Geräte, die sowieso dastehen, Zeiten und Zimmer, die sonst leer bleiben.
-2. **Sagt die Kundin sofort Ja?** Großer, sichtbarer Nutzen, passend zu einem Anlass, ohne Risiko und ohne Kleingedrucktes.
-3. **Kommt sie wieder?** Sie erlebt eine Leistung, die sie danach zum vollen Preis bucht – oder sie bindet sich im Voraus: Kur, Block, Abo.
+**Bild für den Vergleich (in jeder Geschichte gleich aufgebaut):** Handy-Screen mit drei Karten nebeneinander – Name, Sterne, Preis, alle ähnlich. Im nächsten Panel dieselben drei Karten in Lunora: Eine davon trägt das Angebot und leuchtet hervor.
 
-## Vier Angebotsarten
+**Vorschlag für einen Satz in jeder Broschüre** (z. B. über Seite 5): *„Kundinnen vergleichen. Auf Lunora gewinnt Ihr Angebot.“*
 
-| Art | So steht es auf Lunora | Für wen | Was es den Betrieb kostet |
-|---|---|---|---|
-| Extra mit Bonuspunkten | „Bringt 80 Punkte“ | Stammkundinnen | nur das Material fürs Extra – die Kundin zahlt es voll |
-| Upgrade mit Punkten | „Mit deinen Punkten“ | neue Kundinnen | nichts – Lunora schreibt die Punkte gut |
-| Bonus statt Rabatt | „+ Geschenk“ | Kur, Block, Paket, Abo | nur Material- oder Wareneinsatz |
-| Ruhige Zeiten | „Di–Do bis 12 Uhr“ | alle | fast nichts – Zeit, Räume und Zimmer sind sowieso da |
+## Zwei Wege, wie Lunora Ihnen Umsatz bringt
 
-**So lesen Sie die Ergebnisse:** Umsatz minus Material/Wareneinsatz minus Lunora-Provision = was Ihnen bleibt. Arbeitszeit ist nicht abgezogen – in Zeiten, die sonst leer bleiben, kostet sie Sie nichts extra.
+**Seite 4 – Ihre Stammkundin kauft mehr.** Sie vergleicht Anbieter in einem *anderen* Bereich, zum Beispiel Massage-Studios. Auf Lunora sieht sie ein Angebot bei einem Partner – ihr fehlen noch ein paar Punkte. Bei Ihnen gibt es etwas, das sie sowieso kauft und das die Punkte bringt. Also kauft sie es jetzt, oder größer.
+
+**Seite 5 – Eine neue Kundin wählt Sie.** Sie vergleicht Anbieter in *Ihrem* Bereich. Auf Lunora sieht sie Ihr Angebot – und bucht bei Ihnen.
+
+## Regeln für die Angebote
+
+1. **Nicht zu viel verschenken.** Geschenke gibt es nur mit einem Kauf (z. B. 10er-Block + private Schnupperstunde) oder über Punkte, die Lunora gutschreibt.
+2. **Der Preis bleibt voll.** „Bringt X Punkte“ statt Rabatt.
+3. **Kleine Kosten, großer Wert.** Was dazukommt, kostet Material um ein paar Euro, nutzt Geräte, die sowieso dastehen, oder Zimmer und Zeiten, die sonst leer bleiben.
+4. **Die Kundin kann nicht Nein sagen.** Sichtbarer Nutzen, im Trend, passend zum Anlass.
+5. **Stufen nur nebenbei** – ein Gedanke pro Broschüre: *„… und mit den Punkten steige ich auch noch auf – dann warten noch bessere Angebote.“*
+
+| Art | So steht es auf Lunora | Was es Sie kostet |
+|---|---|---|
+| Bringt Punkte | „10er-Block · Bringt 250 Punkte“ | nichts extra – die Kundin zahlt voll |
+| Mit deinen Punkten | „60 statt 30 Min. · Mit deinen Punkten“ | nichts – Lunora schreibt die Punkte gut |
+| Geschenk beim Kauf | „Beim 10er-Block: private Schnupperstunde“ | nur Material oder etwas Zeit |
+
+**So lesen Sie die Ergebnisse:** Umsatz minus Material/Wareneinsatz minus Lunora-Provision = was Ihnen bleibt. Provision: 12 % nur auf neue Kundinnen über Lunora, nur im 1. Jahr. Stammkundinnen: keine Provision. Dazu +2 % Netzwerk-Provision, wenn Ihre Kundinnen bei anderen Partnern neu buchen.
 
 ---
 
 # 02 Beauty & Kosmetik
 
 **Betrieb:** Kosmetikstudio in Graz · **Figuren:** Hannah, 26, Ihre Stammkundin · Selin, 24, neue Kundin
-**Preise (Beispiel):** Gesichtsbehandlung 75 Min. 95 € · Hydrafacial 169 € · Lash-Lifting 65 € · Wimpern färben 18 €
+**Preise (Beispiel):** Gesichtsbehandlung 95 € · Glow-Finish 49 € · Lash-Lifting 65 € · Wimpern färben 18 €
 
 ## Top-Angebote
 
-**★ 1. Glow-Finish zur Gesichtsbehandlung · bringt 80 Punkte** – Extra mit Bonuspunkten
-- Für die Kundin: Dermaplaning und LED-Maske, 20 Minuten, 49 €. Die Haut ist sofort glatter, das Make-up hält – genau richtig vor jedem Anlass.
-- Für Sie: Material ca. 2 € (Klinge, Pads). Die LED läuft, während die Maske einwirkt. Bei 8 Terminen im Jahr bleiben pro Stammkundin 376 €.
+**★ 1. Glow-Finish zur Gesichtsbehandlung · bringt 80 Punkte** – für Stammkundinnen
+- Für die Kundin: Dermaplaning und LED-Maske, 20 Minuten, 49 €. Die Haut ist sofort glatter, das Make-up hält.
+- Für Sie: Material ca. 2 € (Klinge, Pads). Die LED läuft, während die Maske einwirkt. Bei 8 Terminen im Jahr bleiben 376 € pro Stammkundin.
 
-**2. Lash-Lifting zum Preis vom Färben · mit deinen Punkten** – Upgrade für neue Kundinnen
+**2. Lash-Lifting zum Preis vom Färben · mit deinen Punkten** – für neue Kundinnen
 - Für die Kundin: 18 € statt 65 € – sechs Wochen Schwung ohne Wimperntusche.
-- Für Sie: Das Upgrade kostet Sie nichts, Lunora schreibt die Punkte gut. Lash-Lifting kommt alle 6–8 Wochen wieder: rund 390 € im Jahr, Material ca. 4 € pro Termin.
+- Für Sie: Das Upgrade kostet nichts, Lunora schreibt die Punkte gut. Lash-Lifting kommt alle 6–8 Wochen wieder: rund 390 € im Jahr.
 
-**3. Hydrafacial-Kur 5× + Heimpflege-Set geschenkt** – Bonus statt Rabatt
-- Für die Kundin: Pflege-Set im Wert von 89 € gratis, fünf feste Termine – das Ergebnis bleibt.
-- Für Sie: 845 € im Voraus. Das Set kostet Sie im Einkauf ca. 38 € – 10 % Rabatt hätten 84,50 € gekostet. Wer die Pflege kennt, kauft nach (Marge ca. 50 %).
-
-**4. Di–Do 9–12 Uhr: Augenmaske gratis zu jeder Behandlung** – Ruhige Zeiten
-- Für die Kundin: ein Extra im Wert von 25 €.
-- Für Sie: ca. 3 € Material. Jede Stunde, die sonst leer bleibt, bringt 95 € statt 0 €.
+**3. Hydrafacial-Kur 5× + Heimpflege-Set geschenkt** – Geschenk beim Kauf
+- Für die Kundin: Pflege-Set im Wert von 89 €.
+- Für Sie: 845 € im Voraus. Das Set kostet im Einkauf ca. 38 € – weniger als die Hälfte von 10 % Rabatt. Wer die Pflege kennt, kauft nach.
 
 ## Comic Teil 1 – „Ihre Stammkundin Hannah bucht mehr.“
 
 **Einleitung:** Seit zwei Jahren alle sechs Wochen zur Gesichtsbehandlung.
 
 **1 · Der Anlass** · Zu Hause
-- Bild: Hannah am Küchentisch mit der Einladung zur Sponsion, im Kalender ein Datum rot eingekreist.
+- Bild: Hannah am Küchentisch mit der Einladung zur Sponsion, Kalender mit rotem Kreis.
 - Text: In drei Wochen ist Hannahs Sponsion – mit Fotos für die ganze Familie.
-- Denkt: „Auf diesen Fotos will ich strahlen!“
+- Denkt: „Für die Fotos will ich auch schöne Nägel.“
 
-**2 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Hannah auf dem Sofa mit dem Handy.
-- Text: Die Gesichtsbehandlung bucht sie sowieso – mit dem Glow-Finish gibt es 80 Punkte dazu.
-- Denkt: „Dermaplaning wollte ich schon immer probieren.“
+**2 · Sie vergleicht** · Auf dem Sofa
+- Bild: Handy mit drei Nagelstudios nebeneinander: Sterne, Gel-Maniküre 45–50 €.
+- Text: Drei Nagelstudios in der Nähe – alle ähnlich teuer, alle gut bewertet.
+- Denkt: „Welches soll ich nehmen?“
+
+**3 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Studios in Lunora – eines leuchtet mit Angebot.
+- Text: Eines der drei hat ein Angebot: Gel zum Preis vom Lack, French gratis. Ihr fehlen noch 80 Punkte.
+- Denkt: „Damit ist klar, wohin ich gehe.“
+- Karte: Nagelstudio ums Eck · Gel zum Preis vom Lack + French · Mit deinen Punkten · 300 Punkte
+
+**4 · Sie bucht bei Ihnen** · Auf Lunora
+- Bild: Hannah tippt auf Ihr Studio.
+- Text: Die Gesichtsbehandlung bucht sie sowieso – mit dem Glow-Finish bringt sie genau die fehlenden 80 Punkte.
+- Denkt: „Perfekt – und mit den Punkten steige ich auch noch auf. Dann warten noch bessere Angebote.“
 - Karte: [Studio] · Gesichtsbehandlung + Glow-Finish · Bringt 80 Punkte
 
-**3 · Sie kommt zu Ihnen** · Bei Ihnen
+**5 · Bei Ihnen** · Bei Ihnen
 - Bild: Die Kosmetikerin beim Dermaplaning, daneben die LED-Maske.
 - Text: Hannah zahlt das Glow-Finish zum vollen Preis. Ihr Team scannt – fertig.
 - Denkt: „So glatt war meine Haut noch nie.“
-- Karte: +80 Punkte · [Studio] · gutgeschrieben
 
-**4 · Ein Angebot nebenan** · Auf Lunora
-- Bild: Hannah betrachtet ihre Nägel, das Handy in der anderen Hand.
-- Text: Für die Hände findet sie ein Angebot im Nagelstudio ums Eck.
-- Denkt: „Und wenn ich das einlöse, steige ich auf – dann warten noch bessere Angebote.“
-- Karte: Nagelstudio ums Eck · Gel-Maniküre zum Preis der klassischen · Mit deinen Punkten
-
-**5 · Die Sponsion** · In der Aula
+**6 · Die Sponsion** · In der Aula
 - Bild: Hannah mit Urkunde und Blumen, ihre Schwester fotografiert.
-- Text: Frische Haut, gepflegte Hände – auf jedem Foto.
-- Denkt: „Dieses Foto kommt an die Wand!“
-
-**6 · Sie bucht wieder** · Bei Ihnen
-- Bild: Hannah an Ihrer Rezeption, entspannt, mit Handy.
-- Text: Seitdem gehört das Glow-Finish zu jedem Termin.
-- Denkt: „Ohne Glow-Finish gehe ich hier nicht mehr raus.“
+- Text: Frische Haut, schöne Nägel – auf jedem Foto. Das Glow-Finish bucht sie jetzt immer dazu.
+- Denkt: „Das Glow-Finish gehört ab jetzt dazu.“
 - Karte: Nächster Termin gebucht · Gesichtsbehandlung + Glow-Finish · in 6 Wochen
 
 **Das bringt Ihnen Hannah**
@@ -101,26 +108,29 @@ Alle Preise sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem D
 | Umsatz | +392 € im Jahr – 8 Termine × Glow-Finish 49 € |
 | Ihre Kosten | ca. 16 € Material |
 | Provision | 0 € – Hannah ist Ihre Stammkundin |
-| **Bleibt Ihnen** | **+376 € im Jahr**, dazu 2 % Netzwerk-Provision auf Hannahs Termine im Nagelstudio |
+| **Bleibt Ihnen** | **+376 € im Jahr**, dazu 2 % auf Hannahs Termine im Nagelstudio |
 
-Überleitung: Umgekehrt kommen Kundinnen anderer Partner zu Ihnen. →
+## Comic Teil 2 – „Selin wählt Ihr Studio – und bleibt.“
 
-## Comic Teil 2 – „Selin wird Ihre neue Kundin – und bleibt.“
+**Einleitung:** Sie will endlich ein Lash-Lifting – aber wo?
 
-**Einleitung:** Stammkundin im Nagelstudio ums Eck – ihre Wimpern färbt sie selbst.
+**1 · Sie vergleicht** · In der Straßenbahn
+- Bild: Handy mit drei Kosmetikstudios: Sterne, Lash-Lifting um 65 €.
+- Text: Drei Studios, alle um 65 €, alle mit guten Bewertungen.
+- Denkt: „Welches ist wirklich gut?“
 
-**1 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Selin im Nagelstudio, die Hände unter der Lampe, das Handy daneben.
-- Text: Auf Lunora entdeckt Selin Ihr Studio – das Lash-Lifting gibt es für ihre Punkte.
-- Denkt: „Lash-Lifting für 18 €? Das probiere ich!“
+**2 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Studios – Ihres leuchtet mit Angebot.
+- Text: Bei Ihnen gibt es das Lash-Lifting zum Preis vom Färben – mit ihren Punkten.
+- Denkt: „18 € statt 65 €? Entschieden.“
 - Karte: [Studio] · Lash-Lifting zum Preis vom Färben · Mit deinen Punkten
 
-**2 · Sie kommt zu Ihnen** · Bei Ihnen
+**3 · Sie kommt zu Ihnen** · Bei Ihnen
 - Bild: Selin mit geschlossenen Augen auf der Liege, die Kosmetikerin beim Lifting.
 - Text: Selin zahlt das Färben, das Lifting übernehmen ihre Punkte. Lunora schreibt sie Ihnen gut.
 - Denkt: „Ich wache auf und sehe aus wie geschminkt.“
 
-**3 · Sie bleibt** · Bei Ihnen
+**4 · Sie bleibt** · Bei Ihnen
 - Bild: Selin lacht in den Handspiegel.
 - Text: Selin kommt jetzt alle sieben Wochen – zum vollen Preis. Dazu einmal die Gesichtsbehandlung.
 - Denkt: „Endlich habe ich meine Kosmetikerin.“
@@ -131,7 +141,7 @@ Alle Preise sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem D
 | | |
 |---|---|
 | Umsatz im 1. Jahr | 485 € – 6 × Lash-Lifting à 65 €, 1 × Gesichtsbehandlung 95 € |
-| Ihre Kosten | ca. 32 € Material · 0 € fürs Upgrade, Lunora schreibt die Punkte gut |
+| Ihre Kosten | ca. 32 € Material · 0 € fürs Upgrade |
 | Provision | −58 € (12 %, nur im 1. Jahr) |
 | **Bleibt Ihnen** | **+395 €** |
 
@@ -141,202 +151,212 @@ Alle Preise sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem D
 
 # 03 Pilates & Yoga
 
-**Betrieb:** Reformer-Studio in Graz · **Figuren:** Laura, 26, Ihre Stammkundin · Nina, 25, ihre Freundin · Ella, 23, neue Kundin
-**Preise (Beispiel):** Gruppenstunde 29 € · 10er-Block 270 € · Privatstunde 60 Min. 85 € · Monats-Abo unbegrenzt 179 €
+**Betrieb:** Reformer-Studio in Graz · **Figuren:** Laura, 26, Ihre Stammkundin · Ella, 23, neue Kundin
+**Preise (Beispiel):** Gruppenstunde 29 € · 10er-Block 270 € · 20er-Block 520 €
 
 ## Top-Angebote
 
-**★ 1. Monats-Abo unbegrenzt + Haltungs-Check geschenkt · bringt 200 Punkte** – Extra mit Bonuspunkten
-- Für die Kundin: so oft sie will für 179 € im Monat – ab zweimal pro Woche günstiger als jeder Block. Dazu ein Haltungs-Check (30 Min., Wert 45 €) und einmal im Monat eine Freundin gratis.
-- Für Sie: fester Monatsumsatz statt unregelmäßiger Blockkäufe. Die zusätzlichen Stunden füllen Reformer, die sonst leer stehen – Kosten 0 €. Der Haltungs-Check kostet einmal ca. 20 € Trainerzeit. Jede mitgebrachte Freundin ist eine Probestunde ohne Werbekosten.
-- Tipp: Abends höchstens zwei Stunden pro Woche, mittags unbegrenzt – so bleiben die vollen Abendstunden für Blockkundinnen frei.
+**★ 1. 10er-Block · bringt 250 Punkte** (20er-Block · bringt 600 Punkte) – für Stammkundinnen
+- Für die Kundin: Jeder Block bringt sie dem nächsten Angebot bei einem Partner näher – einer Massage, einem Facial, einer Nacht im Hotel.
+- Für Sie: Ihr Preis bleibt voll. Kundinnen kaufen früher, größer und kommen öfter – zusätzliche Stunden füllen Reformer, die sonst leer stehen.
 
-**2. Erste Stunde privat – zum Preis der Gruppenstunde · mit deinen Punkten** – Upgrade für neue Kundinnen
-- Für die Kundin: 29 € statt 85 € – die Trainerin nur für sie. Das nimmt die Scheu vor dem Reformer.
-- Für Sie: Das Upgrade kostet Sie nichts, Lunora schreibt die Punkte gut. Wer die Trainerin einmal allein erlebt hat, kauft eher den Block.
+**2. Beim 10er-Block: private Schnupperstunde gratis** – Geschenk beim Kauf, für neue Kundinnen
+- Für die Kundin: Die Trainerin zeigt ihr den Reformer ganz allein – das nimmt die Scheu.
+- Für Sie: 270 € im Voraus von einer neuen Kundin. Die Schnupperstunde (30 Min.) kostet ca. 20 € Trainerzeit – und legt sie gleich für zehn Stunden fest.
 
-**3. 20er-Block + zwei Privat-Korrekturen à 15 Min. geschenkt** – Bonus statt Rabatt
-- Für die Kundin: persönliche Korrektur im Wert von 45 €.
-- Für Sie: 520 € im Voraus statt 270 €. Die Korrekturen laufen direkt vor oder nach einer Stunde – ca. 15 € Trainerzeit.
+**3. 20er-Block + Haltungs-Check (15 Min.) gratis** – Geschenk beim Kauf
+- Für die Kundin: persönliche Korrektur direkt vor oder nach einer Stunde.
+- Für Sie: 520 € im Voraus statt 270 €. Kosten ca. 10 € Trainerzeit.
 
-**4. Mittags-Reformer Di & Do 12:15 · doppelte Punkte** – Ruhige Zeiten
-- Für die Kundin: 45 Minuten – um 13:15 sitzt sie wieder am Schreibtisch.
-- Für Sie: Mittagsstunden sind oft halb leer. Jeder zusätzliche Platz bringt 27 € ohne Mehrkosten.
+## Comic Teil 1 – „Ihre Stammkundin Laura kauft mehr.“
 
-## Comic Teil 1 – „Ihre Stammkundin Laura trainiert mehr.“
+**Einleitung:** Seit einem Jahr zweimal pro Woche, immer mit dem 10er-Block.
 
-**Einleitung:** Seit einem Jahr einmal pro Woche, immer mit dem 10er-Block.
+**1 · Verspannt** · Im Büro
+- Bild: Laura am Schreibtisch, Hand im Nacken, Bildschirm voller Mails.
+- Text: Lange Bürotage – Lauras Schultern sind hart wie Stein.
+- Denkt: „Ich brauche dringend eine Massage.“
 
-**1 · Das Ziel** · Zu Hause
-- Bild: Laura mit einer Wanderkarte der Dolomiten, Wanderschuhe neben dem Sofa.
-- Text: Im Juli wandert Laura mit Freundinnen fünf Tage durch die Dolomiten.
-- Denkt: „Bis dahin will ich richtig fit sein.“
+**2 · Sie vergleicht** · Zu Hause
+- Bild: Handy mit drei Massage-Studios: Sterne, 30 Minuten um 45–55 €.
+- Text: Drei Massage-Studios in ihrer Nähe – alle ähnlich, alle gut bewertet.
+- Denkt: „Alle gleich – welches nehme ich?“
 
-**2 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Laura in der Straßenbahn mit dem Handy.
-- Text: Statt einmal pro Woche: so oft sie will, für einen festen Monatspreis.
-- Denkt: „Unbegrenzt? Dann komme ich dreimal die Woche!“
-- Karte: [Studio] · Monats-Abo + Haltungs-Check · Bringt 200 Punkte
+**3 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Studios in Lunora – eines leuchtet mit Angebot.
+- Text: Bei einem gibt es 60 statt 30 Minuten, plus Hot Stone gratis. Ihr fehlen noch 200 Punkte.
+- Denkt: „60 Minuten mit Hot Stone? Das ist es!“
+- Karte: Massage-Studio ums Eck · 60 statt 30 Min. + Hot Stone · Mit deinen Punkten · 800 Punkte
 
-**3 · Der Haltungs-Check** · Bei Ihnen
-- Bild: Die Trainerin legt Laura die Hand auf die Schulter und korrigiert sie am Reformer.
-- Text: Ihre Trainerin sieht in fünf Minuten, was Laura bremst.
-- Denkt: „Und mit den Punkten steige ich auf – dann sehe ich noch bessere Angebote.“
-- Karte: +200 Punkte · [Studio] · gutgeschrieben
+**4 · Sie kauft bei Ihnen** · Auf Lunora
+- Bild: Laura tippt auf Ihr Studio, der alte Block zeigt „noch 1 Stunde“.
+- Text: Ihr Block ist fast aufgebraucht. Den nächsten 10er nimmt sie jetzt – er bringt 250 Punkte.
+- Denkt: „Den hätte ich sowieso gekauft. Und mit den Punkten steige ich auch noch auf – dann warten noch bessere Angebote.“
+- Karte: [Studio] · 10er-Block · Bringt 250 Punkte
 
-**4 · Mittags, 12:15** · Bei Ihnen
-- Bild: Laura in der Mittagsstunde, Bürokleidung über dem Stuhl.
-- Text: Laura kommt jetzt auch mittags – in Stunden, in denen sonst Reformer frei bleiben.
-- Denkt: „Mittags-Pilates rettet meinen Bürotag.“
+**5 · Hot Stone** · Im Massage-Studio
+- Bild: Laura entspannt auf der Liege, warme Steine auf dem Rücken.
+- Text: Laura zahlt 30 Minuten, den Rest übernehmen ihre Punkte.
+- Denkt: „Meine Schultern sind wie neu.“
 
-**5 · Sie bringt Nina mit** · Bei Ihnen
-- Bild: Laura und Nina lachend auf zwei Reformern nebeneinander.
-- Text: Einmal im Monat darf eine Freundin gratis mit. Nina kauft danach gleich einen Block.
-- Denkt: „Zu zweit macht es doppelt Spaß.“
-
-**6 · Der Gipfel** · Dolomiten
-- Bild: Laura mit Freundinnen am Gipfelkreuz, Sonne, Weite.
-- Text: Fünf Tage Wandern – ohne einmal Rückenschmerzen.
-- Denkt: „Danke, Reformer!“
-- Karte: Monats-Abo · verlängert sich automatisch
+**6 · Zurück bei Ihnen** · Bei Ihnen
+- Bild: Laura locker am Reformer, lacht mit der Trainerin.
+- Text: Ab jetzt nimmt sie den 20er und kommt dreimal statt zweimal die Woche.
+- Denkt: „Mit jeder Stunde bin ich der nächsten Massage näher.“
+- Karte: 20er-Block gekauft · Bringt 600 Punkte
 
 **Das bringt Ihnen Laura**
 
 | | |
 |---|---|
-| Umsatz | +852 € im Jahr – Abo 2.148 € statt ca. 1.296 € für Blöcke |
-| Ihre Kosten | ca. 20 € Trainerzeit für den Haltungs-Check · 0 € für freie Reformer |
+| Umsatz | +1.170 € im Jahr – 45 Stunden mehr à 26 € (20er-Block), im Voraus bezahlt |
+| Ihre Kosten | 0 € – die Stunden füllen Reformer, die sonst frei wären |
 | Provision | 0 € – Laura ist Ihre Stammkundin |
-| **Bleibt Ihnen** | **+832 € im Jahr** – und Nina als neue Kundin, ohne Werbekosten |
+| **Bleibt Ihnen** | **+1.170 € im Jahr**, dazu 2 % auf Lauras Massagen |
 
-Überleitung: Umgekehrt kommen Kundinnen anderer Partner zu Ihnen. →
+## Comic Teil 2 – „Ella wählt Ihr Studio – und bleibt.“
 
-## Comic Teil 2 – „Ella wird Ihre neue Kundin – und bleibt.“
+**Einleitung:** Sie will mit Reformer-Pilates anfangen – und hat ein bisschen Respekt davor.
 
-**Einleitung:** Stammkundin im Kosmetikstudio ums Eck – in eine Reformer-Stunde hat sie sich nie getraut.
+**1 · Sie vergleicht** · Auf dem Sofa
+- Bild: Handy mit drei Reformer-Studios: Sterne, Gruppenstunde um 29 €.
+- Text: Drei Studios, alle um 29 € pro Stunde, alle gut bewertet.
+- Denkt: „Wo fange ich an – und wer zeigt mir, wie das geht?“
 
-**1 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Ella nach der Gesichtsbehandlung im Kosmetikstudio, mit Handy.
-- Text: Auf Lunora entdeckt Ella Ihr Studio – die erste Stunde gibt es privat, für ihre Punkte.
-- Denkt: „Allein mit der Trainerin? Dann trau ich mich.“
-- Karte: [Studio] · Erste Stunde privat · Mit deinen Punkten
+**2 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Studios – Ihres leuchtet mit Angebot.
+- Text: Bei Ihnen gibt es zum 10er-Block eine private Schnupperstunde gratis.
+- Denkt: „Erst allein mit der Trainerin? Dann trau ich mich.“
+- Karte: [Studio] · Beim 10er-Block: private Schnupperstunde gratis
 
-**2 · Sie kommt zu Ihnen** · Bei Ihnen
+**3 · Die Schnupperstunde** · Bei Ihnen
 - Bild: Die Trainerin erklärt Ella den Reformer, beide lachen.
-- Text: Ella zahlt eine Gruppenstunde, die Privatstunde übernehmen ihre Punkte. Lunora schreibt sie Ihnen gut.
+- Text: Ella kauft den Block zum vollen Preis. In der Schnupperstunde lernt sie jeden Handgriff.
 - Denkt: „Ich hab mir das viel schwerer vorgestellt.“
 
-**3 · Sie bleibt** · Bei Ihnen
-- Bild: Ella an der Rezeption, Trinkflasche in der Hand.
-- Text: Ella kauft den 10er-Block zum vollen Preis und kommt jetzt jeden Donnerstag.
+**4 · Sie bleibt** · Bei Ihnen
+- Bild: Ella in der Gruppenstunde, sicher und konzentriert.
+- Text: Ella kommt jetzt jeden Donnerstag – nach dem ersten Block kauft sie gleich den nächsten.
 - Denkt: „Donnerstag ist ab jetzt mein Reformer-Tag.“
-- Karte: 10er-Block gekauft · Do 18:00 fix
+- Karte: Nächste Stunde gebucht · Do 18:00
 
 **Das bringt Ihnen Ella**
 
 | | |
 |---|---|
 | Umsatz im 1. Jahr | 1.080 € – 4 × 10er-Block à 270 € |
-| Ihre Kosten | 0 € – Plätze in bestehenden Stunden · 0 € fürs Upgrade |
+| Ihre Kosten | ca. 20 € Trainerzeit für die Schnupperstunde |
 | Provision | −130 € (12 %, nur im 1. Jahr) |
-| **Bleibt Ihnen** | **+950 €** |
+| **Bleibt Ihnen** | **+930 €** |
 
-**Band:** **+1.782 € bleiben Ihnen** – Laura und Ella im ersten Jahr. Ohne Werbekosten. *Beispielrechnung*
+**Band:** **+2.100 € bleiben Ihnen** – Laura und Ella im ersten Jahr. Ohne Werbekosten. *Beispielrechnung*
 
 ---
 
 # 04 Ästhetik & Privatmedizin
 
-**Betrieb:** Privatpraxis mit Kosmetik-Team, Wien 1010 · **Figuren:** Valerie, 28, Ihre Stammpatientin · Emily, 25, neue Kundin
-**Preise (Beispiel, nur Kosmetik-Bereich):** klassisches Facial 95 € · Medical Facial mit Hautanalyse 160 € · Peeling-Kur 4× 520 € · Heimpflege-Serum 65 €
+**Betrieb:** Privatpraxis mit Kosmetik-Team, Wien 1010 · **Figuren:** Marlene, 27, Ihre Stammpatientin · Emily, 25, neue Kundin
+**Preise (Beispiel, Kosmetik-Bereich):** klassisches Facial 95 € · Medical Facial 160 €
 
-**Wichtig:** Alle Angebote nur im nicht-ärztlichen Kosmetik-Bereich. Ärztliche Leistungen: keine Punkte, kein Rabatt, keine Provision, keine Werbung für verschreibungspflichtige Mittel. Vor dem Start rechtlich prüfen lassen.
+**Botox in der Geschichte – und warum nur dort:** Botulinumtoxin ist zur Vorbeugung bei chronischer Migräne zugelassen – für Erwachsene mit mindestens 15 Kopfschmerztagen im Monat, meist wenn andere Vorbeugung nicht gereicht hat. Die Ärztin spritzt etwa alle zwölf Wochen. Darum kommt Marlene regelmäßig und vertraut Ihrer Praxis. **Auf Lunora selbst taucht Botox nie auf:** Werbung für rezeptpflichtige Arzneimittel an Konsumentinnen ist in Österreich verboten (AMG), und für die Zuweisung von Patientinnen darf keine Provision fließen (§ 53 ÄrzteG). Angebote, Punkte und Provision gibt es nur im Kosmetik-Bereich. Im Text „Botulinumtoxin“ statt des Markennamens. Vor dem Druck rechtlich prüfen lassen.
 
-## Top-Angebote
+## Was ein Medical Facial mehr kann – und was es Sie kostet
 
-**★ 1. Peeling-Kur 4× mit Hautanalyse vorher und nachher · bringt 150 Punkte** – Extra mit Bonuspunkten
-- Für die Kundin: Sie sieht das Ergebnis schwarz auf weiß – gemessen, nicht nur gefühlt.
-- Für Sie: 520 € im Voraus, vier feste Termine. Das Analysegerät steht sowieso da – Kosten 0 €. Die zweite Messung verkauft die Heimpflege.
+Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufen. Für die Kundin ist es ein ganz anderes Erlebnis.
 
-**2. Medical Facial zum Preis vom klassischen Facial · mit deinen Punkten** – Upgrade für neue Kundinnen
-- Für die Kundin: 95 € statt 160 €, mit Hautanalyse – der Einstieg in eine Praxis, in die man sonst schwer hineinkommt.
-- Für Sie: Das Upgrade kostet Sie nichts, Lunora schreibt die Punkte gut. Aus einem Facial wird eine Kundin, die regelmäßig kommt.
+| Baustein | Warum die Kundin es will | Was es Sie kostet |
+|---|---|---|
+| Skin-Scan mit Kamera | Sie sieht ihre Haut zum ersten Mal genau | 5 Min., das Gerät steht sowieso da |
+| Fruchtsäure-Peeling statt Peeling-Creme | sichtbar feinere Poren, frischer Teint | ersetzt das normale Peeling, ca. 2 € |
+| Hyaluron-Booster per Ultraschall | praller, „Glass Skin“-Glow | ca. 4 € Serum, 5 Min. |
+| LED-Licht während der Maske | der Trend aus Social Media | 0 € – läuft, während die Maske einwirkt |
+| Ice Globes zum Abschluss | kühlt, beruhigt, fühlt sich luxuriös an | 0 €, 2 Min. |
+| **Zusammen** | **160 € statt 95 €** | **ca. 6 € Material und 10 Minuten mehr** |
 
-**3. Heimpflege-Starter geschenkt zur Kur** – Bonus statt Rabatt
+## Top-Angebote (nur Kosmetik-Bereich)
+
+**★ 1. Medical Facial · bringt 200 Punkte** – für Stammpatientinnen
+- Für die Kundin: das bessere Facial bei dem Team, dem sie schon vertraut.
+- Für Sie: 160 € statt 95 € bei ca. 6 € mehr Material. Patientinnen, die ihre Gesichtspflege bisher woanders gemacht haben, buchen sie jetzt bei Ihnen.
+
+**2. Medical Facial zum Preis vom klassischen · mit deinen Punkten** – für neue Kundinnen
+- Für die Kundin: das volle Programm für 95 €.
+- Für Sie: Das Upgrade kostet nichts, Lunora schreibt die Punkte gut. Wer einmal den Unterschied erlebt hat, bucht kein normales Facial mehr.
+
+**3. Facial-Kur 4× + Heimpflege-Starter geschenkt** – Geschenk beim Kauf
 - Für die Kundin: Probiergrößen im Wert von 45 €.
-- Für Sie: Einkauf ca. 12 €. Wer die Pflege kennt, kauft die große Flasche nach – Marge ca. 50 %.
+- Für Sie: 640 € im Voraus, Einkauf ca. 12 €. Wer die Pflege kennt, kauft die große Flasche nach – Marge ca. 50 %.
 
-**4. Frühtermine Mo–Mi 8–10 Uhr: LED-Booster gratis** – Ruhige Zeiten
-- Für die Kundin: Behandlung vor der Arbeit, dazu LED im Wert von 30 €.
-- Für Sie: Kosten 0 € – das Gerät läuft, während die Maske einwirkt. Füllt die ersten Stunden des Tages.
+## Comic Teil 1 – „Ihre Stammpatientin Marlene bucht mehr.“
 
-## Comic Teil 1 – „Ihre Stammpatientin Valerie bucht mehr.“
+**Einleitung:** Seit einem Jahr alle zwölf Wochen bei Ihrer Ärztin.
 
-**Einleitung:** Seit Jahren Ihre Patientin, alle zwei Monate beim Kosmetik-Team.
+**1 · Wieder mehr gute Tage** · Zu Hause
+- Bild: Marlene zieht morgens die Vorhänge auf, Sonne im Gesicht; im Kalender viel weniger rote Kreuze als früher.
+- Text: Ihre Ärztin behandelt Marlenes chronische Migräne mit Botulinumtoxin – alle zwölf Wochen. Seitdem hat sie mehr gute Tage.
+- Denkt: „Endlich kann ich wieder Pläne machen.“
 
-**1 · Nach dem Sommer** · Zu Hause
-- Bild: Valerie nah am Badezimmerspiegel, sie tippt auf eine Stelle an der Wange.
-- Text: Drei Wochen Segeln – jetzt sieht Valerie die Pigmentflecken.
-- Denkt: „Die waren vor dem Urlaub nicht da.“
+**2 · Sie vergleicht** · Auf dem Sofa
+- Bild: Handy mit drei Day-Spas: Sterne, Massage 30 Min. um 49–55 €.
+- Text: Zum Geburtstag ihrer Schwester plant sie einen Spa-Tag. Drei Spas, alle ähnlich.
+- Denkt: „Welches nehmen wir?“
 
-**2 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Valerie im Büro mit Handy und Kaffee.
-- Text: Einzelne Peelings kennt sie. Neu: die Kur mit Messung vorher und nachher.
-- Denkt: „Schwarz auf weiß sehen, was wirkt? Genau das will ich.“
-- Karte: [Praxis] · Kosmetik-Team · Peeling-Kur mit Hautanalyse · Bringt 150 Punkte
+**3 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Spas in Lunora – eines leuchtet mit Angebot.
+- Text: Bei einem gibt es 60 statt 30 Minuten Massage. Ihr fehlen noch 150 Punkte.
+- Denkt: „Damit ist klar, wohin wir gehen.“
+- Karte: Day-Spa [X] · Massage 60 statt 30 Min. · Mit deinen Punkten · 800 Punkte
 
-**3 · Die erste Messung** · Bei Ihnen
-- Bild: Die Kosmetikerin zeigt Valerie die Hautanalyse am Bildschirm.
-- Text: Valerie zahlt die Kur im Voraus. Den Heimpflege-Starter gibt es dazu.
-- Denkt: „Und mit den Punkten steige ich auf – dann warten noch bessere Angebote.“
-- Karte: +150 Punkte · [Praxis] · gutgeschrieben
+**4 · Sie bucht bei Ihnen** · Auf Lunora
+- Bild: Marlene tippt auf Ihre Praxis, Bereich Kosmetik.
+- Text: Ihre Facials machte sie bisher woanders. Jetzt bucht sie das Medical Facial bei Ihnen – es bringt 200 Punkte.
+- Denkt: „Bei meiner Praxis? Natürlich! Und mit den Punkten steige ich auch noch auf – dann warten noch bessere Angebote.“
+- Karte: [Praxis] · Kosmetik-Team · Medical Facial · Bringt 200 Punkte
 
-**4 · Vier Termine später** · Bei Ihnen
-- Bild: Am Bildschirm Vorher und Nachher nebeneinander, Valerie staunt.
-- Text: Die zweite Messung zeigt: Die Flecken sind deutlich heller.
-- Denkt: „Das sieht man sogar auf dem Bildschirm!“
+**5 · Bei Ihnen** · Kosmetik-Team
+- Bild: Skin-Scan am Bildschirm, danach Marlene unter dem LED-Licht.
+- Text: Marlene zahlt das Medical Facial zum vollen Preis. Ihr Team scannt – fertig.
+- Denkt: „Warum habe ich das nicht schon immer hier gemacht?“
 
-**5 · Für zu Hause** · Bei Ihnen
-- Bild: Valerie an der Rezeption mit Serum und Sonnenschutz.
-- Text: Die Probiergrößen sind leer – sie kauft die großen Flaschen zum vollen Preis.
-- Denkt: „Damit es so bleibt.“
+**6 · Der Spa-Tag** · Im Day-Spa
+- Bild: Marlene und ihre Schwester im Bademantel mit Tee, beide lachen.
+- Text: Die Massage übernehmen ihre Punkte. Das nächste Medical Facial hat sie schon bei Ihnen gebucht.
+- Denkt: „Ein Tag nur für uns – ohne Kopfweh.“
+- Karte: Nächster Termin gebucht · Medical Facial · in 8 Wochen
 
-**6 · Sie bucht wieder** · Bei Ihnen
-- Bild: Valerie verlässt die Praxis, Sonnenbrille im Haar.
-- Text: Die nächste Kur steht schon im Kalender – vor dem nächsten Sommer.
-- Denkt: „Ab jetzt jedes Jahr, bevor es losgeht.“
-- Karte: Nächste Kur gebucht · Mai · 4 Termine
-
-**Das bringt Ihnen Valerie**
+**Das bringt Ihnen Marlene**
 
 | | |
 |---|---|
-| Umsatz | +650 € in acht Wochen – Kur 520 € im Voraus, Heimpflege 130 € |
-| Ihre Kosten | ca. 117 € – Peelings, Starter-Set, Einkauf Heimpflege · Messung 0 € |
-| Provision | 0 € – Valerie ist Ihre Stammpatientin |
-| **Bleibt Ihnen** | **+533 €** |
+| Umsatz | +960 € im Jahr – 6 × Medical Facial à 160 €, bisher woanders gebucht |
+| Ihre Kosten | ca. 90 € Material |
+| Provision | 0 € – Marlene ist Ihre Stammpatientin · die ärztliche Behandlung läuft ganz normal, außerhalb von Lunora |
+| **Bleibt Ihnen** | **+870 € im Jahr**, dazu 2 % auf Marlenes Spa-Termine |
 
-Überleitung: Umgekehrt kommen Kundinnen anderer Partner zu Ihnen. →
+## Comic Teil 2 – „Emily wählt Ihre Praxis – und bleibt.“
 
-## Comic Teil 2 – „Emily wird Ihre neue Kundin – und bleibt.“
+**Einleitung:** Sie will ein richtig gutes Facial – und weiß nicht, wo.
 
-**Einleitung:** Stammkundin in einem Pilates-Studio – Ihre Praxis kennt sie nur vom Hören.
+**1 · Sie vergleicht** · Im Café
+- Bild: Handy mit drei Anbietern: zwei Studios „Klassisches Facial 89 €“ und „95 €“, Ihre Praxis „Medical Facial 160 €“.
+- Text: Zwei Studios mit klassischem Facial – und Ihre Praxis mit Medical Facial.
+- Denkt: „Was ist eigentlich der Unterschied?“
 
-**1 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Emily nach dem Training, Handtuch um den Hals, Handy in der Hand.
-- Text: Auf Lunora entdeckt Emily Ihre Praxis – das Medical Facial gibt es für ihre Punkte.
-- Denkt: „In diese Praxis wollte ich schon so lange.“
+**2 · Sie checkt Lunora** · Auf Lunora
+- Bild: Ihr Profil in Lunora mit fünf kleinen Symbolen: Kamera, Tropfen, Welle, Licht, Kugel.
+- Text: Ihr Profil zeigt, was drin ist: Skin-Scan, Fruchtsäure-Peeling, Hyaluron per Ultraschall, LED-Licht. Und das zum Preis vom klassischen – mit ihren Punkten.
+- Denkt: „Das volle Programm zum Preis vom normalen? Entschieden.“
 - Karte: [Praxis] · Medical Facial zum Preis vom klassischen · Mit deinen Punkten
 
-**2 · Sie kommt zu Ihnen** · Bei Ihnen
-- Bild: Hautanalyse am Bildschirm, die Kosmetikerin erklärt.
+**3 · Bei Ihnen** · Kosmetik-Team
+- Bild: Emily sieht ihren Skin-Scan am Bildschirm, die Kosmetikerin erklärt.
 - Text: Emily zahlt das klassische Facial, das Upgrade übernehmen ihre Punkte. Lunora schreibt sie Ihnen gut.
 - Denkt: „Endlich erklärt mir jemand meine Haut.“
 
-**3 · Sie bleibt** · Bei Ihnen
-- Bild: Emily im hellen Wartebereich, entspannt.
+**4 · Sie bleibt** · Bei Ihnen
+- Bild: Emily mit strahlender Haut am Empfang.
 - Text: Emily kommt jetzt alle acht Wochen zum Medical Facial – zum vollen Preis.
-- Denkt: „Hier fühle ich mich in guten Händen.“
+- Denkt: „Ein normales Facial reicht mir nicht mehr.“
 - Karte: Nächster Termin gebucht · Medical Facial · in 8 Wochen
 
 **Das bringt Ihnen Emily**
@@ -346,174 +366,168 @@ Alle Preise sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem D
 | Umsatz im 1. Jahr | 960 € – 6 × Medical Facial à 160 € |
 | Ihre Kosten | ca. 90 € Material · 0 € fürs Upgrade |
 | Provision | −115 € (12 %, nur im 1. Jahr, nur Kosmetik) |
-| **Bleibt Ihnen** | **+755 €** – Ärztliches bucht sie ganz normal, ohne Punkte und ohne Provision |
+| **Bleibt Ihnen** | **+755 €** |
 
-**Band:** **+1.288 € bleiben Ihnen** – Valerie und Emily im ersten Jahr. Ohne Werbekosten. *Beispielrechnung*
+**Band:** **+1.625 € bleiben Ihnen** – Marlene und Emily im ersten Jahr. Ohne Werbekosten. *Beispielrechnung*
 
 ---
 
 # 05 Hotels
 
-**Betrieb:** Boutique-Hotel mit Spa, Wien 1010 · **Figuren:** Theresa, 28, Ihr Stammgast (beruflich viermal im Jahr), mit Lukas · Jana, 27, neuer Gast, mit ihrer Schwester
-**Preise (Beispiel):** Classic 190 € · Sonntagsnacht 170 € · Terrassenzimmer 260 €
+**Betrieb:** Boutique-Hotel mit Spa, Wien 1010 · **Figuren:** Theresa, 28, Ihr Stammgast (beruflich), mit Lukas · Jana, 27, neuer Gast, mit ihrer Schwester
+**Preise (Beispiel):** Doppelzimmer 190 € · Massage 50 Min. 85 €
 
 ## Top-Angebote
 
-**★ 1. Bleib bis Montag: Sonntagsnacht + Late Check-out 16 Uhr · bringt 200 Punkte** – Extra mit Bonuspunkten
-- Für den Gast: kein Sonntagsstress am Bahnhof. Montag in Ruhe frühstücken, im Zimmer arbeiten, noch einmal in den Spa.
-- Für Sie: Die Sonntagsnacht ist Ihre schwächste Nacht. Reinigung ca. 35 €, der Late Check-out kostet nichts – am Montagnachmittag braucht niemand das Zimmer. Dazu Abendessen und Spa im Haus.
+**★ 1. Late Check-out bis 16 Uhr · mit deinen Punkten** – für alle Gäste
+- Für den Gast: ausschlafen, in Ruhe frühstücken, noch einmal in den Spa – statt Koffer packen um 11.
+- Für Sie: kostet nichts – Lunora schreibt die Punkte gut. Sie geben ihn nur frei, wenn das Zimmer nicht vor 16 Uhr gebraucht wird.
 
-**2. Terrassenzimmer zum Preis vom Doppelzimmer · mit deinen Punkten** – Upgrade für neue Gäste
-- Für den Gast: eine Terrasse über den Dächern von Wien – zum Preis vom Doppelzimmer.
-- Für Sie: Sie geben es nur frei, wenn es frei ist. Das Upgrade kostet Sie nichts, Lunora schreibt die Punkte gut. Wer einmal Terrasse hatte, bucht sie wieder.
+**2. Ab 2 Nächten: Massage 50 Min. · mit deinen Punkten** – für neue Gäste
+- Für den Gast: eine Massage zum Aufenthalt, Wert 85 €.
+- Für Sie: Lunora schreibt die Punkte gut. Begleitpersonen buchen oft gleich dazu – zum vollen Preis.
 
-**3. Direkt buchen: Private-Spa-Stunde für zwei geschenkt** – Bonus statt Rabatt
-- Für den Gast: eine Stunde Spa für sich allein, Wert 60 €.
-- Für Sie: Ein Portal kostet 15–18 % – bei zwei Nächten rund 65 €. Die Spa-Stunde kostet Sie ca. 10 € (Handtücher, Tee).
+**3. Direkt buchen · bringt 150 Punkte pro Nacht** – statt über ein Portal
+- Für den Gast: Punkte für den nächsten Late Check-out oder ein Angebot bei Partnern.
+- Für Sie: Ein Portal kostet 15–18 % – bei zwei Nächten rund 65 €. Direkt kostet es Sie bei Stammgästen nichts.
 
-**4. Jänner bis März, So–Do: Abendessen für zwei geschenkt ab 2 Nächten** – Ruhige Zeiten
-- Für den Gast: Drei-Gang-Menü, Wert 90 €.
-- Für Sie: Wareneinsatz ca. 25 €, die Getränke zahlt der Gast. Zimmer, die sonst leer bleiben, bringen 380 €.
+## Comic Teil 1 – „Ihr Stammgast Theresa bucht auch privat bei Ihnen.“
 
-## Comic Teil 1 – „Ihr Stammgast Theresa bleibt länger.“
+**Einleitung:** Viermal im Jahr beruflich bei Ihnen. Für ein privates Wochenende sucht sie trotzdem neu.
 
-**Einleitung:** Viermal im Jahr beruflich bei Ihnen – diesmal kommt sie privat.
-
-**1 · Das Wochenende** · Zu Hause
+**1 · Ein Wochenende in Wien** · Zu Hause
 - Bild: Theresa und Lukas mit zwei Konzertkarten, Laptop offen.
-- Text: Theresa ist Ihr Stammgast. Diesmal kommt sie privat – mit Lukas, zu einem Konzert.
-- Denkt: „Endlich Wien ohne Meetings!“
+- Text: Konzert in Wien – Theresa sucht ein Hotel für das Wochenende mit Lukas.
+- Denkt: „Privat probiere ich mal etwas Neues.“
 
-**2 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Theresa mit dem Handy, Lukas schaut über ihre Schulter.
-- Text: Statt Sonntag Hektik am Bahnhof: eine Nacht mehr, auschecken Montag um 16 Uhr.
-- Denkt: „Montag arbeite ich sowieso von überall.“
-- Karte: [Hotel] · Bleib bis Montag + Late Check-out · Bringt 200 Punkte
+**2 · Sie vergleicht** · Am Laptop
+- Bild: Drei Hotels nebeneinander: Sterne, Doppelzimmer um 180–200 €. Eines davon ist Ihres.
+- Text: Drei Hotels, ähnliche Preise, alle schön.
+- Denkt: „Ich kann mich nicht entscheiden.“
 
-**3 · Sie bucht direkt** · Zu Hause
-- Bild: Theresa klappt zufrieden den Laptop zu.
-- Text: Sie bucht die dritte Nacht zum vollen Preis – direkt bei Ihnen.
-- Denkt: „Und mit den Punkten steige ich auf – dann warten noch bessere Angebote.“
-- Karte: +200 Punkte · [Hotel] · gutgeschrieben
+**3 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Hotels – Ihres leuchtet mit Angebot.
+- Text: Bei Ihnen gibt es den Late Check-out bis 16 Uhr – mit ihren Punkten.
+- Denkt: „Sonntag ausschlafen statt Koffer packen? Dann bleibe ich bei euch.“
+- Karte: [Hotel] · Late Check-out bis 16 Uhr · Mit deinen Punkten
 
-**4 · Sonntagabend** · Im Spa
-- Bild: Theresa und Lukas allein im Spa, Kerzenlicht, Dampf über dem Wasser.
-- Text: Die Wochenendgäste sind abgereist – der Spa gehört fast ihnen allein.
-- Denkt: „Wie ein zweiter Urlaub.“
+**4 · Sie bucht direkt** · Am Laptop
+- Bild: Theresa klappt zufrieden den Laptop zu, Lukas reicht ihr ein Glas.
+- Text: Zwei Nächte zum vollen Preis, direkt bei Ihnen.
+- Denkt: „Und die Nächte bringen neue Punkte – damit steige ich auf. Dann warten noch bessere Angebote.“
 
-**5 · Montag, 15 Uhr** · Im Zimmer
-- Bild: Theresa arbeitet am Fenster, Kaffee, Koffer gepackt; Lukas liest im Bademantel.
-- Text: Late Check-out: Sie arbeitet vom Zimmer aus, mittags essen die beiden im Restaurant.
-- Denkt: „Warum habe ich das nie früher gemacht?“
+**5 · Sonntag, 14 Uhr** · Im Zimmer
+- Bild: Frühstück im Bett, Lukas liest Zeitung, draußen die Wiener Dächer.
+- Text: Während andere Gäste auschecken, frühstücken die beiden in Ruhe. Danach Spa und Mittagessen im Haus.
+- Denkt: „So fühlt sich Wochenende an.“
 
-**6 · Sie bucht wieder** · Rezeption
-- Bild: Check-out, Theresa lacht mit der Rezeptionistin.
-- Text: Ab jetzt bleiben die beiden immer bis Montag.
-- Denkt: „Sonntagabend in Wien ist jetzt unser Ritual.“
-- Karte: Nächster Aufenthalt gebucht · Fr–Mo · März
+**6 · Sie kommt wieder** · Rezeption
+- Bild: Check-out um 16 Uhr, Theresa lacht mit der Rezeptionistin.
+- Text: Ab jetzt bucht Theresa auch privat nur noch bei Ihnen.
+- Denkt: „Warum woanders hin?“
+- Karte: Nächster Aufenthalt gebucht · privat · März
 
 **Das bringt Ihnen Theresa**
 
 | | |
 |---|---|
-| Umsatz | +250 € pro Wochenende – Sonntagsnacht 170 €, Restaurant und Spa [80] € |
-| Ihre Kosten | ca. 60 € – Reinigung und Wareneinsatz · Late Check-out 0 € |
+| Umsatz | +460 € – 2 Nächte 380 €, Spa und Restaurant [80] € – sonst wäre sie woanders hingegangen |
+| Ihre Kosten | ca. 95 € – Reinigung und Wareneinsatz · Late Check-out 0 € |
 | Provision | 0 € – Theresa ist Ihr Stammgast |
-| **Bleibt Ihnen** | **+190 € pro Wochenende, +380 € im Jahr** bei zwei privaten Wochenenden |
+| **Bleibt Ihnen** | **+365 € pro Wochenende** |
 
-Überleitung: Umgekehrt kommen Gäste anderer Partner zu Ihnen. →
+## Comic Teil 2 – „Jana wählt Ihr Hotel – und kommt wieder.“
 
-## Comic Teil 2 – „Jana wird Ihr neuer Gast – und kommt wieder.“
+**Einleitung:** Aus Graz. Sie sucht ein Hotel in Wien für ihren Geburtstag mit ihrer Schwester.
 
-**Einleitung:** Aus Graz, sammelt bei Friseur, Kosmetik und Pilates – sie sucht etwas für ihren Geburtstag.
+**1 · Sie vergleicht** · Auf dem Sofa
+- Bild: Jana und ihre Schwester schauen aufs Handy: drei Hotels, alle um 190 €.
+- Text: Drei Hotels, alle um 190 €, alle gut bewertet.
+- Denkt: „Welches nehmen wir?“
 
-**1 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Jana mit ihrer Schwester auf dem Sofa, beide schauen aufs Handy.
-- Text: Auf Lunora entdeckt Jana Ihr Hotel – die Terrasse gibt es für ihre Punkte.
-- Denkt: „Eine Terrasse über den Dächern? Das ist es!“
-- Karte: [Hotel] · Terrassenzimmer zum Preis vom Doppelzimmer · Mit deinen Punkten
+**2 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Hotels – Ihres leuchtet mit Angebot.
+- Text: Bei Ihnen gibt es ab zwei Nächten eine Massage – mit ihren Punkten.
+- Denkt: „Eine Massage zum Geburtstag? Entschieden.“
+- Karte: [Hotel] · Ab 2 Nächten: Massage 50 Min. · Mit deinen Punkten
 
-**2 · Der Geburtstag** · Auf der Terrasse
-- Bild: Die Schwestern stoßen bei Sonnenuntergang an, Wiener Dächer im Hintergrund.
-- Text: Jana zahlt das Doppelzimmer, die Terrasse übernehmen ihre Punkte. Dazu Abendessen und Spa im Haus.
+**3 · Der Geburtstag** · Im Spa
+- Bild: Die Schwestern nach der Massage im Bademantel, sie stoßen an.
+- Text: Jana zahlt zwei Nächte, die Massage übernehmen ihre Punkte. Ihre Schwester bucht gleich auch eine – zum vollen Preis.
 - Denkt: „Mein schönster Geburtstag seit Jahren.“
 
-**3 · Sie kommt wieder** · Rezeption
-- Bild: Jana checkt im Advent ein, Schnee vor der Tür, Schlüsselkarte „Terrasse“.
-- Text: Im Advent kommt sie wieder – direkt, zum vollen Preis, wieder mit Terrasse.
-- Denkt: „Ein anderes Zimmer kommt nicht mehr in Frage.“
-- Karte: Nächster Aufenthalt gebucht · Terrassenzimmer · Advent
+**4 · Sie kommt wieder** · Rezeption
+- Bild: Jana checkt im Advent ein, Schnee vor der Tür.
+- Text: Im Advent kommt sie wieder – direkt, zum vollen Preis.
+- Denkt: „Unser Wien-Hotel ist gefunden.“
+- Karte: Nächster Aufenthalt gebucht · Advent · 2 Nächte
 
 **Das bringt Ihnen Jana**
 
 | | |
 |---|---|
-| Umsatz im 1. Jahr | 1.140 € – Geburtstag 520 €, Advent 620 € |
-| Ihre Kosten | ca. 210 € – Reinigung und Wareneinsatz · 0 € fürs Upgrade |
-| Provision | −137 € (12 %, nur im 1. Jahr) |
-| **Bleibt Ihnen** | **+793 €** |
+| Umsatz im 1. Jahr | 1.025 € – Geburtstag 545 € (inkl. Massage der Schwester, Abendessen), Advent 480 € |
+| Ihre Kosten | ca. 225 € – Reinigung, Wareneinsatz, Massage der Schwester · 0 € für Janas Massage |
+| Provision | −123 € (12 %, nur im 1. Jahr) |
+| **Bleibt Ihnen** | **+677 €** |
 
-**Band:** **+1.173 € bleiben Ihnen** – Theresa und Jana im ersten Jahr. Ohne Portal, ohne Werbekosten. *Beispielrechnung*
+**Band:** **+1.042 € bleiben Ihnen** – Theresa und Jana im ersten Jahr. Ohne Portal, ohne Werbekosten. *Beispielrechnung*
 
 ---
 
 # 06 Spa- & Wellnessresorts
 
 **Betrieb:** Spa-Resort in Tirol · **Figuren:** Katharina, 27, Ihr Stammgast, mit Jonas · Pia, 24, neuer Gast, mit ihrer besten Freundin
-**Preise (Beispiel):** Doppelzimmer mit Halbpension 380 € pro Nacht für zwei (Nebensaison 330 €) · Massage 50 Min. 95 €
+**Preise (Beispiel):** Doppelzimmer mit Halbpension 380 € pro Nacht für zwei (Nebensaison 330 €)
 
 ## Top-Angebote
 
-**★ 1. Die vierte Nacht So–Mo + Private-Spa-Abend für zwei · bringt 250 Punkte** – Extra mit Bonuspunkten
-- Für den Gast: ein ganzer Urlaubstag mehr und zwei Stunden Spa nur für sich (Wert 120 €).
-- Für Sie: Die Sonntagsnacht ist schwach belegt. 380 € Umsatz bei ca. 80 € Kosten (Verpflegung, Reinigung, Private Spa). Längere Aufenthalte heißt: weniger Wechsel, weniger Aufwand.
+**★ 1. Ab 4 Nächten · bringt 400 Punkte** – für Stammgäste
+- Für den Gast: Punkte für ein Angebot zu Hause – Friseur, Kosmetik, Massage.
+- Für Sie: eine Nacht mehr zum vollen Preis. 380 € Umsatz bei ca. 65 € Kosten (Verpflegung, Reinigung). Weniger Wechsel, weniger Aufwand.
 
-**2. November und April: Suite zum Preis vom Doppelzimmer · mit deinen Punkten** – Upgrade für neue Gäste
-- Für den Gast: Suite mit Panoramafenster – in der ruhigsten Zeit des Jahres.
-- Für Sie: Die Suite stünde leer. Das Upgrade kostet Sie nichts, Lunora schreibt die Punkte gut. Sie füllen die Nebensaison mit Gästen, die wiederkommen.
+**2. Nebensaison: Suite zum Preis vom Doppelzimmer · mit deinen Punkten** – für neue Gäste
+- Für den Gast: Suite mit Panoramafenster in der ruhigsten Zeit des Jahres.
+- Für Sie: Die Suite stünde leer – Lunora schreibt die Punkte gut. Sie füllen den November mit Gästen, die wiederkommen.
 
-**3. Beim Check-out fürs nächste Jahr buchen: Wunschzimmer garantiert + Begrüßungsmassage** – Bonus statt Rabatt
-- Für den Gast: sicheres Lieblingszimmer, 25 Minuten Massage am Anreisetag (Wert 55 €).
-- Für Sie: Buchung ein Jahr im Voraus. Die Massage liegt am Anreisetag in freier Zeit – ca. 15 € Kosten.
-
-**4. Mo–Do 9–12 Uhr: Massage 80 statt 50 Minuten** – Ruhige Zeiten
-- Für den Gast: 30 Minuten geschenkt (Wert 40 €).
-- Für Sie: Vormittags sind die Therapeutinnen oft frei. Jede belegte Stunde bringt 95 € statt 0 €.
+**3. Beim Check-out fürs nächste Jahr buchen: Wunschzimmer garantiert · bringt 200 Punkte**
+- Für den Gast: das Lieblingszimmer ist sicher.
+- Für Sie: Buchung ein Jahr im Voraus, ohne Kosten.
 
 ## Comic Teil 1 – „Ihr Stammgast Katharina bleibt länger.“
 
-**Einleitung:** Jeden Winter drei Nächte bei Ihnen – und jedes Mal ist es zu kurz.
+**Einleitung:** Jeden Winter drei Nächte bei Ihnen.
 
-**1 · Der Winterurlaub** · Zu Hause
-- Bild: Katharina und Jonas am Laptop, auf dem Bildschirm verschneite Berge.
-- Text: Katharina und Jonas planen ihre drei Nächte bei Ihnen – wie jedes Jahr.
-- Denkt: „Kaum angekommen, müssen wir schon wieder packen.“
+**1 · Die Trauzeugin** · Zu Hause
+- Bild: Katharina hält die Hochzeitseinladung ihrer besten Freundin, darauf „Trauzeugin“.
+- Text: Im März heiratet Katharinas beste Freundin – Katharina ist Trauzeugin.
+- Denkt: „Frisur und Make-up müssen perfekt sitzen.“
 
-**2 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Katharina zeigt Jonas begeistert das Handy.
-- Text: Mit einer Sonntagsnacht mehr gibt es den Private-Spa-Abend für zwei dazu.
-- Denkt: „Ein ganzer Spa nur für uns zwei? Sofort.“
-- Karte: [Resort] · 4. Nacht + Private-Spa-Abend · Bringt 250 Punkte
+**2 · Sie vergleicht** · Auf dem Sofa
+- Bild: Handy mit drei Friseursalons: Sterne, Hochsteckfrisur um 85–95 €.
+- Text: Drei Salons, alle gut bewertet, alle ähnlich teuer.
+- Denkt: „Wem vertraue ich so einen Tag an?“
 
-**3 · Sie bucht** · Zu Hause
-- Bild: Katharina tippt auf „Buchen“, Jonas reicht ihr eine Tasse Tee.
-- Text: Die vierte Nacht buchen sie zum vollen Preis. Ihr Team scannt beim Check-in.
-- Denkt: „Und mit den Punkten steigen wir auf – nächstes Jahr warten noch bessere Angebote.“
-- Karte: +250 Punkte · [Resort] · gutgeschrieben
+**3 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Salons in Lunora – einer leuchtet mit Angebot.
+- Text: Bei einem gibt es zur Hochsteckfrisur das Make-up gratis. Ihr fehlen noch 300 Punkte.
+- Denkt: „Frisur und Make-up in einem? Das ist es.“
+- Karte: Salon [X] · Hochsteckfrisur + Make-up · Mit deinen Punkten · 1.000 Punkte
 
-**4 · Sonntagabend** · Private Spa
-- Bild: Kerzen, Dampf, Schnee vor dem Fenster – die beiden allein im Whirlpool.
-- Text: Die Wochenendgäste reisen ab – Katharina und Jonas haben den Spa für sich.
-- Denkt: „Der schönste Abend des Jahres.“
+**4 · Sie bucht bei Ihnen** · Auf Lunora
+- Bild: Katharina und Jonas am Laptop, Ihr Resort im Schnee auf dem Bildschirm.
+- Text: Den Winterurlaub bei Ihnen buchen sie sowieso – statt drei Nächten nehmen sie vier. Das bringt 400 Punkte.
+- Denkt: „Eine Nacht mehr – und mit den Punkten steigen wir auch noch auf. Dann warten noch bessere Angebote.“
+- Karte: [Resort] · Ab 4 Nächten · Bringt 400 Punkte
 
-**5 · Montag, 10 Uhr** · Behandlungsraum
-- Bild: Katharina auf der Massageliege, Morgensonne.
-- Text: Am letzten Vormittag bucht sie noch eine Massage – um 10 Uhr ist sofort ein Termin frei.
-- Denkt: „So entspannt bin ich noch nie heimgefahren.“
+**5 · Die vierte Nacht** · Im Spa
+- Bild: Katharina und Jonas am Abend in der Sauna-Lounge, Schnee vor dem Fenster.
+- Text: Die vierte Nacht zahlen sie zum vollen Preis – und sie ist die schönste.
+- Denkt: „Erst am vierten Tag kommen wir richtig an.“
 
-**6 · Check-out** · Rezeption
-- Bild: Die beiden an der Rezeption, Koffer neben sich, beide lachen.
-- Text: Beim Check-out buchen sie das nächste Jahr – gleich mit vier Nächten.
+**6 · Die Hochzeit** · Bei der Feier
+- Bild: Katharina mit Hochsteckfrisur neben der Braut, beide strahlen.
+- Text: Frisur und Make-up sitzen. Den nächsten Winter haben die beiden schon gebucht – wieder mit vier Nächten.
 - Denkt: „Vier Nächte sind ab jetzt unser Minimum.“
 - Karte: Nächster Urlaub gebucht · 4 Nächte · Februar
 
@@ -521,29 +535,32 @@ Alle Preise sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem D
 
 | | |
 |---|---|
-| Umsatz | +475 € – vierte Nacht 380 €, Massage 95 € |
-| Ihre Kosten | ca. 80 € – Verpflegung, Reinigung, Private Spa |
+| Umsatz | +440 € – vierte Nacht 380 €, Bar und Spa [60] € |
+| Ihre Kosten | ca. 85 € – Verpflegung, Reinigung, Wareneinsatz |
 | Provision | 0 € – die beiden sind Ihre Stammgäste |
-| **Bleibt Ihnen** | **+395 €** – und das nächste Jahr ist schon gebucht |
+| **Bleibt Ihnen** | **+355 €** – und das nächste Jahr ist gebucht |
 
-Überleitung: Umgekehrt kommen Gäste anderer Partner zu Ihnen. →
+## Comic Teil 2 – „Pia wählt Ihr Resort – und kommt wieder.“
 
-## Comic Teil 2 – „Pia wird Ihr neuer Gast – und kommt wieder.“
+**Einleitung:** Aus Wien. Im November will sie mit ihrer besten Freundin raus aus dem Grau.
 
-**Einleitung:** Aus Wien, sammelt bei Friseur, Kosmetik und Pilates. Im November will sie raus aus dem Grau.
+**1 · Sie vergleicht** · An der Haltestelle
+- Bild: Pia im Regen, Handy mit drei Wellnesshotels in Tirol, alle um 165 € pro Person.
+- Text: Drei Wellnesshotels, alle traumhaft, alle ähnlich teuer.
+- Denkt: „Welches nehmen wir?“
 
-**1 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Pia im Regen an der Straßenbahnhaltestelle, Handy in der Hand.
-- Text: Auf Lunora entdeckt Pia Ihr Resort – die Suite gibt es im November für ihre Punkte.
-- Denkt: „Eine Suite in den Bergen? Genau jetzt.“
+**2 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Hotels – Ihres leuchtet mit Angebot.
+- Text: Bei Ihnen gibt es im November die Suite zum Preis vom Doppelzimmer – mit ihren Punkten.
+- Denkt: „Eine Suite für uns zwei? Entschieden.“
 - Karte: [Resort] · November: Suite zum Preis vom Doppelzimmer · Mit deinen Punkten
 
-**2 · November** · In der Suite
+**3 · November** · In der Suite
 - Bild: Pia und ihre Freundin im Bademantel am Panoramafenster, Nebel über dem Tal.
-- Text: Pia zahlt das Doppelzimmer, die Suite übernehmen ihre Punkte. Dazu zwei Behandlungen.
+- Text: Pia zahlt das Doppelzimmer, die Suite übernehmen ihre Punkte. Dazu buchen beide eine Behandlung.
 - Denkt: „Draußen Nebel, drinnen Ruhe – perfekt.“
 
-**3 · Sie kommt wieder** · Rezeption
+**4 · Sie kommt wieder** · Rezeption
 - Bild: Pia beim Check-out, auf dem Tresen ein Kalenderblatt „April“.
 - Text: Für den April bucht sie gleich wieder – zum vollen Preis, diesmal mit ihrem Freund.
 - Denkt: „Die Nebensaison ist ab jetzt unsere Saison.“
@@ -558,100 +575,99 @@ Alle Preise sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem D
 | Provision | −142 € (12 %, nur im 1. Jahr) |
 | **Bleibt Ihnen** | **+833 €** – dazu die Buchung im April über [1.400] € |
 
-**Band:** **+1.228 € bleiben Ihnen** – Katharina und Pia, ohne die Folgebuchungen. Ohne Werbekosten. *Beispielrechnung*
+**Band:** **+1.188 € bleiben Ihnen** – Katharina und Pia, ohne die Folgebuchungen. Ohne Werbekosten. *Beispielrechnung*
 
 ---
 
 # 07 Medical Retreats
 
 **Betrieb:** Medical Retreat am Wörthersee · **Figuren:** Ronja, 28, Gründerin, Ihr Stammgast · Leonie, 26, Konzipientin, neuer Gast
-**Preise (Beispiel):** Programm 7 Nächte [3.200] € · Verlängerungsnacht [380] € · Auszeit 3 Nächte Standardzimmer [290] € pro Nacht
+**Preise (Beispiel):** Programm 7 Nächte [3.200] € · Verlängerungsnacht [380] € · Kurzaufenthalt [290] € pro Nacht
 
-**Wichtig:** Punkte, Boni und Provision nur auf den Aufenthalt und nicht-ärztliche Leistungen. Ärztliche Leistungen: keine Punkte, kein Rabatt, keine Provision, keine Werbung für verschreibungspflichtige Mittel. Vor dem Start rechtlich prüfen lassen.
+**Wichtig:** Punkte und Provision nur auf den Aufenthalt und nicht-ärztliche Leistungen. Ärztliche Leistungen: keine Punkte, kein Rabatt, keine Provision, keine Werbung für rezeptpflichtige Arzneimittel. Vor dem Start rechtlich prüfen lassen.
 
 ## Top-Angebote
 
-**★ 1. 10 statt 7 Nächte: Seezimmer geschenkt · bringt 300 Punkte** – Extra mit Bonuspunkten
-- Für den Gast: drei Tage mehr – genau dann, wenn die Erholung wirkt. Ab dem ersten Tag Seezimmer (Wert ca. 700 €).
-- Für Sie: +1.140 € ohne neue Anreise. Programm und Team laufen sowieso. Das Seezimmer geben Sie nur frei, wenn es sonst leer bliebe.
+**★ 1. Auf 10 Nächte verlängern · bringt 600 Punkte** – für Stammgäste
+- Für den Gast: drei Tage mehr – genau dann, wenn die Erholung wirkt. Dazu Punkte für ein Angebot zu Hause.
+- Für Sie: +1.140 € ohne neue Anreise. Programm und Team laufen sowieso.
 
-**2. Auszeit 3 Nächte: Seezimmer zum Preis vom Standard · mit deinen Punkten** – Upgrade für neue Gäste
-- Für den Gast: ein leichter Einstieg – drei Nächte statt einer ganzen Kur.
-- Für Sie: Das Upgrade kostet Sie nichts, Lunora schreibt die Punkte gut. Wer drei Nächte erlebt hat, bucht das volle Programm.
+**2. Kurzaufenthalt 3 Nächte: Seeblick zum Preis vom Standardzimmer · mit deinen Punkten** – für neue Gäste
+- Für den Gast: ein leichter Einstieg – mit Blick auf den See.
+- Für Sie: Das Seeblick-Zimmer stünde leer – Lunora schreibt die Punkte gut. Wer drei Nächte erlebt hat, bucht das volle Programm.
 
-**3. Wer beim Check-out wiederbucht: Nachsorge-Begleitung geschenkt** – Bonus statt Rabatt
-- Für den Gast: drei Video-Termine mit der Ernährungsberaterin (Wert 180 €) – das Ergebnis hält auch zu Hause.
-- Für Sie: ca. 45 € Arbeitszeit für eine Buchung, die ein Jahr im Voraus feststeht.
-
-**4. Jänner und November: Private-Spa-Abend geschenkt ab 5 Nächten** – Ruhige Zeiten
-- Für den Gast: Private Spa für einen Abend, Wert 150 €.
-- Für Sie: ca. 20 € Kosten – und Zimmer in den ruhigsten Monaten belegt.
+**3. Beim Check-out fürs nächste Jahr buchen: Wunschzimmer garantiert · bringt 300 Punkte**
+- Für den Gast: sicheres Lieblingszimmer.
+- Für Sie: eine Buchung ein Jahr im Voraus, ohne Kosten.
 
 ## Comic Teil 1 – „Ihr Stammgast Ronja bleibt länger.“
 
 **Einleitung:** Jeden Oktober sieben Nächte bei Ihnen – ihr einziger echter Urlaub.
 
-**1 · Der Kalender** · Im Büro
-- Bild: Ronja vor einem übervollen Wandkalender, Laptop, kalter Kaffee.
-- Text: Sieben Nächte im Oktober – dann wieder 70 Stunden pro Woche.
-- Denkt: „Kaum bin ich erholt, muss ich schon heim.“
+**1 · Der Vorsatz** · Im Büro
+- Bild: Ronja vor einem übervollen Wandkalender, kalter Kaffee, Handy.
+- Text: Nach dem Retreat will Ronja auch in Wien auf sich achten – mit einem Facial im Monat.
+- Denkt: „Ich brauche eine Kosmetikerin, die ich wirklich mag.“
 
-**2 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Ronja am Abend auf dem Balkon mit dem Handy.
-- Text: Wer auf zehn Nächte verlängert, wohnt ab dem ersten Tag im Seezimmer.
-- Denkt: „Drei Tage mehr – und jeden Morgen der See.“
-- Karte: [Retreat] · 10 statt 7 Nächte, Seezimmer geschenkt · Bringt 300 Punkte
+**2 · Sie vergleicht** · Abends am Balkon
+- Bild: Handy mit drei Kosmetikstudios in Wien: Sterne, Hydrafacial um 160–170 €.
+- Text: Drei Studios, alle gut bewertet, alle ähnlich teuer.
+- Denkt: „Welches nehme ich?“
 
-**3 · Sie bucht** · Im Büro
-- Bild: Ronja blockt im Kalender zehn Tage, lächelt.
-- Text: Ronja bucht zehn Nächte – die drei Nächte mehr zum vollen Preis.
-- Denkt: „Und mit den Punkten steige ich auf – dann warten noch bessere Angebote.“
-- Karte: +300 Punkte · [Retreat] · gutgeschrieben
+**3 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Studios in Lunora – eines leuchtet mit Angebot.
+- Text: Bei einem gibt es das Hydrafacial zum Preis vom Express-Facial. Ihr fehlen noch 500 Punkte.
+- Denkt: „Das Hydrafacial für meine Punkte? Das ist es.“
+- Karte: Kosmetikstudio [X] · Hydrafacial zum Preis vom Express-Facial · Mit deinen Punkten · 1.500 Punkte
 
-**4 · Tag acht** · Am Steg
+**4 · Sie bucht bei Ihnen** · Auf Lunora
+- Bild: Ronja blockt im Kalender zehn Tage im Oktober.
+- Text: Den Oktober bucht sie sowieso – statt sieben Nächten nimmt sie zehn. Das bringt 600 Punkte.
+- Denkt: „Drei Tage mehr am See – und mit den Punkten steige ich auch noch auf. Dann warten noch bessere Angebote.“
+- Karte: [Retreat] · Verlängern auf 10 Nächte · Bringt 600 Punkte
+
+**5 · Tag acht** · Am Steg
 - Bild: Ronja mit Tee am Steg, Morgennebel über dem See.
 - Text: Am achten Tag spürt sie es: Jetzt kommt die Erholung wirklich an.
 - Denkt: „Früher wäre ich heute heimgefahren.“
 
-**5 · Check-out** · Rezeption
+**6 · Check-out** · Rezeption
 - Bild: Ronja an der Rezeption, Koffer, Blick zurück auf den See.
-- Text: Sie bucht den nächsten Oktober gleich mit – dafür gibt es die Nachsorge-Begleitung geschenkt.
-- Denkt: „Diesmal nehme ich die Ruhe mit nach Hause.“
-- Karte: Nächster Aufenthalt gebucht · Oktober · 10 Nächte
-
-**6 · Drei Wochen später** · Zu Hause
-- Bild: Ronja kocht und spricht per Video mit der Ernährungsberaterin.
-- Text: Die Nachsorge hält sie im Alltag auf Kurs.
+- Text: Sie bucht den nächsten Oktober gleich mit zehn Nächten. Zu Hause wartet ihr Hydrafacial.
 - Denkt: „Zehn Nächte sind ab jetzt mein Minimum.“
+- Karte: Nächster Aufenthalt gebucht · Oktober · 10 Nächte
 
 **Das bringt Ihnen Ronja**
 
 | | |
 |---|---|
 | Umsatz | +1.140 € – drei Nächte mehr à [380] € |
-| Ihre Kosten | ca. 225 € – Verpflegung, Reinigung, Nachsorge |
+| Ihre Kosten | ca. 180 € – Verpflegung, Reinigung |
 | Provision | 0 € – Ronja ist Ihr Stammgast |
-| **Bleibt Ihnen** | **+915 €** – und der nächste Oktober ist schon gebucht |
+| **Bleibt Ihnen** | **+960 €** – und der nächste Oktober ist gebucht |
 
-Überleitung: Umgekehrt kommen Gäste anderer Partner zu Ihnen. →
+## Comic Teil 2 – „Leonie wählt Ihr Haus – und kommt wieder.“
 
-## Comic Teil 2 – „Leonie wird Ihr neuer Gast – und kommt wieder.“
+**Einleitung:** Konzipientin in Wien, seit Monaten erschöpft. Eine Kur? Dafür fühlt sie sich zu jung.
 
-**Einleitung:** Konzipientin in Wien, sammelt bei Pilates und Kosmetik. Eine Kur? Dafür fühlt sie sich zu jung.
+**1 · Sie vergleicht** · Spätabends in der Kanzlei
+- Bild: Leonie zwischen Aktenstapeln, Handy mit drei Häusern am See, alle um 290 € pro Nacht.
+- Text: Drei Häuser am See, alle ähnlich teuer, alle gut bewertet.
+- Denkt: „Welches tut mir wirklich gut?“
 
-**1 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Leonie spätabends in der Kanzlei, Aktenstapel, Handy.
-- Text: Auf Lunora entdeckt Leonie Ihr Haus – das Seezimmer gibt es für ihre Punkte.
-- Denkt: „Drei Nächte am See – die kann ich mir nehmen.“
-- Karte: [Retreat] · Auszeit 3 Nächte: Seezimmer zum Preis vom Standard · Mit deinen Punkten
+**2 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Häuser – Ihres leuchtet mit Angebot.
+- Text: Bei Ihnen gibt es das Zimmer mit Seeblick zum Preis vom Standardzimmer – mit ihren Punkten.
+- Denkt: „Aufwachen mit Blick auf den See? Entschieden.“
+- Karte: [Retreat] · 3 Nächte: Seeblick zum Preis vom Standard · Mit deinen Punkten
 
-**2 · Die Auszeit** · Im Seezimmer
+**3 · Die Auszeit** · Im Zimmer mit Seeblick
 - Bild: Leonie schläft lang, Sonne fällt aufs Bett, der See vor dem Fenster.
-- Text: Leonie zahlt das Standardzimmer, das Seezimmer übernehmen ihre Punkte. Dazu zwei Spa-Behandlungen.
+- Text: Leonie zahlt das Standardzimmer, den Seeblick übernehmen ihre Punkte. Dazu zwei Spa-Behandlungen.
 - Denkt: „Zum ersten Mal seit Monaten durchgeschlafen.“
 
-**3 · Sie kommt wieder** · Rezeption
-- Bild: Leonie beim Check-out, ausgeruht, Blick zum See.
+**4 · Sie kommt wieder** · Rezeption
+- Bild: Leonie beim Check-out, ausgeruht.
 - Text: Für den Frühling bucht sie das volle Programm – sieben Nächte, zum vollen Preis.
 - Denkt: „Diesmal mache ich es richtig.“
 - Karte: Nächster Aufenthalt gebucht · Frühling · 7 Nächte
@@ -660,12 +676,12 @@ Alle Preise sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem D
 
 | | |
 |---|---|
-| Umsatz | 990 € – Auszeit 870 €, Spa 120 € |
+| Umsatz | 990 € – 3 Nächte 870 €, Spa 120 € |
 | Ihre Kosten | ca. 150 € – Verpflegung, Reinigung · 0 € fürs Upgrade |
 | Provision | −119 € (12 %, nur im 1. Jahr, nur auf den Aufenthalt) |
 | **Bleibt Ihnen** | **+721 €** – dazu das Programm im Frühling über [3.200] € |
 
-**Band:** **+1.636 € bleiben Ihnen** – Ronja und Leonie, ohne die Folgebuchungen. Ohne Werbekosten. *Beispielrechnung*
+**Band:** **+1.681 € bleiben Ihnen** – Ronja und Leonie, ohne die Folgebuchungen. Ohne Werbekosten. *Beispielrechnung*
 
 ---
 
@@ -676,56 +692,52 @@ Alle Preise sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem D
 
 ## Top-Angebote
 
-**★ 1. Spa-Gutschein ab 150 € · bringt 100 Punkte** – Extra mit Bonuspunkten
-- Für die Kundin: das schönste Geschenk für die Liebsten – und Punkte für sich selbst.
-- Für Sie: Das Geld ist sofort da, mitten im Dezember. Wer einen Gutschein einlöst, ist oft zum ersten Mal bei Ihnen – und bucht meist etwas dazu. Kosten 0 €.
+**★ 1. Spa-Gutschein ab 150 € · bringt 100 Punkte** – für Stammkundinnen
+- Für die Kundin: das schönste Geschenk – und Punkte für sich selbst.
+- Für Sie: Das Geld ist sofort da, mitten im Dezember. Wer einen Gutschein einlöst, ist oft zum ersten Mal bei Ihnen – und bucht meist etwas dazu.
 
-**2. Di–Do bis 12 Uhr: Massage 50 statt 25 Minuten · mit deinen Punkten** – Upgrade für neue Kundinnen
+**2. Di–Do bis 12 Uhr: Massage 50 statt 25 Min. · mit deinen Punkten** – für neue Kundinnen
 - Für die Kundin: doppelt so lange Massage, das Becken fast für sich allein.
-- Für Sie: Das Upgrade kostet Sie nichts, Lunora schreibt die Punkte gut. Es füllt die Vormittage, an denen Becken und Therapeutinnen frei sind.
+- Für Sie: Lunora schreibt die Punkte gut. Es füllt die Vormittage, an denen Becken und Therapeutinnen frei sind.
 
-**3. Freundinnen-Vormittag Di–Do: zwei Tickets + Brunch-Platte geschenkt** – Bonus statt Rabatt
-- Für die Kundin: Brunch für zwei, Wert 32 €.
-- Für Sie: Wareneinsatz ca. 9 €. Zwei Tickets à 69 € an einem Vormittag, der sonst halb leer ist.
+**3. 10er-Karte · bringt 300 Punkte** – für Stammkundinnen
+- Für die Kundin: Punkte für Angebote bei Partnern.
+- Für Sie: 10 Besuche im Voraus bezahlt, Preis bleibt voll.
 
-**4. Spa-Abo: ein Vormittag im Monat mit 25 Min. Massage – 89 € pro Monat** – Ruhige Zeiten
-- Für die Kundin: 118 € Wert für 89 €, ein fester Termin nur für sich.
-- Für Sie: planbarer Monatsumsatz in Zeiten, die sonst leer bleiben – Kosten ca. 3 € (Handtücher, Tee).
-
-## Comic Teil 1 – „Ihre Stammkundin Carla schenkt Ihnen zwei neue Kundinnen.“
+## Comic Teil 1 – „Ihre Stammkundin Carla bringt Ihnen zwei neue Kundinnen.“
 
 **Einleitung:** Jeden Monat einen Samstag bei Ihnen.
 
-**1 · Weihnachten naht** · Zu Hause
-- Bild: Carla mit Geschenkliste, zwei Namen sind noch offen.
-- Text: Carla sucht Geschenke für ihre Schwester und ihre beste Freundin.
-- Denkt: „Die beiden haben schon alles.“
+**1 · Weihnachten und Silvester** · Zu Hause
+- Bild: Carla mit Geschenkliste, zwei Namen noch offen; daneben ein Silvester-Kleid am Bügel.
+- Text: Carla braucht noch zwei Geschenke – und für Silvester eine Frisur.
+- Denkt: „Und das alles bis Silvester.“
 
-**2 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Carla mit Handy und Punsch am Christkindlmarkt.
-- Text: Für jeden Gutschein ab 150 € gibt es auf Lunora 100 Punkte.
-- Denkt: „Ein Spa-Tag zu dritt – das schönste Geschenk!“
+**2 · Sie vergleicht** · Am Christkindlmarkt
+- Bild: Handy mit drei Friseursalons: Sterne, Hochsteckfrisur um 65–80 €.
+- Text: Drei Salons, alle gut bewertet, alle ähnlich teuer.
+- Denkt: „Wo gehe ich hin?“
+
+**3 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Salons in Lunora – einer leuchtet mit Angebot.
+- Text: Bei einem gibt es die Hochsteckfrisur zum Preis vom Föhnen. Ihr fehlen noch 200 Punkte.
+- Denkt: „Das ist es.“
+- Karte: Salon [X] · Hochsteckfrisur zum Preis vom Föhnen · Mit deinen Punkten · 600 Punkte
+
+**4 · Sie kauft bei Ihnen** · Bei Ihnen
+- Bild: Carla an Ihrer Rezeption, zwei Gutscheine mit Schleife.
+- Text: Zwei Spa-Gutscheine für Schwester und beste Freundin – das bringt genau 200 Punkte.
+- Denkt: „Geschenke erledigt, Punkte beisammen – und ich steige auch noch auf. Dann warten noch bessere Angebote.“
 - Karte: [Day-Spa] · Spa-Gutschein ab 150 € · Bringt 100 Punkte
 
-**3 · Sie kauft** · Bei Ihnen
-- Bild: Carla an Ihrer Rezeption, zwei Gutscheine mit Schleife.
-- Text: Carla kauft zwei Gutscheine. Ihr Team scannt – fertig.
-- Denkt: „Und mit den Punkten steige ich auf – dann warten noch bessere Angebote.“
-- Karte: +200 Punkte · [Day-Spa] · gutgeschrieben
-
-**4 · Heiliger Abend** · Wohnzimmer
-- Bild: Unterm Christbaum öffnen Schwester und Freundin die Umschläge.
+**5 · Heiliger Abend** · Wohnzimmer
+- Bild: Unterm Christbaum öffnen Schwester und Freundin die Umschläge; Carla mit Hochsteckfrisur-Foto am Handy.
 - Text: Unterm Christbaum: zwei Gutscheine für Ihr Spa.
 - Denkt: „Diese Gesichter!“
 
-**5 · Im Jänner** · Bei Ihnen
+**6 · Im Jänner** · Bei Ihnen
 - Bild: Die drei im Ruhebereich mit Tee und Mittagessen, Bademäntel, Lachen.
-- Text: Im Jänner kommen die drei gemeinsam. Mittagessen und Getränke zahlen die beiden dazu.
-- Denkt: „Warum machen wir das nicht öfter?“
-
-**6 · Sie kommen wieder** · Rezeption
-- Bild: Die drei an der Rezeption, lachend.
-- Text: Schwester und Freundin kommen seitdem selbst – zum vollen Preis.
+- Text: Die drei kommen gemeinsam. Schwester und Freundin kommen seitdem auch allein – zum vollen Preis.
 - Denkt: „Unser Mädels-Tag ist jetzt Tradition.“
 - Karte: Nächster Spa-Tag gebucht · zu dritt · in 6 Wochen
 
@@ -738,24 +750,27 @@ Alle Preise sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem D
 | Provision | 0 € – Carla ist Ihre Stammkundin, die Gutscheine laufen über Sie |
 | **Bleibt Ihnen** | **+346 €** – und zwei neue Stammkundinnen ohne Werbekosten |
 
-Überleitung: Umgekehrt kommen Kundinnen anderer Partner zu Ihnen. →
-
-## Comic Teil 2 – „Elena wird Ihre neue Kundin – und bleibt.“
+## Comic Teil 2 – „Elena wählt Ihr Spa – und bleibt.“
 
 **Einleitung:** Pflegerin, arbeitet am Wochenende. Frei hat sie unter der Woche.
 
-**1 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Elena nach dem Nachtdienst, müde, mit Handy im Spind-Raum.
-- Text: Auf Lunora entdeckt Elena Ihr Spa – die lange Massage gibt es für ihre Punkte.
-- Denkt: „Endlich ein Angebot für meine freien Tage.“
+**1 · Sie vergleicht** · Nach dem Nachtdienst
+- Bild: Elena müde im Spind-Raum, Handy mit drei Spas, Tagesticket um 65–75 €.
+- Text: Drei Spas für ihren freien Dienstag, alle ähnlich teuer.
+- Denkt: „Welches lohnt sich?“
+
+**2 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Spas – Ihres leuchtet mit Angebot.
+- Text: Bei Ihnen gibt es Di–Do vormittags 50 statt 25 Minuten Massage – mit ihren Punkten.
+- Denkt: „Doppelt so lange Massage an meinem freien Tag? Entschieden.“
 - Karte: [Day-Spa] · Di–Do bis 12 Uhr: Massage 50 statt 25 Min. · Mit deinen Punkten
 
-**2 · Dienstag, 9:30** · Bei Ihnen
+**3 · Dienstag, 9:30** · Bei Ihnen
 - Bild: Elena allein im Becken, Dampf, Morgenlicht.
 - Text: Elena zahlt Ticket und 25 Minuten, die 50 übernehmen ihre Punkte.
 - Denkt: „Das ganze Becken für mich allein!“
 
-**3 · Sie bleibt** · Rezeption
+**4 · Sie bleibt** · Rezeption
 - Bild: Elena an der Rezeption, Bademantel über dem Arm, entspannt.
 - Text: Elena kommt jetzt jeden Monat dienstags – mit 50 Minuten Massage, zum vollen Preis.
 - Denkt: „Mein Dienstag gehört jetzt mir.“
@@ -782,21 +797,17 @@ Alle Preise sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem D
 
 ## Top-Angebote
 
-**★ 1. Ab 12 Flaschen: eine Flasche aus der Schatzkammer · bringt 120 Punkte** – Extra mit Bonuspunkten
-- Für die Kundin: ein gereifter Jahrgang, den es nirgends zu kaufen gibt (Wert ca. 45 €).
-- Für Sie: Die Schatzkammer-Flasche kostet Sie ca. 8 € in der Herstellung. 12 statt 6 Flaschen = +108 € Umsatz pro Bestellung.
+**★ 1. Ab 12 Flaschen · bringt 120 Punkte** – für Stammkundinnen
+- Für die Kundin: Punkte für Angebote bei Partnern – Friseur, Kosmetik, Hotel.
+- Für Sie: 12 statt 6 Flaschen = +108 € pro Bestellung, Preis bleibt voll.
 
-**2. Picknick im Weingarten statt Verkostung · Mo–Fr · mit deinen Punkten** – Upgrade für neue Kundinnen
+**2. Picknick im Weingarten statt Verkostung · Mo–Fr · mit deinen Punkten** – für neue Kundinnen
 - Für die Kundin: Decke, Brettljause und eine Flasche zwischen den Reben – zum Preis der Verkostung.
-- Für Sie: Das Upgrade kostet Sie nichts, Lunora schreibt die Punkte gut. Picknick-Gäste kaufen danach Wein zum Mitnehmen – unter der Woche, wenn wenig los ist.
+- Für Sie: Lunora schreibt die Punkte gut. Picknick-Gäste kaufen danach Wein zum Mitnehmen – unter der Woche, wenn wenig los ist.
 
-**3. Weinabo: 4 × im Jahr 6 Flaschen + jedes Mal eine Überraschung aus dem Keller** – Bonus statt Rabatt
-- Für die Kundin: Der Wein kommt von selbst, mit einer Fassprobe oder Rarität (Wert ca. 20 €).
-- Für Sie: 432 € im Jahr pro Abo, planbar. Die Überraschung kostet ca. 5 €.
-
-**4. Lesetag im September: mitlesen, mittags mit der Familie essen** – Erlebnis
-- Für die Kundin: einen Tag Winzerin sein – das erzählt sie allen.
-- Für Sie: helfende Hände bei der Lese, Mittagessen ca. 15 € pro Person. Lesehelferinnen werden Ihre treuesten Kundinnen.
+**3. Ab 12 Flaschen: eine Flasche aus der Schatzkammer** – Geschenk beim Kauf
+- Für die Kundin: ein gereifter Jahrgang, den es nirgends zu kaufen gibt (Wert ca. 45 €).
+- Für Sie: kostet ca. 8 € in der Herstellung.
 
 ## Comic Teil 1 – „Ihre Stammkundin Johanna kauft mehr.“
 
@@ -804,30 +815,30 @@ Alle Preise sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem D
 
 **1 · Die Einweihung** · Neue Wohnung
 - Bild: Johanna und Felix zwischen Umzugskartons, an der Wand eine Gästeliste.
-- Text: Johanna und Felix feiern die Einweihung ihrer ersten Wohnung – mit zwanzig Gästen.
-- Denkt: „Sechs Flaschen reichen da nie.“
+- Text: Johanna und Felix feiern ihre erste Wohnung – mit zwanzig Gästen. Vorher will Johanna zum Friseur.
+- Denkt: „An dem Abend will ich mich richtig wohlfühlen.“
 
-**2 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Johanna auf einem Umzugskarton mit dem Handy.
-- Text: Zur Kiste gibt es einen gereiften Jahrgang aus Ihrer Schatzkammer.
-- Denkt: „Ein Wein aus unserem Kennenlernjahr? Wie schön!“
-- Karte: [Weingut] · Ab 12 Flaschen: Schatzkammer-Flasche · Bringt 120 Punkte
+**2 · Sie vergleicht** · Auf einem Umzugskarton
+- Bild: Handy mit drei Friseursalons in Graz: Sterne, Schnitt um 60–70 €.
+- Text: Drei Salons, alle gut bewertet, alle ähnlich teuer.
+- Denkt: „Welcher soll es sein?“
 
-**3 · Sie kommt zu Ihnen** · Ab Hof
-- Bild: Die Winzerin holt eine verstaubte Flasche Jahrgang 2019 aus dem Keller.
-- Text: Johanna nimmt zwei Kisten zum vollen Preis. Ihr Team scannt – fertig.
-- Denkt: „Und mit den Punkten steige ich auf – dann warten noch bessere Angebote.“
-- Karte: +240 Punkte · [Weingut] · gutgeschrieben
+**3 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Salons in Lunora – einer leuchtet mit Angebot.
+- Text: Bei einem gibt es zum Schnitt Glossing und Kopfmassage gratis. Ihr fehlen noch 200 Punkte.
+- Denkt: „Das gönne ich mir vor der Feier.“
+- Karte: Salon [X] · Schnitt + Glossing + Kopfmassage · Mit deinen Punkten · 500 Punkte
 
-**4 · Die Feier** · In der Wohnung
-- Bild: Gäste stoßen an, Lichterketten, ein Freund schaut aufs Etikett.
-- Text: Die Gäste fragen nach dem Wein – Johanna erzählt von Ihrem Weingut.
+**4 · Sie bestellt bei Ihnen** · Ab Hof
+- Bild: Johanna lädt zwei Weinkisten in den Kofferraum, die Winzerin hilft.
+- Text: Den Wein für die Feier kauft sie sowieso bei Ihnen – statt sechs Flaschen nimmt sie zwei Kisten. Das bringt 240 Punkte.
+- Denkt: „Wein für alle, Punkte beisammen – und ich steige auch noch auf. Dann warten noch bessere Angebote.“
+- Karte: [Weingut] · Ab 12 Flaschen · Bringt 120 Punkte
+
+**5 · Die Feier** · In der Wohnung
+- Bild: Gäste stoßen an, Lichterketten, Johanna mit glänzenden Haaren, ein Freund schaut aufs Etikett.
+- Text: Frische Haare, guter Wein – die Gäste fragen, wo der Wein her ist.
 - Denkt: „Alle wollen wissen, wo der Wein her ist.“
-
-**5 · Nach der Feier** · Am Balkon
-- Bild: Johanna und Felix allein, sie öffnen die Flasche 2019.
-- Text: Als alle weg sind, öffnen die beiden die Flasche aus der Schatzkammer.
-- Denkt: „Unser Jahrgang. Besser hätte der Abend nicht enden können.“
 
 **6 · Sie bestellt wieder** · Zu Hause
 - Bild: Johanna am Handy, das Weinregal füllt sich.
@@ -840,28 +851,31 @@ Alle Preise sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem D
 | | |
 |---|---|
 | Umsatz | +540 € im Jahr – 2 Kisten zur Feier und das Abo statt 2 × 6 Flaschen |
-| Ihre Kosten | ca. 193 € – Herstellkosten, 2 Schatzkammer-Flaschen, Überraschungen |
+| Ihre Kosten | ca. 177 € – Herstellkosten, kleine Überraschungen im Abo |
 | Provision | 0 € – Johanna ist Ihre Stammkundin |
-| **Bleibt Ihnen** | **+347 € im Jahr** – und zwanzig Gäste, die Ihren Wein kennen |
+| **Bleibt Ihnen** | **+363 € im Jahr** – und zwanzig Gäste, die Ihren Wein jetzt kennen |
 
-Überleitung: Umgekehrt kommen Kundinnen anderer Partner zu Ihnen. →
+## Comic Teil 2 – „Amelie wählt Ihr Weingut – und bleibt.“
 
-## Comic Teil 2 – „Amelie wird Ihre neue Kundin – und bleibt.“
+**Einleitung:** Aus Graz. Sie sucht einen Ausflug zum Jahrestag.
 
-**Einleitung:** Aus Graz, sammelt bei Friseur und Therme – sie sucht etwas für den Jahrestag.
+**1 · Sie vergleicht** · In der Mittagspause
+- Bild: Amelie im Park, Handy mit drei Weingütern in der Südsteiermark, alle mit Verkostung um 25 €.
+- Text: Drei Weingüter, alle schön gelegen, alle gut bewertet.
+- Denkt: „Wo fahren wir hin?“
 
-**1 · Sie sieht Ihr Angebot** · Auf Lunora
-- Bild: Amelie in der Mittagspause im Park, Handy in der Hand.
-- Text: Auf Lunora entdeckt Amelie Ihr Weingut – das Picknick gibt es für ihre Punkte.
-- Denkt: „Picknick zwischen den Reben? Er wird staunen!“
+**2 · Sie checkt Lunora** · Auf Lunora
+- Bild: Dieselben drei Weingüter – Ihres leuchtet mit Angebot.
+- Text: Bei Ihnen gibt es unter der Woche ein Picknick im Weingarten statt der Verkostung – mit ihren Punkten.
+- Denkt: „Picknick zwischen den Reben? Entschieden.“
 - Karte: [Weingut] · Picknick im Weingarten statt Verkostung · Mo–Fr · Mit deinen Punkten
 
-**2 · Freitag, 16 Uhr** · Im Weingarten
+**3 · Freitag, 16 Uhr** · Im Weingarten
 - Bild: Decke, Korb mit Brettljause, zwei Gläser, sanfte Hügel im Abendlicht.
 - Text: Amelie zahlt die Verkostung, das Picknick übernehmen ihre Punkte. Danach kaufen die beiden 12 Flaschen.
 - Denkt: „Der schönste Jahrestag bisher.“
 
-**3 · Sie bleibt** · Zu Hause
+**4 · Sie bleibt** · Zu Hause
 - Bild: Paket an der Wohnungstür, Amelie packt aus.
 - Text: Zu Hause schließen sie das Weinabo ab – zum vollen Preis.
 - Denkt: „Jedes Paket bringt diesen Abend zurück.“
@@ -876,4 +890,4 @@ Alle Preise sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem D
 | Provision | −68 € (12 %, nur im 1. Jahr) |
 | **Bleibt Ihnen** | **+320 €** |
 
-**Band:** **+667 € bleiben Ihnen** – Johanna und Amelie im ersten Jahr. Ohne Werbekosten. *Beispielrechnung*
+**Band:** **+683 € bleiben Ihnen** – Johanna und Amelie im ersten Jahr. Ohne Werbekosten. *Beispielrechnung*
