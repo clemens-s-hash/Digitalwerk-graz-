@@ -153,7 +153,9 @@ Jede Geschichte zeigt, wie Kundinnen heute wirklich buchen:
 
 # 03 Pilates & Yoga
 
-**Betrieb:** Reformer-Studio in Graz · **Figuren:** Laura, 26, Ihre Stammkundin · Ella, 23, neue Kundin
+**Umgesetzt:** `design/Lunora_Broschuere_03_Pilates_Yoga_v1.0.pdf` (Builder `design/build_pilates.py`, gemeinsame Vorlage `design/nischen.py`)
+
+**Betrieb:** Reformer-Studio in Graz · **Figuren:** Laura, 26, Ihre Stammkundin · Ella, 23, neue Kundin · Sophie, Ihre Trainerin
 **Preise (Beispiel):** Gruppenstunde 29 € · 10er-Block 270 € · 20er-Block 520 €
 
 ## Top-Angebote
@@ -175,37 +177,38 @@ Jede Geschichte zeigt, wie Kundinnen heute wirklich buchen:
 **Einleitung:** Seit einem Jahr zweimal pro Woche, immer mit dem 10er-Block.
 
 **1 · Verspannt** · Im Büro
-- Bild: Laura am Schreibtisch, Hand im Nacken, Bildschirm voller Mails.
+- Bild: Laura am Schreibtisch, Hand im Nacken, Bildschirm von hinten.
 - Text: Lange Bürotage – Lauras Schultern sind hart wie Stein.
 - Denkt: „Ich brauche dringend eine Massage.“
 
 **2 · Sie vergleicht** · Zu Hause
-- Bild: Handy mit drei Massage-Studios: Sterne, 30 Minuten um 45–55 €.
+- Bild: Laura am Fenster mit dem Handy. Karte „Massage 30 Min. · in der Nähe“: Massage am Park 4,8 · 49 € / Massage ums Eck 4,7 · 45 € / Body & Soul 4,9 · 55 €.
 - Text: Drei Massage-Studios in ihrer Nähe – alle ähnlich, alle gut bewertet.
 - Denkt: „Alle gleich – welches nehme ich?“
 
 **3 · Sie checkt Lunora** · Auf Lunora
 - Bild: Dieselben drei Studios in Lunora – eines leuchtet mit Angebot.
-- Text: Bei einem gibt es 60 statt 30 Minuten, plus Hot Stone gratis. Ihr fehlen noch 200 Punkte.
+- Text: Auf Lunora hat eines der drei ein Angebot. Ihr fehlen noch 200 Punkte.
 - Denkt: „60 Minuten mit Hot Stone? Das ist es!“
-- Karte: Massage-Studio ums Eck · 60 statt 30 Min. + Hot Stone · Mit deinen Punkten · 800 Punkte
+- Karte: Massage ums Eck · 60 statt 30 Min. + Hot Stone · Mit deinen Punkten · Noch 200 Punkte
 
 **4 · Sie kauft bei Ihnen** · Auf Lunora
 - Bild: Laura tippt auf Ihr Studio, der alte Block zeigt „noch 1 Stunde“.
-- Text: Ihr Block ist fast aufgebraucht. Den nächsten 10er nimmt sie jetzt – er bringt 250 Punkte.
-- Denkt: „Den hätte ich sowieso gekauft. Und mit den Punkten steige ich auch noch auf – dann warten noch bessere Angebote.“
-- Karte: [Studio] · 10er-Block · Bringt 250 Punkte
+- Text: Ihr Block ist fast leer. Der nächste 10er bringt genau 250 Punkte.
+- Denkt: „Den hätte ich sowieso gekauft – und ich steige auf. Dann warten noch bessere Angebote.“
+- Karte: [Studio] · 10er-Block · noch 1 Stunde offen · Bringt 250 Punkte
 
 **5 · Hot Stone** · Im Massage-Studio
-- Bild: Laura entspannt auf der Liege, warme Steine auf dem Rücken.
+- Bild: Laura entspannt auf der Liege, bis zu den Schultern zugedeckt, warme Steine auf dem Handtuch.
 - Text: Laura zahlt 30 Minuten, den Rest übernehmen ihre Punkte.
 - Denkt: „Meine Schultern sind wie neu.“
+- Karte: Punkte eingelöst · 60 statt 30 Min. + Hot Stone
 
 **6 · Zurück bei Ihnen** · Bei Ihnen
-- Bild: Laura locker am Reformer, lacht mit der Trainerin.
-- Text: Ab jetzt nimmt sie den 20er und kommt dreimal statt zweimal die Woche.
+- Bild: Laura sitzt nach der Stunde auf dem Reformer und lacht mit Sophie.
+- Text: Ab jetzt nimmt sie den 20er – und kommt dreimal statt zweimal die Woche.
 - Denkt: „Mit jeder Stunde bin ich der nächsten Massage näher.“
-- Karte: 20er-Block gekauft · Bringt 600 Punkte
+- Karte: 20er-Block gekauft · [Studio] · Bringt 600 Punkte
 
 **Das bringt Ihnen Laura**
 
@@ -221,7 +224,7 @@ Jede Geschichte zeigt, wie Kundinnen heute wirklich buchen:
 **Einleitung:** Sie will mit Reformer-Pilates anfangen – und hat ein bisschen Respekt davor.
 
 **1 · Sie vergleicht** · Auf dem Sofa
-- Bild: Handy mit drei Reformer-Studios: Sterne, Gruppenstunde um 29 €.
+- Bild: Ella auf dem Sofa mit dem Handy. Karte „Reformer-Pilates · in der Nähe“: Reformer Lounge 4,8 · 29 € / [Studio] 4,8 · 29 € / Core Studio 4,7 · 30 €.
 - Text: Drei Studios, alle um 29 € pro Stunde, alle gut bewertet.
 - Denkt: „Wo fange ich an – und wer zeigt mir, wie das geht?“
 
@@ -229,18 +232,19 @@ Jede Geschichte zeigt, wie Kundinnen heute wirklich buchen:
 - Bild: Dieselben drei Studios – Ihres leuchtet mit Angebot.
 - Text: Bei Ihnen gibt es zum 10er-Block eine private Schnupperstunde gratis.
 - Denkt: „Erst allein mit der Trainerin? Dann trau ich mich.“
-- Karte: [Studio] · Beim 10er-Block: private Schnupperstunde gratis
+- Karte: [Studio] · Private Schnupperstunde gratis · Beim 10er-Block
 
 **3 · Die Schnupperstunde** · Bei Ihnen
-- Bild: Die Trainerin erklärt Ella den Reformer, beide lachen.
+- Bild: Ella kniet auf dem Reformer, Sophie erklärt ihr die Federn, beide lachen.
 - Text: Ella kauft den Block zum vollen Preis. In der Schnupperstunde lernt sie jeden Handgriff.
 - Denkt: „Ich hab mir das viel schwerer vorgestellt.“
+- Karte: 10er-Block gekauft · + private Schnupperstunde
 
 **4 · Sie bleibt** · Bei Ihnen
-- Bild: Ella in der Gruppenstunde, sicher und konzentriert.
+- Bild: Ella in der Gruppenstunde mit den Schlaufen, Sophie korrigiert sie.
 - Text: Ella kommt jetzt jeden Donnerstag – nach dem ersten Block kauft sie gleich den nächsten.
 - Denkt: „Donnerstag ist ab jetzt mein Reformer-Tag.“
-- Karte: Nächste Stunde gebucht · Do 18:00
+- Karte: Nächste Stunde gebucht · Reformer · Do 18:00
 
 **Das bringt Ihnen Ella**
 
