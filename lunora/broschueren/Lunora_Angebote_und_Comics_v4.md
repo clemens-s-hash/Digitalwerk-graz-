@@ -384,7 +384,9 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 
 # 05 Hotels
 
-**Betrieb:** Boutique-Hotel mit Spa, Wien 1010 · **Figuren:** Theresa, 28, Ihr Stammgast (beruflich), mit Lukas · Jana, 27, neuer Gast, mit ihrer Schwester
+**Umgesetzt:** `design/Lunora_Broschuere_05_Hotels_v1.0.pdf` (Builder `design/build_hotel.py`, gemeinsame Vorlage `design/nischen.py` – bei Hotels „Gäste“ statt „Kundinnen“)
+
+**Betrieb:** Boutique-Hotel mit Spa, Wien 1010 · **Figuren:** Theresa, 28, Ihr Stammgast (beruflich), mit Lukas · Jana, 27, neuer Gast, mit ihrer Schwester · Mia, Ihre Rezeption
 **Preise (Beispiel):** Doppelzimmer 190 € · Massage 50 Min. 85 €
 
 ## Top-Angebote
@@ -401,48 +403,50 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 - Für den Gast: Punkte für den nächsten Late Check-out oder ein Angebot bei Partnern.
 - Für Sie: Ein Portal kostet 15–18 % – bei zwei Nächten rund 65 €. Direkt kostet es Sie bei Stammgästen nichts.
 
-## Comic Teil 1 – „Ihr Stammgast Theresa bucht auch privat bei Ihnen.“
+## Comic Teil 1 – „Ihr Stammgast Theresa bucht auch privat.“
 
-**Einleitung:** Viermal im Jahr beruflich bei Ihnen. Für ein privates Wochenende sucht sie trotzdem neu.
+**Einleitung:** Viermal im Jahr beruflich bei Ihnen. Privat sucht sie trotzdem woanders.
 
 **1 · Ein Wochenende in Wien** · Zu Hause
-- Bild: Theresa und Lukas mit zwei Konzertkarten, Laptop offen.
+- Bild: Theresa und Lukas auf dem Sofa mit zwei Konzertkarten, Laptop offen (von hinten).
 - Text: Konzert in Wien – Theresa sucht ein Hotel für das Wochenende mit Lukas.
 - Denkt: „Privat probiere ich mal etwas Neues.“
 
 **2 · Sie vergleicht** · Am Laptop
-- Bild: Drei Hotels nebeneinander: Sterne, Doppelzimmer um 180–200 €. Eines davon ist Ihres.
+- Bild: Theresa am Esstisch hinter dem Laptop, unentschlossen. Karte „Wien · Doppelzimmer“: Palais Nord 4,8 · 199 € / Altstadt Loft 4,7 · 185 € / [Hotel] 4,8 · 190 €.
 - Text: Drei Hotels, ähnliche Preise, alle schön.
 - Denkt: „Ich kann mich nicht entscheiden.“
 
 **3 · Sie checkt Lunora** · Auf Lunora
-- Bild: Dieselben drei Hotels – Ihres leuchtet mit Angebot.
+- Bild: Theresa in der Küche, strahlt aufs Handy. Dieselben drei Hotels in Lunora – Ihres leuchtet mit Angebot.
 - Text: Bei Ihnen gibt es den Late Check-out bis 16 Uhr – mit ihren Punkten.
-- Denkt: „Sonntag ausschlafen statt Koffer packen? Dann bleibe ich bei euch.“
+- Denkt: „Sonntag ausschlafen? Dann doch mein Hotel.“
 - Karte: [Hotel] · Late Check-out bis 16 Uhr · Mit deinen Punkten
 
 **4 · Sie bucht direkt** · Am Laptop
 - Bild: Theresa klappt zufrieden den Laptop zu, Lukas reicht ihr ein Glas.
-- Text: Zwei Nächte zum vollen Preis, direkt bei Ihnen.
-- Denkt: „Und die Nächte bringen neue Punkte – damit steige ich auf. Dann warten noch bessere Angebote.“
+- Text: Zwei Nächte zum vollen Preis, direkt bei Ihnen – ohne Portal.
+- Denkt: „Die Nächte bringen Punkte – damit steige ich auf. Dann warten noch bessere Angebote.“
+- Karte: [Hotel] · Direkt gebucht · 2 Nächte · Bringt 300 Punkte
 
 **5 · Sonntag, 14 Uhr** · Im Zimmer
-- Bild: Frühstück im Bett, Lukas liest Zeitung, draußen die Wiener Dächer.
-- Text: Während andere Gäste auschecken, frühstücken die beiden in Ruhe. Danach Spa und Mittagessen im Haus.
+- Bild: Frühstück im Bett, offene Fenster, draußen die Wiener Dächer.
+- Text: Andere Gäste reisen ab – die beiden frühstücken in Ruhe, danach Spa.
 - Denkt: „So fühlt sich Wochenende an.“
+- Karte: Late Check-out mit Punkten · Spa und Mittagessen · +80 €
 
 **6 · Sie kommt wieder** · Rezeption
-- Bild: Check-out um 16 Uhr, Theresa lacht mit der Rezeptionistin.
+- Bild: Check-out um 16 Uhr, Theresa lacht mit Mia an der Rezeption.
 - Text: Ab jetzt bucht Theresa auch privat nur noch bei Ihnen.
 - Denkt: „Warum woanders hin?“
-- Karte: Nächster Aufenthalt gebucht · privat · März
+- Karte: Nächster Aufenthalt gebucht · Privat · im März
 
 **Das bringt Ihnen Theresa**
 
 | | |
 |---|---|
-| Umsatz | +460 € – 2 Nächte 380 €, Spa und Restaurant [80] € – sonst wäre sie woanders hingegangen |
-| Ihre Kosten | ca. 95 € – Reinigung und Wareneinsatz · Late Check-out 0 € |
+| Umsatz | +460 € – 2 Nächte 380 €, Spa und Restaurant 80 € – sonst wäre sie woanders hingegangen |
+| Ihre Kosten | ca. 95 € – Reinigung und Wareneinsatz · Late Check-out 0 € (Lunora schreibt die Punkte gut) |
 | Provision | 0 € – Theresa ist Ihr Stammgast |
 | **Bleibt Ihnen** | **+365 € pro Wochenende** |
 
@@ -451,37 +455,40 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 **Einleitung:** Aus Graz. Sie sucht ein Hotel in Wien für ihren Geburtstag mit ihrer Schwester.
 
 **1 · Sie vergleicht** · Auf dem Sofa
-- Bild: Jana und ihre Schwester schauen aufs Handy: drei Hotels, alle um 190 €.
+- Bild: Jana und ihre Schwester schauen aufs Handy (von hinten). Karte „Wien · Doppelzimmer“: dieselben drei Hotels.
 - Text: Drei Hotels, alle um 190 €, alle gut bewertet.
 - Denkt: „Welches nehmen wir?“
 
 **2 · Sie checkt Lunora** · Auf Lunora
-- Bild: Dieselben drei Hotels – Ihres leuchtet mit Angebot.
+- Bild: Jana jubelt, die Schwester klatscht. Dieselben drei Hotels – Ihres leuchtet mit Angebot.
 - Text: Bei Ihnen gibt es ab zwei Nächten eine Massage – mit ihren Punkten.
 - Denkt: „Eine Massage zum Geburtstag? Entschieden.“
 - Karte: [Hotel] · Ab 2 Nächten: Massage 50 Min. · Mit deinen Punkten
 
 **3 · Der Geburtstag** · Im Spa
-- Bild: Die Schwestern nach der Massage im Bademantel, sie stoßen an.
-- Text: Jana zahlt zwei Nächte, die Massage übernehmen ihre Punkte. Ihre Schwester bucht gleich auch eine – zum vollen Preis.
+- Bild: Die Schwestern nach der Massage im Bademantel, kleine Geburtstagstorte, sie stoßen an.
+- Text: Die Massage übernehmen Janas Punkte. Die Schwester bucht auch eine.
 - Denkt: „Mein schönster Geburtstag seit Jahren.“
+- Karte: Zweite Massage gebucht · Schwester · 85 € voller Preis
 
 **4 · Sie kommt wieder** · Rezeption
-- Bild: Jana checkt im Advent ein, Schnee vor der Tür.
-- Text: Im Advent kommt sie wieder – direkt, zum vollen Preis.
+- Bild: Jana checkt im Advent ein, Schnee vor der offenen Tür, Mia reicht die Zimmerkarte.
+- Text: Im Advent kommt Jana wieder – direkt gebucht, zum vollen Preis.
 - Denkt: „Unser Wien-Hotel ist gefunden.“
-- Karte: Nächster Aufenthalt gebucht · Advent · 2 Nächte
+- Karte: Direkt gebucht · Advent · 2 Nächte · 380 €
 
 **Das bringt Ihnen Jana**
 
 | | |
 |---|---|
-| Umsatz im 1. Jahr | 1.025 € – Geburtstag 545 € (inkl. Massage der Schwester, Abendessen), Advent 480 € |
+| Umsatz im 1. Jahr | 1.025 € – Geburtstag 545 € (2 Nächte, Massage der Schwester, Abendessen), Advent 480 € |
 | Ihre Kosten | ca. 225 € – Reinigung, Wareneinsatz, Massage der Schwester · 0 € für Janas Massage |
 | Provision | −123 € (12 %, nur im 1. Jahr) |
 | **Bleibt Ihnen** | **+677 €** |
 
-**Band:** **+1.042 € bleiben Ihnen** – Theresa und Jana im ersten Jahr. Ohne Portal, ohne Werbekosten. *Beispielrechnung*
+**Band:** **+1.042 € bleiben Ihnen** – Theresa und Jana im 1. Jahr. Ohne Portal, ohne Werbekosten. *Beispielrechnung*
+
+**Seite 7:** Rabatt „2 Nächte 304 € statt 380 €“ (im Kopf: 304 €) gegen Bonus „2 Nächte 380 € + Massage gratis“ (im Kopf: 380 €).
 
 ---
 

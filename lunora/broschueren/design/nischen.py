@@ -28,6 +28,11 @@ VERSPRECHEN = ['Keine Fixkosten', 'Bezahlung nur bei Erfolg', 'Monatlich kündba
 EINHEITEN = ('€|%|Min\\.|Minuten|Sekunden|Punkte|Punkten|Wochen|Tagen|Termine|Stunden|Nächte|Nächten')
 
 
+def W(key, default):
+    """Branchenwort: Standard (Kundinnen) oder aus INHALT['worte'] (z. B. Gäste bei Hotels)."""
+    return B.get('worte', {}).get(key, default)
+
+
 def t(s):
     """Text → HTML: Platzhalter füllen, geschützte Leerzeichen, [Platzhalter] markieren."""
     s = s.replace('[Name des Betriebs]', B['betrieb']).replace('[Stadt]', B['stadt'])
@@ -51,7 +56,7 @@ LUPE = ('<svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="5" cy="5" r="3.
 
 
 def kapitel():
-    return ['Einladung', 'Warum Sie', 'Ihre Kundinnen', 'Beispiel ' + B['s4']['name'], 'Beispiel ' + B['s5']['name'],
+    return ['Einladung', 'Warum Sie', W('kapitel3', 'Ihre Kundinnen'), 'Beispiel ' + B['s4']['name'], 'Beispiel ' + B['s5']['name'],
             'Statt Werbung', 'Gut für alle', 'Start']
 
 
@@ -156,7 +161,7 @@ def seite1():
 
 def seite2():
     duo = [(B['ausgewaehlt'], 'Nur wenige bestehen unser Auswahlverfahren.'),
-           ('Ihre Wunschkundinnen', 'Kundinnen, wie Sie sie sich wünschen.')]
+           W('wunsch', ('Ihre Wunschkundinnen', 'Kundinnen, wie Sie sie sich wünschen.'))]
     duo = ''.join(f'<div><span class="tn">0{i + 1}</span><h3>{t(a)}</h3><p>{t(b)}</p></div>' for i, (a, b) in enumerate(duo))
     nischen = ' <i>·</i> '.join(f'<span>{t(n)}</span>' for n in NISCHEN)
     return f'''
@@ -176,7 +181,7 @@ def seite2():
 def seite3():
     swatch = ''.join(f'<span class="sw {c}"><i></i>{n}</span>' for n, c in
                      [('Sand', 'sand'), ('Travertin', 'trav'), ('Marmor', 'marm'), ('Onyx', 'onyx')])
-    schritte = [('Ihre Kundin zahlt wie immer.', 'Ihr Team scannt ihren Code.', ''),
+    schritte = [W('schritt1', ('Ihre Kundin zahlt wie immer.', 'Ihr Team scannt ihren Code.')) + ('',),
                 ('Sie sammelt Punkte.', 'Bei allen Partnern – und steigt auf:', f'<div class="sws">{swatch}</div>'),
                 ('Sie gönnt sich ein Upgrade.', 'Lunora schreibt dem Partner die Punkte gut.', '')]
     schritte = ''.join(f'<div class="ls"><span class="bn">{i + 1}</span><div><h3>{t(a)}</h3><p>{t(b)}</p>{x}</div></div>'
@@ -241,14 +246,14 @@ def seite5():
   <div class="chead">
     <div>
       <h2 class="big">{t(s['titel'])}</h2>
-      <p class="intro"><b>{t('Kundinnen vergleichen. Auf Lunora gewinnt Ihr Angebot.')}</b><br>
+      <p class="intro"><b>{t(W('vergleichen', 'Kundinnen vergleichen. Auf Lunora gewinnt Ihr Angebot.'))}</b><br>
         {t(s['intro'])}</p></div>
     <div class="figs">{figs(s['figs'])}</div>
   </div>
   <div class="grid2">{pans}</div>
   {stats(titel, rows, notiz)}
   <div class="band"><b>{betrag}</b><p><strong>{t(satz)}</strong><br>
-    {t('Ohne Werbekosten.')}<small>Beispielrechnung, Seite 4–5</small></p></div>
+    {t(W('ohne', 'Ohne Werbekosten.'))}<small>Beispielrechnung, Seite 4–5</small></p></div>
   {foot(5)}
 </section>'''
 
@@ -257,8 +262,9 @@ def seite6():
     kopf = ('<div class="c h"></div><div class="c h">Anzeigen</div><div class="c h">UGC-Video</div>'
             '<div class="c h lu first">lunoracare</div>')
     zeilen = ''
-    for i, (z, a, u, l) in enumerate(VERGLEICH):
-        last = ' last' if i == len(VERGLEICH) - 1 else ''
+    vergleich_ = W('vergleich', VERGLEICH)
+    for i, (z, a, u, l) in enumerate(vergleich_):
+        last = ' last' if i == len(vergleich_) - 1 else ''
         zeilen += (f'<div class="c rl">{t(z)}</div><div class="c">{t(a)}</div><div class="c">{t(u)}</div>'
                    f'<div class="c lu{last}">{CHECK}<span>{t(l)}</span></div>')
     return f'''
@@ -309,7 +315,7 @@ def seite7():
 def seite8():
     steps = ''.join(f'<div class="step"><span class="bn">{i + 1}</span><div><h3>{t(a)}</h3><p>{t(b)}</p></div></div>'
                     for i, (a, b) in enumerate(B['start']))
-    proms = ''.join(f'<span class="prom">{CHECK}{t(v)}</span>' for v in VERSPRECHEN)
+    proms = ''.join(f'<span class="prom">{CHECK}{t(v)}</span>' for v in W('versprechen', VERSPRECHEN))
     return f'''
 <section class="page p8">
   {top(8)}
@@ -322,7 +328,7 @@ def seite8():
   <div class="proms">{proms}</div>
   <div class="close mitqr">
     <h2>{t('Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?')}</h2>
-    <p>{t('Geschenkt, auch ohne Teilnahme: Ihre Leerstands-Rechnung – was leere Termine kosten.')}</p>
+    <p>{t(W('geschenkt', 'Geschenkt, auch ohne Teilnahme: Ihre Leerstands-Rechnung – was leere Termine kosten.'))}</p>
     <div class="cfoot"><span class="btn light">Gespräch vereinbaren</span>
       <span class="contact">{t('[Ihr Ansprechpartner] · [Telefon] · [E-Mail]')}</span></div>
     <img class="qr" src="img/qr_lunoracare.svg" alt="QR-Code: www.lunoracare.com">
