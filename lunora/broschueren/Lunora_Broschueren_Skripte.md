@@ -2,6 +2,8 @@
 
 Entwurf v3 · Stand 9. Dezember 2026 · 9 Nischen · je 4 Broschüren-Seiten
 
+> **Hinweis (10. Dezember 2026):** Die Comic-Teile der Nischen 02–09 sind ersetzt durch `Lunora_Angebote_und_Comics_v4.md` – neue Top-Angebote mit Rechnung für den Betrieb und komplett neue Szenen. Die Comics unten bleiben nur als Archiv.
+
 Nur Texte – Design und Bilder folgen später mit Higgsfield. „Bild“ beschreibt, was gezeichnet werden soll. [Eckige Klammern] = Platzhalter.
 
 ## Leitfaden: Warum die Texte so geschrieben sind
