@@ -261,7 +261,9 @@ Jede Geschichte zeigt, wie Kundinnen heute wirklich buchen:
 
 # 04 Ästhetik & Privatmedizin
 
-**Betrieb:** Privatpraxis mit Kosmetik-Team, Wien 1010 · **Figuren:** Marlene, 27, Ihre Stammpatientin · Emily, 25, neue Kundin
+**Umgesetzt:** `design/Lunora_Broschuere_04_Aesthetik_Privatmedizin_v1.0.pdf` (Builder `design/build_aesthetik.py`, gemeinsame Vorlage `design/nischen.py`)
+
+**Betrieb:** Privatpraxis mit Kosmetik-Team, Wien 1010 · **Figuren:** Marlene, 27, Ihre Stammpatientin · Emily, 25, neue Kundin · Clara, Ihr Kosmetik-Team
 **Preise (Beispiel, Kosmetik-Bereich):** klassisches Facial 95 € · Medical Facial 160 €
 
 **Botox in der Geschichte – und warum nur dort:** Botulinumtoxin ist zur Vorbeugung bei chronischer Migräne zugelassen – für Erwachsene mit mindestens 15 Kopfschmerztagen im Monat, meist wenn andere Vorbeugung nicht gereicht hat. Die Ärztin spritzt etwa alle zwölf Wochen. Darum kommt Marlene regelmäßig und vertraut Ihrer Praxis. **Auf Lunora selbst taucht Botox nie auf:** Werbung für rezeptpflichtige Arzneimittel an Konsumentinnen ist in Österreich verboten (AMG), und für die Zuweisung von Patientinnen darf keine Provision fließen (§ 53 ÄrzteG). Angebote, Punkte und Provision gibt es nur im Kosmetik-Bereich. Im Text „Botulinumtoxin“ statt des Markennamens. Vor dem Druck rechtlich prüfen lassen.
@@ -295,40 +297,41 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 
 ## Comic Teil 1 – „Ihre Stammpatientin Marlene bucht mehr.“
 
-**Einleitung:** Seit einem Jahr alle zwölf Wochen bei Ihrer Ärztin.
+**Einleitung:** Seit einem Jahr alle zwölf Wochen bei Ihrer Ärztin – Botulinumtoxin gegen Migräne.
 
 **1 · Wieder mehr gute Tage** · Zu Hause
-- Bild: Marlene zieht morgens die Vorhänge auf, Sonne im Gesicht; im Kalender viel weniger rote Kreuze als früher.
-- Text: Ihre Ärztin behandelt Marlenes chronische Migräne mit Botulinumtoxin – alle zwölf Wochen. Seitdem hat sie mehr gute Tage.
+- Bild: Marlene zieht morgens den Vorhang auf, Sonne im Gesicht.
+- Text: Seit der Behandlung hat Marlene deutlich weniger Migräne-Tage.
 - Denkt: „Endlich kann ich wieder Pläne machen.“
 
 **2 · Sie vergleicht** · Auf dem Sofa
-- Bild: Handy mit drei Day-Spas: Sterne, Massage 30 Min. um 49–55 €.
-- Text: Zum Geburtstag ihrer Schwester plant sie einen Spa-Tag. Drei Spas, alle ähnlich.
+- Bild: Marlene auf dem Sofa mit dem Handy. Karte „Day-Spa · Massage 30 Min.“: Spa am Ring 4,8 · 52 € / Day-Spa ums Eck 4,7 · 49 € / Urban Spa 4,9 · 55 €.
+- Text: Ein Spa-Tag zum Geburtstag ihrer Schwester – drei Spas, alle ähnlich.
 - Denkt: „Welches nehmen wir?“
 
 **3 · Sie checkt Lunora** · Auf Lunora
-- Bild: Dieselben drei Spas in Lunora – eines leuchtet mit Angebot.
-- Text: Bei einem gibt es 60 statt 30 Minuten Massage. Ihr fehlen noch 150 Punkte.
+- Bild: Marlene auf der Straße, lacht aufs Handy. Dieselben drei Spas in Lunora – eines leuchtet mit Angebot.
+- Text: Auf Lunora hat eines der drei ein Angebot. Ihr fehlen noch 150 Punkte.
 - Denkt: „Damit ist klar, wohin wir gehen.“
-- Karte: Day-Spa [X] · Massage 60 statt 30 Min. · Mit deinen Punkten · 800 Punkte
+- Karte: Day-Spa ums Eck · Massage 60 statt 30 Min. · Mit deinen Punkten · Noch 150 Punkte
 
 **4 · Sie bucht bei Ihnen** · Auf Lunora
-- Bild: Marlene tippt auf Ihre Praxis, Bereich Kosmetik.
-- Text: Ihre Facials machte sie bisher woanders. Jetzt bucht sie das Medical Facial bei Ihnen – es bringt 200 Punkte.
-- Denkt: „Bei meiner Praxis? Natürlich! Und mit den Punkten steige ich auch noch auf – dann warten noch bessere Angebote.“
+- Bild: Marlene in der Küche, tippt aufs Handy.
+- Text: Ihr Facial machte sie bisher woanders. Bei Ihnen bringt es 200 Punkte.
+- Denkt: „In meiner Praxis? Perfekt – und ich steige auf. Dann warten noch bessere Angebote.“
 - Karte: [Praxis] · Kosmetik-Team · Medical Facial · Bringt 200 Punkte
 
-**5 · Bei Ihnen** · Kosmetik-Team
-- Bild: Skin-Scan am Bildschirm, danach Marlene unter dem LED-Licht.
-- Text: Marlene zahlt das Medical Facial zum vollen Preis. Ihr Team scannt – fertig.
-- Denkt: „Warum habe ich das nicht schon immer hier gemacht?“
+**5 · Das Medical Facial** · Bei Ihnen
+- Bild: Marlene entspannt unter dem LED-Licht, Clara stellt die Lampe ein.
+- Text: Marlene zahlt den vollen Preis. Ihr Team scannt ihren Code – fertig.
+- Denkt: „Warum war ich damit eigentlich woanders?“
+- Karte: 200 Punkte gesammelt · Medical Facial · 160 €
 
 **6 · Der Spa-Tag** · Im Day-Spa
 - Bild: Marlene und ihre Schwester im Bademantel mit Tee, beide lachen.
-- Text: Die Massage übernehmen ihre Punkte. Das nächste Medical Facial hat sie schon bei Ihnen gebucht.
+- Text: Die Massage übernehmen ihre Punkte. Das nächste Facial ist schon gebucht.
 - Denkt: „Ein Tag nur für uns – ohne Kopfweh.“
-- Karte: Nächster Termin gebucht · Medical Facial · in 8 Wochen
+- Karte: Nächster Termin gebucht · [Praxis] · Medical Facial
 
 **Das bringt Ihnen Marlene**
 
@@ -344,23 +347,24 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 **Einleitung:** Sie will ein richtig gutes Facial – und weiß nicht, wo.
 
 **1 · Sie vergleicht** · Im Café
-- Bild: Handy mit drei Anbietern: zwei Studios „Klassisches Facial 89 €“ und „95 €“, Ihre Praxis „Medical Facial 160 €“.
+- Bild: Emily im Kaffeehaus mit dem Handy. Karte „Facial · in der Nähe“: Skin Studio 4,7 · 89 € / Glow Bar 4,8 · 95 € / [Praxis] 4,9 · 160 €.
 - Text: Zwei Studios mit klassischem Facial – und Ihre Praxis mit Medical Facial.
 - Denkt: „Was ist eigentlich der Unterschied?“
 
 **2 · Sie checkt Lunora** · Auf Lunora
-- Bild: Ihr Profil in Lunora mit fünf kleinen Symbolen: Kamera, Tropfen, Welle, Licht, Kugel.
-- Text: Ihr Profil zeigt, was drin ist: Skin-Scan, Fruchtsäure-Peeling, Hyaluron per Ultraschall, LED-Licht. Und das zum Preis vom klassischen – mit ihren Punkten.
-- Denkt: „Das volle Programm zum Preis vom normalen? Entschieden.“
+- Bild: Emily am Fensterplatz, freut sich. Dieselben drei in Lunora – bei Ihrer Praxis 160 € durchgestrichen, 95 €.
+- Text: Skin-Scan, Fruchtsäure, Hyaluron, LED-Licht – zum Preis vom klassischen.
+- Denkt: „Das volle Programm zum normalen Preis? Entschieden.“
 - Karte: [Praxis] · Medical Facial zum Preis vom klassischen · Mit deinen Punkten
 
 **3 · Bei Ihnen** · Kosmetik-Team
-- Bild: Emily sieht ihren Skin-Scan am Bildschirm, die Kosmetikerin erklärt.
-- Text: Emily zahlt das klassische Facial, das Upgrade übernehmen ihre Punkte. Lunora schreibt sie Ihnen gut.
+- Bild: Emily auf der Behandlungsliege, Clara erklärt ihr den Skin-Scan am Tablet.
+- Text: Emily zahlt 95 €, das Upgrade übernehmen ihre Punkte – Sie bekommen 160 €.
 - Denkt: „Endlich erklärt mir jemand meine Haut.“
+- Karte: Upgrade mit Punkten · Medical Facial · 95 € bezahlt
 
 **4 · Sie bleibt** · Bei Ihnen
-- Bild: Emily mit strahlender Haut am Empfang.
+- Bild: Emily mit strahlender Haut am Empfang, Clara hinter dem Tresen.
 - Text: Emily kommt jetzt alle acht Wochen zum Medical Facial – zum vollen Preis.
 - Denkt: „Ein normales Facial reicht mir nicht mehr.“
 - Karte: Nächster Termin gebucht · Medical Facial · in 8 Wochen
