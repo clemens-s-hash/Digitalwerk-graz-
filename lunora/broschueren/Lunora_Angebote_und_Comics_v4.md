@@ -824,8 +824,10 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 
 # 09 Weingüter & Manufakturen
 
-**Betrieb:** Weingut in der Südsteiermark · **Figuren:** Johanna, 28, Ihre Stammkundin, mit Felix · Amelie, 25, aus Graz, neue Kundin
-**Preise (Beispiel):** Flasche ab Hof im Schnitt 18 € · Verkostung 25 € · Weinabo 4 × 6 Flaschen, 108 € pro Paket
+**Umgesetzt:** `design/Lunora_Broschuere_09_Weingueter_Manufakturen_v1.0.pdf` (Builder `design/build_wein.py`, Bildplan `design/bildplan_wein.py`, gemeinsame Vorlage `design/nischen.py`; ruhige, natürliche Mimik)
+
+**Betrieb:** Weingut in der Südsteiermark · **Figuren:** Johanna, 27, Ihre Stammkundin, mit Felix · Amelie, 25, aus Graz, neue Kundin, mit Jonas · Lena, Ihr Hofladen
+**Preise (Beispiel):** Flasche ab Hof im Schnitt 18 € · Verkostung 25 € pro Person · Weinabo 4 × 6 Flaschen, 108 € pro Paket
 **Rechnung:** Ab Hof gibt es keine Händlerspanne – bei ca. 30 % Herstellkosten bleiben rund 70 % des Umsatzes.
 
 ## Top-Angebote
@@ -838,8 +840,8 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 - Für die Kundin: Decke, Brettljause und eine Flasche zwischen den Reben – zum Preis der Verkostung.
 - Für Sie: Lunora schreibt die Punkte gut. Picknick-Gäste kaufen danach Wein zum Mitnehmen – unter der Woche, wenn wenig los ist.
 
-**3. Ab 12 Flaschen: eine Flasche aus der Schatzkammer** – Geschenk beim Kauf
-- Für die Kundin: ein gereifter Jahrgang, den es nirgends zu kaufen gibt (Wert ca. 45 €).
+**3. Ab 12 Flaschen: ein gereifter Jahrgang aus der Schatzkammer** – Geschenk beim Kauf
+- Für die Kundin: ein Jahrgang, den es nirgends zu kaufen gibt (Wert ca. 45 €).
 - Für Sie: kostet ca. 8 € in der Herstellung.
 
 ## Comic Teil 1 – „Ihre Stammkundin Johanna kauft mehr.“
@@ -847,43 +849,44 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 **Einleitung:** Zweimal im Jahr sechs Flaschen ab Hof.
 
 **1 · Die Einweihung** · Neue Wohnung
-- Bild: Johanna und Felix zwischen Umzugskartons, an der Wand eine Gästeliste.
-- Text: Johanna und Felix feiern ihre erste Wohnung – mit zwanzig Gästen. Vorher will Johanna zum Friseur.
-- Denkt: „An dem Abend will ich mich richtig wohlfühlen.“
+- Bild: Johanna sitzt mit Notizblock auf einem Umzugskarton in der leeren Wohnung, Felix trägt einen Karton.
+- Text: Johanna und Felix feiern die erste Wohnung – mit zwanzig Gästen.
+- Denkt: „Vorher muss ich noch zum Friseur.“
 
-**2 · Sie vergleicht** · Auf einem Umzugskarton
-- Bild: Handy mit drei Friseursalons in Graz: Sterne, Schnitt um 60–70 €.
+**2 · Sie vergleicht** · Zwischen den Kartons
+- Bild: Johanna am Boden an die Kartons gelehnt, liest ruhig am Handy (von hinten). Karte „Damenschnitt · in Graz“: Salon Vera 4,8 · 68 € / Haarwerk Lend 4,7 · 60 € / Atelier Nova 4,9 · 70 €.
 - Text: Drei Salons, alle gut bewertet, alle ähnlich teuer.
 - Denkt: „Welcher soll es sein?“
 
 **3 · Sie checkt Lunora** · Auf Lunora
-- Bild: Dieselben drei Salons in Lunora – einer leuchtet mit Angebot.
-- Text: Bei einem gibt es zum Schnitt Glossing und Kopfmassage gratis. Ihr fehlen noch 200 Punkte.
-- Denkt: „Das gönne ich mir vor der Feier.“
-- Karte: Salon [X] · Schnitt + Glossing + Kopfmassage · Mit deinen Punkten · 500 Punkte
+- Bild: Johanna abends auf dem Balkon unter einer Decke, lächelt ruhig aufs Handy. Dieselben drei Salons in Lunora – einer leuchtet mit Angebot.
+- Text: Auf Lunora hat einer der drei ein Angebot. Ihr fehlen noch 200 Punkte.
+- Denkt: „Das gönne ich mir.“
+- Karte: Atelier Nova · Schnitt + Glossing + Kopfmassage · Mit deinen Punkten · Noch 200 Punkte
 
-**4 · Sie bestellt bei Ihnen** · Ab Hof
-- Bild: Johanna lädt zwei Weinkisten in den Kofferraum, die Winzerin hilft.
-- Text: Den Wein für die Feier kauft sie sowieso bei Ihnen – statt sechs Flaschen nimmt sie zwei Kisten. Das bringt 240 Punkte.
-- Denkt: „Wein für alle, Punkte beisammen – und ich steige auch noch auf. Dann warten noch bessere Angebote.“
+**4 · Sie kauft bei Ihnen** · Ab Hof
+- Bild: Johanna im Hofladen, eine Hand auf gestapelten Weinkisten, Lena hinter dem Tresen.
+- Text: Statt sechs Flaschen nimmt sie 24 für die Feier. Das bringt 240 Punkte.
+- Denkt: „Wein für alle – und ich steige auf.“
 - Karte: [Weingut] · Ab 12 Flaschen · Bringt 120 Punkte
 
 **5 · Die Feier** · In der Wohnung
-- Bild: Gäste stoßen an, Lichterketten, Johanna mit glänzenden Haaren, ein Freund schaut aufs Etikett.
-- Text: Frische Haare, guter Wein – die Gäste fragen, wo der Wein her ist.
-- Denkt: „Alle wollen wissen, wo der Wein her ist.“
+- Bild: Lichterketten, Johanna mit frisch geschnittenen, glänzenden Haaren und einem Glas Weißwein, eine Freundin schaut aufs Etikett, Felix daneben.
+- Text: Frische Haare, guter Wein – und alle fragen nach dem Weingut.
+- Denkt: „So soll eine Einweihung sein.“
+- Karte: Schnitt + Glossing · mit deinen Punkten
 
 **6 · Sie bestellt wieder** · Zu Hause
-- Bild: Johanna am Handy, das Weinregal füllt sich.
-- Text: Johanna bestellt jetzt viermal im Jahr – als Weinabo.
+- Bild: Johanna in der Küche räumt Flaschen aus dem Abo-Paket ins Weinregal.
+- Text: Johanna bestellt jetzt viermal im Jahr – als Weinabo, zum vollen Preis.
 - Denkt: „Nie wieder ein leeres Weinregal.“
-- Karte: Weinabo gestartet · 4 × im Jahr
+- Karte: Weinabo gestartet · 4 × im Jahr · je 6 Flaschen
 
 **Das bringt Ihnen Johanna**
 
 | | |
 |---|---|
-| Umsatz | +540 € im Jahr – 2 Kisten zur Feier und das Abo statt 2 × 6 Flaschen |
+| Umsatz | +540 € im Jahr – 24 Flaschen zur Feier (432 €) und 3 Abo-Pakete (324 €) statt 2 × 6 Flaschen (216 €) |
 | Ihre Kosten | ca. 177 € – Herstellkosten, kleine Überraschungen im Abo |
 | Provision | 0 € – Johanna ist Ihre Stammkundin |
 | **Bleibt Ihnen** | **+363 € im Jahr** – und zwanzig Gäste, die Ihren Wein jetzt kennen |
@@ -893,34 +896,37 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 **Einleitung:** Aus Graz. Sie sucht einen Ausflug zum Jahrestag.
 
 **1 · Sie vergleicht** · In der Mittagspause
-- Bild: Amelie im Park, Handy mit drei Weingütern in der Südsteiermark, alle mit Verkostung um 25 €.
-- Text: Drei Weingüter, alle schön gelegen, alle gut bewertet.
+- Bild: Amelie auf einer Parkbank im Grazer Stadtpark, liest ruhig am Handy (von hinten). Karte „Südsteiermark · Verkostung“: Weingut Lindenhang 4,7 · 24 € / Weinhof Kogelblick 4,8 · 22 € / [Weingut] 4,8 · 25 €.
+- Text: Drei Weingüter für den Jahrestag, alle schön gelegen, alle gut bewertet.
 - Denkt: „Wo fahren wir hin?“
 
 **2 · Sie checkt Lunora** · Auf Lunora
-- Bild: Dieselben drei Weingüter – Ihres leuchtet mit Angebot.
-- Text: Bei Ihnen gibt es unter der Woche ein Picknick im Weingarten statt der Verkostung – mit ihren Punkten.
-- Denkt: „Picknick zwischen den Reben? Entschieden.“
-- Karte: [Weingut] · Picknick im Weingarten statt Verkostung · Mo–Fr · Mit deinen Punkten
+- Bild: Amelie im Büro am Schreibtisch, lächelt ruhig aufs Handy. Dieselben drei Weingüter – Ihres leuchtet mit Angebot.
+- Text: Bei Ihnen gibt es Mo–Fr ein Picknick in den Reben statt der Verkostung.
+- Denkt: „Picknick in den Reben? Das wird schön.“
+- Karte: [Weingut] · Mo–Fr: Picknick statt Verkostung · Mit deinen Punkten
 
 **3 · Freitag, 16 Uhr** · Im Weingarten
-- Bild: Decke, Korb mit Brettljause, zwei Gläser, sanfte Hügel im Abendlicht.
-- Text: Amelie zahlt die Verkostung, das Picknick übernehmen ihre Punkte. Danach kaufen die beiden 12 Flaschen.
-- Denkt: „Der schönste Jahrestag bisher.“
+- Bild: Amelie und Jonas auf einer Decke zwischen den Reben, Korb mit Brettljause, zwei Gläser, sanfte Hügel im Abendlicht.
+- Text: Sie zahlen die Verkostung, das Picknick übernehmen ihre Punkte.
+- Denkt: „Hier bleiben wir bis zum Sonnenuntergang.“
+- Karte: Verkostung für zwei · voller Preis · 50 €
 
-**4 · Sie bleibt** · Zu Hause
-- Bild: Paket an der Wohnungstür, Amelie packt aus.
-- Text: Zu Hause schließen sie das Weinabo ab – zum vollen Preis.
+**4 · Sie bleibt** · Ab Hof
+- Bild: Amelie im Hofladen, eine Hand auf einer Weinkiste, Lena hinter dem Tresen.
+- Text: Danach nimmt sie 12 Flaschen mit und schließt das Weinabo ab.
 - Denkt: „Jedes Paket bringt diesen Abend zurück.“
-- Karte: Weinabo gestartet · 4 × im Jahr
+- Karte: Weinabo gestartet · 4 × im Jahr · voller Preis
 
 **Das bringt Ihnen Amelie**
 
 | | |
 |---|---|
-| Umsatz im 1. Jahr | 565 € – Verkostung 25 €, 12 Flaschen 216 €, 3 Abo-Pakete 324 € |
-| Ihre Kosten | ca. 177 € – Herstellkosten, Überraschungen · 0 € fürs Picknick |
-| Provision | −68 € (12 %, nur im 1. Jahr) |
-| **Bleibt Ihnen** | **+320 €** |
+| Umsatz im 1. Jahr | 590 € – Verkostung für zwei 50 €, 12 Flaschen 216 €, 3 Abo-Pakete 324 € |
+| Ihre Kosten | ca. 180 € – Herstellkosten, Überraschungen im Abo · 0 € fürs Picknick |
+| Provision | −71 € (12 %, nur im 1. Jahr) |
+| **Bleibt Ihnen** | **+339 €** – dazu das Abo in den Folgejahren ohne Provision |
 
-**Band:** **+683 € bleiben Ihnen** – Johanna und Amelie im ersten Jahr. Ohne Werbekosten. *Beispielrechnung*
+**Band:** **+702 € bleiben Ihnen** – Johanna und Amelie im ersten Jahr. Ohne Werbekosten, ohne Händlerspanne. *Beispielrechnung*
+
+**Seite 7:** Rabatt „Flasche 15 € statt 18 €“ gegen Bonus „Flasche 18 € + gereifter Jahrgang gratis“ – jeweils ab 12 Flaschen.
