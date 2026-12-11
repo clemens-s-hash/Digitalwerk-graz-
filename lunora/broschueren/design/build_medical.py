@@ -9,7 +9,7 @@ Punkte, Rabatt und Provision nur auf den Aufenthalt und nicht-ärztliche Leistun
 über Lunora (keine Punkte, kein Rabatt, keine Provision, keine Werbung für Arzneimittel). Vor dem Druck rechtlich prüfen lassen.
 Markenname „Hydrafacial“ bewusst ersetzt durch „Hydro-Facial“.
 Bilder: design/img_medical (Higgsfield, fotorealistisch, KI-generiert, fiktive Personen), ruhige, natürliche Mimik.
-Stand: Texte und Layout fertig (mit Platzhaltern geprüft); Bilder nach Bildplan design/bildplan_medical.py, bisher nur fig_ronja.
+Bildplan: design/bildplan_medical.py (17 Prompts); Valerie danach jünger neu erzeugt (fig_valerie, r6, l4, cover, abschluss).
 Aufruf aus lunora/broschueren:  python3 design/build_medical.py && node design/render.js Lunora_Broschuere_07_Medical_Retreats_v1.0"""
 from nischen import build
 from build_hotel import WORTE as HOTEL_WORTE
@@ -54,7 +54,7 @@ RONJA = [
     dict(titel='Check-out', ort='Rezeption', img='r6.jpg', pos='50% 40%',
          text='Den nächsten Oktober bucht sie gleich mit – wieder zehn Nächte.',
          denkt='Zehn Nächte – ab jetzt immer.',
-         bub=('left:3mm;top:3mm;width:26mm', ('right:-3.2mm;top:5mm', 'right:-5.6mm;top:8mm')),
+         bub=('left:3mm;top:3mm;width:24mm', ('right:-3mm;top:3.6mm', 'right:-4.8mm;top:5.6mm')),
          karte=dict(c1='Nächster Aufenthalt gebucht', c2='Oktober · 10 Nächte', pills=[], check=True,
                     style='left:3mm;bottom:3mm')),
 ]
@@ -81,7 +81,7 @@ LEONIE = [
     dict(titel='Sie kommt wieder', ort='Rezeption', img='l4.jpg', pos='25% 40%',
          text='Für den Frühling bucht sie das volle Programm – sieben Nächte, voller Preis.',
          denkt='Im Frühling dann die ganze Woche.',
-         bub=('left:3mm;top:3mm;width:27mm', ('right:-3.2mm;top:6mm', 'right:-5.6mm;top:9mm')),
+         bub=('left:3mm;top:3mm;width:27mm', ('right:-3mm;top:3.6mm', 'right:-4.8mm;top:5.6mm')),
          karte=dict(c1='Nächster Aufenthalt gebucht', c2='Frühling · 7 Nächte', pills=[], check=True,
                     style='left:3mm;bottom:3mm')),
 ]
@@ -90,7 +90,7 @@ FUER_ALLE = [   # Bild, Bildausschnitt, Titel, Text
     ('l3.jpg', '60% 30%', 'Gäste',
      'Erholen sich tiefer, steigen auf. Gratis oder Premium.'),
     ('r5.jpg', '62% 30%', 'Retreats',
-     'Stammgäste bleiben länger, neue Gäste kommen wieder.'),
+     'Stammgäste bleiben länger, neue kommen wieder.'),
 ]
 
 START = [

@@ -604,7 +604,9 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 
 # 07 Medical Retreats
 
-**Betrieb:** Medical Retreat am Wörthersee · **Figuren:** Ronja, 28, Gründerin, Ihr Stammgast · Leonie, 26, Konzipientin, neuer Gast
+**Umgesetzt:** `design/Lunora_Broschuere_07_Medical_Retreats_v1.0.pdf` (Builder `design/build_medical.py`, Bildplan `design/bildplan_medical.py`, gemeinsame Vorlage `design/nischen.py` – „Gäste“ wie bei Hotels; ruhige, natürliche Mimik; „Hydro-Facial“ statt Markenname)
+
+**Betrieb:** Medical Retreat am Wörthersee · **Figuren:** Ronja, 28, Gründerin, Ihr Stammgast · Leonie, 26, Konzipientin, neuer Gast · Valerie, Ihre Gästebetreuung
 **Preise (Beispiel):** Programm 7 Nächte [3.200] € · Verlängerungsnacht [380] € · Kurzaufenthalt [290] € pro Nacht
 
 **Wichtig:** Punkte und Provision nur auf den Aufenthalt und nicht-ärztliche Leistungen. Ärztliche Leistungen: keine Punkte, kein Rabatt, keine Provision, keine Werbung für rezeptpflichtige Arzneimittel. Vor dem Start rechtlich prüfen lassen.
@@ -628,26 +630,26 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 **Einleitung:** Jeden Oktober sieben Nächte bei Ihnen – ihr einziger echter Urlaub.
 
 **1 · Der Vorsatz** · Im Büro
-- Bild: Ronja vor einem übervollen Wandkalender, kalter Kaffee, Handy.
-- Text: Nach dem Retreat will Ronja auch in Wien auf sich achten – mit einem Facial im Monat.
-- Denkt: „Ich brauche eine Kosmetikerin, die ich wirklich mag.“
+- Bild: Ronja abends am Schreibtisch, Laptop (von hinten), kalter Kaffee, müde, aber gelassen.
+- Text: Nach dem Retreat will Ronja auch in Wien auf sich achten.
+- Denkt: „Ein Facial im Monat. Nur wo?“
 
 **2 · Sie vergleicht** · Abends am Balkon
-- Bild: Handy mit drei Kosmetikstudios in Wien: Sterne, Hydrafacial um 160–170 €.
-- Text: Drei Studios, alle gut bewertet, alle ähnlich teuer.
-- Denkt: „Welches nehme ich?“
+- Bild: Ronja liest ruhig am Handy (von hinten). Karte „Hydro-Facial · in Wien“: Skin Atelier 4,8 · 165 € / Glow Room 4,7 · 160 € / Studio Lumen 4,9 · 170 €.
+- Text: Drei Kosmetikstudios, alle gut bewertet, alle ähnlich teuer.
+- Denkt: „Welches davon passt zu mir?“
 
 **3 · Sie checkt Lunora** · Auf Lunora
-- Bild: Dieselben drei Studios in Lunora – eines leuchtet mit Angebot.
-- Text: Bei einem gibt es das Hydrafacial zum Preis vom Express-Facial. Ihr fehlen noch 500 Punkte.
-- Denkt: „Das Hydrafacial für meine Punkte? Das ist es.“
-- Karte: Kosmetikstudio [X] · Hydrafacial zum Preis vom Express-Facial · Mit deinen Punkten · 1.500 Punkte
+- Bild: Ronja lächelt ruhig aufs Handy. Dieselben drei Studios in Lunora – eines leuchtet mit Angebot.
+- Text: Auf Lunora hat eines der drei ein Angebot. Ihr fehlen noch 500 Punkte.
+- Denkt: „Mit meinen Punkten? Das nehme ich.“
+- Karte: Studio Lumen · Hydro-Facial zum Preis vom Express · Mit deinen Punkten · Noch 500 Punkte
 
 **4 · Sie bucht bei Ihnen** · Auf Lunora
-- Bild: Ronja blockt im Kalender zehn Tage im Oktober.
-- Text: Den Oktober bucht sie sowieso – statt sieben Nächten nimmt sie zehn. Das bringt 600 Punkte.
-- Denkt: „Drei Tage mehr am See – und mit den Punkten steige ich auch noch auf. Dann warten noch bessere Angebote.“
-- Karte: [Retreat] · Verlängern auf 10 Nächte · Bringt 600 Punkte
+- Bild: Ronja abends am Laptop (von hinten), ruhiges, zufriedenes Lächeln.
+- Text: Statt sieben Nächten bei Ihnen nimmt sie zehn – das bringt 600 Punkte.
+- Denkt: „Drei Tage mehr am See – und ich steige auf. Dann warten noch bessere Angebote.“
+- Karte: [Retreat] · Oktober · auf 10 Nächte verlängern · Bringt 600 Punkte
 
 **5 · Tag acht** · Am Steg
 - Bild: Ronja mit Tee am Steg, Morgennebel über dem See.
@@ -655,9 +657,9 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 - Denkt: „Früher wäre ich heute heimgefahren.“
 
 **6 · Check-out** · Rezeption
-- Bild: Ronja an der Rezeption, Koffer, Blick zurück auf den See.
-- Text: Sie bucht den nächsten Oktober gleich mit zehn Nächten. Zu Hause wartet ihr Hydrafacial.
-- Denkt: „Zehn Nächte sind ab jetzt mein Minimum.“
+- Bild: Ronja an der Rezeption, Koffer, Valerie hinter dem Tresen, die Türen zum See offen.
+- Text: Den nächsten Oktober bucht sie gleich mit – wieder zehn Nächte.
+- Denkt: „Zehn Nächte – ab jetzt immer.“
 - Karte: Nächster Aufenthalt gebucht · Oktober · 10 Nächte
 
 **Das bringt Ihnen Ronja**
@@ -674,25 +676,25 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 **Einleitung:** Konzipientin in Wien, seit Monaten erschöpft. Eine Kur? Dafür fühlt sie sich zu jung.
 
 **1 · Sie vergleicht** · Spätabends in der Kanzlei
-- Bild: Leonie zwischen Aktenstapeln, Handy mit drei Häusern am See, alle um 290 € pro Nacht.
-- Text: Drei Häuser am See, alle ähnlich teuer, alle gut bewertet.
+- Bild: Leonie spätabends am Schreibtisch, liest ruhig am Handy (von hinten). Karte „Wörthersee · pro Nacht“: Uferhaus Retreat 4,8 · 295 € / Seegarten Balance 4,7 · 285 € / [Retreat] 4,8 · 290 €.
+- Text: Drei Häuser am See, alle gut bewertet, alle ähnlich teuer.
 - Denkt: „Welches tut mir wirklich gut?“
 
 **2 · Sie checkt Lunora** · Auf Lunora
-- Bild: Dieselben drei Häuser – Ihres leuchtet mit Angebot.
-- Text: Bei Ihnen gibt es das Zimmer mit Seeblick zum Preis vom Standardzimmer – mit ihren Punkten.
-- Denkt: „Aufwachen mit Blick auf den See? Entschieden.“
-- Karte: [Retreat] · 3 Nächte: Seeblick zum Preis vom Standard · Mit deinen Punkten
+- Bild: Leonie in der Küche, lächelt ruhig aufs Handy. Dieselben drei Häuser – Ihres leuchtet mit Angebot.
+- Text: Bei Ihnen gibt es das Zimmer mit Seeblick zum Preis vom Standardzimmer.
+- Denkt: „Mit Seeblick aufwachen? Das gönne ich mir.“
+- Karte: [Retreat] · Seeblick zum Preis vom Standard · Mit deinen Punkten
 
 **3 · Die Auszeit** · Im Zimmer mit Seeblick
-- Bild: Leonie schläft lang, Sonne fällt aufs Bett, der See vor dem Fenster.
-- Text: Leonie zahlt das Standardzimmer, den Seeblick übernehmen ihre Punkte. Dazu zwei Spa-Behandlungen.
+- Bild: Leonie im Bademantel auf der Bettkante, Tee, Wintersonne, die Balkontüren zum See offen.
+- Text: Den Seeblick übernehmen ihre Punkte. Dazu bucht sie zwei Behandlungen.
 - Denkt: „Zum ersten Mal seit Monaten durchgeschlafen.“
 
 **4 · Sie kommt wieder** · Rezeption
-- Bild: Leonie beim Check-out, ausgeruht.
-- Text: Für den Frühling bucht sie das volle Programm – sieben Nächte, zum vollen Preis.
-- Denkt: „Diesmal mache ich es richtig.“
+- Bild: Leonie beim Check-out, ausgeruht, Valerie hinter dem Tresen.
+- Text: Für den Frühling bucht sie das volle Programm – sieben Nächte, voller Preis.
+- Denkt: „Im Frühling dann die ganze Woche.“
 - Karte: Nächster Aufenthalt gebucht · Frühling · 7 Nächte
 
 **Das bringt Ihnen Leonie**
@@ -705,6 +707,8 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 | **Bleibt Ihnen** | **+721 €** – dazu das Programm im Frühling über [3.200] € |
 
 **Band:** **+1.681 € bleiben Ihnen** – Ronja und Leonie, ohne die Folgebuchungen. Ohne Werbekosten. *Beispielrechnung*
+
+**Seite 7:** Rabatt „3 Nächte 696 € statt 870 €“ gegen Bonus „3 Nächte 870 € + Seeblick gratis“ – bewusst auf den Kurzaufenthalt, nicht aufs Programm (keine Rabatte auf ärztliche Leistungen).
 
 ---
 
