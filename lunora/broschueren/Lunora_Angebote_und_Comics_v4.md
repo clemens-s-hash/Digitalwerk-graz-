@@ -1,6 +1,6 @@
 # Lunora – Top-Angebote und neue Comic-Szenen
 
-Fassung 2 · Stand 10. Dezember 2026 · Nischen 02–09 · ersetzt die Comic-Teile aus `Lunora_Broschueren_Skripte.md` (v3). Der Friseur bleibt so, wie er in der Broschüre v4.0 steht.
+Fassung 2 · Stand 10. Dezember 2026 · Nischen 02–09 · ersetzt die Comic-Teile aus `Lunora_Broschueren_Skripte.md` (v3). Der Friseur bleibt so, wie er in der Broschüre v4.0 steht. Neugestaltung Friseur **v5.0** (A4 quer, Gold & Weiß, Druck-PDF mit 3 mm Beschnitt): gleiche Inhalte, Comics als ruhige Ablauf-Listen, Fotos nur auf Seite 2, 4, 5 und 7 – Quelle `design/build_friseur_quer.py`.
 
 Alle Preise und Punkte sind Beispielwerte für Graz und Wien. [Eckige Klammern] = vor dem Druck mit dem Betrieb abstimmen.
 
