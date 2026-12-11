@@ -714,7 +714,9 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 
 # 08 Day-Spa & Thermen
 
-**Betrieb:** Day-Spa in Graz · **Figuren:** Carla, 25, Ihre Stammkundin, mit Schwester und bester Freundin · Elena, 23, Pflegerin, neue Kundin
+**Umgesetzt:** `design/Lunora_Broschuere_08_Day_Spa_Thermen_v1.0.pdf` (Builder `design/build_dayspa.py`, Bildplan `design/bildplan_dayspa.py`, gemeinsame Vorlage `design/nischen.py`; ruhige, natürliche Mimik)
+
+**Betrieb:** Day-Spa in Graz · **Figuren:** Carla, 25, Ihre Stammkundin, mit Schwester und bester Freundin · Elena, 23, Pflegerin, neue Kundin · Nora, Ihre Rezeption
 **Preise (Beispiel):** Tagesticket 69 € · Massage 25 Min. 49 € · Massage 50 Min. 79 €
 
 ## Top-Angebote
@@ -731,41 +733,42 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 - Für die Kundin: Punkte für Angebote bei Partnern.
 - Für Sie: 10 Besuche im Voraus bezahlt, Preis bleibt voll.
 
-## Comic Teil 1 – „Ihre Stammkundin Carla bringt Ihnen zwei neue Kundinnen.“
+## Comic Teil 1 – „Ihre Stammkundin Carla bringt zwei neue.“
 
 **Einleitung:** Jeden Monat einen Samstag bei Ihnen.
 
 **1 · Weihnachten und Silvester** · Zu Hause
-- Bild: Carla mit Geschenkliste, zwei Namen noch offen; daneben ein Silvester-Kleid am Bügel.
+- Bild: Carla abends am Tisch mit leerem Notizblock, daneben ein silbernes Silvester-Kleid am Bügel.
 - Text: Carla braucht noch zwei Geschenke – und für Silvester eine Frisur.
 - Denkt: „Und das alles bis Silvester.“
 
 **2 · Sie vergleicht** · Am Christkindlmarkt
-- Bild: Handy mit drei Friseursalons: Sterne, Hochsteckfrisur um 65–80 €.
+- Bild: Carla liest ruhig am Handy (von hinten), Marktstände in Graz im Hintergrund. Karte „Hochsteckfrisur · in Graz“: Salon Mila 4,8 · 75 € / Haaratelier Nord 4,7 · 65 € / Studio Sola 4,9 · 80 €.
 - Text: Drei Salons, alle gut bewertet, alle ähnlich teuer.
-- Denkt: „Wo gehe ich hin?“
+- Denkt: „Wo gehe ich da hin?“
 
 **3 · Sie checkt Lunora** · Auf Lunora
-- Bild: Dieselben drei Salons in Lunora – einer leuchtet mit Angebot.
-- Text: Bei einem gibt es die Hochsteckfrisur zum Preis vom Föhnen. Ihr fehlen noch 200 Punkte.
-- Denkt: „Das ist es.“
-- Karte: Salon [X] · Hochsteckfrisur zum Preis vom Föhnen · Mit deinen Punkten · 600 Punkte
+- Bild: Carla auf dem Sofa, lächelt ruhig aufs Handy. Dieselben drei Salons in Lunora – einer leuchtet mit Angebot.
+- Text: Auf Lunora hat einer der drei ein Angebot. Ihr fehlen noch 200 Punkte.
+- Denkt: „Mit meinen Punkten? Gern.“
+- Karte: Studio Sola · Hochsteckfrisur zum Preis vom Föhnen · Mit deinen Punkten · Noch 200 Punkte
 
-**4 · Sie kauft bei Ihnen** · Bei Ihnen
-- Bild: Carla an Ihrer Rezeption, zwei Gutscheine mit Schleife.
-- Text: Zwei Spa-Gutscheine für Schwester und beste Freundin – das bringt genau 200 Punkte.
-- Denkt: „Geschenke erledigt, Punkte beisammen – und ich steige auch noch auf. Dann warten noch bessere Angebote.“
+**4 · Sie kauft bei Ihnen** · Rezeption
+- Bild: Carla an Ihrer Rezeption mit zwei Gutscheinen mit Schleife, Nora hinter dem Tresen.
+- Text: Zwei Spa-Gutscheine für Schwester und Freundin bringen genau 200 Punkte.
+- Denkt: „Geschenke erledigt – und ich steige auf.“
 - Karte: [Day-Spa] · Spa-Gutschein ab 150 € · Bringt 100 Punkte
 
 **5 · Heiliger Abend** · Wohnzimmer
-- Bild: Unterm Christbaum öffnen Schwester und Freundin die Umschläge; Carla mit Hochsteckfrisur-Foto am Handy.
+- Bild: Die drei auf dem Sofa vor dem Christbaum; Schwester und Freundin öffnen die Umschläge, Carla schaut ihnen ruhig lächelnd zu.
 - Text: Unterm Christbaum: zwei Gutscheine für Ihr Spa.
-- Denkt: „Diese Gesichter!“
+- Denkt: „Die zwei freuen sich richtig.“
+- Karte: Hochsteckfrisur gebucht · Silvester · mit deinen Punkten
 
-**6 · Im Jänner** · Bei Ihnen
-- Bild: Die drei im Ruhebereich mit Tee und Mittagessen, Bademäntel, Lachen.
-- Text: Die drei kommen gemeinsam. Schwester und Freundin kommen seitdem auch allein – zum vollen Preis.
-- Denkt: „Unser Mädels-Tag ist jetzt Tradition.“
+**6 · Im Jänner** · Ruhebereich
+- Bild: Die drei in Bademänteln im Ruhebereich, Tee und leichtes Mittagessen, ruhiges Gespräch.
+- Text: Schwester und Freundin kommen jetzt auch allein – zum vollen Preis.
+- Denkt: „Unser Spa-Tag ist jetzt Tradition.“
 - Karte: Nächster Spa-Tag gebucht · zu dritt · in 6 Wochen
 
 **Das bringt Ihnen Carla**
@@ -775,31 +778,32 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 | Umsatz | +380 € – Gutscheine 300 € im Dezember, dazu [80] € Essen und Getränke |
 | Ihre Kosten | ca. 34 € – Wareneinsatz, Handtücher |
 | Provision | 0 € – Carla ist Ihre Stammkundin, die Gutscheine laufen über Sie |
-| **Bleibt Ihnen** | **+346 €** – und zwei neue Stammkundinnen ohne Werbekosten |
+| **Bleibt Ihnen** | **+346 €** – und zwei neue Kundinnen ohne Werbekosten |
 
 ## Comic Teil 2 – „Elena wählt Ihr Spa – und bleibt.“
 
 **Einleitung:** Pflegerin, arbeitet am Wochenende. Frei hat sie unter der Woche.
 
 **1 · Sie vergleicht** · Nach dem Nachtdienst
-- Bild: Elena müde im Spind-Raum, Handy mit drei Spas, Tagesticket um 65–75 €.
+- Bild: Elena in Dienstkleidung im Spind-Raum, müde, aber gefasst, liest am Handy (von hinten). Karte „Day-Spa · Tagesticket“: Spa Mariengarten 4,7 · 65 € / Aqua Lounge 4,8 · 75 € / [Day-Spa] 4,8 · 69 €.
 - Text: Drei Spas für ihren freien Dienstag, alle ähnlich teuer.
 - Denkt: „Welches lohnt sich?“
 
 **2 · Sie checkt Lunora** · Auf Lunora
-- Bild: Dieselben drei Spas – Ihres leuchtet mit Angebot.
-- Text: Bei Ihnen gibt es Di–Do vormittags 50 statt 25 Minuten Massage – mit ihren Punkten.
-- Denkt: „Doppelt so lange Massage an meinem freien Tag? Entschieden.“
-- Karte: [Day-Spa] · Di–Do bis 12 Uhr: Massage 50 statt 25 Min. · Mit deinen Punkten
+- Bild: Elena morgens am Tisch mit Tee, lächelt ruhig aufs Handy. Dieselben drei Spas – Ihres leuchtet mit Angebot.
+- Text: Bei Ihnen gibt es Di–Do vormittags 50 statt 25 Minuten Massage.
+- Denkt: „50 Minuten an meinem freien Tag? Ja, bitte.“
+- Karte: [Day-Spa] · Di–Do: Massage 50 statt 25 Min. · Mit deinen Punkten
 
-**3 · Dienstag, 9:30** · Bei Ihnen
-- Bild: Elena allein im Becken, Dampf, Morgenlicht.
-- Text: Elena zahlt Ticket und 25 Minuten, die 50 übernehmen ihre Punkte.
-- Denkt: „Das ganze Becken für mich allein!“
+**3 · Dienstag, 9:30** · Im Becken
+- Bild: Elena allein im Thermalbecken, Dampf, ruhiges Lächeln.
+- Text: Sie zahlt Ticket und 25 Minuten. Die Verlängerung übernehmen ihre Punkte.
+- Denkt: „Das ganze Becken für mich allein.“
+- Karte: Ticket und Massage · voller Preis · 118 €
 
 **4 · Sie bleibt** · Rezeption
-- Bild: Elena an der Rezeption, Bademantel über dem Arm, entspannt.
-- Text: Elena kommt jetzt jeden Monat dienstags – mit 50 Minuten Massage, zum vollen Preis.
+- Bild: Elena im Mantel mit Stofftasche an der Rezeption, entspannt, Nora hinter dem Tresen.
+- Text: Elena kommt jetzt jeden Monat dienstags – 50 Minuten, zum vollen Preis.
 - Denkt: „Mein Dienstag gehört jetzt mir.“
 - Karte: Nächster Termin gebucht · Di 9:30 · in 4 Wochen
 
@@ -807,12 +811,14 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 
 | | |
 |---|---|
-| Umsatz im 1. Jahr | 1.776 € – 12 × Ticket 69 € und Massage 79 € |
+| Umsatz im 1. Jahr | 1.776 € – 12 × Ticket 69 € und Massage 79 € (beim ersten Besuch schreibt Lunora die Verlängerung gut) |
 | Ihre Kosten | ca. 72 € – Handtücher, Öl, Tee · 0 € fürs Upgrade |
 | Provision | −213 € (12 %, nur im 1. Jahr) |
 | **Bleibt Ihnen** | **+1.491 €** – an Vormittagen, die sonst leer wären |
 
 **Band:** **+1.837 € bleiben Ihnen** – Carla und Elena im ersten Jahr. Ohne Werbekosten. *Beispielrechnung*
+
+**Seite 7:** Rabatt „Tagesticket 55 € statt 69 €“ gegen Bonus „Tagesticket 69 € + Massage-Upgrade gratis“.
 
 ---
 
