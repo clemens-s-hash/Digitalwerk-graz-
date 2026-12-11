@@ -6,7 +6,8 @@ Inhalte aus Lunora_Angebote_und_Comics_v4.md (Fassung 2); Seitenaufbau in nische
   5 Beispiel Pia        neuer Gast vergleicht Wellnesshotels → wählt Sie wegen der Suite im November, kommt im April wieder
 Wie bei Hotels heißt es „Gäste“ statt „Kundinnen“ (Wörter aus build_hotel.py).
 Bilder: design/img_spa (Higgsfield, fotorealistisch, KI-generiert, fiktive Personen).
-Aufruf aus lunora/broschueren:  python3 design/build_spa.py && node design/render.js Lunora_Broschuere_06_Spa_Wellnessresorts_v1.0"""
+v1.1: ruhigere, natürlichere Mimik in k1–k4 und p2 (keine übertriebene Freude, keine Denk-Gesten).
+Aufruf aus lunora/broschueren:  python3 design/build_spa.py && node design/render.js Lunora_Broschuere_06_Spa_Wellnessresorts_v1.1"""
 from nischen import build
 from build_hotel import WORTE as HOTEL_WORTE
 
@@ -98,7 +99,7 @@ START = [
 WORTE = dict(HOTEL_WORTE, ohne='Ohne Werbekosten, ohne Folgebuchungen.')
 
 INHALT = dict(
-    name='Lunora_Broschuere_06_Spa_Wellnessresorts_v1.0', titel='Lunora – Einladung für Spa- und Wellnessresorts',
+    name='Lunora_Broschuere_06_Spa_Wellnessresorts_v1.1', titel='Lunora – Einladung für Spa- und Wellnessresorts',
     bilder='img_spa', betrieb=RESORT, stadt='Tirol', worte=WORTE,
     einladung='Sie sind ein ausgewähltes Resort.', ausgewaehlt='Ausgewählte Resorts',
     wallet=dict(tip=f'{RESORT}: ab 4 Nächten', pill='Bringt 400 Punkte',

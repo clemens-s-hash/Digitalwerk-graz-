@@ -494,7 +494,7 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 
 # 06 Spa- & Wellnessresorts
 
-**Umgesetzt:** `design/Lunora_Broschuere_06_Spa_Wellnessresorts_v1.0.pdf` (Builder `design/build_spa.py`, gemeinsame Vorlage `design/nischen.py` – „Gäste“ statt „Kundinnen“ wie bei Hotels)
+**Umgesetzt:** `design/Lunora_Broschuere_06_Spa_Wellnessresorts_v1.1.pdf` (Builder `design/build_spa.py`, gemeinsame Vorlage `design/nischen.py` – „Gäste“ statt „Kundinnen“ wie bei Hotels; v1.1 mit ruhigerer, natürlicher Mimik)
 
 **Betrieb:** Spa-Resort in Tirol · **Figuren:** Katharina, 27, Ihr Stammgast, mit Jonas · Pia, 24, neuer Gast, mit ihrer besten Freundin · Lena, Ihre Rezeption
 **Preise (Beispiel):** Doppelzimmer mit Halbpension 380 € pro Nacht für zwei (Nebensaison 330 €)
@@ -518,7 +518,7 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 **Einleitung:** Jeden Winter drei Nächte bei Ihnen – mit ihrem Freund Jonas.
 
 **1 · Die Trauzeugin** · Zu Hause
-- Bild: Katharina hält die Hochzeitseinladung ihrer besten Freundin (Karte ohne Schrift, gepresste Blüte), Hand am Herz.
+- Bild: Katharina hält die Hochzeitseinladung ihrer besten Freundin (Karte ohne Schrift, gepresste Blüte), lächelt ruhig.
 - Text: Im März heiratet Katharinas beste Freundin – Katharina ist Trauzeugin.
 - Denkt: „Frisur und Make-up müssen perfekt sitzen.“
 
@@ -528,13 +528,13 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 - Denkt: „Wem vertraue ich so einen Tag an?“
 
 **3 · Sie checkt Lunora** · Auf Lunora
-- Bild: Katharina im Café, lacht überrascht aufs Handy. Dieselben drei Salons in Lunora – einer leuchtet mit Angebot.
+- Bild: Katharina im Café, lächelt ruhig aufs Handy. Dieselben drei Salons in Lunora – einer leuchtet mit Angebot.
 - Text: Auf Lunora hat einer der drei ein Angebot. Ihr fehlen noch 300 Punkte.
 - Denkt: „Frisur und Make-up in einem? Genau das.“
 - Karte: Studio Belle · Hochsteckfrisur + Make-up · Mit deinen Punkten · Noch 300 Punkte
 
 **4 · Sie bucht bei Ihnen** · Am Laptop
-- Bild: Katharina und Jonas am Laptop (von hinten), sie zeigt auf den Bildschirm.
+- Bild: Katharina und Jonas am Laptop (von hinten), beide schauen entspannt auf den Bildschirm.
 - Text: Statt drei Nächten bei Ihnen nehmen sie vier – das bringt 400 Punkte.
 - Denkt: „Eine Nacht mehr – und wir steigen auf. Dann warten noch bessere Angebote.“
 - Karte: [Resort] · Winterurlaub · ab 4 Nächten · Bringt 400 Punkte
@@ -570,7 +570,7 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 - Denkt: „Hauptsache raus aus dem Grau.“
 
 **2 · Sie checkt Lunora** · Auf Lunora
-- Bild: Pia auf dem Sofa, strahlt aufs Handy. Dieselben drei Hotels – Ihres leuchtet mit Angebot.
+- Bild: Pia auf dem Sofa, lächelt ruhig aufs Handy. Dieselben drei Hotels – Ihres leuchtet mit Angebot.
 - Text: Bei Ihnen gibt es im November die Suite zum Preis vom Doppelzimmer.
 - Denkt: „Eine Suite für uns zwei? Entschieden.“
 - Karte: [Resort] · November: Suite zum Preis vom DZ · Mit deinen Punkten
