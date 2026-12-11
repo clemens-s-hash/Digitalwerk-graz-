@@ -2,58 +2,60 @@
 """Lunora – Broschüre 09 Weingüter & Manufakturen (8 Seiten A4), gleiches Design wie die Friseur-Broschüre v4.0.
 
 Inhalte aus Lunora_Angebote_und_Comics_v4.md (Fassung 2); Seitenaufbau in nischen.py, Zusatz-CSS in nischen.css.
-  4 Beispiel Johanna  Stammkundin: ihr fehlen 200 Punkte fürs Friseur-Angebot vor der Einweihungsfeier → nimmt
-                      24 statt 6 Flaschen ab Hof und bestellt danach als Weinabo
+  4 Beispiel Johanna  Stammkundin und Trauzeugin: ihr fehlen 200 Punkte für die Hochsteckfrisur zur Hochzeit →
+                      feiert den JGA ihrer besten Freundin bei Ihnen (Verkostung für acht); die Braut bestellt
+                      danach den Hochzeitswein bei Ihnen
   5 Beispiel Amelie   neue Kundin aus Graz vergleicht Weingüter für den Jahrestag → wählt Sie wegen des Picknicks
-                      im Weingarten, kauft 12 Flaschen und schließt das Weinabo ab
+                      im Weingarten, kauft 12 Flaschen und bestellt im Dezember die Weihnachtsgeschenke bei Ihnen
+v1.1: kein Weinabo mehr (zu unbekannt) – stattdessen JGA, Hochzeitswein und Weihnachtsgeschenke.
 Rechnung: Ab Hof gibt es keine Händlerspanne – bei ca. 30 % Herstellkosten bleiben rund 70 % des Umsatzes.
 Bilder: design/img_wein (Higgsfield, fotorealistisch, KI-generiert, fiktive Personen), ruhige, natürliche Mimik.
 Bildplan: design/bildplan_wein.py.
-Aufruf aus lunora/broschueren:  python3 design/build_wein.py && node design/render.js Lunora_Broschuere_09_Weingueter_Manufakturen_v1.0"""
+Aufruf aus lunora/broschueren:  python3 design/build_wein.py && node design/render.js Lunora_Broschuere_09_Weingueter_Manufakturen_v1.1"""
 from nischen import build
 
 WEINGUT = 'Weingut Muster'      # Beispielname für die Test-Broschüre
 
 # ----------------------------------------------------------------------------- Vergleich (Suche und Lunora)
-SALONS = [('Salon Vera', '4,8', '68 €'), ('Haarwerk Lend', '4,7', '60 €'), ('Atelier Nova', '4,9', '70 €')]
+SALONS = [('Salon Vera', '4,8', '78 €'), ('Haarwerk Lend', '4,7', '65 €'), ('Atelier Nova', '4,9', '75 €')]
 WEINGUETER = [('Weingut Lindenhang', '4,7', '24 €'), ('Weinhof Kogelblick', '4,8', '22 €'), (WEINGUT, '4,8', '25 €')]
 
 # ----------------------------------------------------------------------------- Comic-Texte
 JOHANNA = [
-    dict(titel='Die Einweihung', ort='Neue Wohnung', img='j1.jpg', pos='50% 40%',
-         text='Johanna und Felix feiern die erste Wohnung – mit zwanzig Gästen.',
-         denkt='Vorher muss ich noch zum Friseur.',
+    dict(titel='Sophie heiratet', ort='Zu Hause', img='j1.jpg', pos='50% 40%',
+         text='Johanna ist Trauzeugin und plant den JGA ihrer besten Freundin.',
+         denkt='Und ich brauche noch eine Frisur.',
          bub=('left:3mm;top:3mm;width:27mm', ('right:-3mm;top:3.6mm', 'right:-4.8mm;top:5.6mm'))),
-    dict(titel='Sie vergleicht', ort='Zwischen den Kartons', img='j2.jpg', pos='50% 35%',
+    dict(titel='Sie vergleicht', ort='Auf dem Sofa', img='j2.jpg', pos='50% 35%',
          text='Drei Salons, alle gut bewertet, alle ähnlich teuer.',
          denkt='Welcher soll es sein?',
          bub=('left:3mm;top:3mm;width:24mm', ('right:-3.2mm;top:5mm', 'right:-5.6mm;top:8mm')),
-         vgl=dict(kopf='Damenschnitt · in Graz', rows=SALONS, style='left:3mm;bottom:3mm;width:41mm')),
+         vgl=dict(kopf='Hochsteckfrisur · in Graz', rows=SALONS, style='left:3mm;bottom:3mm;width:41mm')),
     dict(titel='Sie checkt Lunora', ort='Auf Lunora', img='j3.jpg', pos='50% 35%',
          text='Auf Lunora hat einer der drei ein Angebot. Ihr fehlen noch 200 Punkte.',
          denkt='Das gönne ich mir.',
          bub=('left:3mm;top:2.3mm;width:30mm', ('right:-3.2mm;top:5mm', 'right:-5.6mm;top:8mm')),
          vgl=dict(kopf='lunoracare · Friseur', rows=SALONS, lu=True, on='Atelier Nova',
-                  angebot='Schnitt + Glossing + Kopfmassage',
+                  angebot='Hochsteckfrisur + Probetermin',
                   pills=[('Mit deinen Punkten', 'black'), ('Noch 200 Punkte', 'creme')],
                   style='left:3mm;bottom:2.3mm;width:43mm')),
-    dict(titel='Sie kauft bei Ihnen', ort='Ab Hof', img='j4.jpg', pos='50% 35%',
-         text='Statt sechs Flaschen nimmt sie 24 für die Feier. Das bringt 240 Punkte.',
-         denkt='Wein für alle – und ich steige auf.',
+    dict(titel='Sie bucht bei Ihnen', ort='Ab Hof', img='j4.jpg', pos='50% 35%',
+         text='JGA bei Ihnen: Verkostung für acht. Das bringt 200 Punkte.',
+         denkt='JGA geplant – und ich steige auf.',
          bub=('left:3mm;top:3mm;width:26mm', ('right:-3mm;top:3.6mm', 'right:-4.8mm;top:5.6mm')),
-         karte=dict(c1=WEINGUT, c2='Ab 12 Flaschen', pills=[('Bringt 120 Punkte', 'creme')],
+         karte=dict(c1=WEINGUT, c2='Verkostung ab 8 Personen', pills=[('Bringt 200 Punkte', 'creme')],
                     style='left:3mm;bottom:3mm')),
-    dict(titel='Die Feier', ort='In der Wohnung', img='j5.jpg', pos='50% 40%',
-         text='Frische Haare, guter Wein – und alle fragen nach dem Weingut.',
-         denkt='So soll eine Einweihung sein.',
+    dict(titel='Der JGA', ort='Im Weinkeller', img='j5.jpg', pos='50% 40%',
+         text='Acht Frauen, gute Weine – und danach 12 Flaschen zum Mitnehmen.',
+         denkt='Sophie liebt es.',
          bub=('left:3mm;top:3mm;width:25mm', ('right:-3mm;top:3.6mm', 'right:-4.8mm;top:5.6mm')),
-         karte=dict(c1='Schnitt + Glossing', c2='mit deinen Punkten', pills=[], check=True,
+         karte=dict(c1='Hochsteckfrisur gebucht', c2='zur Hochzeit · mit deinen Punkten', pills=[], check=True,
                     style='left:3mm;bottom:3mm')),
-    dict(titel='Sie bestellt wieder', ort='Zu Hause', img='j6.jpg', pos='50% 40%',
-         text='Johanna bestellt jetzt viermal im Jahr – als Weinabo, zum vollen Preis.',
-         denkt='Nie wieder ein leeres Weinregal.',
-         bub=('left:3mm;top:3mm;width:27mm', ('right:-3mm;top:3.6mm', 'right:-4.8mm;top:5.6mm')),
-         karte=dict(c1='Weinabo gestartet', c2='4 × im Jahr · je 6 Flaschen', pills=[], check=True,
+    dict(titel='Die Hochzeit', ort='Im Juni', img='j6.jpg', pos='50% 40%',
+         text='Den Hochzeitswein bestellt Sophie bei Ihnen – 60 Flaschen.',
+         denkt='Derselbe Wein wie beim JGA.',
+         bub=('left:3mm;top:3mm;width:25mm', ('right:-3mm;top:3.6mm', 'right:-4.8mm;top:5.6mm')),
+         karte=dict(c1='Hochzeitswein bestellt', c2='60 Flaschen · voller Preis', pills=[], check=True,
                     style='left:3mm;bottom:3mm')),
 ]
 
@@ -77,10 +79,10 @@ AMELIE = [
          karte=dict(c1='Verkostung für zwei', c2='voller Preis · 50 €', pills=[], check=True,
                     style='left:3mm;bottom:3mm')),
     dict(titel='Sie bleibt', ort='Ab Hof', img='a4.jpg', pos='25% 40%',
-         text='Danach nimmt sie 12 Flaschen mit und schließt das Weinabo ab.',
-         denkt='Jedes Paket bringt diesen Abend zurück.',
+         text='Sie nimmt 12 Flaschen mit. Im Dezember bestellt sie 6 Geschenkboxen.',
+         denkt='Jede Flasche bringt diesen Abend zurück.',
          bub=('left:3mm;top:3mm;width:29mm', ('right:-3mm;top:3.6mm', 'right:-4.8mm;top:5.6mm')),
-         karte=dict(c1='Weinabo gestartet', c2='4 × im Jahr · voller Preis', pills=[], check=True,
+         karte=dict(c1='Geschenke bestellt', c2='6 Geschenkboxen · Weihnachten', pills=[], check=True,
                     style='left:3mm;bottom:3mm')),
 ]
 
@@ -88,7 +90,7 @@ FUER_ALLE = [   # Bild, Bildausschnitt, Titel, Text
     ('a3.jpg', '48% 30%', 'Kundinnen',
      'Fühlen sich verwöhnt, steigen auf. Gratis oder Premium.'),
     ('j4.jpg', '88% 30%', 'Weingüter und Manufakturen',
-     'Größere Einkäufe, ruhige Wochentage füllen sich.'),
+     'Feiern und Gruppen, ruhige Wochentage füllen sich.'),
 ]
 
 START = [
@@ -103,36 +105,36 @@ WORTE = dict(   # Weingut-Wörter statt der Standard-Wörter in nischen.py
 )
 
 INHALT = dict(
-    name='Lunora_Broschuere_09_Weingueter_Manufakturen_v1.0',
+    name='Lunora_Broschuere_09_Weingueter_Manufakturen_v1.1',
     titel='Lunora – Einladung für Weingüter und Manufakturen',
     bilder='img_wein', betrieb=WEINGUT, stadt='Südsteiermark', worte=WORTE,
     einladung='Sie sind ein ausgewähltes Weingut.', ausgewaehlt='Ausgewählte Weingüter',
-    wallet=dict(tip=f'{WEINGUT}: ab 12 Flaschen', pill='Bringt 120 Punkte',
+    wallet=dict(tip=f'{WEINGUT}: Verkostung ab 8', pill='Bringt 200 Punkte',
                 rows=[('Day-Spa', 'Tagesticket', '+35'), ('Friseur', 'Schnitt und Föhnen', '+20')]),
     passt=f'{WEINGUT} · Mo–Fr: Picknick statt Verkostung',
-    s4=dict(name='Johanna', titel='Ihre Stammkundin Johanna kauft mehr.',
+    s4=dict(name='Johanna', titel='Stammkundin Johanna bringt sieben neue.',
             intro='Zweimal im Jahr sechs Flaschen ab Hof.',
             figs=[('johanna', 'Johanna, 27', 'Ihre Stammkundin'), ('lena', 'Lena', 'Ihr Hofladen')],
             panels=JOHANNA,
             stats=('Das bringt Ihnen Johanna', [
-                ('+363 €', 'bleiben im Jahr – nach Kosten'),
-                ('20 Gäste', 'kennen jetzt Ihren Wein'),
+                ('+308 €', 'bleiben vom JGA – nach Kosten'),
+                ('60 Flaschen', 'Hochzeitswein – obendrauf'),
                 ('0 € Provision', 'Johanna ist Ihre Stammkundin'),
-            ], 'Beispielrechnung: 24 Flaschen + 3 Abo-Pakete statt 2 × 6 Flaschen − Kosten ca. 177 €',
+            ], 'Beispielrechnung: Verkostung 8 × 39 € + 12 Flaschen 216 € − Kosten ca. 220 €',
                 'Und neue Kundinnen vergleichen – auf Lunora gewinnt Ihr Angebot.')),
     s5=dict(name='Amelie', titel='Amelie wählt Ihr Weingut – und bleibt.',
             intro='Aus Graz. Sie sucht einen Ausflug zum Jahrestag.',
             figs=[('amelie', 'Amelie, 25', 'Neue Kundin'), ('lena', 'Lena', 'Ihr Hofladen')],
             panels=AMELIE, h='57mm',
             stats=('Das bringt Ihnen Amelie', [
-                ('+339 €', 'bleiben im 1. Jahr – nach Kosten und Provision'),
+                ('+307 €', 'bleiben im 1. Jahr – nach Kosten und Provision'),
                 ('Nur bei Erfolg', '12 % Provision, nur im 1. Jahr'),
                 ('0 € Picknick', 'Lunora schreibt Ihnen die Punkte gut'),
-            ], 'Beispielrechnung: Verkostung 50 € + 12 Flaschen 216 € + 3 Abo-Pakete 324 €'),
-            band=('+702&nbsp;€', 'bleiben Ihnen – Johanna und Amelie im ersten Jahr.')),
+            ], 'Beispielrechnung: Verkostung 50 € + 12 Flaschen 216 € + 6 Geschenkboxen 270 €'),
+            band=('+615&nbsp;€', 'bleiben Ihnen – Johanna und Amelie im ersten Jahr.')),
     fuer_alle=FUER_ALLE,
-    rabatt=('Flasche 15 € statt 18 €', 'Ab 12 Flaschen. Im Kopf: 15 €.'),
-    bonus=('Flasche 18 € + gereifter Jahrgang gratis', 'Ab 12 Flaschen. Im Kopf: 18 €.'),
+    rabatt=('Verkostung 31 € statt 39 €', 'Pro Person, ab 8. Im Kopf: 31 €.'),
+    bonus=('Verkostung 39 € + Frizzante gratis', 'Pro Person, ab 8. Im Kopf: 39 €.'),
     start=START,
 )
 

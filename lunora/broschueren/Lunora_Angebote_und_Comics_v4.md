@@ -824,17 +824,17 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 
 # 09 Weingüter & Manufakturen
 
-**Umgesetzt:** `design/Lunora_Broschuere_09_Weingueter_Manufakturen_v1.0.pdf` (Builder `design/build_wein.py`, Bildplan `design/bildplan_wein.py`, gemeinsame Vorlage `design/nischen.py`; ruhige, natürliche Mimik)
+**Umgesetzt:** `design/Lunora_Broschuere_09_Weingueter_Manufakturen_v1.1.pdf` (Builder `design/build_wein.py`, Bildplan `design/bildplan_wein.py`, gemeinsame Vorlage `design/nischen.py`; ruhige, natürliche Mimik). v1.1: kein Weinabo mehr – stattdessen JGA, Hochzeitswein und Weihnachtsgeschenke, die jede kennt. v1.0 bleibt unverändert.
 
-**Betrieb:** Weingut in der Südsteiermark · **Figuren:** Johanna, 27, Ihre Stammkundin, mit Felix · Amelie, 25, aus Graz, neue Kundin, mit Jonas · Lena, Ihr Hofladen
-**Preise (Beispiel):** Flasche ab Hof im Schnitt 18 € · Verkostung 25 € pro Person · Weinabo 4 × 6 Flaschen, 108 € pro Paket
+**Betrieb:** Weingut in der Südsteiermark · **Figuren:** Johanna, 27, Ihre Stammkundin und Trauzeugin, mit der Braut Sophie · Amelie, 25, aus Graz, neue Kundin, mit Jonas · Lena, Ihr Hofladen
+**Preise (Beispiel):** Flasche ab Hof im Schnitt 18 € · Verkostung 25 € pro Person · Gruppenverkostung mit Brettljause 39 € pro Person · Geschenkbox mit 2 Flaschen 45 €
 **Rechnung:** Ab Hof gibt es keine Händlerspanne – bei ca. 30 % Herstellkosten bleiben rund 70 % des Umsatzes.
 
 ## Top-Angebote
 
-**★ 1. Ab 12 Flaschen · bringt 120 Punkte** – für Stammkundinnen
-- Für die Kundin: Punkte für Angebote bei Partnern – Friseur, Kosmetik, Hotel.
-- Für Sie: 12 statt 6 Flaschen = +108 € pro Bestellung, Preis bleibt voll.
+**★ 1. Verkostung ab 8 Personen · bringt 200 Punkte** – für Stammkundinnen
+- Für die Kundin: JGA, Geburtstag oder Mädelsabend im Weingut – und Punkte für Angebote bei Partnern.
+- Für Sie: acht Gäste auf einmal zum vollen Preis. Viele kaufen danach Wein zum Mitnehmen – und kommen für Hochzeit oder Feier wieder.
 
 **2. Picknick im Weingarten statt Verkostung · Mo–Fr · mit deinen Punkten** – für neue Kundinnen
 - Für die Kundin: Decke, Brettljause und eine Flasche zwischen den Reben – zum Preis der Verkostung.
@@ -844,17 +844,17 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 - Für die Kundin: ein Jahrgang, den es nirgends zu kaufen gibt (Wert ca. 45 €).
 - Für Sie: kostet ca. 8 € in der Herstellung.
 
-## Comic Teil 1 – „Ihre Stammkundin Johanna kauft mehr.“
+## Comic Teil 1 – „Ihre Stammkundin Johanna bringt sieben neue.“
 
 **Einleitung:** Zweimal im Jahr sechs Flaschen ab Hof.
 
-**1 · Die Einweihung** · Neue Wohnung
-- Bild: Johanna sitzt mit Notizblock auf einem Umzugskarton in der leeren Wohnung, Felix trägt einen Karton.
-- Text: Johanna und Felix feiern die erste Wohnung – mit zwanzig Gästen.
-- Denkt: „Vorher muss ich noch zum Friseur.“
+**1 · Sophie heiratet** · Zu Hause
+- Bild: Johanna am Esstisch, liest lächelnd die Hochzeitseinladung (ohne Schrift), daneben Notizblock und Stift.
+- Text: Johanna ist Trauzeugin und plant den JGA ihrer besten Freundin.
+- Denkt: „Und ich brauche noch eine Frisur.“
 
-**2 · Sie vergleicht** · Zwischen den Kartons
-- Bild: Johanna am Boden an die Kartons gelehnt, liest ruhig am Handy (von hinten). Karte „Damenschnitt · in Graz“: Salon Vera 4,8 · 68 € / Haarwerk Lend 4,7 · 60 € / Atelier Nova 4,9 · 70 €.
+**2 · Sie vergleicht** · Auf dem Sofa
+- Bild: Johanna abends auf dem Sofa, liest ruhig am Handy (von hinten). Karte „Hochsteckfrisur · in Graz“: Salon Vera 4,8 · 78 € / Haarwerk Lend 4,7 · 65 € / Atelier Nova 4,9 · 75 €.
 - Text: Drei Salons, alle gut bewertet, alle ähnlich teuer.
 - Denkt: „Welcher soll es sein?“
 
@@ -862,34 +862,34 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 - Bild: Johanna abends auf dem Balkon unter einer Decke, lächelt ruhig aufs Handy. Dieselben drei Salons in Lunora – einer leuchtet mit Angebot.
 - Text: Auf Lunora hat einer der drei ein Angebot. Ihr fehlen noch 200 Punkte.
 - Denkt: „Das gönne ich mir.“
-- Karte: Atelier Nova · Schnitt + Glossing + Kopfmassage · Mit deinen Punkten · Noch 200 Punkte
+- Karte: Atelier Nova · Hochsteckfrisur + Probetermin · Mit deinen Punkten · Noch 200 Punkte
 
-**4 · Sie kauft bei Ihnen** · Ab Hof
-- Bild: Johanna im Hofladen, eine Hand auf gestapelten Weinkisten, Lena hinter dem Tresen.
-- Text: Statt sechs Flaschen nimmt sie 24 für die Feier. Das bringt 240 Punkte.
-- Denkt: „Wein für alle – und ich steige auf.“
-- Karte: [Weingut] · Ab 12 Flaschen · Bringt 120 Punkte
+**4 · Sie bucht bei Ihnen** · Ab Hof
+- Bild: Johanna im Hofladen am Tresen, Lena dahinter.
+- Text: JGA bei Ihnen: Verkostung für acht. Das bringt 200 Punkte.
+- Denkt: „JGA geplant – und ich steige auf.“
+- Karte: [Weingut] · Verkostung ab 8 Personen · Bringt 200 Punkte
 
-**5 · Die Feier** · In der Wohnung
-- Bild: Lichterketten, Johanna mit frisch geschnittenen, glänzenden Haaren und einem Glas Weißwein, eine Freundin schaut aufs Etikett, Felix daneben.
-- Text: Frische Haare, guter Wein – und alle fragen nach dem Weingut.
-- Denkt: „So soll eine Einweihung sein.“
-- Karte: Schnitt + Glossing · mit deinen Punkten
+**5 · Der JGA** · Im Weinkeller
+- Bild: Gewölbekeller mit Kerzen, Johanna und die Braut Sophie mit kurzem Schleier, zwei Freundinnen, Lena schenkt ein; Brettljause auf dem Tisch.
+- Text: Acht Frauen, gute Weine – und danach 12 Flaschen zum Mitnehmen.
+- Denkt: „Sophie liebt es.“
+- Karte: Hochsteckfrisur gebucht · zur Hochzeit · mit deinen Punkten
 
-**6 · Sie bestellt wieder** · Zu Hause
-- Bild: Johanna in der Küche räumt Flaschen aus dem Abo-Paket ins Weinregal.
-- Text: Johanna bestellt jetzt viermal im Jahr – als Weinabo, zum vollen Preis.
-- Denkt: „Nie wieder ein leeres Weinregal.“
-- Karte: Weinabo gestartet · 4 × im Jahr · je 6 Flaschen
+**6 · Die Hochzeit** · Im Juni
+- Bild: Hochzeitsessen auf einer Terrasse im Abendlicht, Johanna als Trauzeugin mit Hochsteckfrisur, daneben die Braut.
+- Text: Den Hochzeitswein bestellt Sophie bei Ihnen – 60 Flaschen.
+- Denkt: „Derselbe Wein wie beim JGA.“
+- Karte: Hochzeitswein bestellt · 60 Flaschen · voller Preis
 
 **Das bringt Ihnen Johanna**
 
 | | |
 |---|---|
-| Umsatz | +540 € im Jahr – 24 Flaschen zur Feier (432 €) und 3 Abo-Pakete (324 €) statt 2 × 6 Flaschen (216 €) |
-| Ihre Kosten | ca. 177 € – Herstellkosten, kleine Überraschungen im Abo |
+| Umsatz | 528 € – Verkostung 8 × 39 € (312 €) und 12 Flaschen zum Mitnehmen (216 €) |
+| Ihre Kosten | ca. 220 € – Brettljause, ausgeschenkter Wein, Personal, Herstellkosten |
 | Provision | 0 € – Johanna ist Ihre Stammkundin |
-| **Bleibt Ihnen** | **+363 € im Jahr** – und zwanzig Gäste, die Ihren Wein jetzt kennen |
+| **Bleibt Ihnen** | **+308 €** – dazu der Hochzeitswein über [1.080] € und sieben Frauen, die Ihr Weingut jetzt kennen |
 
 ## Comic Teil 2 – „Amelie wählt Ihr Weingut – und bleibt.“
 
@@ -914,19 +914,19 @@ Ein Medical Facial ist ein klassisches Facial plus Bausteine, die nebenbei laufe
 
 **4 · Sie bleibt** · Ab Hof
 - Bild: Amelie im Hofladen, eine Hand auf einer Weinkiste, Lena hinter dem Tresen.
-- Text: Danach nimmt sie 12 Flaschen mit und schließt das Weinabo ab.
-- Denkt: „Jedes Paket bringt diesen Abend zurück.“
-- Karte: Weinabo gestartet · 4 × im Jahr · voller Preis
+- Text: Sie nimmt 12 Flaschen mit. Im Dezember bestellt sie 6 Geschenkboxen.
+- Denkt: „Jede Flasche bringt diesen Abend zurück.“
+- Karte: Geschenke bestellt · 6 Geschenkboxen · Weihnachten
 
 **Das bringt Ihnen Amelie**
 
 | | |
 |---|---|
-| Umsatz im 1. Jahr | 590 € – Verkostung für zwei 50 €, 12 Flaschen 216 €, 3 Abo-Pakete 324 € |
-| Ihre Kosten | ca. 180 € – Herstellkosten, Überraschungen im Abo · 0 € fürs Picknick |
-| Provision | −71 € (12 %, nur im 1. Jahr) |
-| **Bleibt Ihnen** | **+339 €** – dazu das Abo in den Folgejahren ohne Provision |
+| Umsatz im 1. Jahr | 536 € – Verkostung für zwei 50 €, 12 Flaschen 216 €, 6 Geschenkboxen 270 € |
+| Ihre Kosten | ca. 165 € – Herstellkosten, Verpackung · 0 € fürs Picknick |
+| Provision | −64 € (12 %, nur im 1. Jahr) |
+| **Bleibt Ihnen** | **+307 €** – und sechs Familien, die Ihren Wein unterm Christbaum haben |
 
-**Band:** **+702 € bleiben Ihnen** – Johanna und Amelie im ersten Jahr. Ohne Werbekosten, ohne Händlerspanne. *Beispielrechnung*
+**Band:** **+615 € bleiben Ihnen** – Johanna und Amelie im ersten Jahr. Ohne Werbekosten, ohne Händlerspanne. *Beispielrechnung*
 
-**Seite 7:** Rabatt „Flasche 15 € statt 18 €“ gegen Bonus „Flasche 18 € + gereifter Jahrgang gratis“ – jeweils ab 12 Flaschen.
+**Seite 7:** Rabatt „Verkostung 31 € statt 39 €“ gegen Bonus „Verkostung 39 € + Frizzante gratis“ – jeweils pro Person, ab 8.

@@ -1,6 +1,7 @@
 # Bildplan Broschüre 09 Weingüter & Manufakturen – 17 Higgsfield-Prompts (gpt_image_2_6, quality high), ruhige Mimik
 # Aufruf: python3 -I design/bildplan_wein.py [ZIELORDNER]  → schreibt prompts.json (name, phase, aspect, res, refs, prompt)
-# Phase 1 Porträts + Gruppenbild, Phase 2 Szenen (Ref = Porträts), Phase 3 mit Hofladen aus j4 bzw. Wohnung aus j1.
+# Phase 1 Porträts + Gruppenbild, Phase 2 Szenen (Ref = Porträts), Phase 3 mit Hofladen aus j4 bzw. Braut aus j5.
+# v1.1: Comic 1 = JGA im Weingut (j1, j2, j5, j6 neu; j3, j4 bleiben), kein Weinabo mehr.
 # Weinflaschen und Gläser sind erlaubt (ohne Schrift auf den Etiketten); Spiegel und spiegelnde Türen/Fenster nicht.
 import json, os, sys
 
@@ -72,22 +73,20 @@ add('zielgruppe', 1, '16:9', '2k', [], (
 
 # ---------------------------------------------------------------- Phase 2: Szenen Johanna (Ref 1 = Johanna, 2 = Lena)
 add('j1', 2, '16:9', '1k', ['fig_johanna'], (
-    'Photorealistic lifestyle photo, 16:9, eye-level camera. Bright, nearly empty new apartment in Graz: white walls, '
-    'a light wooden floor, stacked plain cardboard moving boxes without any writing on the far right, warm afternoon '
-    f'light. {JOHANNA}, in a cream cable-knit sweater and jeans, sits on a moving box on the RIGHT side of the frame '
-    'with a small notepad with blank pages (no writing) and a pen on her knee, with a calm, content face and a faint '
-    f'soft smile; {FELIX} stands beside her further right holding a moving box, smiling softly. ' + RUHIG + ' '
-    'COMPOSITION IS ESSENTIAL: Johanna\'s face is at about 60 percent from the left edge, Felix\'s face at about 82 '
-    'percent, both in the upper half. '
-    + LEER_GANZ.format(x='the plain white wall above and the empty light wooden floor below')
+    'Photorealistic lifestyle photo, 16:9, eye-level camera. Bright living room of a flat in Graz on a weekend '
+    'afternoon: plain warm-white wall, a light oak dining table, a green plant softly blurred on the far right. '
+    f'{JOHANNA}, in a cream cable-knit sweater, sits at the table on the RIGHT side of the frame; in front of her lie an '
+    'opened cream wedding invitation card with a small dried-flower sprig and no writing, and a small notepad with '
+    'blank pages and a pen. She looks down at the invitation with a calm, warm, soft smile, lips closed. ' + RUHIG + ' '
+    + links(62, LEER_GANZ.format(x='the plain warm-white wall above and the empty oak table top below'))
     + ENDE))
 add('j2', 2, '16:9', '1k', ['fig_johanna'], (
-    'Photorealistic lifestyle photo, 16:9, eye-level camera. The new apartment in Graz: white walls, a light wooden '
-    f'floor, plain cardboard moving boxes without any writing on the far right, soft daylight. {JOHANNA}, in a cream '
-    'cable-knit sweater and jeans, sits on the floor leaning against a stack of moving boxes on the RIGHT side of the '
-    'frame, holding her phone in one hand at a natural reading height with its back facing the camera so the screen is '
-    'not visible. ' + RUHIG_LESEN + ' '
-    + links(62, LEER_GANZ.format(x='the plain white wall above and the empty wooden floor below'))
+    'Photorealistic lifestyle photo, 16:9, eye-level camera. The same flat in Graz in the evening: a light linen sofa, '
+    'a plain warm-white wall, a floor lamp with warm light on the far right. '
+    f'{JOHANNA}, in a soft grey knit sweater and jeans, sits on the sofa on the RIGHT side of the frame with her legs '
+    'tucked up, holding her phone in one hand at a natural reading height with its back facing the camera so the '
+    'screen is not visible. ' + RUHIG_LESEN + ' '
+    + links(62, LEER_GANZ.format(x='the plain warm-white wall above and the empty sofa cushions below'))
     + ENDE))
 add('j3', 2, '16:9', '1k', ['fig_johanna'], (
     'Photorealistic lifestyle photo, 16:9, eye-level camera. Early evening on the small balcony of the new apartment in '
@@ -106,6 +105,20 @@ add('j4', 2, '16:9', '1k', ['fig_johanna', 'fig_lena'], (
     'COMPOSITION IS ESSENTIAL: Johanna\'s face is at about 62 percent from the left edge, Lena\'s face at about 84 '
     'percent, both in the upper half. '
     + LEER_GANZ.format(x='the plain whitewashed wall above and the plain stone floor below')
+    + ENDE))
+
+add('j5', 2, '16:9', '1k', ['fig_johanna', 'fig_lena'], (
+    'Photorealistic lifestyle photo, 16:9, eye-level camera. Bachelorette wine tasting in the vaulted wine cellar of a '
+    'family winery in Southern Styria: a whitewashed brick vault, warm candlelight and soft warm lamps, a long rustic '
+    'oak table with white wine glasses, a few bottles with plain cream labels and a wooden board with Styrian cold cuts, '
+    f'bread and cheese. {JOHANNA}, in a simple black top, sits at the table holding a glass of white wine by the stem; '
+    'next to her the bride Sophie (27 years old, long light-brown hair in soft waves, a white blouse, a short white '
+    'tulle veil clipped in her hair) listens with a calm, happy, soft smile; two more friends (25 and 26 years old, one '
+    'with dark curly hair, one with a blonde bob) sit further right, the rest of the group out of frame. '
+    f'{LENA} stands at the far right end of the table, pouring white wine into a glass. ' + RUHIG_ALLE + ' '
+    'COMPOSITION IS ESSENTIAL: Johanna\'s face is at about 52 percent from the left edge, Sophie\'s at about 64 '
+    'percent, Lena\'s at about 88 percent, all faces in the upper half. '
+    + LEER_OBEN.format(x='the plain whitewashed brick vault in soft warm light', y='the end of the oak table')
     + ENDE))
 
 # ---------------------------------------------------------------- Phase 2: Szenen Amelie (Ref 1 = Amelie)
@@ -150,25 +163,20 @@ add('creator', 2, '16:9', '2k', ['fig_amelie'], (
     'The left third of the frame is completely calm and empty: only the whitewashed wall of the winery building and a '
     'wooden wine barrel at the far left; no person there. ' + ENDE))
 
-# ---------------------------------------------------------------- Phase 3: mit Wohnung aus j1 bzw. Hofladen aus j4
-add('j5', 3, '16:9', '1k', ['fig_johanna', 'j1'], (
-    'Photorealistic lifestyle photo, 16:9, eye-level camera. Evening housewarming party in the same apartment as in '
-    'reference image 2, now furnished: warm fairy lights, a long wooden table with bread, cheese and a few bottles of '
-    f'white wine. {JOHANNA}, with freshly cut, glossy shoulder-length hair with curtain bangs, in a simple black top, '
-    'stands with a glass of white wine on the left of a small group; next to her a friend (26 years old, dark curly '
-    'hair, green blouse) looks with interest at the plain label of a wine bottle in her hand; on the right Felix, the '
-    'man from reference image 2, smiles softly. Gentle, quiet party mood. ' + RUHIG_ALLE + ' '
-    'COMPOSITION IS ESSENTIAL: Johanna\'s face is at about 52 percent from the left edge, the friend\'s at about 68 '
-    'percent, Felix\'s at about 84 percent, all in the upper half. '
-    + LEER_OBEN.format(x='a plain warm white wall in soft light', y='the end of the wooden table')
-    + ENDE))
-add('j6', 3, '16:9', '1k', ['fig_johanna'], (
-    'Photorealistic lifestyle photo, 16:9, eye-level camera. Kitchen of the apartment in Graz on a weekday afternoon: '
-    'plain white wall, a light oak counter, a tall wooden wine rack on the far right, half filled. '
-    f'{JOHANNA}, in a cream cable-knit sweater, stands at the counter on the RIGHT side of the frame, taking a bottle of '
-    'white wine out of an opened plain cardboard delivery box without any print and placing it into the rack, with a '
-    'calm, content, soft smile. ' + RUHIG + ' '
-    + links(62, LEER_GANZ.format(x='the plain white kitchen wall above and the empty oak counter below'))
+# ---------------------------------------------------------------- Phase 3: mit Braut aus j5 bzw. Hofladen aus j4
+add('j6', 3, '16:9', '1k', ['fig_johanna', 'j5'], (
+    'Photorealistic lifestyle photo, 16:9, eye-level camera. Wedding dinner in early summer on the terrace of a '
+    'restaurant in Southern Styria at golden hour: a long table with a white linen tablecloth, small white flowers, '
+    'candles, white wine glasses and bottles of white wine with plain cream labels, green vineyard hills softly blurred '
+    f'in the background on the right. {JOHANNA}, as the maid of honour, in a simple sage-green satin dress, her hair in '
+    'an elegant low updo with soft curtain bangs framing her face, sits at the table holding a glass of white wine by '
+    'the stem; beside her, further right, the bride Sophie, the young woman with the short white veil from reference '
+    'image 2 (long light-brown hair, now in a simple elegant ivory wedding dress and a long veil), smiles softly at her. '
+    'Calm, elegant, quietly joyful mood. ' + RUHIG_ALLE + ' '
+    'COMPOSITION IS ESSENTIAL: Johanna\'s face is at about 58 percent from the left edge, Sophie\'s at about 78 '
+    'percent, both in the upper half. '
+    + LEER_OBEN.format(x='softly blurred green vineyard hills and pale evening sky, very calm',
+                       y='the end of the white table')
     + ENDE))
 add('a4', 3, '16:9', '1k', ['fig_amelie', 'fig_lena', 'j4'], (
     'Photorealistic lifestyle photo, 16:9, eye-level camera. The same winery farm shop as in reference image 3 (keep the '
