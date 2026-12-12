@@ -198,6 +198,10 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   (12.12.).
 - **Website-Look (Partner):** hell, weiß, ruhig, warme neutrale Flächen. Die Handy-Darstellung mit
   den Punkten gefällt dem Gründer (09.12.).
+- **Beige und Weiß sind der Markenkern.** Dazu kommt genau eine Akzentfarbe, nur für Buttons und
+  kleine Akzente (Links, aktiver Tab, Punkt, Chip). Sie ist gedämpft, nichts Knalliges, und
+  ergänzt Beige und Weiß. Weiße Schrift auf der Akzentfarbe braucht einen Kontrast von
+  mindestens 4,5 : 1 (12.12.).
 
 ## 8. Namen
 

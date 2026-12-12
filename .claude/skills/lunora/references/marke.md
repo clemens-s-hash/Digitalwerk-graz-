@@ -139,3 +139,7 @@ Lernprotokoll vermerken.
 6. Platzhalter [DOMAIN], [E-MAIL] und [@KANAL] sowie das Ziel des QR-Codes.
 7. Der Hinweis „Symbolbilder, KI-generiert“ steht noch nicht in der Broschüre.
 8. Neues Muster für Titel, Rückseite und Karte.
+9. Akzentfarbe der Website (12.12.). Vorschläge: A Salbei #5A6650 (Empfehlung), B Eukalyptus
+   #47605B, C Bronze #80633C, D Espresso #3E2C23, E Tinte #2F3A4A. Jede Farbe hat einen
+   Hover-Ton und einen hellen Hauch-Ton. Vorschau:
+   `lunora/website/Lunora_Akzentfarben_Website_v1.png`.

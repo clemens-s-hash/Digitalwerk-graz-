@@ -228,3 +228,11 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   (well + club). Am besten ein Wort, das Gesundheit und Exklusivität zugleich trägt (Retreat,
   Ritual, Sanctuary).
 - Umgesetzt: `nubo/naming/domain_nubo_zusatz_v2.csv`
+
+## 2026-12-12 · Akzentfarbe für die Website
+- Gesagt: „Kontrastfarben für die Website, nichts Knalliges, nur für Buttons und kleine Akzente
+  … Beige und Weiß perfekt ergänzen und zur Brand machen.“
+- Regel: Beige und Weiß sind der Markenkern. Genau eine gedämpfte Akzentfarbe nur für Buttons
+  und Details, mit einem Kontrast von mindestens 4,5 : 1.
+- Umgesetzt: `lunora/website/Lunora_Akzentfarben_Website_v1.png` (5 Vorschläge, Entscheidung
+  offen)
