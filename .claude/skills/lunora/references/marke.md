@@ -112,6 +112,17 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
 - **Mitgliedskarte und Aufsteller:** dunkel, #352B25 → #211A16, Schrift #F3ECE2.
 - **Raumbilder:** mit eingerechnetem Farbfilter, siehe `kritik.md` Abschnitt 7.
 
+**Neue Linie ab v6.0 (12.12., in Arbeit, zuerst nur der Titel):**
+
+- Farben wie Website-Vorschlag 03 Pflaume: Akzent #4C2C33 (Hover #3D2329, Hauch #EAE6E7), Schrift
+  #0A0A0A, Grau #4A4846 und #6F6D6B, Grund Beige und Weiß.
+- Titel: Hintergrund #F1EDE6 wie bisher. Höhenlinien aus `muster_topo.py` (Linienbild 77), 0,35 mm,
+  links Pflaume, nach rechts gleichmäßig verblassend bis #F1EDE6. Schriften und Lage der Texte wie
+  v5.8.
+- Druck: Linien mit partiellem UV-Lack (glänzend) auf mattem Grund. Die Lackform liegt als eigenes
+  PDF bei. Die Mindest-Linienstärke für den Lack mit der Druckerei klären.
+- Dateien: `lunora/broschueren/design/build_titel_v60.py`, `Lunora_Broschuere_01_Friseur_v6.0_Titel*.pdf`.
+
 **App und Website (Design-Plan des Partners, Stand 06.12.):**
 
 - Hell, weiß, ruhig. Schrift Inter Tight (400, 500, 600). Text #0A0A0A.
@@ -146,12 +157,10 @@ Lernprotokoll vermerken.
 5. „Studio“ oder „Salon“ in der Friseur-Broschüre.
 6. Platzhalter [DOMAIN], [E-MAIL] und [@KANAL] sowie das Ziel des QR-Codes.
 7. Der Hinweis „Symbolbilder, KI-generiert“ steht noch nicht in der Broschüre.
-8. Neues Muster für Titel, Rückseite und Karte.
-9. Akzentfarbe der Website (12.12.). Die Richtung ist entschieden: dunkles Braun (Espresso
-   #3E2C23 gefiel). Offen ist, welche der 10 Varianten es wird: Ebenholz #241C18, Espresso
-   #3E2C23, Pflaume #4C2C33, Mahagoni #612F26, Trüffel #504741, Kakao #653E2C, Umbra #575033,
-   Walnuss #6C543C, Zimt #894F30, Tabak #816137. Vorschau:
-   `lunora/website/Lunora_Akzentfarben_Espresso_v2.png` (die erste Runde liegt in `…_v1.png`).
+8. Muster: Höhenlinien für den Titel sind in Arbeit (v6.0). Offen sind Rückseite und Karte.
+9. Akzentfarbe (12.12.): Für die Broschüre ist Pflaume #4C2C33 gewählt (Vorschlag 03). Ob die
+   Website dieselbe Farbe bekommt, ist noch zu bestätigen. Vorschau aller 10 Brauntöne:
+   `lunora/website/Lunora_Akzentfarben_Espresso_v2.png`.
 10. Provisionssystem (12.12.). Vorgeschlagen ist der Lunora-Kreislauf. Vor dem Start brauchen
     der Netzwerk-Teil (UWG, § 168a StGB) und das Auszahlen der Punkte (ZaDiG, FMA) eine
     rechtliche Prüfung.

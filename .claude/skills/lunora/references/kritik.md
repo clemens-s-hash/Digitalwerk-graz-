@@ -176,10 +176,21 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
 
 - **Edel, nicht verspielt, nicht überladen** (11.12.).
 - **Format:** A4 quer, Druck in einer professionellen Druckerei mit 3 mm Beschnitt (11.12.).
-- **Cover:** Gold und Weiß. Nur der Firmenname, darunter wenig. „Ihre persönliche Einladung“ steht
-  getrennt und gut lesbar, nicht klein und nicht so, als gehöre es zum Namen (11.12.).
-- **Cover-Muster:** wie die Referenz-Broschüre (Kacheln in Gold und Hell). Rechts vom Muster in
-  der Farbe der hellen Kacheln. Die Rückseite ebenso (11.12.).
+- **Cover:** Nur der Firmenname, darunter wenig. „Ihre persönliche Einladung“ steht getrennt und
+  gut lesbar, nicht klein und nicht so, als gehöre es zum Namen (11.12.). Gold und Weiß sind durch
+  die Pflaume-Farben ersetzt (12.12., siehe unten).
+- **Cover-Muster (12.12., ersetzt die Kacheln vom 11.12.):** Höhenlinien nach der Vorlage des
+  Gründers (goldene Linien auf Schwarz). Übernommen werden **nur die Linien**, nicht die abstrakte
+  Form, nicht das Relief und nicht der schwarze Grund. Die Linien ziehen sich über das ganze
+  Titelblatt und eher in die Länge, als wäre die Vorlage um 90 Grad gedreht. Am linken Rand sind
+  sie Pflaume #4C2C33 und verblassen gleichmäßig nach rechts, bis sie die Farbe des Hintergrunds
+  haben. Der Hintergrund ist identisch mit dem Broschüren-Hintergrund. Linien berühren sich nie,
+  und hinter dem Titel bleibt es ruhig.
+- **Druck-Veredelung (12.12.):** Die Linien glänzend und glatt (partieller UV-Lack), die Fläche
+  matt. Dafür immer eine deckungsgleiche Lackform mitliefern.
+- **Farben der ganzen Broschüre (12.12.):** Umbau auf den Website-Vorschlag 03 Pflaume (Akzent
+  #4C2C33, Schrift #0A0A0A und #4A4846, Beige und Weiß als Grund). Erst die Titelseite, nach der
+  Freigabe die ganze Broschüre.
 - **Bild mit Farbverlauf:** Ein leichter Filter in der Farbe der Seite liegt über dem ganzen Bild
   bis zum linken Rand. Der Verlauf beginnt ganz links und reicht bis knapp über die Seitenmitte.
   Das rechte Drittel ist deckend. Gilt für Seite 2, 4 und 6 (11.12.).
@@ -191,8 +202,8 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
 - **QR-Code:** auf der letzten Seite, führt zu www.lunoracare.com. Er sitzt im Design der Karte
   bzw. des Musters, nicht in einem „lahmen“ Quadrat (10.–11.12.).
 - **Seite 7 („Gründungspartner“):** eine ruhige, dezente Fläche ohne Muster (11.12.).
-- **Muster:** Das erste eigene Muster und die pinken Streifen haben nicht gefallen. Ein neues
-  Muster für Titel, Rückseite und Karte ist in Arbeit (12.12.).
+- **Muster:** Das erste eigene Muster und die pinken Streifen haben nicht gefallen. Das neue
+  Muster sind die Höhenlinien (siehe Cover-Muster, 12.12.).
 - **PDF:** Die Vorschau muss funktionieren (09.12.). Keine grauen Ränder in Apple Vorschau oder
   WhatsApp, also keine weichen CSS-Schatten oder Soft-Masks; Schatten als Volltonflächen
   (12.12.).
@@ -245,6 +256,8 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
 
 ## 10. Arbeitsweise
 
+- **Große Umbauten in Etappen.** Erst eine Seite (meist den Titel) zeigen, gemeinsam bearbeiten,
+  dann den Rest umbauen (12.12.).
 - **Exakt das Verlangte ändern.** „Erstelle keine neuen Bilder oder ändere irgendwas, das ich
   nicht gesagt habe.“ „Kleine Änderung, mach kein großes Ding draus.“ (09.12.)
 - **Für alle übernehmen.** Kritik an einer Broschüre gilt, wo sinnvoll, auch für die anderen

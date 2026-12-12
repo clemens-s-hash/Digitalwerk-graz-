@@ -254,3 +254,13 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Kundenumsatz, höchstens zwei Ebenen. Konditionen bleiben intern und kommen nie in Broschüren.
 - Umgesetzt: `lunora/strategie/Lunora_Provisionssysteme_v1.pdf` (5 Systeme, Empfehlung
   „Lunora-Kreislauf“, Entscheidung offen)
+
+## 2026-12-12 · Neuer Titel mit Höhenlinien in Pflaume
+- Gesagt: „Verwende dieses Muster für die Broschüre … nur die Linien … sollen sich über das
+  gesamte Titelblatt ziehen … eher in die Länge … links in Pflaume … verblassen, bis sie die
+  gleiche Farbe wie der Hintergrund haben … glänzend, Hintergrund matt … Generell die komplette
+  Broschüre in diesen Farben (Vorschlag 03). Erst nur die Titelseite.“
+- Regel: Höhenlinien ersetzen das Kachelmuster. Pflaume ersetzt Gold als Akzent der Broschüre.
+  Linien glänzend (Spot-UV) auf mattem Grund, mit Lackform. Große Umbauten in Etappen.
+- Umgesetzt: `lunora/broschueren/design/Lunora_Broschuere_01_Friseur_v6.0_Titel.pdf`, `…_Druck.pdf`,
+  `…_Lackform.pdf`, `…_Varianten.png` (Linienbild A, Alternativen B bis D)
