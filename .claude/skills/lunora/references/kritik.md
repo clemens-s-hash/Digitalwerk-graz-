@@ -207,6 +207,12 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   gern Richtung Gesundheit. Edle englische Begriffe, keine französischen, für alle verständlich
   (04.12.). Hinweis: Für die Stufe 4 hat der Gründer bewusst das französische „Noir“ gewählt
   (12.12.).
+- **Domains nur geprüft vorschlagen.** Jeden Vorschlag vorher live prüfen, z. B. per RDAP bei
+  Verisign (`rdap.verisign.com/com/v1/domain/<name>.com`: 404 = frei, 200 = vergeben). Vergebene
+  kennzeichnen, und das Ergebnis mit Datum in `nubo/naming/` speichern („nubocare.com ist
+  vergeben“, 12.12.).
+- **Keine arroganten Zusätze.** „Elite“ und „Luxury“ wirken angeberisch; das passt nicht zu
+  „exklusiv, aber nie herablassend“.
 - **Stufen (12.12.):** in Deutsch und Englisch gleich. Von Stufe zu Stufe wertvoller. Die
   Einstiegsstufe darf nicht minderwertig klingen. Bekannt, aber edel. „Sand“ gefällt nicht.
   - Entschieden: Stufe 1 **Satin**, Stufe 3 **Cashmere** (statt Marmor), Stufe 4 **Noir**.

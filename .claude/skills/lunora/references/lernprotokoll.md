@@ -208,3 +208,10 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   kleinste Detail analysieren.
 - Regel: Diesen Skill bei jeder Lunora-Aufgabe nutzen und nach jeder Rückmeldung fortschreiben.
 - Umgesetzt: `.claude/skills/lunora/`
+
+## 2026-12-12 · Domain für Nubo
+- Gesagt: „Die Domain nubocare ist vergeben, gib mir andere Vorschläge nubo….com.“
+- Regel: Domain-Vorschläge nur nach einer Live-Prüfung liefern und das Ergebnis mit Datum
+  speichern. Zusätze englisch, verständlich und Richtung Gesundheit oder geschlossene
+  Gesellschaft, ohne Angeberei.
+- Umgesetzt: `nubo/naming/domain_nubo_zusatz_v2.csv` (78 geprüft, 68 frei)

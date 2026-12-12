@@ -9,6 +9,12 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   alten Namen.
 - **Offen:** Ob Broschüren „Lunora“ oder „lunoracare“ schreiben. Das sollte einheitlich werden.
 - **Kein Logo** bis auf Weiteres. Das Logo entsteht später.
+- **Domains für Nubo (12.12.):** nubocare.com ist vergeben. nubo-care.com (die Idee des Partners)
+  ist noch frei. Den vollständigen Prüfstand mit 78 Domains enthält
+  `nubo/naming/domain_nubo_zusatz_v2.csv`, die ältere Liste mit über 260 Zusätzen
+  `nubo/naming/domain_nubo_zusatz.csv` (Stand 04.12.).
+- **Offen:** Ob Nubo als Name wieder aktuell ist oder neben Lunora weiterläuft, etwa als Firma
+  oder Plattform „nubo health“ in den Unterlagen des Partners.
 
 ## Was Lunora ist
 
