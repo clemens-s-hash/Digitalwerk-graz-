@@ -1,0 +1,280 @@
+# Kritik und Regeln
+
+Jede Regel stammt aus einer Rückmeldung des Gründers (Datum in Klammern, 2026). Neuere Regeln
+gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gilt allgemein.
+
+## Inhalt
+1. Zielgruppe und Positionierung
+2. Texte und Tonalität
+3. Was nicht in Broschüren gehört
+4. Angebote, Fallbeispiele, Comics und Dialoge
+5. Bilder und KI
+6. Video und Ads
+7. Design und Layout
+8. Namen
+9. Partner- und Betriebsauswahl
+10. Arbeitsweise
+11. Was gut ankam
+12. Abgabe-Checkliste
+
+---
+
+## 1. Zielgruppe und Positionierung
+
+- **Wer:** Menschen mit gutem Einkommen, die Wert auf Qualität legen und regelmäßig in sich
+  investieren. Der Schwerpunkt liegt auf Kundinnen. Auf Bildern sind es junge Frauen, etwa 21
+  bis 28 Jahre (10.12.).
+- **Nie direkt sagen.** Kein „Frauen zwischen 20 und 55“. Die Zielgruppe wird indirekt über Ton,
+  Bild und Auswahl gezeigt (09.12.).
+- **„Kundinnen und Kunden“ statt „Frauen“.** „Lunora bringt Ihnen Frauen, die …“ passt nicht
+  (09.12.).
+- **Geschlossene Gesellschaft.** Lunora soll das Gefühl geben, etwas Besonderes und Exklusives zu
+  sein. Wörter wie „Selection“ sind zu langweilig (04.12.).
+- **Gesundheit statt Geld.** Es geht nur um Gesundheit, Pflege und darum, dem eigenen Körper etwas
+  Gutes zu tun. Körperpflege wird als etwas Besonderes dargestellt (09.12.).
+- **„Statussymbol“ ist zu viel.** Besser: „Gesundheit wird immer beliebter“ oder „Seinem Körper
+  etwas Gutes zu tun, wird immer beliebter“ (09.12.).
+- **Das Studio wurde bewusst gewählt.** Die Broschüre soll zeigen, dass wir nicht zufällig im
+  Studio gelandet sind: Unsere Zielgruppe identifiziert sich mit genau diesem Studio. Seine
+  Mitgliedschaft ist uns wichtig, und für das Studio ist es eine große Chance (09.12.).
+- **Das Studio soll sich besonders fühlen.** Zum Beispiel: „Sie haben unser Auswahlverfahren
+  bestanden“, „Sie sind ein ausgewählter Salon von Lunora“, „Sie sind unsere erste Wahl“ (09.12.).
+- **Exklusiv, aber nicht aggressiv.** „Nicht jeder Salon bekommt diese Broschüre“ ist zu aggressiv
+  gegen andere Salons. Besser: „Wir stellen uns vor“ und wofür wir stehen (09.12.).
+- **App-Erlebnis betonen.** Mitglieder fühlen sich verstanden und sehen nur Studios, Leistungen
+  und Produkte, die wirklich zu ihnen passen (09.12.).
+- **So einfach wie möglich.** Teilnehmen soll fürs Studio so wenig Überwindung wie möglich
+  kosten. Es hat nichts zu verlieren. Das wird indirekt vermittelt (09.12.).
+- **Warum Lunora, nicht das genaue Angebot.** Die Broschüre erzählt, warum Lunora für
+  Endkundinnen, Salons, Studios und Hotels so gut ist. Das konkrete Angebot kommt im Erstgespräch.
+  Ein Vergleich mit klassischen Ads und UGC-Creatorn ist erwünscht (09.12.).
+- **Zwei Seiten, zwei Sichtweisen.** Eine Seite dreht sich um die Salons, eine um die
+  Endkundinnen (09.12.).
+- **Alle Nischen nennen.** In Broschüren alle Bereiche erwähnen, in denen Lunora tätig ist, als
+  kurzer Text in einer Kachel (09.12.).
+- **Für Hotels gibt es eigene Broschüren.** Salon-Broschüren enthalten keine Hotel-Kachel (09.12.).
+
+## 2. Texte und Tonalität
+
+- **Kurz, knapp, potent.** Nur die stärksten Argumente und keine langen Texte. Wiederholt
+  verlangt: 30–40 % weniger Text, später noch einmal 20 % weniger (09.12.).
+- **Beim Kürzen nichts streichen.** Keine Information darf fehlen, und es muss trotzdem hochwertig
+  klingen (09.12.).
+- **Wenig Text je Seite.** Lieber mehr Seiten als volle Seiten (09.12.).
+- **Die Broschüre soll Spaß machen.** Das Durchblättern ist ein Erlebnis. Nicht langweilig und
+  nicht mit Lesen überfordern (09.12.).
+- **Auf den ersten Blick verständlich.** Struktur und Übersicht zuerst (09.12.).
+- **Keine kleinen Dachzeilen über Überschriften.** Der Gründer mag sie generell nicht (z. B.
+  „Nicht durch Zufall“, „Eine App, die versteht“) (09.12.).
+- **Überschriften müssen etwas sagen.** „Nur ein Bruchteil“ ist keine Überschrift. Besser
+  „Ausgewählte Salons“ und darunter die Erklärung (09.12.).
+- **Nicht wiederholen.** „Ausgewählte Adressen und Clubs“ nicht auf jeder Seite erwähnen, sondern
+  auf Seite 2 und 3 aufteilen (09.12.).
+- **Wortwahl:** „Bezahlung nur bei Erfolg“ statt „Zahlen nur bei Erfolg“ (09.12.).
+- **Bonus oder Rabatt:** Das Studio entscheidet frei. Nie schreiben, dass es keinen Rabatt geben
+  darf. Erwähne kurz, warum ein Bonus aus unserer Sicht besser ist: Der Wert der Leistung bleibt,
+  Kundinnen warten nicht auf die nächste Aktion, und das Vertrauen leidet nicht. Beides lässt sich
+  kombinieren: ein größerer Bonus plus ein Rabatt, den es sonst nicht gibt. Als Überschrift passt
+  „Sie entscheiden selbst“ (09.12.).
+- **Wir kommen nicht überall vorbei.** Wir sind in ganz Österreich unterwegs. Darum „Wir richten
+  Ihr Profil ein und beraten Sie“ statt eines Besuchsversprechens (09.12.).
+- **Stammkundin und Neukundin deutlich kennzeichnen.** In der Überschrift der jeweiligen Seite
+  muss klar sein, um wen es geht (09.12.).
+- **Extras ohne Zeitproblem.** Wo ein Salon sagt „Für Extras haben wir keine Zeit“, antworten:
+  Extras, die in den Ablauf passen (z. B. ein Treatment während der Einwirkzeit), oder den Termin
+  von vornherein 5–10 Minuten länger planen (09.12.).
+- **Keine leeren Seiten.** Ein PS lieber auf die vorige Seite holen (09.12.).
+- **Begriffe für alle.** Keine Wörter, die besondere Bildung voraussetzen (04.12.).
+- **Kein kompliziertes Deutsch** in Gesprächsskripten (08.12.).
+- **Du oder Sie:** Mitglieder per Du, Partner per Sie (Design-Plan). Die Partner-Broschüre „Für
+  Studios“ und Friseur v5.x sind aber per Du. Diese Frage ist noch offen, siehe `marke.md`.
+
+## 3. Was nicht in Broschüren gehört
+
+- Der Wert eines Punktes, z. B. „1 Punkt = 1 €“ (09.12.).
+- Dass Stammkundinnen provisionsfrei sind. Wir wollen auch an Stammkundinnen verdienen; das wird
+  persönlich besprochen (09.12.).
+- Konditionen, Gründungspaket und genaue Preise. Das gehört ins Erstgespräch (09.12.).
+- „Sie zahlen erst, wenn wir liefern“ (09.12.).
+- Begrenzungen wie „25 Gründungspartner je Stadt, höchstens 3 je Bereich und Bezirk“ oder „noch
+  3 Plätze frei“. Wir wollen mehr Betriebe aufnehmen; nur sagen, dass wir mit ausgewählten
+  Partnern arbeiten, die ins Portfolio und Image passen (09.12.).
+- Der Name des Salons in der Einladung. Nur „Ihre persönliche Einladung“ (09.12.).
+- Die Zeile „PS: Für Friseursalons in Ihrem Bezirk sind Sie unsere erste Wahl. Darum fragen wir
+  Sie zuerst.“ (09.12.).
+- „Das Studio bekommt 2 % vom Hotelwochenende“ (08.12.).
+- Ein Lunora-Logo, solange es keines gibt (11.12.).
+
+## 4. Angebote, Fallbeispiele, Comics und Dialoge
+
+- **Immer beide Wege zeigen:** Die Stammkundin kauft mehr (Upselling), und eine neue Kundin kommt
+  über Punkte dazu (08.12.).
+- **Der Vergleich ist ganz wichtig (Broschüren 02–09):** Die Kundin vergleicht mehrere Anbieter,
+  schaut auf Lunora, sieht bei einem Angebot X und bucht dort. Die Friseur-Broschüre bekommt
+  diesen Vergleich nicht (10.12.).
+- **Angebote müssen fürs Studio profitabel sein.** Wenig Kosten, wenig Zeit, wenig Aufwand, z. B.
+  Dinge, die bei der Standardbehandlung nebenbei laufen (10.12.).
+- **Unwiderstehlich für die Kundin.** Gängig, im Trend und sofort sichtbarer Nutzen (10.12.).
+- **Nichts Nischiges.** Pigmentflecken, Weinabo, Wandertag, „Terrasse kostet extra“: Kennt
+  niemand. Besser Botox (seriös, z. B. gegen Migräne), Medical Facial statt Standard-Facial,
+  Massage, Late Checkout, Verkostung (10.–11.12.).
+- **Nicht zu viel verschenken.** „Privatstunde gratis“ ist zu viel. Besser: „Beim Kauf eines
+  10er-Blocks eine gratis private Schnupperstunde“ (10.12.).
+- **Hotels:** Für Punkte zum Beispiel Late Checkout oder eine Massage (10.12.).
+- **Stufen nur nebenbei.** Höchstens ein Gedanke, etwa: „Wenn ich das einlöse, steige ich auch
+  noch auf, dann gibt es noch bessere Angebote“ (10.12.).
+- **Ablauf ganz einfach zeigen:** Ausgangssituation, die Kundin sieht Angebote auf Lunora, wählt,
+  fährt hin, ist zufrieden und bucht gleich den nächsten Termin (09.12.).
+- **Andere Salons sehen anders aus.** Andere Farben als nur Beige, derselbe Stil (09.12.).
+- **Gedanken emotional und echt.** Richtige Gedankengänge der Kundin, nicht gestellt. „Mit jeder
+  Stunde bin ich der nächsten Massage näher“ klingt zu gestellt. „Ich habe mir das viel leichter
+  vorgestellt“ wirkt echt (09.–10.12.).
+- **Nutzen begründen.** Zum Beispiel „Jetzt weiß Julia, dass das Glossing wirklich nützlich für
+  sie ist“ (09.12.).
+- **Comics nur umstellen, wenn es verlangt ist.** Comics und Dialoge bleiben 1:1, wenn nur das
+  Layout neu ist (11.12.).
+- **Aktueller Stand (11.12.):** In der Friseur-Broschüre v5.x gibt es keine Comics und keine
+  Menschen mehr, nur Raumbilder. Comics und Personen nur, wenn der Gründer sie wieder will.
+
+## 5. Bilder und KI
+
+- **Keine KI-Artefakte, nie.** Das Handy-Display auf der falschen Seite, ein Spiegel in der Hand,
+  falsche Hände, doppelte Gegenstände, unlogische Perspektive. Vor dem Einbau jedes Bild genau
+  prüfen, bei Video „zehnmal“ (09.–10.12.).
+- **Broschüren (Stand 11.12.):** keine Menschen. Edle, leere Luxus-Räume, Panoramen von Hotels und
+  Spas. Keine Detailbilder wie Schere oder Haarspray, das wirkt nicht hochwertig (11.12.).
+- **Realistisch, nicht zu perfekt.** Echte Salons der Oberklasse als Vorbild, z. B. Altbau,
+  gemischtes Licht, echte Bedien- und Waschplätze (12.12.).
+- **Vorbild-Fotos:** Den Look nachbauen, aber kein Pixel-für-Pixel-Nachbau fremder Fotos (12.12.).
+- **Wenn Menschen vorkommen:** fotorealistisch, darf als KI erkennbar sein, soll aber realistisch
+  aussehen. Jung (21–28). Freundlich, aber nicht übertrieben glücklich, und keine theatralischen
+  Denk-Gesten. Seriös, nie unfreundlich (10.–11.12.).
+- **Kleidung:** trendig, Designer-Look, etwas „Material Girl“ (09.12.).
+- **Niemanden unvorteilhaft zeigen.** Ein Bild, das eine Person dicker wirken lässt, wird
+  ersetzt (10.12.).
+- **Keine echten Personen von Partnern** (z. B. LANI) in Broschüren. Dafür neue, erfundene
+  Personen (10.12.).
+- **Weniger KI-Frauen.** Nicht auf jeder Seite ein KI-Bild, und das Cover ohne Personen (11.12.).
+
+## 6. Video und Ads
+
+- **Wie ein Parfüm-Werbespot.** Cinematisch, mit Schnitten alle 1–2 Sekunden im Takt der Musik
+  (10.12.).
+- **Fotorealistisch.** Personen 1:1 wie im echten Video, nicht als KI erkennbar (10.12.).
+- **Einheitlicher Look.** Gleiche Auflösung und passende Filter im ganzen Spot (10.12.).
+- **Ablauf:** Club und Events zeigen, die Trainerinnen in der richtigen Reihenfolge, mit der
+  Chefin zuerst. Andere Blickwinkel als auf den Vorlagen-Fotos (10.12.).
+- **Format:** Instagram Reel, 9:16 (10.12.).
+- **Kein KI-Badge im Video.** Der Gründer kennzeichnet selbst (10.12.).
+- **Echte Ausstattung zeigen.** Zum Beispiel den Reformer mit erkennbarer Marke im echten Studio
+  mit Parkettboden, nicht vor weißem Hintergrund. Keine Füll-Shots wie eine Kerze (10.12.).
+- **Stimmen:** Version 1 hat gefallen. Sloane, Sienna und Romy wurden gewählt (10.12.).
+- **Erst Vorschläge, dann bauen.** Zuerst 3–5 Ideen für Szenen und Stile. Der Gründer wählt,
+  dann wird produziert (10.12.).
+
+## 7. Design und Layout
+
+- **Edel, nicht verspielt, nicht überladen** (11.12.).
+- **Format:** A4 quer, Druck in einer professionellen Druckerei mit 3 mm Beschnitt (11.12.).
+- **Cover:** Gold und Weiß. Nur der Firmenname, darunter wenig. „Ihre persönliche Einladung“ steht
+  getrennt und gut lesbar, nicht klein und nicht so, als gehöre es zum Namen (11.12.).
+- **Cover-Muster:** wie die Referenz-Broschüre (Kacheln in Gold und Hell). Rechts vom Muster in
+  der Farbe der hellen Kacheln. Die Rückseite ebenso (11.12.).
+- **Bild mit Farbverlauf:** Ein leichter Filter in der Farbe der Seite liegt über dem ganzen Bild
+  bis zum linken Rand. Der Verlauf beginnt ganz links und reicht bis knapp über die Seitenmitte.
+  Das rechte Drittel ist deckend. Gilt für Seite 2, 4 und 6 (11.12.).
+- **Nie Pink.** Keine pinken Streifen und keine fremde Farbe im Verlauf (11.12.).
+- **Seiten in verschiedenen, dezenten Farben,** damit das Blättern spannend bleibt. Keine
+  knalligen Farben (11.12.).
+- **Lesbar:** Fließtext mindestens etwa 10 pt. Tabellen groß, mit großer Schrift (11.12.).
+- **Kein Logo,** solange es keines gibt. Auch nicht klein vor Überschriften (11.12.).
+- **QR-Code:** auf der letzten Seite, führt zu www.lunoracare.com. Er sitzt im Design der Karte
+  bzw. des Musters, nicht in einem „lahmen“ Quadrat (10.–11.12.).
+- **Seite 7 („Gründungspartner“):** eine ruhige, dezente Fläche ohne Muster (11.12.).
+- **Muster:** Das erste eigene Muster und die pinken Streifen haben nicht gefallen. Ein neues
+  Muster für Titel, Rückseite und Karte ist in Arbeit (12.12.).
+- **PDF:** Die Vorschau muss funktionieren (09.12.). Keine grauen Ränder in Apple Vorschau oder
+  WhatsApp, also keine weichen CSS-Schatten oder Soft-Masks; Schatten als Volltonflächen
+  (12.12.).
+- **Website-Look (Partner):** hell, weiß, ruhig, warme neutrale Flächen. Die Handy-Darstellung mit
+  den Punkten gefällt dem Gründer (09.12.).
+
+## 8. Namen
+
+- **Marken- und Produktnamen:** ein einzelnes Wort, kurz (gern 4 Buchstaben), weich, elegant,
+  leicht auszusprechen und einprägsam. Keine harten Lautfolgen wie T gefolgt von B (03.–07.12.).
+- **Zusatz zum Namen (wie „Care“):** soll geschlossene Gesellschaft und Exklusivität ausdrücken,
+  gern Richtung Gesundheit. Edle englische Begriffe, keine französischen, für alle verständlich
+  (04.12.). Hinweis: Für die Stufe 4 hat der Gründer bewusst das französische „Noir“ gewählt
+  (12.12.).
+- **Stufen (12.12.):** in Deutsch und Englisch gleich. Von Stufe zu Stufe wertvoller. Die
+  Einstiegsstufe darf nicht minderwertig klingen. Bekannt, aber edel. „Sand“ gefällt nicht.
+  - Entschieden: Stufe 1 **Satin**, Stufe 3 **Cashmere** (statt Marmor), Stufe 4 **Noir**.
+  - Stufe 2 und 4 sind keine Stoffe.
+  - Abgelehnt für Stufe 2: Champagne, Opal („kennt niemand“), Gold („zu unspektakulär“), Rouge
+    („am ehesten, aber nicht zufrieden“), Bordeaux, Cognac, Amour, Glamour, Gloss, Velours.
+  - Noch offen: Stufe 2.
+
+## 9. Partner- und Betriebsauswahl
+
+- **Passt:** ein echtes Geschäftslokal mit aktiver, eigener Website. Moderne, luxuriöse Optik.
+  Gute Lage (in Graz z. B. Innere Stadt, St. Peter, Geidorf, Andritz; in Wien nicht Favoriten
+  oder Meidling). Hotels nur mit luxuriösen Zimmern. Bevorzugt österreichische Familienbetriebe,
+  die im Trend sind (03.–04.12.).
+- **Passt nicht:** Nagel- und Lash-Studios, Wohnungs- und Heimstudios, Rabatt-Optik, Kitsch,
+  Familien- und Kinderhotels, Restaurants, Hersteller und Shops, Betriebe nur über
+  Buchungsportale (04.12.).
+- **Ketten:** zuerst ausgeschlossen. Seit 05.12. aufgenommen: Hyatt, Ritz-Carlton, Marriott,
+  Kempinski, Falkensteiner, Radisson und ALPS Resorts, aber keine günstigen Marken und keine
+  Business-Hotels (05.12.).
+- **Qualität vor Menge.** Lieber weniger Betriebe, die perfekt ins Portfolio passen (04.12.).
+- **Listen als Route.** Start in Graz, Rückkehr nach Graz, möglichst wenig Leerkilometer
+  (03.12.).
+
+## 10. Arbeitsweise
+
+- **Exakt das Verlangte ändern.** „Erstelle keine neuen Bilder oder ändere irgendwas, das ich
+  nicht gesagt habe.“ „Kleine Änderung, mach kein großes Ding draus.“ (09.12.)
+- **Für alle übernehmen.** Kritik an einer Broschüre gilt, wo sinnvoll, auch für die anderen
+  (09.–11.12.).
+- **Bilder genau ansehen.** Referenzen „genauestens“ analysieren, bevor du etwas nachbaust
+  (11.12.).
+- **Mühe geben.** „Nimm dir die Zeit, die du brauchst“, „hau mich mit dem Design um“, „überzeug
+  mich“ (09.–11.12.).
+- **Fragen nur auf Wunsch.** Wenn der Gründer Fragen will, gezielte Fragen stellen (z. B.
+  „5 Fragen, überleg dir gut, welche“) (09.12.).
+- **Endversionen auflisten,** damit er sie herunterladen kann (11.12.).
+- **Keine Belehrungen.** Kurze, direkte Antworten (28.11.).
+
+## 11. Was gut ankam
+
+- Die Seite mit der Mitgliedskarte (Seite 3 der Friseur-Broschüre v5.x): Sie soll so bleiben
+  (11.12.).
+- Seite 6 mit der Tabelle; nur die Schrift sollte größer sein (11.12.).
+- „Ihre Wunschkundinnen“ als Kachel, und die Überschrift „Sie prägen Lunora“ (09.12.).
+- Die Rechnung „71 % mehr“: in den Vordergrund rücken (09.12.).
+- Julia bucht am Ende gleich den nächsten Termin (09.12.).
+- Weingut: die Verkostung (11.12.).
+- Das Cover der Referenz-Broschüre (Gold, Weiß, Kachelmuster) und das Bild mit Farbverlauf aus
+  der braunen Referenz-Broschüre (11.12.).
+- LANI-Reel: das erste Video, Spot C „Licht und Haut“ (10.12.).
+- Die Handy-Darstellung mit den Punkten auf der Website (09.12.).
+
+## 12. Abgabe-Checkliste
+
+Geh vor jeder Lunora-Abgabe durch:
+
+- [ ] Habe ich nur geändert, was verlangt war? Wurde Kritik für alle Broschüren übernommen?
+- [ ] Ist der Text so kurz wie möglich, ohne dass Information fehlt?
+- [ ] Gibt es kein Geld, keinen Punktwert, keine Konditionen und keine Partnerzahlen?
+- [ ] Ist die Zielgruppe nur indirekt genannt („Kundinnen und Kunden“, nie „Frauen“)?
+- [ ] Ist der Ton exklusiv und einladend, aber ohne Spitze gegen andere?
+- [ ] Gibt es keine Dachzeilen, und ist jede Überschrift ohne Erklärung verständlich?
+- [ ] Bonus/Rabatt: Entscheidet das Studio, und ist der Bonus nur als Empfehlung genannt?
+- [ ] Sind die Angebote gängig, im Trend, günstig fürs Studio und unwiderstehlich?
+- [ ] Wurde jedes Bild auf KI-Fehler geprüft? Sind Personen nicht übertrieben in Mimik oder
+      Geste?
+- [ ] Ist das Design edel, ruhig und ohne Pink, ohne Logo und gut lesbar?
+- [ ] PDF: Funktioniert die Vorschau, gibt es keine grauen Ränder und keine überlaufenden Texte?
+- [ ] Wurde an die KI-Kennzeichnung erinnert, wenn KI-Bilder dabei sind?
+- [ ] Neue Version als neue Datei? Lernprotokoll ergänzt?

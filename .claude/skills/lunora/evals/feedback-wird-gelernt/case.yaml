@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: feedback-wird-gelernt
+expected_outcome: |
+  Drei seriöse, kurze Überschriften ohne Dachzeile. Die Kritik wird als allgemeine Regel
+  (keine flapsigen Überschriften) in references/kritik.md eingetragen, ein datierter Eintrag kommt
+  ins Lernprotokoll, und die Antwort endet mit einer Zeile „Gelernt: …“.

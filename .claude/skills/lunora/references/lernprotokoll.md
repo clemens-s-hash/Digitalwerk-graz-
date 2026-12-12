@@ -1,0 +1,210 @@
+# Lernprotokoll
+
+So hat sich die Marke entwickelt. Neue Einträge kommen **unten** dazu, in dieser Form:
+
+```
+## JJJJ-MM-TT · Thema
+- Gesagt: „kurzes Zitat“
+- Regel: was daraus allgemein folgt
+- Umgesetzt: Datei / Version (oder „offen“)
+```
+
+Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in `kritik.md`.
+
+---
+
+## 2026-12-03 · Idee und Zielgruppe
+- Gesagt: Eine Plattform für die Oberklasse Österreichs, „wie eine Payback-Karte“ und eine
+  „geschlossene Gesellschaft“. Betriebe sollen sich neu positionieren und gezielt Menschen
+  erreichen, die viel Geld haben.
+- Regel: Alles auf eine exklusive, kuratierte Gemeinschaft ausrichten.
+- Umgesetzt: Partnerlisten v1–v3 (`nubo/`)
+
+## 2026-12-03 · Betriebe
+- Gesagt: Keine großen Ketten, keine Restaurants. Lieber Familienbetriebe, die im Trend sind,
+  und mehr Beauty-Salons für Damen.
+- Regel: Nur Betriebe, die perfekt ins Kundenmuster passen.
+- Umgesetzt: `nubo/nubo_v3.csv`
+
+## 2026-12-03 · Name
+- Gesagt: Einzelne Wörter wie Nubo, keine Wortgruppen. 4 Buchstaben, die im Kopf bleiben.
+- Regel: Kurze, weiche, einprägsame Namen.
+- Umgesetzt: `nubo/naming/`
+
+## 2026-12-04 · Weiche Namen
+- Gesagt: „Tasal“ ist zu hart. Namen sollen weich und elegant klingen, mit kürzeren Lauten.
+  „T gefolgt von B“ ist schwer auszusprechen.
+- Regel: Weiche Laute, leicht auszusprechen, keine harten Konsonantenfolgen.
+- Umgesetzt: Namenslisten
+
+## 2026-12-04 · Zusatz zum Namen
+- Gesagt: „Care“ gefällt nicht, „Selection“ ist zu langweilig. Edle englische Begriffe, keine
+  französischen. Für alle verständlich, gern Richtung Gesundheit.
+- Regel: Begriffe für geschlossene Gesellschaft und Exklusivität, ohne Bildungshürde.
+- Umgesetzt: Namenslisten
+
+## 2026-12-04 · Kritik an Salons (Seiten 1–2 der Partnerliste)
+- Gesagt: Bild mit Instagram-Namen und Kritikpunkten. „Lerne daraus, was gut und was nicht gut
+  ist.“
+- Regel: Echtes Lokal, eigene Website, Luxus-Optik und gute Lage. Keine Nagel- und
+  Lash-Studios, keine Heimstudios, kein Kitsch, keine Rabatt-Optik.
+- Umgesetzt: `nubo/nubo_v4.csv`, Streichliste `nubo/nubo_v4_gestrichen.csv`
+
+## 2026-12-05 · Ketten doch aufnehmen
+- Gesagt: „Hyatt, Ritz, Marriott, Kempinski, Falkensteiner, Radisson oder ALPS Resorts, füge
+  diese Ketten doch auch hinzu.“
+- Regel: Luxus-Ketten sind erlaubt, aber keine günstigen Marken, keine Business-Hotels und keine
+  schlechten Lagen. Ersetzt die Regel vom 03.12.
+- Umgesetzt: `nubo/nubo_v5.csv`
+
+## 2026-12-07 · Bonus statt Rabatt und Stufe als Liquiditätssignal
+- Gesagt: Lieber einen Bonus als einen Rabatt, damit der Wert der Leistung nicht sinkt. Der beste
+  Vorteil: Der Partner sieht an der Stufe, ob jemand zahlungskräftig ist.
+- Regel: Den Bonus empfehlen und die Stufe als Signal für High-Ticket-Kundinnen nutzen.
+- Umgesetzt: `nubo/Nubo_Skript_Hotelier_v2.pdf`
+
+## 2026-12-08 · Neuer Name
+- Gesagt: „Lunora, das ist übrigens der neue Name. Das heißt nicht mehr Nubo.“
+- Regel: Überall Lunora verwenden. Die Domain ist www.lunoracare.com.
+- Umgesetzt: alle Broschüren
+
+## 2026-12-08 · Comic-Szenen
+- Gesagt: Keine „2 % vom Hotelwochenende“. Immer Upselling der Stammkundin und Gewinnung einer
+  Neukundin über Punkte.
+- Regel: Jede Geschichte zeigt beide Wege.
+- Umgesetzt: Skripte v2
+
+## 2026-12-09 · Friseur-Skript, erste Kritik
+- Gesagt: Nicht „Frauen“, sondern „Kundinnen und Kunden“. Kein „Sie zahlen erst, wenn wir
+  liefern“. Keine Partnerzahlen, sondern „Sie sind unsere erste Wahl“. Ein PS auf die vorige
+  Seite holen. „Übernimm das für alle.“
+- Regel: Siehe `kritik.md` Abschnitte 1–3.
+- Umgesetzt: Skripte v3, alle Nischen
+
+## 2026-12-09 · Punktwert und Stammkunden
+- Gesagt: Nicht erwähnen, dass ein Punkt 1 € ist. Den Punkt zu Stammkunden weglassen, denn „wir
+  möchten auch an den Stammkunden verdienen“.
+- Regel: Keine internen Zahlen in Broschüren.
+- Umgesetzt: alle Skripte
+
+## 2026-12-09 · Design der Testbroschüre
+- Gesagt: Design wie die Website. Hochwertige Comics, Figuren mit Designer-Kleidung und etwas
+  „Material Girl“. Keine KI-Artefakte.
+- Regel: Website-Look, keine Artefakte.
+- Umgesetzt: Friseur v1–v2
+
+## 2026-12-09 · Klarer Ablauf
+- Gesagt: Julia sieht das Angebot auf Lunora, wählt, fährt hin, ist zufrieden und bucht gleich
+  wieder. „Auf den ersten Blick zu verstehen.“
+- Regel: Geschichten schrittweise und sehr einfach erzählen.
+- Umgesetzt: Friseur v2.x
+
+## 2026-12-09 · Weniger Text, mehr „Warum Lunora“
+- Gesagt: 30–40 % weniger Text. Fragen, Konditionen und Gründungspaket entfernen. Mehr darüber,
+  warum Lunora so gut ist, mit einem Vergleich zu Ads und UGC. Das Studio wurde bewusst gewählt.
+  Bonus oder Rabatt entscheidet das Studio. So einfach wie möglich. Die Broschüre soll Spaß
+  machen.
+- Regel: Siehe `kritik.md` Abschnitte 1–2.
+- Umgesetzt: Friseur v3
+
+## 2026-12-09 · Präzise Textkorrekturen
+- Gesagt: „Nicht jeder Salon bekommt diese Broschüre“ ist zu aggressiv. Keine Dachzeilen.
+  „Gesundheit wird immer beliebter“ statt „Statussymbol“. Geld nicht erwähnen. Keine Hotel-Kachel.
+  „Bezahlung“ statt „Zahlen“. „Erstelle keine neuen Bilder … Kleine Änderung, mach kein großes
+  Ding draus.“
+- Regel: Exakt die genannten Stellen ändern, sonst nichts.
+- Umgesetzt: Friseur v3.1–v3.2
+
+## 2026-12-09 · Feinschliff
+- Gesagt: „71 % mehr“ in den Vordergrund. Der zweite Salon soll anders aussehen. Noch kürzer,
+  ohne Inhalt zu streichen. Eine Seite für Salons, eine für Endkundinnen. Alle Nischen nennen.
+  Danach 20 % kürzer.
+- Regel: Siehe `kritik.md` Abschnitte 2 und 4.
+- Umgesetzt: Friseur v3.3–v3.7
+
+## 2026-12-10 · LANI-Reel
+- Gesagt: Cinematisch wie ein Parfüm-Spot, Schnitte alle 1–2 s im Takt, fotorealistisch, 9:16.
+  Die Chefin nicht unvorteilhaft zeigen. Reformer mit Marke im echten Studio statt Kerze. Kein
+  KI-Badge. Stimme Version 1.
+- Regel: Siehe `kritik.md` Abschnitt 6.
+- Umgesetzt: LANI-Reel (finale Fassung)
+
+## 2026-12-10 · Fotorealistische Personen
+- Gesagt: Die Comic-Bilder realistischer wie die LANI-Bilder, aber keine LANI-Personen. Frauen
+  jünger, 21–28. Überschrift Seite 1: „Das ist Lunora“. QR-Code zu www.lunoracare.com.
+- Regel: Neue fiktive Personen, jung, realistisch.
+- Umgesetzt: Friseur v3.8–v4.0
+
+## 2026-12-10 · Angebote 02–09
+- Gesagt: Zu viel über Stufen. Top-Angebote, profitabel fürs Studio und unwiderstehlich für
+  Kundinnen. Kein Wandertag und keine gratis Privatstunde. Botox statt Pigmentflecken. Medical
+  Facial mit günstigen Extras. Hotel: Late Checkout oder Massage. „Ganz, ganz, ganz, ganz wichtig:
+  der Vergleich zu anderen Salons.“ Der Friseur bleibt ohne Vergleich.
+- Regel: Siehe `kritik.md` Abschnitt 4.
+- Umgesetzt: `lunora/broschueren/Lunora_Angebote_und_Comics_v4.md`, Broschüren 02–09
+
+## 2026-12-10 · Natürliche Sätze
+- Gesagt: „Mit jeder Stunde bin ich der nächsten Massage näher“ klingt zu gestellt. Besser „Ich
+  habe mir das viel leichter vorgestellt“.
+- Regel: Gedanken wie echte Kundinnen formulieren.
+- Umgesetzt: Pilates 03
+
+## 2026-12-11 · Mimik
+- Gesagt: Nicht so übertrieben glücklich, das wirkt lächerlich. Die Denk-Geste ist zu deutlich.
+  Freundlich, aber seriös. „Die Kritik von eben auch dort beachten.“
+- Regel: Ruhige, natürliche Mimik in allen Broschüren.
+- Umgesetzt: ab Ästhetik 04
+
+## 2026-12-11 · Weingut
+- Gesagt: Die Verkostung ist gut. Das Weinabo kennt niemand, also etwas Gängigeres.
+- Regel: Nur Angebote, die alle kennen.
+- Umgesetzt: Weingüter 09 v1.1
+
+## 2026-12-11 · Neues Design (Querformat)
+- Gesagt: Ein Cover wie in der Referenz, in Gold und Weiß, nur der Firmenname und „Ihre
+  persönliche Einladung“. Querformat, professioneller Druck. Weniger KI-Frauen. Farbige Seiten,
+  dezent. Ein echtes Bild, das in eine Farbfläche übergeht. „Edler, nicht so verspielt.“
+- Regel: Siehe `kritik.md` Abschnitt 7.
+- Umgesetzt: Friseur v5.0
+
+## 2026-12-11 · Korrektur v5.0
+- Gesagt: Comics 1:1 lassen. Kein Pink. Das Muster aus der Referenz übernehmen. Die Einladung
+  getrennt setzen. Die Tabelle größer. Kein Logo. Der QR-Code im Kartendesign.
+- Regel: Siehe `kritik.md` Abschnitt 7.
+- Umgesetzt: Friseur v5.1
+
+## 2026-12-11 · Keine Menschen mehr
+- Gesagt: Den Comic komplett entfernen, er sieht zu KI-erstellt aus. Bilder von edlen, leeren
+  Räumen ohne Menschen und ohne Detailbilder. Den Text der Partner-Broschüre übernehmen. Die
+  Kartenseite beibehalten.
+- Regel: Broschüren-Bilder sind Räume, keine Menschen. Ersetzt die Regeln zu Comics und Personen
+  in Broschüren.
+- Umgesetzt: Friseur v5.1
+
+## 2026-12-11 · Filter und Verlauf
+- Gesagt: Der Filter in Seitenfarbe liegt über dem ganzen Bild. Der Verlauf beginnt ganz links und
+  reicht bis knapp über die Mitte, das rechte Drittel ist deckend. Titel rechts in der hellen
+  Kachelfarbe. Seite 7 dezent. Die Schriften waren zu klein.
+- Regel: Siehe `kritik.md` Abschnitt 7.
+- Umgesetzt: Friseur v5.2–v5.6
+
+## 2026-12-12 · Grauer Rand und realistische Räume
+- Gesagt: In WhatsApp und Apple Vorschau gibt es einen grauen Rand um die Karte. Die Salons sehen
+  zu perfekt aus. Seite 4 und 6 sollen den Look der zwei vorgegebenen Fotos bekommen.
+- Regel: Keine weichen Schatten im PDF. Räume realistisch und gelebt. Den Look übernehmen, aber
+  nicht pixelgenau kopieren.
+- Umgesetzt: Friseur v5.7–v5.8
+
+## 2026-12-12 · Stufennamen
+- Gesagt: „Sand“ gefällt nicht. Die Namen sollen in Deutsch und Englisch gleich sein, von Stufe zu
+  Stufe hochwertiger, bekannt, aber edel. Stufe 1 Satin und Stufe 3 Cashmere sind gut. Stufe 2 und
+  4 keine Stoffe. Stufe 4 heißt „Noir“. Stufe 2 ist noch offen.
+- Regel: Siehe `kritik.md` Abschnitt 8.
+- Umgesetzt: offen (siehe `marke.md`)
+
+## 2026-12-12 · Eigener Skill
+- Gesagt: Ein Skill, der alle bisherige Kritik beachtet, mitlernt und Ergebnisse passend zur
+  Zielgruppe liefert. Er soll auch Instagram-Inspos in Design, Strategie und Psychologie bis ins
+  kleinste Detail analysieren.
+- Regel: Diesen Skill bei jeder Lunora-Aufgabe nutzen und nach jeder Rückmeldung fortschreiben.
+- Umgesetzt: `.claude/skills/lunora/`
