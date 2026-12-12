@@ -62,6 +62,13 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
 - Willkommens-Bonus 200 Punkte, Entdecker-Bonus 100 Punkte.
 - Provision und Konditionen werden im Erstgespräch festgelegt. Lunora verdient auch an
   Stammkundinnen.
+- **Provisions-Vorschlag (12.12., noch nicht entschieden):** „Lunora-Kreislauf“. Das Studio zahlt
+  15 % auf den Erstbesuch einer Neukundin und 3 % auf jeden weiteren Umsatz mit Mitgliedern
+  (der erste Punkt je Euro ist darin enthalten). Eingelöste Punkte zahlt Lunora zu 100 % in Geld
+  aus, in der Gründungsphase zu 110 %; auf den Punkte-Anteil gibt es keine Provision.
+  Empfehlungen: 20 % und 5 % von Lunoras Anteil für 24 Monate, Kundenbringer-Bonus 1 %. Den
+  zweiten Punkt für Seide zahlt das Abo. Details stehen in
+  `lunora/strategie/Lunora_Provisionssysteme_v1.pdf`.
 
 ## Zielgruppe
 
@@ -125,6 +132,7 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
 - **Psychologie-Leitfaden:** `lunora/broschueren/Lunora_Leitfaden_Psychologie.pdf`.
 - **Bild-Prompts:** `lunora/broschueren/higgsfield/`.
 - **Partnerlisten, Route, Hormozi und Gesprächsskripte:** `nubo/`.
+- **Strategie (Provisionen):** `lunora/strategie/`.
 
 ## Offene Entscheidungen
 
@@ -144,3 +152,6 @@ Lernprotokoll vermerken.
    #3E2C23, Pflaume #4C2C33, Mahagoni #612F26, Trüffel #504741, Kakao #653E2C, Umbra #575033,
    Walnuss #6C543C, Zimt #894F30, Tabak #816137. Vorschau:
    `lunora/website/Lunora_Akzentfarben_Espresso_v2.png` (die erste Runde liegt in `…_v1.png`).
+10. Provisionssystem (12.12.). Vorgeschlagen ist der Lunora-Kreislauf. Vor dem Start brauchen
+    der Netzwerk-Teil (UWG, § 168a StGB) und das Auszahlen der Punkte (ZaDiG, FMA) eine
+    rechtliche Prüfung.

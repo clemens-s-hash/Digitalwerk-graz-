@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Lunora · Provisionssysteme v1</title>
+<style>
+@font-face{font-family:"Cormorant";src:url(../broschueren/design/fonts/cormorant-garamond-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"Cormorant";src:url(../broschueren/design/fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:"Cormorant";src:url(../broschueren/design/fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"Cormorant";src:url(../broschueren/design/fonts/cormorant-garamond-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic}
+@font-face{font-family:"Jost";src:url(../broschueren/design/fonts/jost-latin-300-normal.woff2) format("woff2");font-weight:300}
+@font-face{font-family:"Jost";src:url(../broschueren/design/fonts/jost-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"Jost";src:url(../broschueren/design/fonts/jost-latin-500-normal.woff2) format("woff2");font-weight:500}
+@page{size:210mm 297mm;margin:0}
+:root{--gold:#C9AE80;--gold2:#B8996A;--ink:#2E241E;--text:#4B4039;--soft:#706358;--sand:#ECE3D8;--creme:#F7F2EE;--line:#E2D6C6;--mokka:#3A2C23;--card:#F3ECE2}
+*{box-sizing:border-box;margin:0;padding:0}
+.num,ol.n li:before,.netl b,.sys .big,h1,h2{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+html,body{background:#fff}
+body{font-family:"Jost",sans-serif;font-weight:400;color:var(--text);font-size:10.5pt;line-height:1.5}
+.page{width:210mm;height:297mm;padding:20mm 19mm 16mm;position:relative;overflow:hidden;page-break-after:always;background:#fff}
+.page:last-child{page-break-after:auto}
+h1{font-family:"Cormorant",serif;font-weight:500;font-size:31pt;line-height:1.05;color:var(--ink);margin-bottom:3.5mm}
+h2{font-family:"Cormorant",serif;font-weight:600;font-size:19pt;line-height:1.15;color:var(--ink);margin:0 0 1.5mm}
+h3{font-family:"Jost",sans-serif;font-weight:500;font-size:10.5pt;color:var(--ink);margin:4mm 0 1.2mm}
+.lead{font-size:12pt;line-height:1.5;color:var(--text);max-width:150mm;margin-bottom:7mm}
+.rule{width:22mm;height:0.5mm;background:var(--gold);margin:0 0 6mm}
+p{margin-bottom:2.4mm}
+b,strong{font-weight:500;color:var(--ink)}
+.soft{color:var(--soft)}
+.small{font-size:9pt;line-height:1.45}
+ul.l{list-style:none;margin:0 0 3mm}
+ul.l li{position:relative;padding-left:5mm;margin-bottom:1.6mm}
+ul.l li:before{content:"";position:absolute;left:0;top:2.6mm;width:2.2mm;height:0.35mm;background:var(--gold2)}
+ol.n{list-style:none;counter-reset:n;margin:0 0 3mm}
+ol.n li{counter-increment:n;position:relative;padding-left:8mm;margin-bottom:2mm}
+ol.n li:before{content:counter(n);position:absolute;left:0;top:0;font-family:"Jost",sans-serif;font-weight:500;font-size:10.5pt;color:var(--gold2)}
+table{width:100%;border-collapse:collapse;font-size:10.5pt;margin:1mm 0 5mm}
+th{font-weight:500;color:var(--ink);text-align:left;background:var(--sand);padding:2.3mm 2.6mm;font-size:9.5pt}
+td{padding:2.3mm 2.6mm;border-bottom:0.3mm solid var(--line);vertical-align:top}
+td.r,th.r{text-align:right;white-space:nowrap}
+tr.sum td{border-top:0.5mm solid var(--gold);border-bottom:none;font-weight:500;color:var(--ink)}
+.num{font-family:"Jost",sans-serif;font-weight:500;color:var(--gold2)}
+.box{background:var(--creme);padding:5mm 6mm;margin:0 0 5mm}
+.dark{background:var(--mokka);color:#EFE6DA;padding:6mm 7mm;margin:0 0 5mm}
+.dark b,.dark strong{color:#fff}
+.dark h2{color:#F3ECE2}
+.foot{position:absolute;left:19mm;right:19mm;bottom:9mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--soft);letter-spacing:0.02em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:7mm}
+.sys{border-top:0.5mm solid var(--gold);padding-top:4mm;margin-bottom:7mm}
+.sys .head{display:flex;align-items:baseline;gap:4mm}
+.sys .big{font-family:"Cormorant",serif;font-weight:500;font-size:40pt;line-height:0.9;color:var(--gold)}
+.sys .vb{font-size:9.5pt;color:var(--soft);margin:0 0 3mm}
+.kv{display:grid;grid-template-columns:34mm 1fr;gap:1.6mm 4mm;margin:0 0 3mm}
+.kv div:nth-child(odd){color:var(--soft);font-size:9.5pt;padding-top:0.3mm}
+.pm{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.pm .p,.pm .m{padding:3.5mm 4mm}
+.pm .p{background:var(--creme)}
+.pm .m{background:#F4F1EC}
+.pm h3{margin-top:0}
+.tag{display:inline-block;font-size:8.5pt;padding:0.6mm 2.2mm;border:0.3mm solid var(--gold);color:var(--ink);margin-left:2mm;vertical-align:middle}
+/* Titel */
+.cover{background:var(--creme);display:flex;flex-direction:column;justify-content:center;padding:30mm 26mm}
+.cover .name{font-family:"Cormorant",serif;font-weight:500;font-size:20pt;letter-spacing:0.32em;color:var(--gold2);margin-bottom:18mm}
+.cover h1{font-size:50pt;margin-bottom:6mm}
+.cover .sub{font-family:"Cormorant",serif;font-style:italic;font-size:21pt;color:var(--text);margin-bottom:16mm}
+.cover .meta{font-size:10pt;color:var(--soft);line-height:1.7}
+.cover .bar{width:30mm;height:0.6mm;background:var(--gold);margin-bottom:8mm}
+/* Netzwerk */
+.net{display:grid;grid-template-columns:1fr 9mm 1fr 9mm 1fr 9mm 1fr;align-items:center;margin:3mm 0 1.5mm}
+.node{border:0.4mm solid var(--gold);text-align:center;padding:3mm 1mm;font-weight:500;color:var(--ink);background:#fff}
+.node.a{background:var(--mokka);color:#F3ECE2;border-color:var(--mokka)}
+.arr{text-align:center;color:var(--gold2);font-size:13pt}
+.netl{display:grid;grid-template-columns:1fr 9mm 1fr 9mm 1fr 9mm 1fr;font-size:8.8pt;line-height:1.35;color:var(--soft);text-align:center;margin-bottom:5mm}
+.netl b{display:block;font-family:"Cormorant",serif;font-size:17pt;font-weight:600;color:var(--gold2);margin-bottom:0.6mm}
+.tight td{padding:1.55mm 2.4mm}
+.tight th{padding:1.8mm 2.4mm}
+.src{font-size:8.6pt;line-height:1.45}
+.src li{margin-bottom:1.7mm}
+.src a{color:var(--text);text-decoration:none;border-bottom:0.2mm solid var(--gold)}
+.q{font-family:"Cormorant",serif;font-style:italic;font-size:14pt;line-height:1.35;color:var(--ink)}
+</style>
+</head>
+<body>
+
+<!-- 1 Titel -->
+<section class="page cover">
+  <div class="name">LUNORA</div>
+  <h1>Provisionssysteme</h1>
+  <div class="sub">Fünf Modelle und eine Empfehlung</div>
+  <div class="bar"></div>
+  <div class="meta">Intern, nicht für Broschüren<br>Stand 12. Dezember 2026 · Version 1</div>
+</section>
+
+<!-- 2 Auf einen Blick -->
+<section class="page">
+  <h1>Auf einen Blick</h1>
+  <div class="rule"></div>
+  <p class="lead">Das Studio soll denken: „Damit kann ich nur gewinnen.“ Lunora soll an jedem Umsatz mit Mitgliedern mitverdienen, auch an Stammkundinnen.</p>
+
+  <h3>Drei Grundsätze, die alle erfolgreichen Vorbilder teilen</h3>
+  <ol class="n">
+    <li><b>Bezahlung nur bei Erfolg.</b> Keine Fixkosten, keine Einrichtungsgebühr, keine Mindestlaufzeit.</li>
+    <li><b>Eingelöste Punkte zahlt Lunora voll in Geld aus.</b> Auf den Teil, den die Kundin mit Punkten zahlt, gibt es keine Provision.</li>
+    <li><b>Jeden Monat ein klarer Auszug:</b> was Lunora gebracht hat und was es gekostet hat.</li>
+  </ol>
+
+  <h3>Die fünf Systeme</h3>
+  <table>
+    <tr><th></th><th>System</th><th>Vorbild</th><th>Das Studio zahlt</th><th class="r">Lunora netto*</th></tr>
+    <tr><td class="num">1</td><td><b>Punkte-Währung</b></td><td>Payback</td><td>1,5 Cent je vergebenem Punkt</td><td class="r">28&nbsp;€</td></tr>
+    <tr><td class="num">2</td><td><b>Erfolgsprovision</b></td><td>Treatwell, Fresha, Booksy</td><td>15&nbsp;% auf den Erstbesuch, sonst 3&nbsp;%</td><td class="r">208&nbsp;€</td></tr>
+    <tr><td class="num">3</td><td><b>Sichtbarkeits-Stufen</b></td><td>Booking.com Preferred</td><td>4, 7 oder 10&nbsp;%, frei gewählt</td><td class="r">128–368&nbsp;€</td></tr>
+    <tr><td class="num">4</td><td><b>Kuratierte Pakete</b></td><td>Groupon, ClassPass</td><td>20&nbsp;% je eingelöstem Paket</td><td class="r">98&nbsp;€ je Paket</td></tr>
+    <tr><td class="num">5</td><td><b>Partner-Netzwerk</b></td><td>Shopify Partner</td><td>wie 2; Empfehlungen senken die Kosten</td><td class="r">165&nbsp;€</td></tr>
+  </table>
+  <p class="small soft">* je Beispiel-Studio und Monat. Die Annahmen stehen auf Seite 3.</p>
+
+  <div class="dark" style="margin-top:6mm">
+    <h2>Empfehlung: der Lunora-Kreislauf</h2>
+    <p>System 2 als Basis, dazu die Punkte-Verrechnung aus System 1 und das Netzwerk aus System 5. Die Systeme 3 und 4 kommen dazu, sobald es in einer Stadt genug Mitglieder gibt.</p>
+    <p style="margin:0">Das Studio zahlt rund 6&nbsp;% auf den Umsatz mit Mitgliedern, Treatwell nimmt 35&nbsp;% auf jede Neukundin. Lunora bleiben bei 100 Partnern rund <b>16.500&nbsp;€ netto im Monat</b>, ohne Seide-Abos und Pakete.</p>
+  </div>
+  <div class="foot"><span>Lunora · Provisionssysteme · intern</span><span>2</span></div>
+</section>
+
+<!-- 3 Vorbilder -->
+<section class="page">
+  <h1>Was die Großen verlangen</h1>
+  <div class="rule"></div>
+  <table class="tight">
+    <tr><th>Anbieter</th><th>Modell</th><th>Kosten fürs Studio</th></tr>
+    <tr><td><b>Treatwell</b></td><td>Provision auf die erste Buchung einer Neukundin</td><td>35&nbsp;% + USt. (UK); Stammkundinnen 0&nbsp;% <span class="soft">[1]</span></td></tr>
+    <tr><td><b>Booksy Boost</b></td><td>Provision auf den ersten Besuch</td><td>30&nbsp;%, mind. 10&nbsp;$, höchstens 100&nbsp;$ (USA) <span class="soft">[2]</span></td></tr>
+    <tr><td><b>Fresha</b></td><td>einmalige Gebühr je Neukundin</td><td>20&nbsp;%, Mindestbetrag je Land <span class="soft">[3]</span></td></tr>
+    <tr><td><b>Booking.com</b></td><td>Provision je Buchung</td><td>rund 15&nbsp;%; „Preferred“ kostet etwa 3 Prozentpunkte mehr und bringt bessere Platzierung <span class="soft">[4]</span></td></tr>
+    <tr><td><b>Groupon</b></td><td>Umsatz geteilt je eingelöstem Gutschein</td><td>oft rund 50&nbsp;%, wird je Angebot verhandelt <span class="soft">[5]</span></td></tr>
+    <tr><td><b>ClassPass</b></td><td>Auszahlung je Besuch</td><td>Studio legt einen Mindestpreis fest; Abschlag oft um 50&nbsp;% <span class="soft">[6]</span></td></tr>
+    <tr><td><b>Payback</b></td><td>Partner bezahlen die Punkte, die sie vergeben</td><td>Basis 1 Punkt je 2&nbsp;€ (0,5&nbsp;%); bei Sparkassen-Partnern zusätzlich 0,2&nbsp;% + 2,95&nbsp;€ im Monat <span class="soft">[7]</span></td></tr>
+    <tr><td><b>Shopify Partner</b></td><td>Wer Händler bringt, verdient laufend mit</td><td>20&nbsp;% der Abo-Gebühr des gebrachten Händlers <span class="soft">[8]</span></td></tr>
+  </table>
+
+  <h3>Was wir daraus lernen</h3>
+  <ul class="l">
+    <li>Eine Neukundin ist den Plattformen 20–35&nbsp;% wert. Mit 15&nbsp;% sind wir klar günstiger.</li>
+    <li>Bei Buchungsportalen kosten Stammkundinnen nichts. Bei uns kosten sie 3&nbsp;%, weil Lunora sie wiederbringt und ein Drittel davon als Punkte an die Kundin zurückgeht.</li>
+    <li>Bonusprogramme wie Payback verdienen an drei Stellen: am Verkauf der Punkte, an verfallenen Punkten und an Zinsen auf das Guthaben <span class="soft">[9]</span>.</li>
+    <li>Wer Partner bringt, soll mitverdienen, aber nur am echten Umsatz.</li>
+  </ul>
+
+  <div class="box">
+    <h3 style="margin-top:0">Annahmen für das Beispiel-Studio (je Monat)</h3>
+    <ul class="l" style="margin:0">
+      <li>4.000&nbsp;€ Umsatz mit Lunora-Mitgliedern, davon 1.000&nbsp;€ aus Erstbesuchen (10 Neukundinnen zu je 100&nbsp;€)</li>
+      <li>1 Punkt je Euro, 100 Punkte = 1&nbsp;€: Das sind 40&nbsp;€ in Punkten. 20&nbsp;% davon verfallen.</li>
+      <li>Kundinnen anderer Studios lösen hier Punkte im Wert von 150&nbsp;€ ein.</li>
+      <li>Mehrumsatz durch Lunora: 1.000&nbsp;€ von Neukundinnen + 10&nbsp;% mehr bei Stammkundinnen = 1.300&nbsp;€</li>
+    </ul>
+  </div>
+  <div class="foot"><span>Lunora · Provisionssysteme · intern</span><span>3</span></div>
+</section>
+
+<!-- 4 Einlösen -->
+<section class="page">
+  <h1>Wenn Punkte eingelöst werden</h1>
+  <div class="rule"></div>
+  <p class="lead">Ein Mitglied sammelt in Studio A und löst in Studio B ein. Studio B soll sich über jede Einlösung freuen.</p>
+
+  <h3>So läuft es</h3>
+  <ol class="n">
+    <li>Die Kundin zeigt die App und zahlt einen Teil mit Punkten.</li>
+    <li>Lunora zahlt Studio B den vollen Punktewert in Geld aus, einmal im Monat.</li>
+    <li>Auf den Punkte-Anteil zahlt B keine Provision, nur auf den Teil, den die Kundin selbst zahlt.</li>
+    <li>In der Gründungsphase legt Lunora 10&nbsp;% drauf: 100&nbsp;€ in Punkten werden zu 110&nbsp;€ Auszahlung.</li>
+    <li>Einmal im Monat wird verrechnet: Auszahlungen minus Provision. Ist der Saldo positiv, überweist Lunora.</li>
+  </ol>
+
+  <h3>Beispiel: Eine Neukundin kommt, weil sie hier einlösen kann</h3>
+  <p>Medical Facial um 120&nbsp;€. Die Kundin zahlt 10&nbsp;€ mit Punkten und 110&nbsp;€ selbst.</p>
+  <table>
+    <tr><td>Die Kundin zahlt selbst</td><td class="r">110,00&nbsp;€</td></tr>
+    <tr><td>Lunora zahlt die Punkte aus</td><td class="r">10,00&nbsp;€</td></tr>
+    <tr><td>Einlöse-Bonus (Gründungsphase)</td><td class="r">1,00&nbsp;€</td></tr>
+    <tr><td>Provision Erstbesuch, 15&nbsp;% auf 110&nbsp;€</td><td class="r">−16,50&nbsp;€</td></tr>
+    <tr class="sum"><td>Das Studio erhält</td><td class="r">104,50&nbsp;€</td></tr>
+  </table>
+  <p>Die Neukundin kostet das Studio 15,50&nbsp;€. Über Treatwell wären es 42&nbsp;€, über Booksy 36&nbsp;€, über Fresha 24&nbsp;€.</p>
+
+  <div class="pm" style="margin-top:5mm">
+    <div class="p">
+      <h3>Warum das Studio Ja sagt</h3>
+      <p class="small" style="margin:0">Jede Einlösung ist eine Kundin, die kommt, weil sie hier einlösen kann. Die Punkte bekommt das Studio voll in Geld. Kosten entstehen nur, wenn die Kundin wirklich da war.</p>
+    </div>
+    <div class="m">
+      <h3>Option: Höchstens die Hälfte in Punkten</h3>
+      <p class="small" style="margin:0">Punkte zahlen höchstens 50&nbsp;% einer Rechnung. So bringt jede Einlösung auch Umsatz in bar. Bei 1 Punkt je Euro greift die Grenze selten, sie beruhigt aber im Gespräch.</p>
+    </div>
+  </div>
+
+  <div class="box" style="margin-top:5mm">
+    <p style="margin:0"><b>Einwand: „Meine Kundinnen lösen ihre Punkte bei der Konkurrenz ein.“</b><br>Genauso kommen Kundinnen anderer Studios zu Ihnen. Und für jedes Mitglied, das Sie zu Lunora bringen, bekommen Sie 1&nbsp;% von allem, was es bei anderen Partnern ausgibt (Kundenbringer-Bonus, Seite 7).</p>
+  </div>
+  <div class="foot"><span>Lunora · Provisionssysteme · intern</span><span>4</span></div>
+</section>
+
+<!-- 5 System 1 + 2 -->
+<section class="page">
+  <h1>Die fünf Systeme</h1>
+  <div class="rule"></div>
+
+  <div class="sys">
+    <div class="head"><span class="big">1</span><h2>Punkte-Währung</h2></div>
+    <p class="vb">Vorbild: Payback und andere Bonusprogramme mit vielen Partnern</p>
+    <div class="kv">
+      <div>Idee</div><div>Lunora verkauft Punkte an die Studios. Das Studio kauft jeden Punkt, den es vergibt, für 1,5 Cent. Für die Kundin ist er 1 Cent wert.</div>
+      <div>Einlöse-Studio</div><div>bekommt 1 Cent je Punkt in Geld</div>
+      <div>Lunora</div><div>0,5 Cent je Punkt, dazu verfallene Punkte und Zinsen auf das Guthaben</div>
+      <div>Beispiel</div><div>Studio zahlt <b>60&nbsp;€</b> (1,5&nbsp;%). Lunora netto <b>28&nbsp;€</b>, bei 100 Partnern rund 34.000&nbsp;€ im Jahr.</div>
+    </div>
+    <div class="pm">
+      <div class="p"><h3>Plus</h3><p class="small" style="margin:0">Sehr günstig und sofort verständlich. Das Studio bestimmt selbst, wie viele Punkte es vergibt, etwa doppelte Punkte am Dienstag.</p></div>
+      <div class="m"><h3>Haken</h3><p class="small" style="margin:0">Lunora verdient zu wenig. Das trägt sich nur mit Tausenden Partnern. Als alleiniges System ungeeignet.</p></div>
+    </div>
+  </div>
+
+  <div class="sys">
+    <div class="head"><span class="big">2</span><h2>Erfolgsprovision</h2></div>
+    <p class="vb">Vorbild: Treatwell, Fresha, Booksy</p>
+    <div class="kv">
+      <div>Idee</div><div>Für eine Neukundin zahlt das Studio einmal 15&nbsp;% auf den ersten Besuch, für jeden weiteren Umsatz mit Mitgliedern 3&nbsp;%. Die Punkte der Kundin sind darin enthalten.</div>
+      <div>Neukundin</div><div>keine Buchung in diesem Studio in den letzten 12 Monaten (wie bei Treatwell)</div>
+      <div>Gezählt wird</div><div>nur, wo die Kundin Punkte sammelt. Das will sie selbst, also wird nichts vergessen.</div>
+      <div>Einlöse-Studio</div><div>voller Punktewert in Geld, keine Provision auf den Punkte-Anteil</div>
+      <div>Beispiel</div><div>Studio zahlt <b>240&nbsp;€</b> (6&nbsp;%). Lunora netto <b>208&nbsp;€</b>, bei 100 Partnern rund 250.000&nbsp;€ im Jahr.</div>
+    </div>
+    <div class="pm">
+      <div class="p"><h3>Plus</h3><p class="small" style="margin:0">Ohne Kundin keine Kosten. Die Neukunden-Provision ist halb so hoch wie bei Booksy und weniger als die Hälfte von Treatwell.</p></div>
+      <div class="m"><h3>Haken</h3><p class="small" style="margin:0">Die 3&nbsp;% auf Stammkundinnen müssen im Gespräch gut begründet werden. Das gehört nie in die Broschüre.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Lunora · Provisionssysteme · intern</span><span>5</span></div>
+</section>
+
+<!-- 6 System 3 + 4 -->
+<section class="page">
+  <div class="sys" style="margin-top:2mm">
+    <div class="head"><span class="big">3</span><h2>Sichtbarkeits-Stufen</h2></div>
+    <p class="vb">Vorbild: Booking.com „Preferred“, Booksy Boost</p>
+    <div class="kv">
+      <div>Idee</div><div>Das Studio wählt seinen Satz selbst und damit, wie sichtbar es ist.</div>
+      <div>Basis · 4&nbsp;%</div><div>normal gelistet</div>
+      <div>Plus · 7&nbsp;%</div><div>weiter oben, Angebote auf der Startseite der App</div>
+      <div>Premium · 10&nbsp;%</div><div>zuerst sichtbar für Cashmere und Noir, Platz in kuratierten Listen</div>
+      <div>Einlöse-Studio</div><div>wie System 2</div>
+      <div>Beispiel</div><div>Plus: Studio zahlt <b>280&nbsp;€</b> (7&nbsp;%). Lunora netto <b>248&nbsp;€</b>.</div>
+    </div>
+    <div class="pm">
+      <div class="p"><h3>Plus</h3><p class="small" style="margin:0">Das Studio entscheidet selbst. Es fühlt sich wie eine Investition an, nicht wie eine Gebühr. Premium erreicht die zahlungskräftigsten Mitglieder, das stärkste Argument für Hotels und Ärzt:innen.</p></div>
+      <div class="m"><h3>Haken</h3><p class="small" style="margin:0">Wirkt erst, wenn es genug Mitglieder gibt. Sonst kauft das Studio Sichtbarkeit, die nichts bringt. Darum erst ab Phase 2.</p></div>
+    </div>
+  </div>
+
+  <div class="sys">
+    <div class="head"><span class="big">4</span><h2>Kuratierte Pakete</h2></div>
+    <p class="vb">Vorbild: Groupon, ClassPass</p>
+    <div class="kv">
+      <div>Idee</div><div>Lunora stellt Pakete aus mehreren Partnern zusammen, zum Beispiel ein Glow-Wochenende: Hotelnacht mit Late Checkout, Medical Facial und Blowout. Das Mitglied zahlt in der App.</div>
+      <div>Einlöse-Studio</div><div>bekommt 80&nbsp;% seines Preises, sobald die Leistung eingelöst ist. Es legt seinen Mindestpreis selbst fest und wird auch bezahlt, wenn die Kundin kurzfristig absagt (wie bei ClassPass).</div>
+      <div>Lunora</div><div>20&nbsp;% des Paketpreises</div>
+      <div>Beispiel</div><div>Paket um 490&nbsp;€: Lunora <b>98&nbsp;€</b>, die Partner zusammen 392&nbsp;€.</div>
+    </div>
+    <div class="pm">
+      <div class="p"><h3>Plus</h3><p class="small" style="margin:0">Groupon nimmt oft die Hälfte, wir ein Fünftel. Extras statt Rabatt kosten die Partner wenig. Ein Paket bringt drei Partnern auf einmal eine neue Kundin.</p></div>
+      <div class="m"><h3>Haken</h3><p class="small" style="margin:0">Aufwand für Lunora: Pakete bauen, Kundendienst. Das Geld liegt bis zur Einlösung bei uns, darum Gutschein- und Zahlungsrecht prüfen lassen.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Lunora · Provisionssysteme · intern</span><span>6</span></div>
+</section>
+
+<!-- 7 System 5 Netzwerk -->
+<section class="page">
+  <div class="sys" style="margin-top:2mm;margin-bottom:4mm">
+    <div class="head"><span class="big">5</span><h2>Partner-Netzwerk: Pyramide, aber legal</h2></div>
+    <p class="vb">Vorbild: Shopify-Partnerprogramm und zweistufige Partnerprogramme</p>
+    <p>Studios bringen Studios. Wer ein Studio empfiehlt, bekommt 24 Monate lang 20&nbsp;% von dem, was Lunora an diesem Studio verdient. Empfiehlt dieses Studio wieder eines, bekommt das erste Studio davon 5&nbsp;%. Danach ist Schluss. Jedes Studio verdient genauso an seinen eigenen Empfehlungen.</p>
+  </div>
+
+  <div class="net">
+    <div class="node a">Studio A</div><div class="arr">→</div>
+    <div class="node">Studio B</div><div class="arr">→</div>
+    <div class="node">Studio C</div><div class="arr">→</div>
+    <div class="node">Studio D</div>
+  </div>
+  <div class="netl">
+    <div>empfiehlt B</div><div></div>
+    <div><b>20&nbsp;%</b>an A</div><div></div>
+    <div><b>5&nbsp;%</b>an A</div><div></div>
+    <div><b>0&nbsp;%</b>an A</div>
+  </div>
+
+  <div class="kv">
+    <div>Kundenbringer-Bonus</div><div>Für jedes Mitglied, das ein Studio zu Lunora bringt, bekommt es 24 Monate lang 1&nbsp;% von allem, was dieses Mitglied bei anderen Partnern ausgibt. So melden Studios ihre Stammkundinnen selbst an, und Lunora bekommt Mitglieder ohne Werbekosten.</div>
+    <div>Mitglieder laden ein</div><div>Beide bekommen nach dem ersten Besuch zum Beispiel 300 Punkte. Mitgliedschaft auf Einladung passt zur geschlossenen Gesellschaft.</div>
+    <div>Beispiel</div><div>Studio A hat drei Studios empfohlen, eines davon ein weiteres. A bekommt 135&nbsp;€ Empfehlungen und 20&nbsp;€ Kundenbringer-Bonus. Statt 240&nbsp;€ zahlt A effektiv <b>85&nbsp;€</b> (2,1&nbsp;%). Lunora bleiben im Schnitt <b>165&nbsp;€</b> je Studio.</div>
+  </div>
+
+  <div class="box" style="margin-top:2mm">
+    <h3 style="margin-top:0">Warum das keine verbotene Pyramide ist</h3>
+    <p class="small">In Österreich verboten sind Systeme, bei denen der Gewinn vom Anwerben weiterer Teilnehmer abhängt (§ 168a StGB, strafbar) und Schneeballsysteme zur Verkaufsförderung (UWG, Anhang Z 14) <span class="soft">[10] [11]</span>. Nach dem EuGH ist entscheidend: Teilnehmer zahlen einen Einsatz, und das Geld für die Älteren kommt aus den Beiträgen der Neuen <span class="soft">[12]</span>. Seriöses Network-Marketing bezahlt dagegen aus echtem Umsatz mit Endkunden <span class="soft">[13]</span>.</p>
+    <h3>Unsere Leitplanken</h3>
+    <ol class="n small" style="margin:0">
+      <li>Keine Einstiegsgebühr, kein Pflichtkauf, kein Mindestumsatz.</li>
+      <li>Geld fließt nur aus echtem Umsatz mit Kundinnen.</li>
+      <li>Höchstens zwei Ebenen, jeweils 24 Monate.</li>
+      <li>Deckel: Empfehlungs-Gutschriften höchstens so hoch wie die eigene Lunora-Provision. Lunora kann für ein Studio kostenlos werden, aber nie zum Geschäftsmodell.</li>
+      <li>Geworben wird mit Kundinnen, nie mit „Verdienen Sie Geld mit Lunora“.</li>
+      <li>Vor dem Start von einer Anwältin oder einem Anwalt für Wettbewerbsrecht prüfen lassen.</li>
+    </ol>
+  </div>
+  <div class="foot"><span>Lunora · Provisionssysteme · intern</span><span>7</span></div>
+</section>
+
+<!-- 8 Empfehlung -->
+<section class="page">
+  <h1>Empfehlung: der Lunora-Kreislauf</h1>
+  <div class="rule"></div>
+  <p class="lead">Ein System aus drei Teilen: Erfolgsprovision, Punkte-Verrechnung und Netzwerk. Leicht zu erklären, fair fürs Studio, tragfähig für uns.</p>
+
+  <div class="two">
+    <div>
+      <h3 style="margin-top:0">Das Studio zahlt</h3>
+      <ul class="l">
+        <li>15&nbsp;% auf den ersten Besuch einer Neukundin</li>
+        <li>3&nbsp;% auf jeden weiteren Umsatz mit Mitgliedern, Punkte der Kundin inklusive</li>
+        <li>nichts auf eingelöste Punkte</li>
+        <li>keine Fixkosten, keine Einrichtung, keine Mindestlaufzeit</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Das Studio bekommt</h3>
+      <ul class="l">
+        <li>eingelöste Punkte zu 100&nbsp;% in Geld, in der Gründungsphase 110&nbsp;%</li>
+        <li>20&nbsp;% und 5&nbsp;% für empfohlene Studios</li>
+        <li>1&nbsp;% Kundenbringer-Bonus</li>
+        <li>jeden Monat einen Auszug mit Nutzen und Kosten</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="two" style="margin-top:2mm">
+    <div>
+      <h3>Monatsauszug Studio A</h3>
+      <table class="tight" style="font-size:10pt">
+        <tr><td>Umsatz mit Mitgliedern</td><td class="r">4.000,00&nbsp;€</td></tr>
+        <tr><td>Provision Erstbesuche 15&nbsp;%</td><td class="r">−150,00&nbsp;€</td></tr>
+        <tr><td>Provision Umsatz 3&nbsp;%</td><td class="r">−90,00&nbsp;€</td></tr>
+        <tr><td>Eingelöste Punkte</td><td class="r">+150,00&nbsp;€</td></tr>
+        <tr><td>Einlöse-Bonus 10&nbsp;%</td><td class="r">+15,00&nbsp;€</td></tr>
+        <tr><td>Empfehlung, 1 Studio</td><td class="r">+41,60&nbsp;€</td></tr>
+        <tr><td>Kundenbringer-Bonus</td><td class="r">+20,00&nbsp;€</td></tr>
+        <tr class="sum"><td>Saldo</td><td class="r">−13,40&nbsp;€</td></tr>
+      </table>
+      <p class="small soft">Ehrlich bleiben: Die 150&nbsp;€ sind Bezahlung für Leistungen, die das Studio erbracht hat. Der Auszug wirkt trotzdem stark, weil sichtbar Geld hereinkommt.</p>
+    </div>
+    <div>
+      <h3>Was Lunora verdient</h3>
+      <table class="tight" style="font-size:10pt">
+        <tr><th></th><th class="r">je Studio</th><th class="r">100 Partner</th></tr>
+        <tr><td>Provisionen</td><td class="r">240&nbsp;€</td><td class="r">24.000&nbsp;€</td></tr>
+        <tr><td>Punkte für Mitglieder</td><td class="r">−40&nbsp;€</td><td class="r">−4.000&nbsp;€</td></tr>
+        <tr><td>Verfallene Punkte</td><td class="r">+8&nbsp;€</td><td class="r">+800&nbsp;€</td></tr>
+        <tr><td>Netzwerk (Schnitt)</td><td class="r">−43&nbsp;€</td><td class="r">−4.340&nbsp;€</td></tr>
+        <tr class="sum"><td>Netto im Monat</td><td class="r">165&nbsp;€</td><td class="r">16.460&nbsp;€</td></tr>
+      </table>
+      <p class="small soft">Rund 197.500&nbsp;€ im Jahr. In der Gründungsphase rund 15&nbsp;€ je Studio weniger wegen des Einlöse-Bonus. Dazu kommen Seide-Abos, Pakete und Sichtbarkeit.</p>
+    </div>
+  </div>
+
+  <h3>Wer welche Punkte bezahlt</h3>
+  <ul class="l small" style="margin-bottom:3mm">
+    <li>Der erste Punkt je Euro steckt in den 3&nbsp;% des Studios.</li>
+    <li>Der zweite Punkt für Seide-Mitglieder kommt aus dem Abo (19&nbsp;€ im Monat), nicht vom Studio.</li>
+    <li>Den Gründungs-Punkt (+1 je Euro, 6 Monate) und die Willkommens-Boni zahlt Lunora als Marketing.</li>
+  </ul>
+
+  <div class="foot"><span>Lunora · Provisionssysteme · intern</span><span>8</span></div>
+</section>
+
+<!-- 9 Verkaufen + offene Punkte -->
+<section class="page">
+  <h1>Warum das Studio nur gewinnen kann</h1>
+  <div class="rule"></div>
+  <ol class="n">
+    <li><b>Kein Risiko.</b> Ohne Kundin keine Kosten. Lunora trägt das Risiko, nicht das Studio.</li>
+    <li><b>Geld kommt herein.</b> Der Monatsauszug zeigt Auszahlungen und Gutschriften neben der Provision.</li>
+    <li><b>Günstiger als alle anderen.</b> 15&nbsp;% statt 20 bis 35&nbsp;% für eine Neukundin.</li>
+    <li><b>Die Kundin bekommt etwas zurück.</b> Ein Drittel der 3&nbsp;% geht als Punkte direkt an sie.</li>
+    <li><b>Empfehlen lohnt sich.</b> Mit drei Empfehlungen kostet Lunora fast nichts mehr.</li>
+    <li><b>Ausgewählt sein.</b> Lunora arbeitet mit ausgewählten Partnern. Dabei zu sein, ist selbst ein Zeichen für Qualität.</li>
+  </ol>
+
+  <h3>Einwände im Erstgespräch</h3>
+  <table>
+    <tr><td style="width:58mm"><b>„15&nbsp;% ist viel.“</b></td><td>„Treatwell nimmt 35&nbsp;%, Booksy 30&nbsp;%, Fresha 20&nbsp;%. Und Sie zahlen nur, wenn die Kundin wirklich da war.“</td></tr>
+    <tr><td><b>„Warum zahle ich für Stammkundinnen?“</b></td><td>„Weil Lunora sie wiederbringt und sie mehr bucht. Ein Drittel geht als Punkte direkt an sie zurück. Und Sie zahlen nur, wenn sie Punkte sammelt.“</td></tr>
+    <tr><td><b>„Meine Punkte landen bei der Konkurrenz.“</b></td><td>„Deren Kundinnen kommen genauso zu Ihnen. Und Sie bekommen 1&nbsp;% von allem, was Ihre Kundinnen woanders ausgeben.“</td></tr>
+    <tr><td><b>„Und wenn niemand kommt?“</b></td><td>„Dann zahlen Sie nichts.“</td></tr>
+  </table>
+
+  <div class="foot"><span>Lunora · Provisionssysteme · intern</span><span>9</span></div>
+</section>
+
+<!-- 10 Start -->
+<section class="page">
+  <h1>Der Weg zum Start</h1>
+  <div class="rule"></div>
+  <h3 style="margin-top:0">In drei Phasen</h3>
+  <table class="tight" style="font-size:10pt;margin-bottom:8mm">
+    <tr><td style="width:40mm"><b>Gründung</b><br><span class="soft small">erste 6 Monate je Stadt</span></td><td>Erfolgsprovision, Einlöse-Bonus 10&nbsp;%, Netzwerk</td></tr>
+    <tr><td><b>Ab Monat 7</b></td><td>Einlöse-Bonus endet. Sichtbarkeit Plus und Premium als Wahl (System 3).</td></tr>
+    <tr><td><b>Mit genug Mitgliedern</b></td><td>Kuratierte Pakete (System 4) und Seide-Abo</td></tr>
+  </table>
+  <div class="box">
+    <h3 style="margin-top:0">Vor dem Start klären</h3>
+    <ol class="n small" style="margin:0">
+      <li><b>Wettbewerbsrecht:</b> Netzwerk-Teil (UWG, § 168a StGB), AGB und die Regel für „Neukundin“ von einer Anwältin oder einem Anwalt prüfen lassen.</li>
+      <li><b>Zahlungsrecht:</b> Punkte, die bei vielen unabhängigen Partnern gelten und in Geld ausgezahlt werden, können unter das Zahlungsdienstegesetz fallen. Die Ausnahme „begrenztes Netz“ (§ 3 ZaDiG 2018) mit der FMA klären. Ab 1 Mio.&nbsp;€ Zahlungen in 12 Monaten besteht eine Meldepflicht <span class="soft">[14]</span>.</li>
+      <li><b>Steuer:</b> Umsatzsteuer auf Punkte und Pakete mit der Steuerberatung klären.</li>
+      <li><b>Partner:</b> mit dem Plattform-Plan abstimmen, etwa wer Angebote von Lunora abrechnet.</li>
+      <li><b>Technik:</b> Scan beim Bezahlen, Erkennung von Neukundinnen, automatischer Monatsauszug.</li>
+    </ol>
+  </div>
+  <div class="foot"><span>Lunora · Provisionssysteme · intern</span><span>10</span></div>
+</section>
+
+<!-- 11 Quellen -->
+<section class="page">
+  <h1>Quellen</h1>
+  <div class="rule"></div>
+  <p class="small soft" style="margin-bottom:5mm">Abgerufen am 12.12.2026. Zahlen von Plattformen gelten je Land und können sich ändern. Die Beispielrechnungen beruhen auf Annahmen und sind keine Prognose.</p>
+  <ol class="src" style="padding-left:6mm">
+    <li><a href="https://www.treatwell.co.uk/partners?p=45">Treatwell UK, Partnerseite: Provision auf Neukundinnen</a></li>
+    <li><a href="https://support.booksy.com/hc/en-us/articles/16486248108946-How-does-Boost-pricing-work">Booksy: How does Boost pricing work</a></li>
+    <li><a href="https://www.fresha.com/help-center/knowledge-base/billing-and-fees/101357-about-the-marketplace-new-client-fee">Fresha: Marketplace New Client Fee</a> · <a href="https://fresha.com/pricing">Fresha Pricing</a></li>
+    <li><a href="https://wise.com/us/blog/booking-com-host-fees">Wise: Booking.com fees</a> · <a href="https://www.littlehotelier.com/blog/get-more-bookings/preferred-partner-program">Little Hotelier: Preferred Partner Program</a></li>
+    <li><a href="https://www.groupon.com/merchant/pricing">Groupon Merchant Pricing</a> · <a href="https://paddle.com/blog/groupon-pricing-strategy">Paddle: Groupon pricing strategy</a></li>
+    <li><a href="https://classpass.com/partners/blog/classpass-payouts-pricing-policies-rates">ClassPass: Payouts, pricing, policies</a> · <a href="https://d3.harvard.edu/platform-digit/?p=11336">Harvard Digital Innovation: ClassPass</a></li>
+    <li><a href="https://www.payback.de/faq/wie-funktioniert-payback">Payback: Wie funktioniert Payback?</a> · <a href="https://www.berliner-sparkasse.de/fi/home/produkte/konten-und-karten/payback.html">Berliner Sparkasse: Payback für Händler</a></li>
+    <li><a href="https://help.shopify.com/en/partners/how-to-earn">Shopify Partner earnings</a> · <a href="https://help.shopify.com/partners/help-support/faq/earnings">Shopify Partner earning model FAQ</a></li>
+    <li><a href="https://www.growave.io/blog/how-do-coalition-loyalty-programs-make-money">Growave: How do coalition loyalty programs make money</a></li>
+    <li><a href="https://www.jusline.at/gesetz/stgb/paragraf/168a.pdf">§ 168a StGB, Ketten- oder Pyramidenspiele (jusline)</a></li>
+    <li><a href="https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40245462/NOR40245462.pdf">UWG Anhang, Z 14 (RIS; aktuelle Fassung im RIS prüfen)</a> · <a href="https://www.wko.at/wettbewerbsrecht/recht-gegen-unlauteren-wettbewerb-ueberblick">WKO: Recht gegen unlauteren Wettbewerb</a></li>
+    <li><a href="https://www.it-recht-kanzlei.de/schneballsysteme-sind-wettbewerbswidrig.html">IT-Recht Kanzlei: Schneeballsysteme, EuGH C-515/12 und C-667/15</a></li>
+    <li><a href="https://www.freefinance.at/selbststaendig-machen/network-marketing.html">FreeFinance: Network-Marketing einfach erklärt</a> · <a href="https://getreditus.com/resources/glossary/two-tier-affiliate-program">Reditus: Two-tier affiliate program</a></li>
+    <li><a href="https://www.fma.gv.at/en/financial-service-providers/payment-institutions/services-exempted-from-the-scope-of-zadig-2018/">FMA: Ausnahmen vom ZaDiG 2018</a> · <a href="https://gesetzefinden.at/bundesrecht/bundesgesetze/zadig-2018/para-3">§ 3 ZaDiG 2018</a></li>
+  </ol>
+  <div class="foot"><span>Lunora · Provisionssysteme · intern</span><span>11</span></div>
+</section>
+
+</body>
+</html>

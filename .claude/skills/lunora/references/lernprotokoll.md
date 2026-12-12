@@ -244,3 +244,13 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   eines Kontrasts wie Grün oder Blau. Varianten sollen sich sichtbar unterscheiden (Abstand im
   Farbraum OKLab mindestens 4).
 - Umgesetzt: `lunora/website/Lunora_Akzentfarben_Espresso_v2.png` (Auswahl offen)
+
+## 2026-12-12 · Provisionssysteme
+- Gesagt: „Entwickle ein Provisionssystem für Läden, bei denen Punkte eingelöst werden, und eines
+  für uns … bei dem sich Studios denken: Damit kann ich nur Plus machen, und wir verdienen auch.
+  Überleg dir 5 Systeme … es kann auch in Richtung Pyramidensystem gehen.“
+- Regel: Das Studio zahlt nur bei Erfolg und sieht jeden Monat, dass es gewinnt. Lunora verdient
+  auch an Stammkundinnen. Netzwerk-Elemente nur legal: keine Einstiegsgebühr, Geld nur aus echtem
+  Kundenumsatz, höchstens zwei Ebenen. Konditionen bleiben intern und kommen nie in Broschüren.
+- Umgesetzt: `lunora/strategie/Lunora_Provisionssysteme_v1.pdf` (5 Systeme, Empfehlung
+  „Lunora-Kreislauf“, Entscheidung offen)
