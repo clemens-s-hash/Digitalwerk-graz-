@@ -275,3 +275,14 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   über den Ton des Hintergrunds führen, damit kein unsichtbarer Streifen entsteht.
 - Umgesetzt: `lunora/broschueren/design/Lunora_Broschuere_01_Friseur_v6.1_Titel.pdf`, `…_Druck.pdf`,
   `…_Lackform.pdf`, `…_Vorschau.png`, `…_Detail.png`
+
+## 2026-12-12 · Titel v6.2: eigener Verlauf je Linie, rechts Hintergrundfarbe
+- Gesagt: „Der Verlauf findet nur im mittleren Fünftel statt … jede Linie [soll] einen etwas
+  eigenen Verlauf haben … nur das linke Sechstel vollkommen in Pflaume und das rechte Viertel
+  vollkommen in der Farbe des Hintergrundes … Aktuell sind rechts die Linien noch heller als der
+  Hintergrund … Mir gefällt es auch nicht, dass oben mittig eine Linie einfach aufhört.“
+- Regel: Verläufe breit anlegen und je Linie versetzen, damit sie lebendig wirken. Glanzlinien
+  enden in der Hintergrundfarbe, nicht in Weiß. „1:1 übernehmen“ heißt nicht, Fehler der Vorlage
+  zu übernehmen: Linien, die im Schatten verschwinden, sinnvoll bis zum Rand weiterführen.
+- Umgesetzt: `lunora/broschueren/design/Lunora_Broschuere_01_Friseur_v6.2_Titel.pdf`, `…_Druck.pdf`,
+  `…_Lackform.pdf`, `…_Vorschau.png`, `…_Detail.png`

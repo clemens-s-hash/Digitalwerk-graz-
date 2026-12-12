@@ -191,6 +191,13 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
     als Pflaume erkennbar sein und darf nicht schwarz oder grau wirken: dafür einzelne Linien
     **stellenweise minimal dicker** (sanft an- und abschwellend, höchstens etwa 0,6 mm), fast nur
     im linken Bereich. Insgesamt links mehr Pflaume, nach rechts weniger.
+  - **Nachtrag 2 (12.12., Feedback zu v6.1, ersetzt „ab der Mitte Weiß“):** Der Verlauf darf
+    nicht in einem schmalen Streifen passieren, sondern zieht sich über die ganze Breite: **nur
+    das linke Sechstel ist ganz Pflaume, das rechte Viertel ganz in der Hintergrundfarbe**
+    (nicht Weiß, nie heller als der Hintergrund; dort nur durch den Glanz sichtbar). **Jede
+    Linie hat ihren eigenen Verlauf**, manche zeigen Pflaume weiter nach rechts als andere.
+  - **Keine Linie hört mitten im Bild auf** (12.12.). Wo die Vorlage eine Linie im Schatten
+    verliert, wird sie zwischen ihren Nachbarn bis zum Rand weitergeführt.
 - **Druck-Veredelung (12.12.):** Die Linien glänzend und glatt (partieller UV-Lack), die Fläche
   matt, der ganze Hintergrund matt. Alle Linien bekommen Lack, auch die weißen. Dafür immer eine
   deckungsgleiche Lackform mitliefern.

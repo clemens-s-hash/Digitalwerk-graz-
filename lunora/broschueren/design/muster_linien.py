@@ -17,7 +17,16 @@ Gestaltung (Gründer, 12.12.2026):
   - Druck: alle Linien glänzend (partieller UV-Lack), Fläche matt. Die Lackform enthält dieselben
     Flächen in 100 % Schwarz auf Weiß.
 
-topo_svg(beschnitt, art='farbe'|'lack', hg) → SVG-String in mm.
+Ab v6.2 (stil='v62', Daten muster_linien_v62.json, Feedback vom 12.12.2026):
+  - Keine Linie hört mitten im Bild auf. Die vier Linien, die in der Vorlage im Schatten
+    verschwinden, laufen zwischen ihren Nachbarn weiter bis zum Rand (Mittellinie der Gasse, wo
+    sie sich öffnet parallel zur Nachbarlinie), stark geglättet.
+  - Jede Linie hat ihren eigenen Verlauf: im linken Sechstel (bis 49,5 mm) alle reines Pflaume,
+    dann verblasst jede Linie bis zu ihrem eigenen Endpunkt zwischen 125 und 222,75 mm. Ab dem
+    rechten Viertel (222,75 mm) haben alle Linien genau die Farbe des Hintergrunds, sichtbar nur
+    durch den Glanzlack. Nicht heller als der Hintergrund.
+
+topo_svg(beschnitt, art='farbe'|'lack', hg, stil='v61'|'v62') → SVG-String in mm.
 """
 import json
 import math
@@ -27,6 +36,7 @@ import numpy as np
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 DATEN = os.path.join(HIER, 'muster_linien_v61.json')
+DATEN_V62 = os.path.join(HIER, 'muster_linien_v62.json')
 PFLAUME = '#4C2C33'
 WEISS = '#FFFFFF'
 GRUND = 0.35          # Grundstärke in mm
@@ -152,8 +162,50 @@ def _d(polys, dx, dy):
     return ''.join(out)
 
 
-def topo_svg(breite=297, hoehe=210, beschnitt=3, art='farbe', hg='#F1EDE6', nur_endformat=False):
-    with open(DATEN, encoding='utf-8') as f:
+# ---------- v6.2: eigener Verlauf je Linie, Ziel ist die Hintergrundfarbe ----------
+SECHSTEL = 297 / 6          # 49,5 mm: bis hier alle Linien reines Pflaume
+VIERTEL = 297 * 3 / 4       # 222,75 mm: ab hier alle Linien in der Hintergrundfarbe
+FRUEHESTES_ENDE = 125.0     # die früheste Linie ist hier schon in der Hintergrundfarbe
+
+
+def farbe_zu_hg(a, hg):
+    """a = 0 Pflaume, a = 1 Hintergrund. Helligkeit gleichmäßig, Buntheit bleibt länger."""
+    p, h = _oklab(PFLAUME), _oklab(hg)
+    if a >= 1:
+        return hg.upper()
+    L = p[0] + (h[0] - p[0]) * a
+    k = (1 - a) ** 0.7
+    return _hex(np.array([L, h[1] + (p[1] - h[1]) * k, h[2] + (p[2] - h[2]) * k]))
+
+
+def verlauf_enden(linien, B=3.0):
+    """Eigener Endpunkt je Linie. Nachbarlinien bekommen deutlich verschiedene Enden: Linien nach
+    ihrer Lage im Verlaufsbereich sortieren, dann Werte aus der Goldener-Schnitt-Folge."""
+    lage = []
+    for nr, l in enumerate(linien):
+        P = np.array(l['p'])
+        x = P[:, 0] - B
+        m = (x > SECHSTEL) & (x < VIERTEL)
+        lage.append((float(np.mean(P[m, 1] - 0.35 * x[m])) if m.any() else 1e9, nr))
+    enden = {}
+    for rang, (_, nr) in enumerate(sorted(lage)):
+        r = (0.381966 * rang + 0.27) % 1.0
+        enden[nr] = FRUEHESTES_ENDE + (VIERTEL - FRUEHESTES_ENDE) * r
+    return enden
+
+
+def _verlauf_linie(nr, ende, hg, x0, n=17):
+    stops = []
+    for k in range(n):
+        u = k / (n - 1)
+        a = 0.6 * u + 0.4 * u * u * (3 - 2 * u)          # sanfter Anfang und sanftes Ende
+        stops.append(f'<stop offset="{u:.4f}" stop-color="{farbe_zu_hg(a, hg)}"/>')
+    return (f'<linearGradient id="v{nr}" gradientUnits="userSpaceOnUse" x1="{x0 + SECHSTEL:.2f}" y1="0" '
+            f'x2="{x0 + ende:.2f}" y2="0">{"".join(stops)}</linearGradient>')
+
+
+def topo_svg(breite=297, hoehe=210, beschnitt=3, art='farbe', hg='#F1EDE6', nur_endformat=False, stil='v61'):
+    with open(DATEN_V62 if stil == 'v62' else DATEN, encoding='utf-8') as f:
         daten = json.load(f)
     B = 3.0                                   # die Daten haben immer 3 mm Beschnitt
     dx = dy = beschnitt - B                   # bei beschnitt = 3 keine Verschiebung
@@ -169,6 +221,13 @@ def topo_svg(breite=297, hoehe=210, beschnitt=3, art='farbe', hg='#F1EDE6', nur_
         return (f'<svg class="topo" xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" width="{gw}mm" height="{gh}mm">'
                 f'<rect x="0" y="0" width="{W}" height="{H}" fill="#FFFFFF"/>'
                 f'<path fill="#000000" fill-rule="nonzero" d="{"".join(pfade)}"/></svg>')
+    if stil == 'v62':
+        enden = verlauf_enden(daten['linien'], B)
+        x0 = beschnitt
+        defs = ''.join(_verlauf_linie(nr, enden[nr], hg, x0) for nr in range(len(pfade)))
+        wege = ''.join(f'<path fill="url(#v{nr})" d="{d}"/>' for nr, d in enumerate(pfade))
+        return (f'<svg class="topo" xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" width="{gw}mm" height="{gh}mm">'
+                f'<defs>{defs}</defs><rect x="0" y="0" width="{W}" height="{H}" fill="{hg}"/>{wege}</svg>')
     stops = []
     for k in range(49):
         x_end = MITTE * k / 48
