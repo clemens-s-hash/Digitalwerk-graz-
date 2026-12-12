@@ -264,3 +264,14 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Linien glänzend (Spot-UV) auf mattem Grund, mit Lackform. Große Umbauten in Etappen.
 - Umgesetzt: `lunora/broschueren/design/Lunora_Broschuere_01_Friseur_v6.0_Titel.pdf`, `…_Druck.pdf`,
   `…_Lackform.pdf`, `…_Varianten.png` (Linienbild A, Alternativen B bis D)
+
+## 2026-12-12 · Titel v6.1: Linien 1:1, ab der Mitte Weiß, Pflaume deutlicher
+- Gesagt: „Das Muster sollte ab der Mitte des Bildes bereits nur noch weiß sein … Dreh das Bild um
+  90 Grad und übernimm die Linien 1:1. Es sollte auch deutlicher die Farbe Pflaume zu sehen sein
+  … einzelne Linien … stellenweise minimal dicker … eher im linken Bereich.“
+- Regel: Wenn der Gründer eine Vorlage gibt und „1:1“ sagt, wird nachgezeichnet, nicht neu
+  erfunden. Dunkle Akzentfarben brauchen bei feinen Linien etwas Fläche, sonst wirken sie
+  schwarz: lieber stellenweise sanft verdicken als die Farbe aufhellen. Verläufe zu Weiß kurz
+  über den Ton des Hintergrunds führen, damit kein unsichtbarer Streifen entsteht.
+- Umgesetzt: `lunora/broschueren/design/Lunora_Broschuere_01_Friseur_v6.1_Titel.pdf`, `…_Druck.pdf`,
+  `…_Lackform.pdf`, `…_Vorschau.png`, `…_Detail.png`

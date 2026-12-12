@@ -116,12 +116,16 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
 
 - Farben wie Website-Vorschlag 03 Pflaume: Akzent #4C2C33 (Hover #3D2329, Hauch #EAE6E7), Schrift
   #0A0A0A, Grau #4A4846 und #6F6D6B, Grund Beige und Weiß.
-- Titel: Hintergrund #F1EDE6 wie bisher. Höhenlinien aus `muster_topo.py` (Linienbild 77), 0,35 mm,
-  links Pflaume, nach rechts gleichmäßig verblassend bis #F1EDE6. Schriften und Lage der Texte wie
-  v5.8.
+- Titel (Stand v6.1): Hintergrund #F1EDE6 wie bisher. Höhenlinien 1:1 aus der Vorlage des
+  Gründers, um 90 Grad im Uhrzeigersinn gedreht (`muster_linien.py`, Daten
+  `muster_linien_v61.json`). Grundstärke 0,35 mm, links stellenweise sanft bis 0,6 mm. Farbe:
+  bis 12 mm reines Pflaume, dann langsam heller (in OKLab, Buntheit bleibt länger), ab der
+  Seitenmitte (148,5 mm) Weiß. Schriften und Lage der Texte wie v5.8. Die gerechneten Linien von
+  v6.0 (`muster_topo.py`) sind verworfen.
 - Druck: Linien mit partiellem UV-Lack (glänzend) auf mattem Grund. Die Lackform liegt als eigenes
   PDF bei. Die Mindest-Linienstärke für den Lack mit der Druckerei klären.
-- Dateien: `lunora/broschueren/design/build_titel_v60.py`, `Lunora_Broschuere_01_Friseur_v6.0_Titel*.pdf`.
+- Dateien: `lunora/broschueren/design/build_titel_v61.py`, `Lunora_Broschuere_01_Friseur_v6.1_Titel*.pdf`
+  (v6.0 bleibt zum Vergleich liegen).
 
 **App und Website (Design-Plan des Partners, Stand 06.12.):**
 
@@ -157,7 +161,9 @@ Lernprotokoll vermerken.
 5. „Studio“ oder „Salon“ in der Friseur-Broschüre.
 6. Platzhalter [DOMAIN], [E-MAIL] und [@KANAL] sowie das Ziel des QR-Codes.
 7. Der Hinweis „Symbolbilder, KI-generiert“ steht noch nicht in der Broschüre.
-8. Muster: Höhenlinien für den Titel sind in Arbeit (v6.0). Offen sind Rückseite und Karte.
+8. Muster: Höhenlinien für den Titel sind in Arbeit (v6.1, 1:1 aus der Vorlage). Offen sind
+   Rückseite und Karte. Rechte an der Vorlage klären, falls sie aus Pinterest oder einer
+   Bildagentur stammt.
 9. Akzentfarbe (12.12.): Für die Broschüre ist Pflaume #4C2C33 gewählt (Vorschlag 03). Ob die
    Website dieselbe Farbe bekommt, ist noch zu bestätigen. Vorschau aller 10 Brauntöne:
    `lunora/website/Lunora_Akzentfarben_Espresso_v2.png`.

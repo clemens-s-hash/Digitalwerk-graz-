@@ -1,0 +1,186 @@
+"""Höhenlinien für den Titel der Lunora-Broschüre ab v6.1: die Linien der Vorlage des Gründers, 1:1.
+
+Herkunft der Linien (muster_linien_v61.json):
+  Vorlage = Bild des Gründers (goldene Höhenlinien auf Schwarz, 1206 × 1844 px), um 90 Grad im
+  Uhrzeigersinn gedreht und auf 303 : 216 zugeschnitten (links 214 px weg, dort saßen Logo und eine
+  Linienkreuzung). Die Goldlinien wurden als Mittellinien nachgezeichnet (Goldanteil R−B, Grat-Filter,
+  Skelett), Lücken im Schatten entlang der schwachen Goldspur geschlossen, leicht geglättet und in mm
+  umgerechnet. Nur die Linien, kein Relief, keine Schatten. Engster Abstand zweier Linien: 1,7 mm.
+  Koordinaten in mm auf der Fläche mit Beschnitt (303 × 216, Endformat beginnt bei 3/3).
+
+Gestaltung (Gründer, 12.12.2026):
+  - Linien links im Akzentton Pflaume #4C2C33, nach rechts heller; ab der Seitenmitte (148,5 mm) nur
+    noch Weiß.
+  - Pflaume muss als Pflaume erkennbar sein, nicht als Schwarz oder Grau: einzelne Linien werden
+    stellenweise minimal dicker (0,35 → höchstens 0,6 mm) und dann wieder dünn, fast nur im linken
+    Bereich.
+  - Druck: alle Linien glänzend (partieller UV-Lack), Fläche matt. Die Lackform enthält dieselben
+    Flächen in 100 % Schwarz auf Weiß.
+
+topo_svg(beschnitt, art='farbe'|'lack', hg) → SVG-String in mm.
+"""
+import json
+import math
+import os
+
+import numpy as np
+
+HIER = os.path.dirname(os.path.abspath(__file__))
+DATEN = os.path.join(HIER, 'muster_linien_v61.json')
+PFLAUME = '#4C2C33'
+WEISS = '#FFFFFF'
+GRUND = 0.35          # Grundstärke in mm
+MAX = 0.60            # stärkste Stelle in mm
+MITTE = 148.5         # ab hier (Endformat) nur noch Weiß
+
+
+# ---------- Farbe: Pflaume → Weiß in OKLab ----------
+def _lin(c):
+    c = c / 255
+    return np.where(c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4)
+
+
+def _srgb(c):
+    c = np.clip(c, 0, 1)
+    return np.where(c <= 0.0031308, 12.92 * c, 1.055 * c ** (1 / 2.4) - 0.055) * 255
+
+
+def _oklab(hexf):
+    r, g, b = _lin(np.array([int(hexf[i:i + 2], 16) for i in (1, 3, 5)], float))
+    l = 0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b
+    m = 0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b
+    s = 0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b
+    l, m, s = np.cbrt([l, m, s])
+    return np.array([0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s,
+                     1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s,
+                     0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s])
+
+
+def _hex(lab):
+    L, a, b = lab
+    l = (L + 0.3963377774 * a + 0.2158037573 * b) ** 3
+    m = (L - 0.1055613458 * a - 0.0638541728 * b) ** 3
+    s = (L - 0.0894841775 * a - 1.2914855480 * b) ** 3
+    rgb = _srgb(np.array([4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s,
+                          -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s,
+                          -0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s]))
+    return '#%02X%02X%02X' % tuple(int(round(v)) for v in rgb)
+
+
+def anteil_weiss(x_end):
+    """0 = reines Pflaume, 1 = Weiß. x_end in mm ab linker Endformatkante.
+    Die ersten 12 mm bleiben reines Pflaume, bis 138 mm langsam heller (Exponent 1,6 → links bleibt
+    mehr Pflaume). Die letzten 10,5 mm bis zur Mitte gehen zügig auf Weiß: So ist der Streifen kurz,
+    in dem die Linie so hell ist wie der Hintergrund. Ab der Seitenmitte Weiß."""
+    knick, bei = 138.0, 0.79
+    if x_end <= 12:
+        return 0.0
+    if x_end <= knick:
+        return bei * ((x_end - 12) / (knick - 12)) ** 1.6
+    return min(bei + (1 - bei) * (x_end - knick) / (MITTE - knick), 1.0)
+
+
+def farbe(x_end):
+    """Helligkeit gleitet linear zu Weiß, die Buntheit bleibt etwas länger erhalten (Exponent 0,7):
+    so wirken die hellen Töne noch nach Pflaume und nicht grau."""
+    p, w = _oklab(PFLAUME), _oklab(WEISS)
+    t = anteil_weiss(x_end)
+    L = p[0] + (w[0] - p[0]) * t
+    k = (1 - t) ** 0.7
+    return _hex(np.array([L, p[1] * k, p[2] * k]))
+
+
+# ---------- Linienstärke ----------
+def _gewicht_links(x_end):
+    """1 im linken Drittel, fällt bis 135 mm auf 0: dort keine Verdickungen mehr."""
+    if x_end <= 55:
+        return 1.0
+    if x_end >= 135:
+        return 0.0
+    return 0.5 + 0.5 * math.cos(math.pi * (x_end - 55) / 80)
+
+
+def staerke(P, frei, nr, B=3.0, seed=61):
+    """Breite je Punkt: Grundstärke + vereinzelte sanfte Schwellungen, fast nur links."""
+    rng = np.random.default_rng(seed * 1000 + nr)
+    s = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(P, axis=0), axis=1))])
+    w = np.full(len(P), GRUND)
+    c = rng.uniform(0, 18)
+    while c < s[-1]:
+        k = int(np.searchsorted(s, c))
+        g = _gewicht_links(P[min(k, len(P) - 1), 0] - B)
+        if g > 0 and rng.random() < 0.58 * g:
+            a = rng.uniform(0.14, 0.24) * (0.55 + 0.45 * g)
+            sig = rng.uniform(7.0, 13.0)           # lang und sanft an- und abschwellend
+            w += a * np.exp(-0.5 * ((s - c) / sig) ** 2)
+        c += rng.uniform(26, 42)
+    w = np.minimum(w, MAX)
+    # freie Enden im Bild laufen weich aus
+    for ende, ist_frei in enumerate(frei):
+        if not ist_frei:
+            continue
+        dist = s if ende == 0 else s[-1] - s
+        u = np.clip(dist / 6.0, 0, 1)
+        w *= 0.35 + 0.65 * u * u * (3 - 2 * u)
+    return w
+
+
+# ---------- Umriss ----------
+def _umriss(P, w, ring):
+    if ring:
+        T = np.roll(P, -1, 0) - np.roll(P, 1, 0)
+    else:
+        T = np.gradient(P, axis=0)
+    T /= np.linalg.norm(T, axis=1, keepdims=True) + 1e-12
+    N = np.stack([-T[:, 1], T[:, 0]], 1)
+    links, rechts = P + N * (w[:, None] / 2), P - N * (w[:, None] / 2)
+    if ring:
+        return [links, rechts[::-1]]
+    def kappe(m, t, r, n=7):
+        a0 = math.atan2(t[0], -t[1])   # von der linken Normalen über die Spitze zur rechten
+        return [m + r * np.array([math.cos(a0 - math.pi * k / n), math.sin(a0 - math.pi * k / n)]) for k in range(1, n)]
+    ende = kappe(P[-1], T[-1], w[-1] / 2)
+    anfang = kappe(P[0], -T[0], w[0] / 2)
+    return [np.vstack([links, np.array(ende).reshape(-1, 2), rechts[::-1], np.array(anfang).reshape(-1, 2)])]
+
+
+def _d(polys, dx, dy):
+    out = []
+    for Q in polys:
+        pts = ' '.join(f'{x + dx:.3f} {y + dy:.3f}' for x, y in Q)
+        out.append(f'M{pts}Z')
+    return ''.join(out)
+
+
+def topo_svg(breite=297, hoehe=210, beschnitt=3, art='farbe', hg='#F1EDE6', nur_endformat=False):
+    with open(DATEN, encoding='utf-8') as f:
+        daten = json.load(f)
+    B = 3.0                                   # die Daten haben immer 3 mm Beschnitt
+    dx = dy = beschnitt - B                   # bei beschnitt = 3 keine Verschiebung
+    W, H = breite + 2 * beschnitt, hoehe + 2 * beschnitt
+    pfade = []
+    for nr, l in enumerate(daten['linien']):
+        P = np.array(l['p'])
+        w = staerke(P, l['frei'], nr, B)
+        pfade.append(_d(_umriss(P, w, l['ring']), dx, dy))
+    vb = f'{beschnitt} {beschnitt} {breite} {hoehe}' if nur_endformat else f'0 0 {W} {H}'
+    gw, gh = (breite, hoehe) if nur_endformat else (W, H)
+    if art == 'lack':
+        return (f'<svg class="topo" xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" width="{gw}mm" height="{gh}mm">'
+                f'<rect x="0" y="0" width="{W}" height="{H}" fill="#FFFFFF"/>'
+                f'<path fill="#000000" fill-rule="nonzero" d="{"".join(pfade)}"/></svg>')
+    stops = []
+    for k in range(49):
+        x_end = MITTE * k / 48
+        stops.append(f'<stop offset="{k / 48:.4f}" stop-color="{farbe(x_end)}"/>')
+    x0 = beschnitt                            # Endformatkante links
+    grad = (f'<linearGradient id="pflaume" gradientUnits="userSpaceOnUse" x1="{x0}" y1="0" '
+            f'x2="{x0 + MITTE}" y2="0">{"".join(stops)}</linearGradient>')
+    return (f'<svg class="topo" xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" width="{gw}mm" height="{gh}mm">'
+            f'<defs>{grad}</defs><rect x="0" y="0" width="{W}" height="{H}" fill="{hg}"/>'
+            f'<path fill="url(#pflaume)" fill-rule="nonzero" d="{"".join(pfade)}"/></svg>')
+
+
+if __name__ == '__main__':
+    for x in (0, 12, 30, 50, 75, 100, 125, 148.5, 200):
+        print(x, farbe(x), round(anteil_weiss(x), 2))

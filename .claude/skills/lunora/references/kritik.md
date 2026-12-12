@@ -182,12 +182,18 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
 - **Cover-Muster (12.12., ersetzt die Kacheln vom 11.12.):** Höhenlinien nach der Vorlage des
   Gründers (goldene Linien auf Schwarz). Übernommen werden **nur die Linien**, nicht die abstrakte
   Form, nicht das Relief und nicht der schwarze Grund. Die Linien ziehen sich über das ganze
-  Titelblatt und eher in die Länge, als wäre die Vorlage um 90 Grad gedreht. Am linken Rand sind
-  sie Pflaume #4C2C33 und verblassen gleichmäßig nach rechts, bis sie die Farbe des Hintergrunds
-  haben. Der Hintergrund ist identisch mit dem Broschüren-Hintergrund. Linien berühren sich nie,
-  und hinter dem Titel bleibt es ruhig.
+  Titelblatt und eher in die Länge, als wäre die Vorlage um 90 Grad gedreht. Der Hintergrund ist
+  identisch mit dem Broschüren-Hintergrund. Linien berühren sich nie, und hinter dem Titel bleibt
+  es ruhig.
+  - **Nachtrag (12.12., Feedback zu v6.0):** Die Linien **1:1 aus seiner Vorlage** übernehmen (Bild
+    um 90 Grad drehen und nachzeichnen), nicht neu erfinden. Links Pflaume #4C2C33, nach rechts
+    immer weniger Pflaume, **ab der Seitenmitte nur noch Weiß** (im Druck glänzend). Pflaume muss
+    als Pflaume erkennbar sein und darf nicht schwarz oder grau wirken: dafür einzelne Linien
+    **stellenweise minimal dicker** (sanft an- und abschwellend, höchstens etwa 0,6 mm), fast nur
+    im linken Bereich. Insgesamt links mehr Pflaume, nach rechts weniger.
 - **Druck-Veredelung (12.12.):** Die Linien glänzend und glatt (partieller UV-Lack), die Fläche
-  matt. Dafür immer eine deckungsgleiche Lackform mitliefern.
+  matt, der ganze Hintergrund matt. Alle Linien bekommen Lack, auch die weißen. Dafür immer eine
+  deckungsgleiche Lackform mitliefern.
 - **Farben der ganzen Broschüre (12.12.):** Umbau auf den Website-Vorschlag 03 Pflaume (Akzent
   #4C2C33, Schrift #0A0A0A und #4A4846, Beige und Weiß als Grund). Erst die Titelseite, nach der
   Freigabe die ganze Broschüre.
