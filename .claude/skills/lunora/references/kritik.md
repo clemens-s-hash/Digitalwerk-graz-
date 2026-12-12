@@ -218,9 +218,14 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   dunklem Grund ein helles Taupe-Beige statt Hellgold, Rosé fällt weg (neben Pflaume wirkt es
   rosa). Rückseite mit den gespiegelten Titel-Linien, Karte und Aufsteller in dunklem Pflaume mit
   Linien Ton in Ton.
-- **Bild mit Farbverlauf:** Ein leichter Filter in der Farbe der Seite liegt über dem ganzen Bild
-  bis zum linken Rand. Der Verlauf beginnt ganz links und reicht bis knapp über die Seitenmitte.
-  Das rechte Drittel ist deckend. Gilt für Seite 2, 4 und 6 (11.12.).
+- **Muster auf der Rückseite (12.12.):** darf weit in die Seite reichen (v6.4: reines Pflaume bis
+  28 mm, sichtbar bis etwa 70 mm vom Rücken), aber nie in den Text hinein.
+- **Bild mit Farbverlauf (12.12., schärft Regel vom 11.12.):** Über dem ganzen Bild liegt ein
+  spürbarer, aber leichter Filter in der Farbe der Seite (schon am linken Rand etwa 50–60 %
+  Deckung). Die Seite wirkt dadurch in ihrer Farbe gehalten, der Salon ist nur im Hintergrund
+  zu ahnen. Der Verlauf zieht sich lang und weich bis ins rechte Drittel (deckend ab 198 mm) und
+  wechselt nie abrupt in der Mitte. Ablenkendes im Bild (Pflanze, Fenster) wegzoomen statt
+  stehen lassen. Gilt für Seite 2, 4 und 6 (umgesetzt in Friseur v6.4).
 - **Nie Pink.** Keine pinken Streifen und keine fremde Farbe im Verlauf (11.12.).
 - **Seiten in verschiedenen, dezenten Farben,** damit das Blättern spannend bleibt. Keine
   knalligen Farben (11.12.).

@@ -315,3 +315,16 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   („Wir kommen zu dir ins Studio“ → „In einem kurzen Gespräch …“). „Plätze sind begrenzt“ wurde zu
   ehrlicher Knappheit über Zeit („nur bis zum Start“).
 - Umgesetzt: Friseur v6.3
+
+## 2026-12-12 · Filter über den Raumbildern, längerer Verlauf, Rückseite
+- Gesagt: „Bei Seite 6 lege über das komplette Bild des Salons links einen leichten Filter in der
+  Pflaumefarbe … Entferne auf Seite 2 die Pflanze … Zoome an das Bild heran, sodass auch das
+  Fenster nicht mehr zu sehen ist … Der Farbverlauf soll sich auch etwas mehr in die Länge ziehen
+  und geschmeidiger sein“; Rückseite: Muster „etwas weiter nach links, aber nicht so, dass es die
+  Schrift stören würde“.
+- Regel: Raumbilder tragen einen spürbaren Filter in der Seitenfarbe über die ganze Fläche
+  (a0 0,52–0,58), der Salon ist nur zu ahnen. Verlauf lang und weich bis 198 mm, kein harter
+  Wechsel in der Mitte. Störendes wegzoomen. Rückseiten-Muster darf weiter in die Seite, nie in
+  den Text.
+- Umgesetzt: Friseur v6.4 (`filterbilder_v64.py`, `build_friseur_quer_v64.py`). Seite 4 nur mit
+  Filter, nicht gezoomt (das Fenster liegt dort unter dem dichten Teil des Filters).

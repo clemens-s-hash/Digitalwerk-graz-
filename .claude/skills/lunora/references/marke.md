@@ -129,8 +129,8 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
 
 - Karte und Aufsteller: Grund #331C21 → #4C2C33 (waagrecht), Linien #7C5F63 Ton in Ton, rechts
   sichtbar, nach links verblassend (`topo_fenster` in `muster_linien.py`).
-- Rückseite: die Titel-Linien gespiegelt, Pflaume am Rücken (rechts), sichtbar nur bis etwa 62 mm
-  vom Rand, danach in der Grundfarbe und nur glänzend. Aufgeklappt laufen die Linien über den Falz.
+- Rückseite (v6.4): die Titel-Linien gespiegelt, reines Pflaume am Rücken (rechts) bis 28 mm,
+  sichtbar bis etwa 50–70 mm vom Rand, danach in der Grundfarbe und nur glänzend. Aufgeklappt laufen die Linien über den Falz.
 - QR-Code: `img/qr_nubobalance.svg` (Fehlerkorrektur H, 29 × 29 Module) mit NUBO in der Mitte
   (Feld 13 × 5 Module), per Decoder geprüft.
 - Titel (Stand v6.2): Hintergrund #F1EDE6 wie bisher. Höhenlinien 1:1 aus der Vorlage des
@@ -147,7 +147,9 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
 - Dateien: Titel `lunora/broschueren/design/build_titel_v62.py`, `Lunora_Broschuere_01_Friseur_v6.2_Titel*.pdf`;
   ganze Broschüre `build_friseur_quer_v63.py`, `filterbilder_v63.py`,
   `Nubo_Broschuere_01_Friseur_v6.3.pdf`, `…_Druck.pdf`, `…_Lackform.pdf` (8 Seiten, Lack auf
-  Seite 1 und 8), `…_Vorschau.png`. Ältere Versionen bleiben zum Vergleich liegen.
+  Seite 1 und 8), `…_Vorschau.png`. Aktuell v6.4: `build_friseur_quer_v64.py`,
+  `filterbilder_v64.py` (Bilder in `img_raum/filter_v64/`), `Nubo_Broschuere_01_Friseur_v6.4*.pdf`.
+  Ältere Versionen bleiben zum Vergleich liegen.
 
 **App und Website (Design-Plan des Partners, Stand 06.12.):**
 
