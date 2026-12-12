@@ -215,3 +215,9 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   speichern. Zusätze englisch, verständlich und Richtung Gesundheit oder geschlossene
   Gesellschaft, ohne Angeberei.
 - Umgesetzt: `nubo/naming/domain_nubo_zusatz_v2.csv` (78 geprüft, 68 frei)
+
+## 2026-12-12 · Domain-Zusatz kombiniert
+- Gesagt: „10 Vorschläge, die beides kombinieren.“
+- Regel: Der Zusatz soll Gesundheit und geschlossene Gesellschaft verbinden (z. B. well + club).
+  „Health Club“ meiden, weil es im Englischen nach Fitnessstudio klingt.
+- Umgesetzt: `nubo/naming/domain_nubo_zusatz_v2.csv` (alle geprüften Kombinationen frei)
