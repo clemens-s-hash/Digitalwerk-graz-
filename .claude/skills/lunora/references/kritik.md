@@ -240,10 +240,14 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   die Doppelseite am Falz nahtlos ist, rechts #4C2C33), darauf die Titel-Linien Ton in Ton
   (#7C5F63), rechts sichtbar, nach links verblassend. Schrift hell wie auf Seite 6.
 - **Muster und Text (12.12., ersetzt „Linien am Text ausblenden“):** Linien laufen nie durch Schrift
-  und werden am Text auch nicht abgeschnitten oder ausgeblendet. Sie fließen um die Textblöcke herum
-  wie Wasser um Steine, durchgehend und ohne sich zu kreuzen (v6.6: mindestens 4,5 mm Abstand zur
-  Schrift, weiche Bögen statt Ecken). Ausblenden nur als ruhiger Verlauf zum Rand hin wie auf der
-  Karte. Textblöcke im gerenderten Layout messen, nicht schätzen.
+  und werden am Text auch nicht abgeschnitten oder ausgeblendet. Sie führen an der Schrift vorbei,
+  durchgehend und ohne sich zu kreuzen, weiche Bögen statt Ecken. Ausblenden nur als ruhiger
+  Verlauf zum Rand hin wie auf der Karte. Textblöcke im gerenderten Layout messen, nicht schätzen.
+- **Wenige Linien, nie einrahmen (12.12., schärft „Muster und Text“):** Linien umrahmen keinen
+  Textblock und laufen nicht in jede Lücke. Auf Textseiten nur ein schlankes Bündel aus 3–5
+  Linien, das in einem einzigen weiten Schwung durch die größte freie Fläche zieht und aus der Seite
+  läuft (v6.7: 4 Linien, Abstand 2–3,5 mm, Bogenradius mindestens 14 mm, mindestens 5 mm zur
+  Schrift). Lieber zu wenig als zu viel.
 - **Hintergrund nie wie Weiß (12.12.):** Alle hellen Seiten minimal Richtung Taupe, damit nichts
   wie #FFFFFF wirkt, aber nur minimal (Titel/Rückseite #EEE8E2 statt #F1EDE6). Gilt für alle Seiten.
 - **Muster:** Das erste eigene Muster und die pinken Streifen haben nicht gefallen. Das neue

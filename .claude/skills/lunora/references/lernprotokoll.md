@@ -348,3 +348,13 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
 - Umgesetzt: Friseur v6.6 (`muster_umfliessen.py`, `build_friseur_quer_v66.py`). Geprüft: keine
   Linienenden im Druckbereich, mindestens 4,65 mm Abstand zur Schrift, Linien mindestens 1,44 mm
   auseinander.
+
+## 2026-12-12 · Wenige Linien, die den Text nicht einrahmen
+- Gesagt: „Nur die Linien auf der letzten Seite umändern, geschmeidiger um den Text, nicht so den
+  Text einrahmen. Du kannst auch die Linien reduzieren, nur minimal machen.“
+- Regel: Linien, die jeden Block umfließen, wirken wie Rahmen. Auf Textseiten nur ein schlankes
+  Bündel aus wenigen Linien in einem weiten Schwung durch die freie Fläche, minimal statt dicht.
+- Umgesetzt: Friseur v6.7 (`muster_umfliessen.linien_buendel`, `build_friseur_quer_v67.py`): 4 Linien,
+  oben zwischen den Spalten herein, unter den Listen im Bogen nach rechts aus der Seite. Geprüft:
+  9,7 mm Abstand zur Schrift, keine Linienenden im Format, Linien 2,1 mm auseinander, Bogenradius
+  14,3 mm. Nur die Linien auf Seite 7 geändert, Layout und Lackform identisch mit v6.6.

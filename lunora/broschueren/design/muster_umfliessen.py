@@ -209,12 +209,26 @@ def _glaetten(X, Y, fenster_mm=2.0, schritt=0.4, zu=False):
     return X, Y
 
 
+def rahmen_laenge(P, bloecke, nah):
+    """Wie viele mm eine Linie näher als 'nah' an einem Textblock entlangläuft (Rahmen-Wirkung)."""
+    d = np.full(len(P), np.inf)
+    for grp in bloecke:
+        for x0, y0, x1, y1 in grp:
+            dx = np.maximum(np.maximum(x0 - P[:, 0], P[:, 0] - x1), 0)
+            dy = np.maximum(np.maximum(y0 - P[:, 1], P[:, 1] - y1), 0)
+            d = np.minimum(d, np.hypot(dx, dy))
+    seg = np.hypot(*np.diff(P, axis=0).T)
+    return float(seg[(d[:-1] < nah) & (d[1:] < nah)].sum())
+
+
 def linien_umfliessen(fenster, bloecke, rand=5.0, radius=9.0, stufe=0.5, glatt=2.5, h=0.6, min_laenge=40.0,
-                      min_ring=80.0):
+                      min_ring=80.0, nah=None, max_rahmen=None):
     """Linien (Punktlisten in mm im Endformat), die um die Blöcke (Listen von Rechtecken x0, y0, x1, y1)
     herumfließen. rand = Abstand zum Block, radius = Eckenradius, stufe = Höhenstufe zwischen zwei Linien,
     glatt = Glättung des Höhenfelds in mm. Offene Linien enden immer außerhalb des Beschnitts; kleine
-    geschlossene Ringe (< min_ring mm Umfang) entfallen, weil sie wie Inseln wirken."""
+    geschlossene Ringe (< min_ring mm Umfang) entfallen, weil sie wie Inseln wirken.
+    nah, max_rahmen – Linien, die mehr als max_rahmen mm näher als nah mm am Text entlanglaufen, entfallen
+    ganz (sie würden den Text einrahmen). Ganze Linien fallen weg, keine wird unterbrochen."""
     T, geo, _ = hoehenfeld(fenster, h)
     if glatt:
         T = ndimage.gaussian_filter(T, glatt / h, mode='nearest')
@@ -236,5 +250,53 @@ def linien_umfliessen(fenster, bloecke, rand=5.0, radius=9.0, stufe=0.5, glatt=2
             if laenge < (min_ring if zu else min_laenge):
                 continue
             X, Y = _glaetten(X[:-1], Y[:-1], zu=True) if zu else _glaetten(X, Y)
-            linien.append(np.column_stack([X, Y]))
+            Q = np.column_stack([X, Y])
+            if max_rahmen is not None and rahmen_laenge(Q, bloecke, nah) > max_rahmen:
+                continue
+            linien.append(Q)
     return linien, dict(plateaus=c, versatz=versatz, abstand_plateau=best)
+
+
+# ---------- v6.7: ein schlankes Linienbündel, das in weitem Bogen am Text vorbeiläuft ----------
+def _catmull_rom(punkte, n_je=200):
+    """Glatte Kurve durch die Stützpunkte (zentripetales Catmull-Rom)."""
+    P = np.asarray(punkte, float)
+    P = np.vstack([2 * P[0] - P[1], P, 2 * P[-1] - P[-2]])
+    out = []
+    for i in range(1, len(P) - 2):
+        p0, p1, p2, p3 = P[i - 1], P[i], P[i + 1], P[i + 2]
+        t0 = 0.0
+        t1 = t0 + np.linalg.norm(p1 - p0) ** 0.5
+        t2 = t1 + np.linalg.norm(p2 - p1) ** 0.5
+        t3 = t2 + np.linalg.norm(p3 - p2) ** 0.5
+        t = np.linspace(t1, t2, n_je, endpoint=False)[:, None]
+        a1 = (t1 - t) / (t1 - t0) * p0 + (t - t0) / (t1 - t0) * p1
+        a2 = (t2 - t) / (t2 - t1) * p1 + (t - t1) / (t2 - t1) * p2
+        a3 = (t3 - t) / (t3 - t2) * p2 + (t - t2) / (t3 - t2) * p3
+        b1 = (t2 - t) / (t2 - t0) * a1 + (t - t0) / (t2 - t0) * a2
+        b2 = (t3 - t) / (t3 - t1) * a2 + (t - t1) / (t3 - t1) * a3
+        out.append((t2 - t) / (t2 - t1) * b1 + (t - t1) / (t2 - t1) * b2)
+    out.append(P[-2][None, :])
+    return np.vstack(out)
+
+
+def linien_buendel(stuetzpunkte, anzahl=5, abstand=3.0, schwankung=0.3, wellen=1.4, schritt=0.4, seed=7):
+    """Ein Bündel nebeneinander laufender Höhenlinien entlang einer glatten Mittellinie durch die
+    Stützpunkte (mm im Endformat, Anfang und Ende außerhalb des Beschnitts). Der Abstand zweier Nachbarn
+    schwankt sanft um 'abstand' (± schwankung), damit das Bündel lebendig wirkt wie auf der Karte; er
+    fällt nie unter abstand · (1 − schwankung). Keine Linie endet im Bild, keine kreuzt eine andere."""
+    M = _catmull_rom(stuetzpunkte)
+    seg = np.hypot(*np.diff(M, axis=0).T)
+    lang = np.concatenate([[0], np.cumsum(seg)])
+    t = np.arange(0, lang[-1], schritt)
+    M = np.column_stack([np.interp(t, lang, M[:, 0]), np.interp(t, lang, M[:, 1])])
+    T = np.gradient(M, axis=0)
+    T /= np.hypot(T[:, 0], T[:, 1])[:, None]
+    N = np.column_stack([-T[:, 1], T[:, 0]])
+    rng = np.random.default_rng(seed)
+    phasen = rng.uniform(0, 2 * np.pi, anzahl - 1)
+    u = t / t[-1]
+    luecken = [abstand * (1 + schwankung * np.sin(2 * np.pi * wellen * u + ph)) for ph in phasen]
+    versatz = np.vstack([np.zeros_like(u)] + [np.sum(luecken[:k], axis=0) for k in range(1, anzahl)])
+    versatz -= versatz.mean(axis=0)
+    return [M + versatz[k][:, None] * N for k in range(anzahl)], M
