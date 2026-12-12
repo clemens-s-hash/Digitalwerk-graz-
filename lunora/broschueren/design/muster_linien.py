@@ -313,6 +313,86 @@ def topo_fenster(fenster, breite, hoehe, bg_links, bg_rechts, linie, voll_ab, en
             f'<rect x="0" y="0" width="{breite}" height="{hoehe}" fill="url(#{praefix}g)"/>{"".join(wege)}</svg>')
 
 
+# ---------- v6.5: ganze Seite im Look der Mitgliedskarte, Linien weichen dem Text aus ----------
+def _glatt(u):
+    u = np.clip(u, 0.0, 1.0)
+    return u * u * (3 - 2 * u)
+
+
+def _abstand_rechtecke(P, frei):
+    """Kleinster Abstand jedes Punkts zu den Rechtecken (x0, y0, x1, y1), innen 0."""
+    d = np.full(len(P), np.inf)
+    for x0, y0, x1, y1 in frei:
+        dx = np.maximum(np.maximum(x0 - P[:, 0], P[:, 0] - x1), 0)
+        dy = np.maximum(np.maximum(y0 - P[:, 1], P[:, 1] - y1), 0)
+        d = np.minimum(d, np.hypot(dx, dy))
+    return d
+
+
+def topo_seite(fenster, frei, bg_links, bg_rechts, linie, voll_ab, ende_min, ende_max, beschnitt=3,
+               abstand=(3.0, 12.0), neigung=0.0, strich=0.3, schritt=0.5, stufen=40, praefix='p'):
+    """Ganze Seite (297 × 210 mm) wie der Grund der Mitgliedskarte: waagrechter Verlauf
+    bg_links → bg_rechts, darauf ein Ausschnitt der Titel-Linien Ton in Ton (Farbe 'linie').
+
+    fenster  – Ausschnitt x, y, b der Datenfläche 303 × 216; er wird auf die Seite samt 3 mm Beschnitt
+               vergrößert (Bildschirm und Druck liegen so deckungsgleich).
+    voll_ab, ende_min, ende_max – wie bei topo_fenster: ab voll_ab (mm ab linker Kante) volle
+               Linienfarbe, nach links verblasst jede Linie bis zu ihrem eigenen Punkt in den Grund.
+    frei     – Rechtecke (x0, y0, x1, y1 in mm im Endformat) mit Text. Dort und bis abstand[0] mm
+               darum haben die Linien genau die Farbe des Grunds; bis abstand[1] mm werden sie weich
+               wieder sichtbar. Die Linien stören die Schrift dadurch nicht.
+    neigung  – Grad; > 0 kippt den Verlauf, sodass die Linien unten weiter links sichtbar sind
+               (mehr Linien zur rechten unteren Ecke hin, oben weniger).
+    Alles deckend: jede Linie besteht aus kurzen Stücken in Volltonfarben (keine Transparenz,
+    keine Softmaske, keine Maske)."""
+    with open(DATEN_V62, encoding='utf-8') as f:
+        daten = json.load(f)
+    fx, fy, fb = fenster
+    s = 303.0 / fb
+    W, H = 297.0, 210.0
+
+    def grund(x):
+        return _mix_srgb(bg_links, bg_rechts, float(np.clip((x + 3) / 303.0, 0, 1)))
+
+    linien = []
+    for l in daten['linien']:
+        P = (np.array(l['p'], float) - [fx, fy]) * s - 3.0
+        seg = np.hypot(*np.diff(P, axis=0).T)
+        lang = np.concatenate([[0], np.cumsum(seg)])
+        t = np.arange(0, lang[-1], schritt)
+        P = np.column_stack([np.interp(t, lang, P[:, 0]), np.interp(t, lang, P[:, 1])])
+        innen = (P[:, 0] > -5) & (P[:, 0] < W + 5) & (P[:, 1] > -5) & (P[:, 1] < H + 5)
+        if innen.sum() > 3:
+            linien.append((float(np.mean(P[innen, 1])), P))
+    linien.sort(key=lambda e: e[0])
+    m0, m1 = abstand
+    nach_farbe = {}
+    for rang, (_, P) in enumerate(linien):
+        ende = ende_min + (ende_max - ende_min) * ((0.381966 * rang + 0.27) % 1.0)
+        pos = P[:, 0] + (P[:, 1] - H / 2) * math.tan(math.radians(neigung))
+        u = np.clip((pos - ende) / (voll_ab - ende), 0, 1)
+        a = (0.6 * u + 0.4 * _glatt(u)) * _glatt((_abstand_rechtecke(P, frei) - m0) / (m1 - m0))
+        q = np.rint(a * stufen).astype(int)
+        i = 0
+        while i < len(P):
+            j = i
+            while j + 1 < len(P) and q[j + 1] == q[i] and (j + 1 - i) * schritt < 8:
+                j += 1
+            if q[i] > 0:
+                stueck = P[max(i - 1, 0):min(j + 2, len(P))]
+                farbe_ = _mix_oklab(grund(float(np.mean(stueck[:, 0]))), linie, q[i] / stufen)
+                nach_farbe.setdefault(farbe_, []).append('M' + ' '.join(f'{x:.2f} {y:.2f}' for x, y in stueck))
+            i = j + 1
+    wege = ''.join(f'<path fill="none" stroke="{c}" stroke-width="{strich}" stroke-linecap="round" '
+                   f'stroke-linejoin="round" d="{"".join(d)}"/>' for c, d in sorted(nach_farbe.items()))
+    b = beschnitt
+    bg = (f'<linearGradient id="{praefix}g" gradientUnits="userSpaceOnUse" x1="-3" y1="0" x2="300" y2="0">'
+          f'<stop offset="0" stop-color="{bg_links}"/><stop offset="1" stop-color="{bg_rechts}"/></linearGradient>')
+    return (f'<svg class="topo" xmlns="http://www.w3.org/2000/svg" viewBox="{-b} {-b} {W + 2 * b} {H + 2 * b}" '
+            f'width="{W + 2 * b}mm" height="{H + 2 * b}mm" aria-hidden="true"><defs>{bg}</defs>'
+            f'<rect x="-3" y="-3" width="303" height="216" fill="url(#{praefix}g)"/>{wege}</svg>')
+
+
 if __name__ == '__main__':
     for x in (0, 12, 30, 50, 75, 100, 125, 148.5, 200):
         print(x, farbe(x), round(anteil_weiss(x), 2))

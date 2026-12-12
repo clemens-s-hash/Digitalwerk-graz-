@@ -235,7 +235,14 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Schriftzug NUBO in der Mitte (Pflaume, auf hellem Feld). Dafür Fehlerkorrektur H und nach dem
   Einbau per Decoder prüfen. Er sitzt im Design der Karte
   bzw. des Musters, nicht in einem „lahmen“ Quadrat (10.–11.12.).
-- **Seite 7 („Gründungspartner“):** eine ruhige, dezente Fläche ohne Muster (11.12.).
+- **Seite 7 (12.12., ersetzt „ruhige Fläche ohne Muster“ vom 11.12.):** im Look des
+  Karten-Hintergrunds: dunkles Pflaume als waagrechter Verlauf (links #3D2329 wie Seite 6, damit
+  die Doppelseite am Falz nahtlos ist, rechts #4C2C33), darauf die Titel-Linien Ton in Ton
+  (#7C5F63), rechts sichtbar, nach links verblassend. Schrift hell wie auf Seite 6.
+- **Muster und Text (12.12.):** Linien laufen nie durch Schrift. Rund um jeden Textblock haben sie
+  bis 3 mm genau die Farbe des Grunds und werden bis 9 mm weich wieder sichtbar. Schmale Lücken
+  zwischen Blöcken ganz frei lassen, sonst blitzen dort kurze Linienstücke auf. Die Textblöcke
+  im gerenderten Layout messen, nicht schätzen.
 - **Hintergrund nie wie Weiß (12.12.):** Alle hellen Seiten minimal Richtung Taupe, damit nichts
   wie #FFFFFF wirkt, aber nur minimal (Titel/Rückseite #EEE8E2 statt #F1EDE6). Gilt für alle Seiten.
 - **Muster:** Das erste eigene Muster und die pinken Streifen haben nicht gefallen. Das neue
@@ -315,6 +322,8 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
 - Die Seite mit der Mitgliedskarte (Seite 3 der Friseur-Broschüre v5.x): Sie soll so bleiben
   (11.12.).
 - Seite 6 mit der Tabelle; nur die Schrift sollte größer sein (11.12.).
+- Der Hintergrund der Mitgliedskarte (dunkles Pflaume mit Linien Ton in Ton, v6.3): „Das gefällt
+  mir gut“ (12.12.). Vorlage für Seite 7.
 - „Ihre Wunschkundinnen“ als Kachel, und die Überschrift „Sie prägen Lunora“ (09.12.).
 - Die Rechnung „71 % mehr“: in den Vordergrund rücken (09.12.).
 - Julia bucht am Ende gleich den nächsten Termin (09.12.).

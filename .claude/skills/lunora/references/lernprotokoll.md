@@ -328,3 +328,14 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   den Text.
 - Umgesetzt: Friseur v6.4 (`filterbilder_v64.py`, `build_friseur_quer_v64.py`). Seite 4 nur mit
   Filter, nicht gezoomt (das Fenster liegt dort unter dem dichten Teil des Filters).
+
+## 2026-12-12 · Seite 7 im Look der Karte, Linien weichen dem Text aus
+- Gesagt: „Designe die Seite 7 der Broschüre neu. Sie soll ein ähnliches Design haben wie der
+  Hintergrund der Karte auf Seite 3. Das gefällt mir gut. Die Pflaumenfarbe mit den Linien.“ und
+  „Achte darauf, dass die Linien den Text der Seite nicht stören.“
+- Regel: Der Karten-Hintergrund ist Referenz (Was gut ankam). Seite 7 bekommt dunkles Pflaume
+  mit den Titel-Linien Ton in Ton. Die frühere Regel „Seite 7 ruhig ohne Muster“ ist ersetzt.
+  Muster und Text: Linien blenden rund um jeden gemessenen Textblock weich in den Grund aus
+  (3 mm unsichtbar, ab 9 mm voll). Linke Kante wie Seite 6, damit die Doppelseite nahtlos ist.
+- Umgesetzt: Friseur v6.5 (`build_friseur_quer_v65.py`, `muster_linien.topo_seite`). Texte,
+  Lage und Größen auf Seite 7 unverändert, Seite 7 ohne Lack.
