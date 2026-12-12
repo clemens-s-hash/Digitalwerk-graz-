@@ -221,3 +221,10 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
 - Regel: Der Zusatz soll Gesundheit und geschlossene Gesellschaft verbinden (z. B. well + club).
   „Health Club“ meiden, weil es im Englischen nach Fitnessstudio klingt.
 - Umgesetzt: `nubo/naming/domain_nubo_zusatz_v2.csv` (alle geprüften Kombinationen frei)
+
+## 2026-12-12 · Domain-Zusatz nur ein Wort
+- Gesagt: „nubo plus ein englisches Wort, kein Doppelwort.“
+- Regel: Der Zusatz ist genau ein englisches Wort. Ersetzt die Kombi-Variante von vorhin
+  (well + club). Am besten ein Wort, das Gesundheit und Exklusivität zugleich trägt (Retreat,
+  Ritual, Sanctuary).
+- Umgesetzt: `nubo/naming/domain_nubo_zusatz_v2.csv`

@@ -203,7 +203,9 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
 
 - **Marken- und Produktnamen:** ein einzelnes Wort, kurz (gern 4 Buchstaben), weich, elegant,
   leicht auszusprechen und einprägsam. Keine harten Lautfolgen wie T gefolgt von B (03.–07.12.).
-- **Zusatz zum Namen (wie „Care“):** soll geschlossene Gesellschaft und Exklusivität ausdrücken,
+- **Zusatz zum Namen (wie „Care“):** genau ein englisches Wort, kein Doppelwort (also
+  „nuboretreat“, nicht „nubowellclub“) (12.12.). Am besten ein Wort, das Gesundheit und
+  geschlossene Gesellschaft zugleich trägt. Es soll geschlossene Gesellschaft und Exklusivität ausdrücken,
   gern Richtung Gesundheit. Edle englische Begriffe, keine französischen, für alle verständlich
   (04.12.). Hinweis: Für die Stufe 4 hat der Gründer bewusst das französische „Noir“ gewählt
   (12.12.).
