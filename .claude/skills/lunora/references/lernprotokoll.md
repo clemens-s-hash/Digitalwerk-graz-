@@ -236,3 +236,11 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   und Details, mit einem Kontrast von mindestens 4,5 : 1.
 - Umgesetzt: `lunora/website/Lunora_Akzentfarben_Website_v1.png` (5 Vorschläge, Entscheidung
   offen)
+
+## 2026-12-12 · Akzentfarbe: dunkles Braun
+- Gesagt: „Der dunkle Braunton sieht gut aus. Gib mir davon 10 Varianten, die sich alle
+  voneinander unterscheiden.“
+- Regel: Die Akzentfarbe der Website wird ein dunkles Braun, also Ton in Ton mit Beige statt
+  eines Kontrasts wie Grün oder Blau. Varianten sollen sich sichtbar unterscheiden (Abstand im
+  Farbraum OKLab mindestens 4).
+- Umgesetzt: `lunora/website/Lunora_Akzentfarben_Espresso_v2.png` (Auswahl offen)

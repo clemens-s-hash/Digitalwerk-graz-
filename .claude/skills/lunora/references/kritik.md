@@ -271,6 +271,8 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   der braunen Referenz-Broschüre (11.12.).
 - LANI-Reel: das erste Video, Spot C „Licht und Haut“ (10.12.).
 - Die Handy-Darstellung mit den Punkten auf der Website (09.12.).
+- Website-Akzentfarbe: Der dunkle Braunton Espresso #3E2C23 sieht gut aus. Salbei, Eukalyptus,
+  Bronze und Tinte wurden nicht gewählt (12.12.).
 
 ## 12. Abgabe-Checkliste
 
