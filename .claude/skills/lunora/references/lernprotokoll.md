@@ -339,3 +339,12 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   (3 mm unsichtbar, ab 9 mm voll). Linke Kante wie Seite 6, damit die Doppelseite nahtlos ist.
 - Umgesetzt: Friseur v6.5 (`build_friseur_quer_v65.py`, `muster_linien.topo_seite`). Texte,
   Lage und Größen auf Seite 7 unverändert, Seite 7 ohne Lack.
+
+## 2026-12-12 · Linien laufen um die Schrift herum
+- Gesagt: „Schneide die Linien auf der vorletzten Seite nicht ab, sondern gestalte sie so, dass sie
+  an der Schrift vorbeilaufen, nicht unterbrochen werden.“
+- Regel: Linien nie am Text ausblenden oder kappen. Sie fließen durchgehend um die Textblöcke herum
+  (ersetzt die Regel „bis 3 mm Grundfarbe, bis 9 mm einblenden“ aus v6.5).
+- Umgesetzt: Friseur v6.6 (`muster_umfliessen.py`, `build_friseur_quer_v66.py`). Geprüft: keine
+  Linienenden im Druckbereich, mindestens 4,65 mm Abstand zur Schrift, Linien mindestens 1,44 mm
+  auseinander.

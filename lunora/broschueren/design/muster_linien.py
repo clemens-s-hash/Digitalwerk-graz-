@@ -365,13 +365,43 @@ def topo_seite(fenster, frei, bg_links, bg_rechts, linie, voll_ab, ende_min, end
         if innen.sum() > 3:
             linien.append((float(np.mean(P[innen, 1])), P))
     linien.sort(key=lambda e: e[0])
+    return _seite_svg([P for _, P in linien], frei, bg_links, bg_rechts, linie, voll_ab, ende_min, ende_max,
+                      beschnitt, abstand, neigung, strich, schritt, stufen, praefix)
+
+
+def topo_seite_linien(linien, bg_links, bg_rechts, linie, voll_ab, ende_min, ende_max, beschnitt=3,
+                      strich=0.3, schritt=0.5, stufen=40, praefix='p'):
+    """Wie topo_seite, aber mit fertigen Linien (Punktlisten in mm im Endformat), z. B. Linien, die um den
+    Text herumfließen (muster_umfliessen.py). Kein Ausblenden am Text, nur der waagrechte Verlauf wie auf
+    der Karte."""
+    neu = []
+    for P in linien:
+        P = np.asarray(P, float)
+        seg = np.hypot(*np.diff(P, axis=0).T)
+        lang = np.concatenate([[0], np.cumsum(seg)])
+        t = np.arange(0, lang[-1], schritt)
+        neu.append(np.column_stack([np.interp(t, lang, P[:, 0]), np.interp(t, lang, P[:, 1])]))
+    neu.sort(key=lambda P: float(np.mean(P[:, 1])))
+    return _seite_svg(neu, [], bg_links, bg_rechts, linie, voll_ab, ende_min, ende_max, beschnitt,
+                      (0.0, 1.0), 0.0, strich, schritt, stufen, praefix)
+
+
+def _seite_svg(linien, frei, bg_links, bg_rechts, linie, voll_ab, ende_min, ende_max, beschnitt, abstand,
+               neigung, strich, schritt, stufen, praefix):
+    W, H = 297.0, 210.0
+
+    def grund(x):
+        return _mix_srgb(bg_links, bg_rechts, float(np.clip((x + 3) / 303.0, 0, 1)))
+
     m0, m1 = abstand
     nach_farbe = {}
-    for rang, (_, P) in enumerate(linien):
+    for rang, P in enumerate(linien):
         ende = ende_min + (ende_max - ende_min) * ((0.381966 * rang + 0.27) % 1.0)
         pos = P[:, 0] + (P[:, 1] - H / 2) * math.tan(math.radians(neigung))
         u = np.clip((pos - ende) / (voll_ab - ende), 0, 1)
-        a = (0.6 * u + 0.4 * _glatt(u)) * _glatt((_abstand_rechtecke(P, frei) - m0) / (m1 - m0))
+        a = 0.6 * u + 0.4 * _glatt(u)
+        if frei:
+            a = a * _glatt((_abstand_rechtecke(P, frei) - m0) / (m1 - m0))
         q = np.rint(a * stufen).astype(int)
         i = 0
         while i < len(P):
@@ -391,7 +421,6 @@ def topo_seite(fenster, frei, bg_links, bg_rechts, linie, voll_ab, ende_min, end
     return (f'<svg class="topo" xmlns="http://www.w3.org/2000/svg" viewBox="{-b} {-b} {W + 2 * b} {H + 2 * b}" '
             f'width="{W + 2 * b}mm" height="{H + 2 * b}mm" aria-hidden="true"><defs>{bg}</defs>'
             f'<rect x="-3" y="-3" width="303" height="216" fill="url(#{praefix}g)"/>{wege}</svg>')
-
 
 if __name__ == '__main__':
     for x in (0, 12, 30, 50, 75, 100, 125, 148.5, 200):

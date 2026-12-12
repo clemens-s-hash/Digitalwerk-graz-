@@ -148,8 +148,10 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   ganze Broschüre `build_friseur_quer_v63.py`, `filterbilder_v63.py`,
   `Nubo_Broschuere_01_Friseur_v6.3.pdf`, `…_Druck.pdf`, `…_Lackform.pdf` (8 Seiten, Lack auf
   Seite 1 und 8), `…_Vorschau.png`. v6.4: `build_friseur_quer_v64.py`, `filterbilder_v64.py`
-  (Bilder in `img_raum/filter_v64/`). Aktuell v6.5: `build_friseur_quer_v65.py` (Seite 7 neu,
-  Linien über `topo_seite` in `muster_linien.py`), `Nubo_Broschuere_01_Friseur_v6.5*.pdf`.
+  (Bilder in `img_raum/filter_v64/`). v6.5: `build_friseur_quer_v65.py` (Seite 7 neu, Linien
+  am Text ausgeblendet, verworfen). Aktuell v6.6: `build_friseur_quer_v66.py`, Linien um den Text
+  herum aus `muster_umfliessen.py` (Höhenfeld aus den Titel-Linien, Textblöcke als Plateaus),
+  `Nubo_Broschuere_01_Friseur_v6.6*.pdf`.
   Ältere Versionen bleiben zum Vergleich liegen.
 
 **App und Website (Design-Plan des Partners, Stand 06.12.):**

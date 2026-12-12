@@ -239,10 +239,11 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Karten-Hintergrunds: dunkles Pflaume als waagrechter Verlauf (links #3D2329 wie Seite 6, damit
   die Doppelseite am Falz nahtlos ist, rechts #4C2C33), darauf die Titel-Linien Ton in Ton
   (#7C5F63), rechts sichtbar, nach links verblassend. Schrift hell wie auf Seite 6.
-- **Muster und Text (12.12.):** Linien laufen nie durch Schrift. Rund um jeden Textblock haben sie
-  bis 3 mm genau die Farbe des Grunds und werden bis 9 mm weich wieder sichtbar. Schmale Lücken
-  zwischen Blöcken ganz frei lassen, sonst blitzen dort kurze Linienstücke auf. Die Textblöcke
-  im gerenderten Layout messen, nicht schätzen.
+- **Muster und Text (12.12., ersetzt „Linien am Text ausblenden“):** Linien laufen nie durch Schrift
+  und werden am Text auch nicht abgeschnitten oder ausgeblendet. Sie fließen um die Textblöcke herum
+  wie Wasser um Steine, durchgehend und ohne sich zu kreuzen (v6.6: mindestens 4,5 mm Abstand zur
+  Schrift, weiche Bögen statt Ecken). Ausblenden nur als ruhiger Verlauf zum Rand hin wie auf der
+  Karte. Textblöcke im gerenderten Layout messen, nicht schätzen.
 - **Hintergrund nie wie Weiß (12.12.):** Alle hellen Seiten minimal Richtung Taupe, damit nichts
   wie #FFFFFF wirkt, aber nur minimal (Titel/Rückseite #EEE8E2 statt #F1EDE6). Gilt für alle Seiten.
 - **Muster:** Das erste eigene Muster und die pinken Streifen haben nicht gefallen. Das neue
