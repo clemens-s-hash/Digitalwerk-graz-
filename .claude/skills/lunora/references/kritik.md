@@ -70,7 +70,16 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   „Ausgewählte Salons“ und darunter die Erklärung (09.12.).
 - **Nicht wiederholen.** „Ausgewählte Adressen und Clubs“ nicht auf jeder Seite erwähnen, sondern
   auf Seite 2 und 3 aufteilen (09.12.).
-- **Wortwahl:** „Bezahlung nur bei Erfolg“ statt „Zahlen nur bei Erfolg“ (09.12.).
+- **Wortwahl:** „Bezahlung nur bei Erfolg“ statt „Zahlen nur bei Erfolg“ (09.12.). Seit v6.3 die
+  Überschrift der Abrechnungsseite (12.12.).
+- **Marketingpsychologie in jeder Zeile (12.12.):** Jede Formulierung soll einen Hebel tragen, leise
+  und ohne Druck. Bewährt in Friseur v6.3: bewusst ausgewählt (Sympathie, Exklusivität); Nähe zur
+  nächsten Stufe zeigen (Zielgradient); konkrete Beispiele statt Abstraktion (Glossing zum Schnitt,
+  Pflegekur in der Einwirkzeit, Vorrang bei beliebten Terminen); Aufwand klein („ein Tipp am Handy“,
+  „wir richten dein Profil gemeinsam ein“); Status sichtbar machen („Ausgewählter Partner“ am
+  Empfang); ein Geschenk (der Aufsteller kommt von uns); ehrliche Knappheit über Zeit statt Zahl
+  („Gründungsstatus nur bis zum Start“ statt „Plätze begrenzt“); Autonomie („ob Extra oder Nachlass,
+  legst du fest“). Satzanfänge und Kernsätze nicht auf zwei Seiten wiederholen.
 - **Bonus oder Rabatt:** Das Studio entscheidet frei. Nie schreiben, dass es keinen Rabatt geben
   darf. Erwähne kurz, warum ein Bonus aus unserer Sicht besser ist: Der Wert der Leistung bleibt,
   Kundinnen warten nicht auf die nächste Aktion, und das Vertrauen leidet nicht. Beides lässt sich
@@ -104,6 +113,8 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Sie zuerst.“ (09.12.).
 - „Das Studio bekommt 2 % vom Hotelwochenende“ (08.12.).
 - Ein Lunora-Logo, solange es keines gibt (11.12.).
+- Ein Kontaktformular zum Ausfüllen (Name, Telefon, E-Mail mit Linien). Auf der letzten Seite stehen
+  nur Website, E-Mail und Instagram, ohne Kasten (12.12.).
 
 ## 4. Angebote, Fallbeispiele, Comics und Dialoge
 
@@ -202,8 +213,11 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   matt, der ganze Hintergrund matt. Alle Linien bekommen Lack, auch die weißen. Dafür immer eine
   deckungsgleiche Lackform mitliefern.
 - **Farben der ganzen Broschüre (12.12.):** Umbau auf den Website-Vorschlag 03 Pflaume (Akzent
-  #4C2C33, Schrift #0A0A0A und #4A4846, Beige und Weiß als Grund). Erst die Titelseite, nach der
-  Freigabe die ganze Broschüre.
+  #4C2C33, Schrift #0A0A0A und #4A4846, Beige als Grund). Erst die Titelseite, nach der Freigabe
+  die ganze Broschüre (umgesetzt in Friseur v6.3): Pflaume statt Gold für alle Akzente, auf
+  dunklem Grund ein helles Taupe-Beige statt Hellgold, Rosé fällt weg (neben Pflaume wirkt es
+  rosa). Rückseite mit den gespiegelten Titel-Linien, Karte und Aufsteller in dunklem Pflaume mit
+  Linien Ton in Ton.
 - **Bild mit Farbverlauf:** Ein leichter Filter in der Farbe der Seite liegt über dem ganzen Bild
   bis zum linken Rand. Der Verlauf beginnt ganz links und reicht bis knapp über die Seitenmitte.
   Das rechte Drittel ist deckend. Gilt für Seite 2, 4 und 6 (11.12.).
@@ -212,9 +226,13 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   knalligen Farben (11.12.).
 - **Lesbar:** Fließtext mindestens etwa 10 pt. Tabellen groß, mit großer Schrift (11.12.).
 - **Kein Logo,** solange es keines gibt. Auch nicht klein vor Überschriften (11.12.).
-- **QR-Code:** auf der letzten Seite, führt zu www.lunoracare.com. Er sitzt im Design der Karte
+- **QR-Code (12.12., ersetzt lunoracare.com):** führt zu https://nubobalance.com und trägt den
+  Schriftzug NUBO in der Mitte (Pflaume, auf hellem Feld). Dafür Fehlerkorrektur H und nach dem
+  Einbau per Decoder prüfen. Er sitzt im Design der Karte
   bzw. des Musters, nicht in einem „lahmen“ Quadrat (10.–11.12.).
 - **Seite 7 („Gründungspartner“):** eine ruhige, dezente Fläche ohne Muster (11.12.).
+- **Hintergrund nie wie Weiß (12.12.):** Alle hellen Seiten minimal Richtung Taupe, damit nichts
+  wie #FFFFFF wirkt, aber nur minimal (Titel/Rückseite #EEE8E2 statt #F1EDE6). Gilt für alle Seiten.
 - **Muster:** Das erste eigene Muster und die pinken Streifen haben nicht gefallen. Das neue
   Muster sind die Höhenlinien (siehe Cover-Muster, 12.12.).
 - **PDF:** Die Vorschau muss funktionieren (09.12.). Keine grauen Ränder in Apple Vorschau oder
@@ -228,6 +246,9 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   mindestens 4,5 : 1 (12.12.).
 
 ## 8. Namen
+
+- **Der Name ist wieder Nubo (12.12.).** Domain nubobalance.com. Im Fließtext „Nubo“, auf Titel,
+  Karte und Aufsteller „NUBO“. Lunora/lunoracare nicht mehr verwenden.
 
 - **Marken- und Produktnamen:** ein einzelnes Wort, kurz (gern 4 Buchstaben), weich, elegant,
   leicht auszusprechen und einprägsam. Keine harten Lautfolgen wie T gefolgt von B (03.–07.12.).
@@ -297,6 +318,9 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   der braunen Referenz-Broschüre (11.12.).
 - LANI-Reel: das erste Video, Spot C „Licht und Haut“ (10.12.).
 - Die Handy-Darstellung mit den Punkten auf der Website (09.12.).
+- Titel v6.2 der Friseur-Broschüre: Höhenlinien 1:1 aus der Vorlage, links Pflaume, jede Linie mit
+  eigenem Verlauf in die Hintergrundfarbe. „Titelblatt sieht gut aus“ (12.12.). Referenz für Titel
+  und Rückseite.
 - Website-Akzentfarbe: Der dunkle Braunton Espresso #3E2C23 sieht gut aus. Salbei, Eukalyptus,
   Bronze und Tinte wurden nicht gewählt (12.12.).
 

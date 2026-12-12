@@ -1,9 +1,11 @@
 ---
 name: lunora
 description: >
-  Markengedächtnis für Lunora (lunoracare, früher Nubo). Enthält jede Kritik und jede Entscheidung
-  des Gründers und lernt mit. Nutze diesen Skill IMMER, sobald es um Lunora geht, auch wenn der
-  Name falsch geschrieben ist (Leonora, Lunera, Lonera, Lununa, Nubo, nubo health): Broschüren,
+  Markengedächtnis für Nubo (seit 12.12.2026 wieder der Name, Domain nubobalance.com; vom 08. bis
+  12.12. hieß die Marke Lunora bzw. lunoracare). Enthält jede Kritik und jede Entscheidung
+  des Gründers und lernt mit. Nutze diesen Skill IMMER, sobald es um Nubo oder Lunora geht, auch
+  wenn der Name falsch geschrieben ist (Leonora, Lunera, Lonera, Lununa, nubo health, nubobalance):
+  Broschüren,
   Texte, Slogans, Comics und Dialoge, Bilder, Higgsfield-Prompts, Ads und Reels, Logos und Muster,
   Stufen- und Namensvorschläge, Partner- und Betriebslisten, Verkaufsskripte, Strategie und
   Marketingpsychologie, die Analyse von Instagram-Accounts, Screenshots oder Videos als Inspiration,
@@ -12,6 +14,10 @@ description: >
 ---
 
 # Lunora
+
+> **Name (12.12.2026): Die Marke heißt wieder Nubo.** Domain nubobalance.com, QR-Codes führen dorthin.
+> In neuen Ergebnissen „Nubo“ schreiben (Titel in Versalien: NUBO). „Lunora“ und „lunoracare“ nur noch
+> in alten Dateien. Der Skill-Ordner heißt weiter `lunora`.
 
 Lunora ist ein geschlossenes, kuratiertes Bonusprogramm für Body Care in Österreich.
 Mitglieder sammeln bei ausgewählten Studios, Salons, Hotels und Ärzt:innen Punkte, steigen in

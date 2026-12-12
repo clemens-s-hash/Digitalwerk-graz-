@@ -1,20 +1,19 @@
-# Marke Lunora: Fakten, Stand und offene Entscheidungen
+# Marke Nubo (vom 08. bis 12.12. Lunora): Fakten, Stand und offene Entscheidungen
 
 Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotokoll vermerken.
 
 ## Name und Auftritt
 
-- **Lunora.** Domain: www.lunoracare.com. In den Unterlagen des Partners heißt es „lunoracare“.
-- **Früher:** Nubo bzw. „nubo health“ (bis 08.12.). Alte Dateien unter `nubo/` tragen noch den
-  alten Namen.
-- **Offen:** Ob Broschüren „Lunora“ oder „lunoracare“ schreiben. Das sollte einheitlich werden.
+- **Nubo (seit 12.12. wieder).** Domain: nubobalance.com (am 12.12. als frei geprüft). QR-Codes
+  führen zu https://nubobalance.com. Im Text „Nubo“, auf Titel, Karte und Aufsteller „NUBO“.
+- **Zwischendurch:** Lunora bzw. „lunoracare“ (08.–12.12., Domain www.lunoracare.com). Davor Nubo
+  bzw. „nubo health“. Alte Dateien tragen noch die alten Namen und bleiben unverändert.
 - **Kein Logo** bis auf Weiteres. Das Logo entsteht später.
 - **Domains für Nubo (12.12.):** nubocare.com ist vergeben. nubo-care.com (die Idee des Partners)
   ist noch frei. Den vollständigen Prüfstand mit 78 Domains enthält
   `nubo/naming/domain_nubo_zusatz_v2.csv`, die ältere Liste mit über 260 Zusätzen
   `nubo/naming/domain_nubo_zusatz.csv` (Stand 04.12.).
-- **Offen:** Ob Nubo als Name wieder aktuell ist oder neben Lunora weiterläuft, etwa als Firma
-  oder Plattform „nubo health“ in den Unterlagen des Partners.
+- **Offen:** Ob die Broschüren 02–09 und die Website auch auf Nubo umgestellt werden.
 
 ## Was Lunora ist
 
@@ -112,10 +111,28 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
 - **Mitgliedskarte und Aufsteller:** dunkel, #352B25 → #211A16, Schrift #F3ECE2.
 - **Raumbilder:** mit eingerechnetem Farbfilter, siehe `kritik.md` Abschnitt 7.
 
-**Neue Linie ab v6.0 (12.12., in Arbeit, zuerst nur der Titel):**
+**Neue Linie ab v6.0 (12.12.; ganze Friseur-Broschüre seit v6.3):**
 
 - Farben wie Website-Vorschlag 03 Pflaume: Akzent #4C2C33 (Hover #3D2329, Hauch #EAE6E7), Schrift
-  #0A0A0A, Grau #4A4846 und #6F6D6B, Grund Beige und Weiß.
+  #0A0A0A, Grau #4A4846 und #6F6D6B. Auf dunklem Grund: Schrift #EEE8E2, Akzent #DACFC4.
+- **Seitenfarben v6.3** (alle hellen minimal Richtung Taupe, keine wirkt wie Weiß):
+
+  | Seite | Farbe | Wert |
+  |---|---|---|
+  | 1 und 8 | Grund | #EEE8E2 |
+  | 2 | Sand | #EAE1D8 |
+  | 3 | Stein (statt Rosé) | #EAE4DE |
+  | 4 | Leinen | #EBE2D9 |
+  | 5 | Hell | #F3EEE8 |
+  | 6 | Pflaume dunkel | #3D2329 |
+  | 7 | Champagner | #EDE4D8, Fläche #E6DACB |
+
+- Karte und Aufsteller: Grund #331C21 → #4C2C33 (waagrecht), Linien #7C5F63 Ton in Ton, rechts
+  sichtbar, nach links verblassend (`topo_fenster` in `muster_linien.py`).
+- Rückseite: die Titel-Linien gespiegelt, Pflaume am Rücken (rechts), sichtbar nur bis etwa 62 mm
+  vom Rand, danach in der Grundfarbe und nur glänzend. Aufgeklappt laufen die Linien über den Falz.
+- QR-Code: `img/qr_nubobalance.svg` (Fehlerkorrektur H, 29 × 29 Module) mit NUBO in der Mitte
+  (Feld 13 × 5 Module), per Decoder geprüft.
 - Titel (Stand v6.2): Hintergrund #F1EDE6 wie bisher. Höhenlinien 1:1 aus der Vorlage des
   Gründers, um 90 Grad im Uhrzeigersinn gedreht (`muster_linien.py`, `stil='v62'`, Daten
   `muster_linien_v62.json`). Vier Linien, die in der Vorlage im Schatten enden, laufen bis zum
@@ -127,8 +144,10 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   (v6.1).
 - Druck: Linien mit partiellem UV-Lack (glänzend) auf mattem Grund. Die Lackform liegt als eigenes
   PDF bei. Die Mindest-Linienstärke für den Lack mit der Druckerei klären.
-- Dateien: `lunora/broschueren/design/build_titel_v62.py`, `Lunora_Broschuere_01_Friseur_v6.2_Titel*.pdf`
-  (v6.0 und v6.1 bleiben zum Vergleich liegen).
+- Dateien: Titel `lunora/broschueren/design/build_titel_v62.py`, `Lunora_Broschuere_01_Friseur_v6.2_Titel*.pdf`;
+  ganze Broschüre `build_friseur_quer_v63.py`, `filterbilder_v63.py`,
+  `Nubo_Broschuere_01_Friseur_v6.3.pdf`, `…_Druck.pdf`, `…_Lackform.pdf` (8 Seiten, Lack auf
+  Seite 1 und 8), `…_Vorschau.png`. Ältere Versionen bleiben zum Vergleich liegen.
 
 **App und Website (Design-Plan des Partners, Stand 06.12.):**
 
@@ -159,13 +178,13 @@ Lernprotokoll vermerken.
 
 1. Name der Stufe 2. Dazu der Abgleich mit Leinen, Seide und Noir aus dem Plattform-Plan.
 2. Du oder Sie in Partner-Broschüren.
-3. „Lunora“ oder „lunoracare“.
+3. (entschieden 12.12.: Der Name ist wieder Nubo, Domain nubobalance.com)
 4. 8 oder 12 Seiten.
 5. „Studio“ oder „Salon“ in der Friseur-Broschüre.
-6. Platzhalter [DOMAIN], [E-MAIL] und [@KANAL] sowie das Ziel des QR-Codes.
+6. Platzhalter [E-MAIL] und [@KANAL]. (Domain und QR-Ziel entschieden: nubobalance.com.)
 7. Der Hinweis „Symbolbilder, KI-generiert“ steht noch nicht in der Broschüre.
-8. Muster: Höhenlinien für den Titel sind in Arbeit (v6.2, 1:1 aus der Vorlage). Offen sind
-   Rückseite und Karte. Rechte an der Vorlage klären, falls sie aus Pinterest oder einer
+8. Muster: Höhenlinien auf Titel, Rückseite, Karte und Aufsteller (v6.3). Rückseite und Karte
+   noch ohne Rückmeldung. Rechte an der Vorlage klären, falls sie aus Pinterest oder einer
    Bildagentur stammt.
 9. Akzentfarbe (12.12.): Für die Broschüre ist Pflaume #4C2C33 gewählt (Vorschlag 03). Ob die
    Website dieselbe Farbe bekommt, ist noch zu bestätigen. Vorschau aller 10 Brauntöne:

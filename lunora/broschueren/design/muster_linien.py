@@ -178,33 +178,42 @@ def farbe_zu_hg(a, hg):
     return _hex(np.array([L, h[1] + (p[1] - h[1]) * k, h[2] + (p[2] - h[2]) * k]))
 
 
-def verlauf_enden(linien, B=3.0):
+def verlauf_enden(linien, B=3.0, rein_bis=SECHSTEL, ende_min=FRUEHESTES_ENDE, ende_max=VIERTEL):
     """Eigener Endpunkt je Linie. Nachbarlinien bekommen deutlich verschiedene Enden: Linien nach
     ihrer Lage im Verlaufsbereich sortieren, dann Werte aus der Goldener-Schnitt-Folge."""
     lage = []
     for nr, l in enumerate(linien):
         P = np.array(l['p'])
         x = P[:, 0] - B
-        m = (x > SECHSTEL) & (x < VIERTEL)
+        m = (x > rein_bis) & (x < ende_max)
         lage.append((float(np.mean(P[m, 1] - 0.35 * x[m])) if m.any() else 1e9, nr))
     enden = {}
     for rang, (_, nr) in enumerate(sorted(lage)):
         r = (0.381966 * rang + 0.27) % 1.0
-        enden[nr] = FRUEHESTES_ENDE + (VIERTEL - FRUEHESTES_ENDE) * r
+        enden[nr] = ende_min + (ende_max - ende_min) * r
     return enden
 
 
-def _verlauf_linie(nr, ende, hg, x0, n=17):
+def _verlauf_linie(nr, ende, hg, x0, n=17, rein_bis=SECHSTEL, praefix='v'):
     stops = []
     for k in range(n):
         u = k / (n - 1)
         a = 0.6 * u + 0.4 * u * u * (3 - 2 * u)          # sanfter Anfang und sanftes Ende
         stops.append(f'<stop offset="{u:.4f}" stop-color="{farbe_zu_hg(a, hg)}"/>')
-    return (f'<linearGradient id="v{nr}" gradientUnits="userSpaceOnUse" x1="{x0 + SECHSTEL:.2f}" y1="0" '
+    return (f'<linearGradient id="{praefix}{nr}" gradientUnits="userSpaceOnUse" x1="{x0 + rein_bis:.2f}" y1="0" '
             f'x2="{x0 + ende:.2f}" y2="0">{"".join(stops)}</linearGradient>')
 
 
-def topo_svg(breite=297, hoehe=210, beschnitt=3, art='farbe', hg='#F1EDE6', nur_endformat=False, stil='v61'):
+def topo_svg(breite=297, hoehe=210, beschnitt=3, art='farbe', hg='#F1EDE6', nur_endformat=False, stil='v61',
+             spiegel=False, rein_bis=SECHSTEL, ende_min=FRUEHESTES_ENDE, ende_max=VIERTEL, aussparen=(),
+             praefix='v'):
+    """Ab v6.3 zusätzlich (Standardwerte = Titel v6.2, unverändert):
+    spiegel  – Linien an der Senkrechten gespiegelt (Rückseite: das Pflaume liegt dann am Rücken,
+               die Linien laufen über den Falz in die Vorderseite weiter).
+    rein_bis, ende_min, ende_max – Verlauf in mm, gemessen von der Kante, an der das Pflaume liegt.
+    aussparen – Rechtecke (x, y, b, h in mm im Endformat) ohne Lack, z. B. das Kontaktfeld zum
+               Beschreiben. Nur für art='lack'.
+    praefix  – Präfix der Verlaufs-IDs, damit mehrere Muster in einem Dokument eindeutig bleiben."""
     with open(DATEN_V62 if stil == 'v62' else DATEN, encoding='utf-8') as f:
         daten = json.load(f)
     B = 3.0                                   # die Daten haben immer 3 mm Beschnitt
@@ -217,17 +226,22 @@ def topo_svg(breite=297, hoehe=210, beschnitt=3, art='farbe', hg='#F1EDE6', nur_
         pfade.append(_d(_umriss(P, w, l['ring']), dx, dy))
     vb = f'{beschnitt} {beschnitt} {breite} {hoehe}' if nur_endformat else f'0 0 {W} {H}'
     gw, gh = (breite, hoehe) if nur_endformat else (W, H)
+    g_auf = f'<g transform="matrix(-1 0 0 1 {W} 0)">' if spiegel else ''
+    g_zu = '</g>' if spiegel else ''
     if art == 'lack':
+        weg = ''.join(f'<rect x="{x + beschnitt:.2f}" y="{y + beschnitt:.2f}" width="{b:.2f}" height="{h:.2f}" fill="#FFFFFF"/>'
+                      for x, y, b, h in aussparen)
         return (f'<svg class="topo" xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" width="{gw}mm" height="{gh}mm">'
                 f'<rect x="0" y="0" width="{W}" height="{H}" fill="#FFFFFF"/>'
-                f'<path fill="#000000" fill-rule="nonzero" d="{"".join(pfade)}"/></svg>')
+                f'{g_auf}<path fill="#000000" fill-rule="nonzero" d="{"".join(pfade)}"/>{g_zu}{weg}</svg>')
     if stil == 'v62':
-        enden = verlauf_enden(daten['linien'], B)
+        enden = verlauf_enden(daten['linien'], B, rein_bis, ende_min, ende_max)
         x0 = beschnitt
-        defs = ''.join(_verlauf_linie(nr, enden[nr], hg, x0) for nr in range(len(pfade)))
-        wege = ''.join(f'<path fill="url(#v{nr})" d="{d}"/>' for nr, d in enumerate(pfade))
+        defs = ''.join(_verlauf_linie(nr, enden[nr], hg, x0, rein_bis=rein_bis, praefix=praefix)
+                       for nr in range(len(pfade)))
+        wege = ''.join(f'<path fill="url(#{praefix}{nr})" d="{d}"/>' for nr, d in enumerate(pfade))
         return (f'<svg class="topo" xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" width="{gw}mm" height="{gh}mm">'
-                f'<defs>{defs}</defs><rect x="0" y="0" width="{W}" height="{H}" fill="{hg}"/>{wege}</svg>')
+                f'<defs>{defs}</defs><rect x="0" y="0" width="{W}" height="{H}" fill="{hg}"/>{g_auf}{wege}{g_zu}</svg>')
     stops = []
     for k in range(49):
         x_end = MITTE * k / 48
@@ -238,6 +252,65 @@ def topo_svg(breite=297, hoehe=210, beschnitt=3, art='farbe', hg='#F1EDE6', nur_
     return (f'<svg class="topo" xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" width="{gw}mm" height="{gh}mm">'
             f'<defs>{grad}</defs><rect x="0" y="0" width="{W}" height="{H}" fill="{hg}"/>'
             f'<path fill="url(#pflaume)" fill-rule="nonzero" d="{"".join(pfade)}"/></svg>')
+
+
+# ---------- v6.3: Ausschnitt für Karte und Aufsteller ----------
+def _hex_rgb(h):
+    return np.array([int(h[i:i + 2], 16) for i in (1, 3, 5)], float)
+
+
+def _mix_srgb(c1, c2, t):
+    """Wie ein SVG-Verlauf mischt (sRGB, linear zwischen zwei Stopps)."""
+    return '#%02X%02X%02X' % tuple(int(round(v)) for v in _hex_rgb(c1) + (_hex_rgb(c2) - _hex_rgb(c1)) * t)
+
+
+def _mix_oklab(c1, c2, a):
+    if a <= 0:
+        return c1.upper()
+    if a >= 1:
+        return c2.upper()
+    return _hex(_oklab(c1) + (_oklab(c2) - _oklab(c1)) * a)
+
+
+def topo_fenster(fenster, breite, hoehe, bg_links, bg_rechts, linie, voll_ab, ende_min, ende_max,
+                 strich=0.2, praefix='f'):
+    """Ausschnitt der Titel-Linien (fenster = x, y, b, h in mm der Datenfläche 303 × 216) auf
+    breite × hoehe mm verkleinert, für Mitgliedskarte und Aufsteller.
+    Grund: waagrechter Verlauf bg_links → bg_rechts (alles deckend, keine Transparenz).
+    Linien ab voll_ab (mm ab linker Kante) ganz in der Farbe 'linie'; nach links verblasst jede Linie
+    bis zu ihrem eigenen Punkt zwischen ende_min und ende_max genau in den Grund – wie auf dem Titel,
+    nur gespiegelt, damit links Platz für die Schrift bleibt."""
+    with open(DATEN_V62, encoding='utf-8') as f:
+        daten = json.load(f)
+    fx, fy, fb, fh = fenster
+    s = breite / fb
+    linien = []
+    for l in daten['linien']:
+        P = (np.array(l['p']) - [fx, fy]) * s
+        innen = (P[:, 0] > -2) & (P[:, 0] < breite + 2) & (P[:, 1] > -2) & (P[:, 1] < hoehe + 2)
+        if innen.sum() > 3:
+            linien.append((float(np.mean(P[innen, 1])), P))
+    linien.sort(key=lambda e: e[0])
+    defs, wege = [], []
+    for rang, (_, P) in enumerate(linien):
+        ende = ende_min + (ende_max - ende_min) * ((0.381966 * rang + 0.27) % 1.0)
+        xs = sorted(set([0.0, breite, ende, voll_ab] + list(np.linspace(ende, voll_ab, 15))))
+        stops = []
+        for x in xs:
+            grund = _mix_srgb(bg_links, bg_rechts, x / breite)
+            u = np.clip((x - ende) / (voll_ab - ende), 0, 1)
+            a = 0.6 * u + 0.4 * u * u * (3 - 2 * u)
+            stops.append(f'<stop offset="{x / breite:.4f}" stop-color="{_mix_oklab(grund, linie, a)}"/>')
+        defs.append(f'<linearGradient id="{praefix}{rang}" gradientUnits="userSpaceOnUse" x1="0" y1="0" '
+                    f'x2="{breite}" y2="0">{"".join(stops)}</linearGradient>')
+        pts = ' '.join(f'{x:.3f} {y:.3f}' for x, y in P[::2])
+        wege.append(f'<path fill="none" stroke="url(#{praefix}{rang})" stroke-width="{strich}" '
+                    f'stroke-linecap="round" stroke-linejoin="round" d="M{pts}"/>')
+    bg = (f'<linearGradient id="{praefix}g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{breite}" y2="0">'
+          f'<stop offset="0" stop-color="{bg_links}"/><stop offset="1" stop-color="{bg_rechts}"/></linearGradient>')
+    return (f'<svg class="kmuster" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {breite} {hoehe}" '
+            f'width="{breite}mm" height="{hoehe}mm" aria-hidden="true"><defs>{bg}{"".join(defs)}</defs>'
+            f'<rect x="0" y="0" width="{breite}" height="{hoehe}" fill="url(#{praefix}g)"/>{"".join(wege)}</svg>')
 
 
 if __name__ == '__main__':

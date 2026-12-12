@@ -286,3 +286,32 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   zu übernehmen: Linien, die im Schatten verschwinden, sinnvoll bis zum Rand weiterführen.
 - Umgesetzt: `lunora/broschueren/design/Lunora_Broschuere_01_Friseur_v6.2_Titel.pdf`, `…_Druck.pdf`,
   `…_Lackform.pdf`, `…_Vorschau.png`, `…_Detail.png`
+
+## 2026-12-12 · Ganze Broschüre im neuen Design, Grund Richtung Taupe
+- Gesagt: „Titelblatt sieht gut aus, mache die komplette Broschüre in diesem Design.“ Und: „Mach
+  den Hintergrund auf allen Seiten minimalst mehr in Richtung Farbton Taupe, damit es nicht wie
+  weiß #FFFFFF aussieht. Aber nur minimal.“
+- Regel: Titel v6.2 ist Referenz (Was gut ankam). Pflaume ersetzt Gold überall, Rosé fällt weg.
+  Helle Seiten nie wie Weiß, alle minimal Richtung Taupe (Titel #EEE8E2). Rückseite, Karte und
+  Aufsteller bekommen die Höhenlinien.
+- Umgesetzt: `lunora/broschueren/design/Nubo_Broschuere_01_Friseur_v6.3.pdf`, `…_Druck.pdf`,
+  `…_Lackform.pdf`
+
+## 2026-12-12 · Name wieder Nubo
+- Gesagt: „Der Name ist jetzt übrigens Nubo. Ändere das wieder. Der QR-Code soll an die Domain
+  nubobalance.com leiten.“
+- Regel: Neue Ergebnisse heißen Nubo (Versalien NUBO auf Titel, Karte, Aufsteller). Domain und
+  QR-Ziel nubobalance.com. Alte Dateien bleiben unverändert.
+- Umgesetzt: Friseur v6.3 (`img/qr_nubobalance.svg`), Skill-Beschreibung, `marke.md`
+
+## 2026-12-12 · QR mit Namen, kein Kontaktformular, mehr Psychologie
+- Gesagt: „Baue in der Mitte des QR-Codes noch den Schriftzug Nubo ein. Entferne das
+  Kontaktformular auf der letzten Seite rechts unten … ändere Formulierungen und kleine Details,
+  um noch mehr Marketingpsychologie anzuwenden.“
+- Regel: QR-Codes tragen NUBO in der Mitte (Fehlerkorrektur H, immer per Decoder prüfen). Kein
+  Formular zum Ausfüllen in Broschüren. Jede Zeile trägt einen leisen Hebel (siehe `kritik.md`
+  Abschnitt 2, „Marketingpsychologie in jeder Zeile“). Dabei zwei alte Regelverstöße behoben:
+  „kein Nachlass“ (jetzt „ob Extra oder Nachlass, legst du fest“) und das Besuchsversprechen
+  („Wir kommen zu dir ins Studio“ → „In einem kurzen Gespräch …“). „Plätze sind begrenzt“ wurde zu
+  ehrlicher Knappheit über Zeit („nur bis zum Start“).
+- Umgesetzt: Friseur v6.3
