@@ -199,6 +199,9 @@ Lernprotokoll vermerken.
 9. Akzentfarbe (12.12.): Für die Broschüre ist Pflaume #4C2C33 gewählt (Vorschlag 03). Ob die
    Website dieselbe Farbe bekommt, ist noch zu bestätigen. Vorschau aller 10 Brauntöne:
    `lunora/website/Lunora_Akzentfarben_Espresso_v2.png`.
+   Neu (13.12.): Der Gründer will einen anderen Pflaumeton prüfen, noch nicht einbauen. Tafel mit 20
+   Tönen neben Sand #EAE1D8: `lunora/broschueren/design/farben/Nubo_Pflaume_20_Toene_v1.png` (.html).
+   Heute im Einsatz: Seite 6 #3D2329, Karte #331C21 → #4C2C33, Linien #7C5F63.
 10. Provisionssystem (12.12.). Vorgeschlagen ist der Lunora-Kreislauf. Vor dem Start brauchen
     der Netzwerk-Teil (UWG, § 168a StGB) und das Auszahlen der Punkte (ZaDiG, FMA) eine
     rechtliche Prüfung.
