@@ -204,6 +204,7 @@ Lernprotokoll vermerken.
    Heute im Einsatz: Seite 6 #3D2329, Karte #331C21 → #4C2C33, Linien #7C5F63.
    Dazu als mögliche Zweitfarbe (13.12., noch nicht eingebaut): 20 Pistazientöne mit Pflaume und Beige,
    `lunora/broschueren/design/farben/Nubo_Pistazie_20_Toene_v1.png` (.html).
+   Ebenso 20 Olivetöne mit Pflaume und Beige: `lunora/broschueren/design/farben/Nubo_Olive_20_Toene_v1.png`.
 10. Provisionssystem (12.12.). Vorgeschlagen ist der Lunora-Kreislauf. Vor dem Start brauchen
     der Netzwerk-Teil (UWG, § 168a StGB) und das Auszahlen der Punkte (ZaDiG, FMA) eine
     rechtliche Prüfung.
