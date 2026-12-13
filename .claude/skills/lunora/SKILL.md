@@ -90,10 +90,9 @@ Diese Fehler haben schon mehrere Korrekturrunden gekostet. Prüfe sie vor jeder 
 - **Strategie und Texte:** Begründe Vorschläge mit Marketingpsychologie (Cialdini, Hormozi,
   Sutherland, Sinek, Godin, Ogilvy). Der Gründer will Texte, bei denen „das Studio nicht einmal
   darüber nachdenkt, Nein zu sagen“, aber ohne plumpen Druck.
-- **Texte prüfen (seit 13.12.):** Ist das Plugin Marketing Psychology Kit aktiv, läuft über jeden
-  Broschüren- oder Werbetext zusätzlich `marketing-psychology:persuasion-audit`. Jeder Hebel bleibt nur,
-  wenn die Tatsache dahinter stimmt. Die Prüfung kommt als Datei neben die Version
-  (z. B. `…_v6.8_Textaudit.md`), im Chat nur die Änderungen kurz.
+- **Texte prüfen (13.12.):** Das Plugin Marketing Psychology Kit (`marketing-psychology:persuasion-audit`)
+  nur auf ausdrücklichen Wunsch einsetzen und das Ergebnis als Vorschlag zeigen, nicht ungefragt
+  einbauen. Die Umformulierung in Friseur v6.8 hat der Gründer verworfen.
 - **Abgabe-Check:** Geh vor jeder Abgabe die Checkliste am Ende von `kritik.md` durch.
 
 ## Mitlernen: so wächst der Skill mit der Marke

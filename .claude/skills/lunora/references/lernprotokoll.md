@@ -368,3 +368,12 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   `Nubo_Broschuere_01_Friseur_v6.8_Textaudit.md`). Inhalt, Bilder, Layout, Linien und Lackform wie v6.7.
 - Offen aus der Prüfung: echte E-Mail und Instagram auf der Rückseite, Magazin und Startkampagne
   bestätigen, neue Stufennamen, Kartenbeispiel „Farbe & Glossing +70“ an echte Preise anpassen.
+
+## 2026-12-13 · Zurück zu den Texten von v6.7, mehr Farbfilter
+- Gesagt: „wir verwenden wieder die ursprüngliche Variante bevor du den marketing skill verwendet hast
+  ich hätte gerne noch mehr farbfilter über den hintergrund bildern auf seite 2,4 und 6“
+- Regel: Die Umformulierung aus v6.8 ist verworfen, die Texte von v6.7 gelten. Freigegebene Texte nicht
+  ungefragt glätten; das Marketing Psychology Kit nur auf Wunsch und als Vorschlag. Bildfilter dichter:
+  am linken Rand etwa 70 % Deckung (ersetzt 50–60 %).
+- Umgesetzt: Friseur v6.9 (`build_friseur_quer_v69.py`, `filterbilder_v69.py`: a0 0,70 / 0,70 / 0,74).
+  Geprüft: Text und Layout identisch mit v6.7, Lackform identisch, Falz 6/7 nahtlos, QR liest sich.

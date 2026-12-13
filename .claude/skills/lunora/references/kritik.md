@@ -80,13 +80,10 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Empfang); ein Geschenk (der Aufsteller kommt von uns); ehrliche Knappheit über Zeit statt Zahl
   („Gründungsstatus nur bis zum Start“ statt „Plätze begrenzt“); Autonomie („ob Extra oder Nachlass,
   legst du fest“). Satzanfänge und Kernsätze nicht auf zwei Seiten wiederholen.
-- **Feinschliff der Formulierungen (13.12., Prüfung mit Lunora-Skill und Marketing Psychology Kit):**
-  Jeder Hebel nur, wenn die Tatsache dahinter heute stimmt (vor dem Start keine „unsere Mitglieder suchen“,
-  sondern „die Menschen, für die Nubo gemacht ist“). Der Leitsatz steht nie zweimal auf einer Doppelseite.
-  Kein Wort zweimal auf derselben Seite („wie bisher“, „zum Start“, „Lust“, „ausgewählt“). Kein
-  Listenpunkt, der die Überschrift wiederholt („deine Zusage“ unter „Was du zusagst“). Einfache Wörter
-  statt Fachbegriffen („Übersicht“ statt „Dashboard“). Aktiv statt Amtsdeutsch („Wir nehmen nur Studios
-  auf“). Der erste Schritt klingt leicht und ohne Risiko („Kurz und unverbindlich“).
+- **Freigegebene Texte bleiben (13.12., ersetzt „Feinschliff der Formulierungen“):** Die Texte der
+  Friseur-Broschüre v6.7 sind der Stand. Die Umformulierung mit dem Marketing Psychology Kit (v6.8) hat der
+  Gründer verworfen („wir verwenden wieder die ursprüngliche Variante“). Freigegebene Formulierungen nicht
+  ungefragt glätten; Text-Prüfungen nur auf ausdrücklichen Wunsch und dann als Vorschlag, nicht eingebaut.
 - **Bonus oder Rabatt:** Das Studio entscheidet frei. Nie schreiben, dass es keinen Rabatt geben
   darf. Erwähne kurz, warum ein Bonus aus unserer Sicht besser ist: Der Wert der Leistung bleibt,
   Kundinnen warten nicht auf die nächste Aktion, und das Vertrauen leidet nicht. Beides lässt sich
@@ -227,12 +224,12 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Linien Ton in Ton.
 - **Muster auf der Rückseite (12.12.):** darf weit in die Seite reichen (v6.4: reines Pflaume bis
   28 mm, sichtbar bis etwa 70 mm vom Rücken), aber nie in den Text hinein.
-- **Bild mit Farbverlauf (12.12., schärft Regel vom 11.12.):** Über dem ganzen Bild liegt ein
-  spürbarer, aber leichter Filter in der Farbe der Seite (schon am linken Rand etwa 50–60 %
-  Deckung). Die Seite wirkt dadurch in ihrer Farbe gehalten, der Salon ist nur im Hintergrund
-  zu ahnen. Der Verlauf zieht sich lang und weich bis ins rechte Drittel (deckend ab 198 mm) und
+- **Bild mit Farbverlauf (13.12., schärft Regel vom 12.12.):** Über dem ganzen Bild liegt ein
+  deutlicher Filter in der Farbe der Seite, schon am linken Rand etwa 70 % Deckung (v6.9: 0,70 auf
+  hellen Seiten, 0,74 auf dunklen; 50–60 % waren dem Gründer zu wenig). Die Seite wirkt dadurch in
+  ihrer Farbe gehalten, der Salon ist nur im Hintergrund zu ahnen. Der Verlauf zieht sich lang und weich bis ins rechte Drittel (deckend ab 198 mm) und
   wechselt nie abrupt in der Mitte. Ablenkendes im Bild (Pflanze, Fenster) wegzoomen statt
-  stehen lassen. Gilt für Seite 2, 4 und 6 (umgesetzt in Friseur v6.4).
+  stehen lassen. Gilt für Seite 2, 4 und 6 (umgesetzt in Friseur v6.4, dichter in v6.9).
 - **Nie Pink.** Keine pinken Streifen und keine fremde Farbe im Verlauf (11.12.).
 - **Seiten in verschiedenen, dezenten Farben,** damit das Blättern spannend bleibt. Keine
   knalligen Farben (11.12.).
