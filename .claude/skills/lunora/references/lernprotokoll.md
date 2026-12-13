@@ -358,3 +358,13 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   oben zwischen den Spalten herein, unter den Listen im Bogen nach rechts aus der Seite. Geprüft:
   9,7 mm Abstand zur Schrift, keine Linienenden im Format, Linien 2,1 mm auseinander, Bogenradius
   14,3 mm. Nur die Linien auf Seite 7 geändert, Layout und Lackform identisch mit v6.6.
+
+## 2026-12-13 · Formulierungen mit Lunora-Skill und Marketing Psychology Kit
+- Gesagt: „Wende diesen Skill auf der aktuellen Broschüre an, ohne den Inhalt zu verändern, nur
+  Formulierungen des Textes.“ und „Installiere Marketing Psychology Kit und verwende auch diesen.“
+- Entscheidung: Texte werden künftig zusätzlich mit dem Persuasion-Audit des Kits geprüft (SKILL.md,
+  Arbeitsweise). Regel „Feinschliff der Formulierungen“ in `kritik.md` Abschnitt 2.
+- Umgesetzt: Friseur v6.8 (`build_friseur_quer_v68.py`, 23 Formulierungen, Liste und Begründung in
+  `Nubo_Broschuere_01_Friseur_v6.8_Textaudit.md`). Inhalt, Bilder, Layout, Linien und Lackform wie v6.7.
+- Offen aus der Prüfung: echte E-Mail und Instagram auf der Rückseite, Magazin und Startkampagne
+  bestätigen, neue Stufennamen, Kartenbeispiel „Farbe & Glossing +70“ an echte Preise anpassen.

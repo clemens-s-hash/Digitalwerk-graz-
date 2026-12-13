@@ -80,6 +80,13 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Empfang); ein Geschenk (der Aufsteller kommt von uns); ehrliche Knappheit über Zeit statt Zahl
   („Gründungsstatus nur bis zum Start“ statt „Plätze begrenzt“); Autonomie („ob Extra oder Nachlass,
   legst du fest“). Satzanfänge und Kernsätze nicht auf zwei Seiten wiederholen.
+- **Feinschliff der Formulierungen (13.12., Prüfung mit Lunora-Skill und Marketing Psychology Kit):**
+  Jeder Hebel nur, wenn die Tatsache dahinter heute stimmt (vor dem Start keine „unsere Mitglieder suchen“,
+  sondern „die Menschen, für die Nubo gemacht ist“). Der Leitsatz steht nie zweimal auf einer Doppelseite.
+  Kein Wort zweimal auf derselben Seite („wie bisher“, „zum Start“, „Lust“, „ausgewählt“). Kein
+  Listenpunkt, der die Überschrift wiederholt („deine Zusage“ unter „Was du zusagst“). Einfache Wörter
+  statt Fachbegriffen („Übersicht“ statt „Dashboard“). Aktiv statt Amtsdeutsch („Wir nehmen nur Studios
+  auf“). Der erste Schritt klingt leicht und ohne Risiko („Kurz und unverbindlich“).
 - **Bonus oder Rabatt:** Das Studio entscheidet frei. Nie schreiben, dass es keinen Rabatt geben
   darf. Erwähne kurz, warum ein Bonus aus unserer Sicht besser ist: Der Wert der Leistung bleibt,
   Kundinnen warten nicht auf die nächste Aktion, und das Vertrauen leidet nicht. Beides lässt sich

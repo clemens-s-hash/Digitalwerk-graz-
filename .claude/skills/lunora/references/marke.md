@@ -152,7 +152,8 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   am Text ausgeblendet, verworfen). v6.6: `build_friseur_quer_v66.py`, viele Linien um die
   Textblöcke (`muster_umfliessen.linien_umfliessen`, verworfen: rahmte den Text ein). Aktuell
   v6.7: `build_friseur_quer_v67.py`, ein Bündel aus 4 Linien (`muster_umfliessen.linien_buendel`,
-  Mittellinie `P7_MITTE`), `Nubo_Broschuere_01_Friseur_v6.7*.pdf`.
+  Mittellinie `P7_MITTE`). Aktuell v6.8: `build_friseur_quer_v68.py`, nur Formulierungen geschliffen
+  (Prüfung in `Nubo_Broschuere_01_Friseur_v6.8_Textaudit.md`), `Nubo_Broschuere_01_Friseur_v6.8*.pdf`.
   Ältere Versionen bleiben zum Vergleich liegen.
 
 **App und Website (Design-Plan des Partners, Stand 06.12.):**
