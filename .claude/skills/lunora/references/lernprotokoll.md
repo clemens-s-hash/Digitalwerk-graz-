@@ -377,3 +377,12 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   am linken Rand etwa 70 % Deckung (ersetzt 50–60 %).
 - Umgesetzt: Friseur v6.9 (`build_friseur_quer_v69.py`, `filterbilder_v69.py`: a0 0,70 / 0,70 / 0,74).
   Geprüft: Text und Layout identisch mit v6.7, Lackform identisch, Falz 6/7 nahtlos, QR liest sich.
+
+## 2026-12-13 · Noch mehr Farbfilter auf Seite 2, 4, 6
+- Gesagt: „noch mehr farbfilter über den hintergrundbildern seite 2,4,6“
+- Regel: Zum zweiten Mal an einem Tag zu wenig Filter. Bildseiten am linken Rand etwa 82–86 % Deckung
+  (ersetzt 70 %). Im Zweifel dichter: Der Salon ist nur Stimmung, die Seitenfarbe trägt.
+- Umgesetzt: Friseur v7.0 (`build_friseur_quer_v70.py`, `filterbilder_v70.py`: a0 0,82 / 0,82 / 0,86 statt
+  0,70 / 0,70 / 0,74; vom Foto bleibt links etwa 40 % weniger sichtbar). Geprüft: HTML bis auf den Bildpfad
+  identisch mit v6.9, PDF-Text identisch, Lackform identisch, keine Transparenz (SMask 0), 8 Seiten,
+  Formate 297 × 210 und 303 × 216 mm, QR liest sich (nubobalance.com).

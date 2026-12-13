@@ -224,12 +224,13 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Linien Ton in Ton.
 - **Muster auf der Rückseite (12.12.):** darf weit in die Seite reichen (v6.4: reines Pflaume bis
   28 mm, sichtbar bis etwa 70 mm vom Rücken), aber nie in den Text hinein.
-- **Bild mit Farbverlauf (13.12., schärft Regel vom 12.12.):** Über dem ganzen Bild liegt ein
-  deutlicher Filter in der Farbe der Seite, schon am linken Rand etwa 70 % Deckung (v6.9: 0,70 auf
-  hellen Seiten, 0,74 auf dunklen; 50–60 % waren dem Gründer zu wenig). Die Seite wirkt dadurch in
-  ihrer Farbe gehalten, der Salon ist nur im Hintergrund zu ahnen. Der Verlauf zieht sich lang und weich bis ins rechte Drittel (deckend ab 198 mm) und
+- **Bild mit Farbverlauf (13.12., schärft Regel vom 12.12. zweimal):** Über dem ganzen Bild liegt ein
+  dichter Filter in der Farbe der Seite, schon am linken Rand etwa 82–86 % Deckung (v7.0: 0,82 auf
+  hellen Seiten, 0,86 auf dunklen; 50–60 % und danach 70 % waren dem Gründer zu wenig). Die Seite
+  wirkt in ihrer Farbe gehalten, der Salon ist nur noch als Stimmung zu ahnen. Im Zweifel dichter,
+  nicht lichter. Der Verlauf zieht sich lang und weich bis ins rechte Drittel (deckend ab 198 mm) und
   wechselt nie abrupt in der Mitte. Ablenkendes im Bild (Pflanze, Fenster) wegzoomen statt
-  stehen lassen. Gilt für Seite 2, 4 und 6 (umgesetzt in Friseur v6.4, dichter in v6.9).
+  stehen lassen. Gilt für Seite 2, 4 und 6 (umgesetzt in Friseur v6.4, dichter in v6.9, noch dichter in v7.0).
 - **Nie Pink.** Keine pinken Streifen und keine fremde Farbe im Verlauf (11.12.).
 - **Seiten in verschiedenen, dezenten Farben,** damit das Blättern spannend bleibt. Keine
   knalligen Farben (11.12.).
