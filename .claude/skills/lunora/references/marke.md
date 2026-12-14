@@ -184,7 +184,12 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   den v11.2 mit `format_v113.py` (+ `ebenen_v113.py`): Inhalt auf 86 % (Fließtext 8,6 pt), Spalten je
   Seite enger, Ränder 12,5 mm, Hintergrund auf 86,5 % und seitlich beschnitten, Stempelkarten,
   Kreisdiagramm, Mitgliedskarte, Bereiche und Aufsteller kleiner, Seite 9 rechts schmaler umbrochen.
-  Medien 226 × 186 mm, 3 mm Beschnitt. Lacklinien jetzt ab ca. 0,30 mm (Druckerei fragen). Beschreibung der v10.5: KI-Bilder nur
+  Medien 226 × 186 mm, 3 mm Beschnitt. Lacklinien jetzt ab ca. 0,30 mm (Druckerei fragen). **Aktuell
+  v11.4 (14.12., an Medienfabrik Graz, Auftrag 23.118/2026, je Variante 65 Stück):**
+  `Nubo_Broschuere_{…}_v11.4_220x180_Druck_4c_FOGRA52.pdf` (CMYK, PSO Uncoated v3 FOGRA52, ungestrichenes
+  Papier) und `Nubo_Broschueren_v11.4_220x180_Titel_Blindpraegung.pdf` (Vollton „Blindpraegung“,
+  Ersatzfarbe Magenta, für alle drei gleich) mit `druck_cmyk_v114.py`. Die Druckerei plant Blindprägung
+  statt UV-Lack auf den Titellinien. Beschreibung der v10.5: KI-Bilder nur
   noch auf Seite 4, 6 und 8. Dateien: `Nubo_Broschuere_01_Friseur_v10.5_Druck.pdf`, `…_Lackform.pdf` (12 Seiten, Lack nur Seite 1, identisch
   mit v10.1), `…_Vorschau.png` (Doppelseiten). Aufbau: 1 Titel, 2/3 Warum jetzt + Die Idee,
   4/5 Für Studios + Das Programm, 6/7 Dein Vorteil + Im Alltag, 8/9 Abrechnung + Angebote (Pflaume),

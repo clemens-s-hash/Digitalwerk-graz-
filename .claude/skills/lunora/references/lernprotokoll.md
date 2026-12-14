@@ -558,3 +558,15 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Vorschau, Titel-Lackprüfung). Seite 9 rechts schmaler umbrochen (Chromium, gleiche Schrift).
   Prüfung: TrimBox 220 × 180, Beschnitt 3 mm, /SMask 0, Schriften eingebettet, QR und Link lesbar,
   0 Lack auf Buchstaben, Lack nur Seite 1.
+
+
+## 2026-12-14 · Druckdaten für die Medienfabrik (v11.4)
+- Gesagt: Mail der Druckerei weitergeleitet („Einzelseiten, 4c (CMYK), Beschnittzugabe und 3 mm Überfüller,
+  Blindprägung als Extradatei in Vollton (magenta), Farbprofil uncoated“). Dazu: „ohne irgendwas am
+  design zu verändern“, je Variante 65 Stück, Antwortmail gleich mitschreiben.
+- Regel: Druckdaten immer nach der Vorgabe der Druckerei und mit ihrem Profil, Veredelung als eigene
+  Volltondatei. Das Design bleibt 1:1, Farbgrenzen des Papiers vorher ansagen.
+- Umgesetzt: `druck_cmyk_v114.py` (LittleCMS, weil Ghostscript das Profil nicht übernahm). Prüfung: kein
+  RGB, Rahmen und Wortlaut wie v11.3, Schriften eingebettet, Farbauftrag max. 283 %, QR und Link lesbar,
+  Prägung deckungsgleich mit der Lackform. Pflaume (L* 20) wird auf ungestrichenem Papier heller (tiefstes
+  Schwarz L* 29).

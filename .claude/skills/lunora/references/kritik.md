@@ -244,6 +244,11 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   und alle Innenseiten ohne Lack. Auf dem Titel bekommen alle Höhenlinien Lack, auch die in
   Hintergrundfarbe gedruckten. Immer eine deckungsgleiche Lackform mitliefern (nur Linien, keine Schrift,
   keine Striche, keine ungenutzten Schriften in der Datei).
+  - **Druckdaten nach Vorgabe der Druckerei (14.12., v11.4):** Einzelseiten, 4c CMYK mit dem Profil der
+    Druckerei (relativ farbmetrisch, Tiefenkompensierung), 3 mm Überfüller. Veredelung (Prägung, Lack)
+    immer als eigene Datei in einer Volltonfarbe (Medienfabrik: Magenta), deckungsgleich mit Seite 1.
+    Am Design ändert sich dabei nichts. Dunkle Flächen (Pflaume) wirken auf ungestrichenem Papier heller,
+    darauf vorher hinweisen.
   - **Neues Endformat = neu anordnen, nicht verzerren (14.12., v11.3):** Bei anderem Seitenverhältnis
     alles gleichmäßig verkleinern, bis die Höhe passt, Spalten enger setzen, Ränder gleich halten.
     Hintergrund (Fotos, Linien) als Ganzes verkleinern und beschneiden, die Lage der Linien zum Text
@@ -440,7 +445,9 @@ Geh vor jeder Lunora-Abgabe durch:
       Ist die Zahl der `/SMask` in der ganzen Datei 0?
 - [ ] Nischenfassung: Ist im ganzen Text nach Branchenwörtern gesucht (Studio, Besuch, Friseur,
       Pilates, Hair, Termin) und jedes Vorkommen bewusst behalten oder angepasst?
-- [ ] Druckdaten: TrimBox im aktuellen Endformat (seit v11.3: 220 × 180 mm), BleedBox = MediaBox? Keine Platzhalter mehr (E-MAIL, @KANAL,
+- [ ] Druckdaten: TrimBox im aktuellen Endformat (seit v11.3: 220 × 180 mm), BleedBox = MediaBox?
+      Für die Druckerei (seit v11.4): 4c CMYK mit ihrem Profil (Medienfabrik: PSO Uncoated v3 FOGRA52),
+      kein RGB mehr, Profil als OutputIntent, Wortlaut und Rahmen unverändert, Veredelung als Extradatei? Keine Platzhalter mehr (E-MAIL, @KANAL,
       [ ])? Lackform nur Seite 1, nur 100 % K, kein Lack auf Buchstaben, alle Titellinien bis zum Rand
       (auch die in Hintergrundfarbe)? Druckerei an Proof erinnert (RGB-Datei, feine Linien)?
 - [ ] Wurde an die KI-Kennzeichnung erinnert, wenn KI-Bilder dabei sind? (In der Broschüre selbst
