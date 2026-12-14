@@ -158,6 +158,15 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   `build_friseur_quer_v70.py`, wie v6.9 mit noch dichterem Filter (`filterbilder_v70.py`, a0 0,82 /
   0,82 / 0,86, Bilder in `img_raum/filter_v70/`), `Nubo_Broschuere_01_Friseur_v7.0*.pdf`.
   Ältere Versionen bleiben zum Vergleich liegen.
+- **Ab 14.12. gilt die 12-seitige Fassung v10.** v10.0 kam als fertige Druck-PDF vom Gründer, ohne
+  Quellskript (neues Logo „nubo“ in Kleinbuchstaben, Text „nubobalance“). Ablage:
+  `lunora/broschueren/design/Nubo_Broschuere_01_Friseur_v10.0_Druck.pdf`. Aktuell v10.1, bearbeitet
+  direkt in der PDF mit `bearbeite_friseur_v101.py` (+ `render_overlay.js`):
+  `Nubo_Broschuere_01_Friseur_v10.1_Druck.pdf`, `…_Lackform.pdf` (12 Seiten, Lack nur Seite 1),
+  `…_Vorschau.png` (Doppelseiten), `…_Lackpruefung.png`. Aufbau: 1 Titel, 2/3 Warum jetzt + Die Idee,
+  4/5 Für Studios + Das Programm, 6/7 Dein Vorteil + Im Alltag, 8/9 Abrechnung + Angebote (Pflaume),
+  10/11 Gründungspartner + So geht es weiter, 12 Rückseite. Für weitere Änderungen ein Quell-HTML von v10
+  besorgen oder weiter in der PDF arbeiten.
 
 **App und Website (Design-Plan des Partners, Stand 06.12.):**
 
@@ -209,7 +218,9 @@ Lernprotokoll vermerken.
     der Netzwerk-Teil (UWG, § 168a StGB) und das Auszahlen der Punkte (ZaDiG, FMA) eine
     rechtliche Prüfung.
 11. Lack über Schrift (14.12.): In der Lackform (bis v7.0) laufen die Glanzlinien auf Seite 1 durch NUBO
-    und „Deine persönliche Einladung“, auf Seite 8 durch alle Textblöcke. In der Farbe liegt die Schrift
+    und „Deine persönliche Einladung“, auf Seite 8 durch alle Textblöcke. Entschieden: Lack nur auf
+    dem Titel (v10.1). Noch offen: Auf dem Titel von v10.1 läuft der Lack durch das Logo „nubo“ und die
+    Einladungszeile; aussparen oder so lassen? In der Farbe liegt die Schrift
     über den Linien, im Lack nicht. Vorschlag: Lack hinter der Schrift knapp aussparen, damit die Linie
     hinter den Buchstaben weiterzulaufen scheint (nicht kappen, Regel vom 12.12.). Prüfbild:
     `lunora/broschueren/design/Nubo_Broschuere_01_Friseur_v7.0_Lackpruefung.png`.

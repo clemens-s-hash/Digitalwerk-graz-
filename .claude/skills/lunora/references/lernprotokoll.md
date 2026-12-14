@@ -386,3 +386,21 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   0,70 / 0,70 / 0,74; vom Foto bleibt links etwa 40 % weniger sichtbar). Geprüft: HTML bis auf den Bildpfad
   identisch mit v6.9, PDF-Text identisch, Lackform identisch, keine Transparenz (SMask 0), 8 Seiten,
   Formate 297 × 210 und 303 × 216 mm, QR liest sich (nubobalance.com).
+
+## 2026-12-14 · v10.1: Lack nur auf dem Titel, eine Pflaume-Doppelseite, Angebote für neu und vertraut
+- Gesagt: „Die Lackform soll nur auf der ersten Seite der Titelseite angewendet werden. Die dritte Seite in
+  der Farbe Pflaume, die Seite 10 … soll ebenfalls im beigen Design gehalten sein. Es soll nur eine
+  Doppelseite komplett in der Farbe Pflaume … sein. Füge auf der Seite (09) noch einen Punkt ein bei
+  Angebote, in dem erwähnt wird, dass Stammkunden und Erstkunden andere Angebote bekommen … hochwertig,
+  aber kurz.“
+- Regel: Lack nur auf Seite 1 (alle Höhenlinien, auch unsichtbare). Genau eine Doppelseite ganz in Pflaume,
+  alles andere beige (`kritik.md`, Design). Neuer Inhalt: Stammgäste und neue Gäste bekommen
+  unterschiedliche Angebote. In der Broschüre heißt es „Stammgäste“ und „neue Gäste“, nicht „Kunden“.
+- Umgesetzt: Friseur v10.1 aus der hochgeladenen v10.0 (Druck-PDF ohne Quelle), `bearbeite_friseur_v101.py`.
+  Seite 10 umgefärbt nach dem Schema von Seite 7 und 11. Seite 9: aus drei Spalten zwei mal zwei Felder,
+  bündig mit den Angebotskarten, neu „Neu und vertraut — Wer neu kommt, erhält andere Angebote als deine
+  Stammgäste.“ (gesetzt mit Chromium und denselben Jost-Dateien). Lackform mit 12 Seiten, Lack nur Seite 1.
+  Geprüft: Seiten 1–8, 11, 12 pixelgleich mit v10.0, Seite 10 Text unverändert, 12 Seiten, 303 × 216 mm,
+  Lackform ohne Schriften und ohne Grautöne, deckungsgleich mit dem Druck.
+- Offen: Lack läuft auf dem Titel durch das Logo „nubo“ und die Einladungszeile (Prüfbild
+  `…_v10.1_Lackpruefung.png`).
