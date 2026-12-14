@@ -252,8 +252,14 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   - **Druckdaten nach Vorgabe der Druckerei (14.12., v11.4):** Einzelseiten, 4c CMYK mit dem Profil der
     Druckerei (relativ farbmetrisch, Tiefenkompensierung), 3 mm Überfüller. Veredelung (Prägung, Lack)
     immer als eigene Datei in einer Volltonfarbe (Medienfabrik: Magenta), deckungsgleich mit Seite 1.
-    Am Design ändert sich dabei nichts. Dunkle Flächen (Pflaume) wirken auf ungestrichenem Papier heller,
-    darauf vorher hinweisen.
+    Am Design ändert sich dabei nichts.
+  - **Pflaume und Papier (14.12., v11.5, verschärft):** „die pflaume farbtöne wurden verändert und sind nicht
+    mehr wie ursprünglich“. Auf ungestrichenem Papier (FOGRA52) wird das dunkle Pflaume grau-mauve
+    (#3D2329 → am Schirm etwa #5E5252), das tiefste Schwarz ist dort L* 29. Ein Satz als Warnung reicht nicht:
+    vor jeder CMYK-Abgabe ein Vergleichsbild zeigen (Original, ungestrichen, gestrichen) und die Papierwahl
+    entscheiden lassen. Gestrichenes, mattes Papier hält das Pflaume fast wie im Original. „So dunkel wie
+    möglich“ ohne Tiefenkompensierung hilft auf ungestrichenem Papier kaum und schluckt Linien, Schrift und
+    das Foto auf Seite 8.
   - **Neues Endformat = neu anordnen, nicht verzerren (14.12., v11.3):** Bei anderem Seitenverhältnis
     alles gleichmäßig verkleinern, bis die Höhe passt, Spalten enger setzen, Ränder gleich halten.
     Hintergrund (Fotos, Linien) als Ganzes verkleinern und beschneiden, die Lage der Linien zum Text

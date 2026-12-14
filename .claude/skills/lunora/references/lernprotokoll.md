@@ -589,3 +589,15 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   mit ZXing und ZBar gelesen (MuPDF 150–600 dpi, Poppler 300 dpi). Unter starker Unschärfe etwas empfindlicher
   als der alte (längere URL → 33 statt 29 Module auf gleicher Fläche); größer geht nur mit kleinerer Ruhezone.
 - Offen: Text und Link auf Seite 11 nennen noch nubobalance.com; laut Notiz vom 12.12. war nubocare.com vergeben.
+
+
+## 2026-12-14 · Pflaume in den 4c-Dateien
+- Gesagt: „die pflaume farbtöne wurden verändert und sind nicht mehr wie ursprünglich“
+- Ursache: Nicht das Design (RGB-Dateien v11.5 unverändert), sondern die Umrechnung auf das Profil der Druckerei
+  für ungestrichenes Papier (PSO Uncoated v3, FOGRA52). Dort wird Pflaume grau-mauve: Karte #331C21 → L* 32 statt
+  L* 14, am Schirm etwa #594F4E. Ohne Tiefenkompensierung nur gut 1–3 L* dunkler, dafür verschwinden feine Linien,
+  Schrift und das Foto auf Seite 8. Gestrichenes Papier (Näherung SWOP) hält das Pflaume fast wie im Original.
+- Regel: `kritik.md` Abschnitt 7 „Pflaume und Papier“: vor jeder CMYK-Abgabe Vergleichsbild zeigen und die
+  Papierwahl entscheiden lassen, statt nur zu warnen.
+- Offen: Entscheidung Papier (gestrichen matt oder ungestrichen); bei gestrichen das Profil der Medienfabrik holen
+  und die 4c-Dateien neu rechnen.
