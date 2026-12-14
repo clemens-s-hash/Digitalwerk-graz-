@@ -221,6 +221,13 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
 - **Nur eine Doppelseite in Pflaume (14.12.):** Ganz in Pflaume steht genau eine Doppelseite (in v10:
   Seite 8 und 9). Alle anderen Seiten im beigen Design wie Seite 11: Grund #EEE8E2, Überschrift #0A0A0A,
   Akzent und Kleinzeilen #4C2C33, Fließtext #4A4846, Linien #4C2C33 mit 30 % Deckung, Fußzeile #6F6D6B.
+- **Liniendesign je Seite (14.12.):** Die markanten Höhenlinien (kräftiges Pflaume mit Verlauf) gibt es
+  nur auf Titel und Rückseite (in v10: Seite 1 und 12). Flächige Hintergrundlinien auf Innenseiten
+  (in v10: Seite 3 und 11) sind zart: **derselbe Verlauf wie auf dem Titel** (gleiche Linien, gleiche Lage),
+  Pflaume #4C2C33, 0,6 pt, 11 % Deckkraft. Bei Änderungen die Zahl der Linien halten, nicht ausdünnen
+  (24 Linien). Schlanke 4-Linien-Bündel auf Textseiten haben auf jeder Seite einen eigenen Verlauf und
+  wiederholen nie den einer anderen Seite (v10.2: Seite 9 von oben im Bogen zur Außenkante rechts,
+  Seite 10 von unten im weiten Bogen zur Außenkante links).
 - **Farben der ganzen Broschüre (12.12.):** Umbau auf den Website-Vorschlag 03 Pflaume (Akzent
   #4C2C33, Schrift #0A0A0A und #4A4846, Beige als Grund). Erst die Titelseite, nach der Freigabe
   die ganze Broschüre (umgesetzt in Friseur v6.3): Pflaume statt Gold für alle Akzente, auf

@@ -404,3 +404,22 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Lackform ohne Schriften und ohne Grautöne, deckungsgleich mit dem Druck.
 - Offen: Lack läuft auf dem Titel durch das Logo „nubo“ und die Einladungszeile (Prüfbild
   `…_v10.1_Lackpruefung.png`).
+
+## 2026-12-14 · v10.2: Markante Linien nur auf Titel und Rückseite, zarte Linien im Titel-Verlauf
+- Gesagt: „Ändere das Liniendesign auf Seite 10 noch ein wenig, so dass es sich unterscheidet von dem auf
+  Seite 9 … nur anderer Verlauf. Das Liniendesign auf Seite 3 … gleich stark und in gleicher Farbe
+  beibehalten, nur den Verlauf … gleich wie auf der Titelseite … Anzahl der Linien trotzdem beibehalten …
+  Seite 11 … dezenter, gleich wie das Design auf Seite 3 … Das markantere Liniendesign soll nur auf
+  Seite 1 und Seite 12 zu sehen sein.“
+- Regel: Markante Höhenlinien nur auf Titel und Rückseite. Flächige Hintergrundlinien auf Innenseiten
+  zart (0,6 pt, Pflaume, 11 %) und im Verlauf des Titels, Linienzahl halten. Jedes 4-Linien-Bündel hat
+  einen eigenen Verlauf (`kritik.md`, Design: „Liniendesign je Seite“).
+- Umgesetzt: Friseur v10.2 (`bearbeite_friseur_v102.py`, Eingang v10.1). Seite 3: die 24 Ringe (Form X33)
+  ersetzt durch 24 Titellinien aus `muster_linien_v62.json` in derselben Lage wie auf dem Titel (weg nur
+  die innersten Ringe der beiden Gruppen rechts, die auf dem Titel in Hintergrundfarbe liegen), gleiche
+  Strichstärke, Farbe und Deckkraft. Seite 11: 34 markante Liniengruppen entfernt, dasselbe zarte Muster
+  wie Seite 3 (dasselbe Form-Objekt). Seite 10: 4 Linien, 0,3 mm, Verlauf hell → dunkler wie bisher, neu
+  von der Unterkante im weiten Bogen zur Außenkante links (Variante 2 von 3).
+  Geprüft: Linien aus der JSON decken sich mit dem v10-Titel; Seiten 1, 2, 4–9, 12 pixelgleich mit v10.1;
+  Text und Wortlage auf allen 12 Seiten unverändert; Seite 10 mindestens 24,6 mm Abstand Linie–Text;
+  Lackform identisch mit v10.1.
