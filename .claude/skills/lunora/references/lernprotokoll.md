@@ -442,3 +442,16 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Link auf https://nubobalance.com gesetzt. Geprüft: Seiten 1, 3–10, 12 pixelgleich mit v10.2, Seite 11
   nur im Bereich der Unterstreichungen anders, Text überall gleich außer den neuen Kartentexten,
   Lackform identisch.
+
+## 2026-12-14 · v10.4: Seite 2 einheitlich, leichte Linien statt Foto
+- Gesagt: „Den Hintergrund, auf dem die Stempelkarten zu sehen sind, ebenfalls ändern, ähnlich wie auf
+  Seite 10.“ Nachgeschoben: „Ganze Seite einheitlich, leichte Linien, die den Text nicht stören.“
+- Regel: `kritik.md`, Design: „Seite mit Stempelkarten“. Die Seite hat keinen Bild-Hintergrund mehr,
+  nur den Grund wie Seite 10 und ein leichtes Linienbündel.
+- Umgesetzt: Friseur v10.4 (`bearbeite_friseur_v104.py`, Eingang v10.3). Foto (X5) und sein Farbfilter
+  (55 %) entfernt; Grund #EEE8E2 über die ganze Seite. 4 Linien wie Seite 10 (0,3 mm, Verlauf
+  (211,201,197) → (173,157,156)), eigener Verlauf: Oberkante zwischen Karten und Textspalte, leichter
+  Schwung nach unten, unter der Karte „Spa“ im weiten Bogen zur Unterkante (erste Fassung lief schnurgerade
+  und wirkte wie ein Trennstrich). Karten, Schatten und Texte unverändert.
+  Geprüft: kleinster Abstand Linie–Text 8,8 mm, Linie–Karte über 9 mm; Seiten 1, 3–12 pixelgleich mit
+  v10.3; Text und Wortlage auf allen Seiten gleich; Lackform identisch. KI-Bilder jetzt nur Seite 4, 6, 8.

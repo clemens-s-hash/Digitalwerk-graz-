@@ -237,6 +237,9 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   hat sein eigenes Stempelsymbol (v10.3: Figur im Ausfallschritt, Serum-Flasche, Hand, Lotus). Kein
   Geld auf der Karte („Belohnung beim 10. Besuch“ statt „10. … gratis“). Kein Barbershop, sondern
   die Bereiche der Broschüre.
+- **Seite mit Stempelkarten (14.12., ersetzt dort das Foto):** ganze Seite einheitlich im Grund wie Seite 10
+  (#EEE8E2), kein Foto und kein Filter dahinter. Dazu leichte Linien wie auf Seite 10 (4 Linien, 0,3 mm,
+  heller Verlauf), die Text und Karten nicht berühren (v10.4: mindestens 8,8 mm Abstand).
 - **Farben der ganzen Broschüre (12.12.):** Umbau auf den Website-Vorschlag 03 Pflaume (Akzent
   #4C2C33, Schrift #0A0A0A und #4A4846, Beige als Grund). Erst die Titelseite, nach der Freigabe
   die ganze Broschüre (umgesetzt in Friseur v6.3): Pflaume statt Gold für alle Akzente, auf
@@ -252,6 +255,7 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   nicht lichter. Der Verlauf zieht sich lang und weich bis ins rechte Drittel (deckend ab 198 mm) und
   wechselt nie abrupt in der Mitte. Ablenkendes im Bild (Pflanze, Fenster) wegzoomen statt
   stehen lassen. Gilt für Seite 2, 4 und 6 (umgesetzt in Friseur v6.4, dichter in v6.9, noch dichter in v7.0).
+  Ab v10.4 ist Seite 2 keine Bildseite mehr (siehe „Seite mit Stempelkarten“).
 - **Nie Pink.** Keine pinken Streifen und keine fremde Farbe im Verlauf (11.12.).
 - **Seiten in verschiedenen, dezenten Farben,** damit das Blättern spannend bleibt. Keine
   knalligen Farben (11.12.).
