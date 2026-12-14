@@ -547,3 +547,14 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   2 Klampfer, 3 Druckhaus Thalerhof (gleiche Website wie Klampfer), 4 Dorrong. Khil und RehaDruck
   veredeln über Partner. Keine Website nennt Mindeststärke oder Passer für Lack auf Folie, darum
   Lackmuster der Titelseite vor der Auflage verlangen. Anfragetext mit allen technischen Fragen im Dokument.
+
+
+## 2026-12-14 · Endformat 220 × 180 mm (v11.3)
+- Gesagt: „ändere die größe der fertigen pdfs auf 220x180mm“, gewählt: „Neu anordnen, 86 %“.
+- Regel: Neues Format heißt neu anordnen, nicht verzerren. Alles auf 86 %, Spalten enger, Ränder
+  12,5 mm, Grafiken notfalls kleiner als der Text, Hintergrund beschnitten, Linienbündel bleiben
+  zwischen den Spalten. Wortlaut vollständig (Wortvergleich mit v11.2 je Seite).
+- Umgesetzt: `format_v113.py` + `ebenen_v113.py`, alle drei Nischen v11.3_220x180 (Druck, Lackform,
+  Vorschau, Titel-Lackprüfung). Seite 9 rechts schmaler umbrochen (Chromium, gleiche Schrift).
+  Prüfung: TrimBox 220 × 180, Beschnitt 3 mm, /SMask 0, Schriften eingebettet, QR und Link lesbar,
+  0 Lack auf Buchstaben, Lack nur Seite 1.

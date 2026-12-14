@@ -179,7 +179,12 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   Alles andere ist pixelgleich mit v11.0. **Aktuell v11.2 (14.12., druckfertig):** alle drei Nischen
   (`Nubo_Broschuere_{Beauty,Sport_Recovery,Hotels_Retreats}_v11.2_…`) mit `druckfertig_v112.py`
   (Eingang Beauty v11.0, die anderen v11.1): Seite 11 ohne E-MAIL und Instagram, TrimBox 297 × 210 mm,
-  Lackform in 100 % K und hinter der Titelschrift ausgespart. Sonst pixelgleich. Beschreibung der v10.5: KI-Bilder nur
+  Lackform in 100 % K und hinter der Titelschrift ausgespart. Sonst pixelgleich. **Aktuell v11.3
+  (14.12., Endformat 220 × 180 mm quer):** `Nubo_Broschuere_{…}_v11.3_220x180_{Druck,Lackform}.pdf` aus
+  den v11.2 mit `format_v113.py` (+ `ebenen_v113.py`): Inhalt auf 86 % (Fließtext 8,6 pt), Spalten je
+  Seite enger, Ränder 12,5 mm, Hintergrund auf 86,5 % und seitlich beschnitten, Stempelkarten,
+  Kreisdiagramm, Mitgliedskarte, Bereiche und Aufsteller kleiner, Seite 9 rechts schmaler umbrochen.
+  Medien 226 × 186 mm, 3 mm Beschnitt. Lacklinien jetzt ab ca. 0,30 mm (Druckerei fragen). Beschreibung der v10.5: KI-Bilder nur
   noch auf Seite 4, 6 und 8. Dateien: `Nubo_Broschuere_01_Friseur_v10.5_Druck.pdf`, `…_Lackform.pdf` (12 Seiten, Lack nur Seite 1, identisch
   mit v10.1), `…_Vorschau.png` (Doppelseiten). Aufbau: 1 Titel, 2/3 Warum jetzt + Die Idee,
   4/5 Für Studios + Das Programm, 6/7 Dein Vorteil + Im Alltag, 8/9 Abrechnung + Angebote (Pflaume),

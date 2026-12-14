@@ -244,6 +244,11 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   und alle Innenseiten ohne Lack. Auf dem Titel bekommen alle Höhenlinien Lack, auch die in
   Hintergrundfarbe gedruckten. Immer eine deckungsgleiche Lackform mitliefern (nur Linien, keine Schrift,
   keine Striche, keine ungenutzten Schriften in der Datei).
+  - **Neues Endformat = neu anordnen, nicht verzerren (14.12., v11.3):** Bei anderem Seitenverhältnis
+    alles gleichmäßig verkleinern, bis die Höhe passt, Spalten enger setzen, Ränder gleich halten.
+    Hintergrund (Fotos, Linien) als Ganzes verkleinern und beschneiden, die Lage der Linien zum Text
+    bleibt (Bündel zwischen den Spalten, nie durch Text oder Karten). Text nie stärker verkleinern als
+    den Fließtext, nur Grafiken; Haarlinien enden am neuen Satzrand; Wortlaut bleibt vollständig.
   - **Lack hinter Schrift ausgespart (14.12., v11.2):** Um Logo und Textzeilen auf dem Titel ist der Lack
     0,5 mm ausgespart. Lücken zwischen Buchstaben unter 3 mm bekommen keinen Lack (sonst Glanzkrümel),
     große Innenräume wie im „o“ behalten die Glanzlinie, damit sie hinter der Schrift weiterzulaufen
@@ -435,7 +440,7 @@ Geh vor jeder Lunora-Abgabe durch:
       Ist die Zahl der `/SMask` in der ganzen Datei 0?
 - [ ] Nischenfassung: Ist im ganzen Text nach Branchenwörtern gesucht (Studio, Besuch, Friseur,
       Pilates, Hair, Termin) und jedes Vorkommen bewusst behalten oder angepasst?
-- [ ] Druckdaten: TrimBox 297 × 210 mm, BleedBox = MediaBox? Keine Platzhalter mehr (E-MAIL, @KANAL,
+- [ ] Druckdaten: TrimBox im aktuellen Endformat (seit v11.3: 220 × 180 mm), BleedBox = MediaBox? Keine Platzhalter mehr (E-MAIL, @KANAL,
       [ ])? Lackform nur Seite 1, nur 100 % K, kein Lack auf Buchstaben, alle Titellinien bis zum Rand
       (auch die in Hintergrundfarbe)? Druckerei an Proof erinnert (RGB-Datei, feine Linien)?
 - [ ] Wurde an die KI-Kennzeichnung erinnert, wenn KI-Bilder dabei sind? (In der Broschüre selbst
