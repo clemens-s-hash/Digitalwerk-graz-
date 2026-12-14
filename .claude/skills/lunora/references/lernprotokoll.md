@@ -617,3 +617,11 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Schriften eingebettet; ΔE Median je Seite 0,0–1,3 gegen die RGB-Datei (rohe CMYK-Werte über PSO Coated v3
   zurückgerechnet); Farbauftrag max. 299 %; QR mit ZXing und ZBar gelesen.
 - Offen: Papier bei der Medienfabrik auf gestrichen matt festlegen; Text/Link S. 11 noch nubobalance.com.
+
+
+## 2026-12-14 · Ansicht-PDF zum Öffnen in der Vorschau
+- Gesagt: „Kann sie hier nicht als Forscher [Vorschau] öffnen? Gib sie mir, dass ich sie als Forscher öffnen kann.
+  Die neueste Version.“
+- Regel: `kritik.md` Checkliste PDF: zu Druckdateien immer eine leichte Ansicht-PDF mitschicken.
+- Umgesetzt: `Nubo_Broschuere_{Beauty,Sport_Recovery,Hotels_Retreats}_v11.6_220x180_Ansicht.pdf` aus der RGB-Druckdatei
+  v11.6 (auf Endformat beschnitten, 160 dpi, JPEG, Link auf Seite 11 erhalten, QR gelesen).

@@ -202,6 +202,7 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   `filterbilder_v116.py`, `bearbeite_v116.py`), Sport und Hotels gleich wie v11.5. 4c-Dateien jetzt
   `Nubo_Broschuere_{…}_v11.6_220x180_Druck_4c_FOGRA51_gestrichen.pdf` (PSO Coated v3 ohne
   Tiefenkompensierung, Pflaume wie im Original, `druck_cmyk_v116.py`), nur für gestrichenes Papier.
+  Zum Ansehen: `Nubo_Broschuere_{…}_v11.6_220x180_Ansicht.pdf` (RGB, 220 × 180 mm, 160 dpi, je 1,2 MB).
   Beschreibung der v10.5: KI-Bilder nur
   noch auf Seite 4, 6 und 8. Dateien: `Nubo_Broschuere_01_Friseur_v10.5_Druck.pdf`, `…_Lackform.pdf` (12 Seiten, Lack nur Seite 1, identisch
   mit v10.1), `…_Vorschau.png` (Doppelseiten). Aufbau: 1 Titel, 2/3 Warum jetzt + Die Idee,

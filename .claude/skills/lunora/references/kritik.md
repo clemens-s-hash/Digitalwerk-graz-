@@ -467,6 +467,8 @@ Geh vor jeder Lunora-Abgabe durch:
       Geste?
 - [ ] Ist das Design edel, ruhig und ohne Pink, ohne Logo und gut lesbar?
 - [ ] PDF: Funktioniert die Vorschau, gibt es keine grauen Ränder und keine überlaufenden Texte?
+      Zu Druckdateien immer eine leichte Ansicht-PDF mitschicken (RGB, Endformat, 160 dpi, gut 1 MB,
+      `…_Ansicht.pdf`), denn die 4c-Dateien (9–12 MB) öffnen sich in der App-Vorschau nicht (14.12., v11.6).
       Ist die Zahl der `/SMask` in der ganzen Datei 0?
 - [ ] Nischenfassung: Ist im ganzen Text nach Branchenwörtern gesucht (Studio, Besuch, Friseur,
       Pilates, Hair, Termin) und jedes Vorkommen bewusst behalten oder angepasst?
