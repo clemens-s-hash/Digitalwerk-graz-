@@ -472,3 +472,23 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Softmaske mehr in der Datei; Seite 2 weicht von v10.4 höchstens um 5 Farbstufen ab (fast überall 1–2),
   ohne Masken gerendert identisch; Seiten 1, 3–12 pixelgleich; Text, Link und Lackform unverändert.
 
+
+## 2026-12-14 · v11.0: drei Nischenfassungen (Beauty, Sport und Recovery, Hotels und Retreats)
+- Gesagt: „Übernimm das Design der Broschüre (1:1), wir erstellen noch 2 weitere mit grundsätzlich
+  gleichem Inhalt … wo in dieser Broschüre über Beauty gesprochen wird, in den anderen anpassen. Bilder
+  im Hintergrund anpassen … Sport und Recovery … eher auf Pilates … Kältekammer … Rotlichtliege …
+  Hotels: Spas, Ausblicke aus Hotels Bali und Outdoor Spa in den Alpen im Winter“ (nur die leicht
+  sichtbaren Hintergrundbilder auf Seite 4, 6, 8).
+- Regel: `kritik.md` Abschnitt 1 „Nischenfassungen“, Abschnitt 4 Angebote je Nische, Abschnitt 5
+  „Hintergrundbilder je Nische“, Abschnitt 10 „Texte in einer fertigen PDF tauschen“, Checkliste
+  „Branchenwörter suchen“.
+- Umgesetzt: `bearbeite_nischen_v110.py` (Eingang v10.5) und `filterbilder_v110.py`. 6 Bilder mit
+  Higgsfield (gpt_image_2_6, 4k, 3:4, je 2 Varianten, etwa 39 Credits), gewählt und auf KI-Fehler
+  geprüft. Filter exakt wie v10.5. Beauty = v10.5. Sport: 6 Textstellen (Seite 2, 3, 4, 5, 9). Hotels:
+  26 Textstellen (Studio → Hotel/Haus/Partner, Besuch → Aufenthalt, Late Checkout oder Massage, Upgrade).
+  Neue Zeilen mit Chromium, gleiche Schrift, Größe, Farbe, Deckung, Sperrung; Identitätstest: Glyphen
+  höchstens 0,11 mm neben dem Original. Geprüft: `/SMask` 0, 12 Seiten 858,96 × 612 pt, nur Link auf
+  Seite 11, Schriften eingebettet, Textabgleich je Seite exakt (nur die geplanten Zeilen anders), Seiten
+  1, 10–12 (Sport) und 1, 12 (Hotels) pixelgleich mit v10.5, Poppler zeigt dasselbe wie MuPDF.
+  Offen: „Hotels und Retreats“ steht auf Seite 5 weiter unter „Bald“; „Bild 1“ (Rotlichtliege) kam
+  nicht an.

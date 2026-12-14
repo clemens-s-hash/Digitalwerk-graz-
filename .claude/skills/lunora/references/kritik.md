@@ -53,6 +53,12 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
 - **Alle Nischen nennen.** In Broschüren alle Bereiche erwähnen, in denen Lunora tätig ist, als
   kurzer Text in einer Kachel (09.12.).
 - **Für Hotels gibt es eigene Broschüren.** Salon-Broschüren enthalten keine Hotel-Kachel (09.12.).
+- **Nischenfassungen = gleiche Broschüre, andere Branche (14.12.).** Design, Aufbau und Texte 1:1 aus
+  der aktuellen Fassung. Geändert werden nur Stellen, die eine Branche nennen, und die Hintergrundbilder.
+  Beauty = die Friseur-Fassung. Sport und Recovery: „Bewegung, Recovery“ vorn, „Studio“ bleibt. Hotels
+  und Retreats: „Studio“ → „Hotel“, „Haus“ (Kreis der Partner: „Häuser“) oder „Partner“ (Punkte-
+  Zuordnung), „Besuch“ im Hotel → „Aufenthalt“, „Auszeiten“ vorn. Programmweite Sätze („bei jedem
+  Besuch“, Stempelkarten) bleiben.
 
 ## 2. Texte und Tonalität
 
@@ -137,7 +143,10 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Massage, Late Checkout, Verkostung (10.–11.12.).
 - **Nicht zu viel verschenken.** „Privatstunde gratis“ ist zu viel. Besser: „Beim Kauf eines
   10er-Blocks eine gratis private Schnupperstunde“ (10.12.).
-- **Hotels:** Für Punkte zum Beispiel Late Checkout oder eine Massage (10.12.).
+- **Hotels:** Für Punkte zum Beispiel Late Checkout oder eine Massage (10.12.). Ab einer Stufe:
+  ein Upgrade, wenn ein Zimmer frei ist (v11.0, 14.12.).
+- **Sport und Recovery (v11.0, 14.12.):** Für Punkte eine private Schnupperstunde zum 10er-Block,
+  ab einer Stufe Vorrang bei beliebten Kursen.
 - **Stufen nur nebenbei.** Höchstens ein Gedanke, etwa: „Wenn ich das einlöse, steige ich auch
   noch auf, dann gibt es noch bessere Angebote“ (10.12.).
 - **Ablauf ganz einfach zeigen:** Ausgangssituation, die Kundin sieht Angebote auf Lunora, wählt,
@@ -172,6 +181,11 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
 - **Keine echten Personen von Partnern** (z. B. LANI) in Broschüren. Dafür neue, erfundene
   Personen (10.12.).
 - **Weniger KI-Frauen.** Nicht auf jeder Seite ein KI-Bild, und das Cover ohne Personen (11.12.).
+- **Hintergrundbilder je Nische (14.12.):** Sport und Recovery: Pilates-Studio (Reformer), Kältekammer,
+  Rotlichtliege. Hotels und Retreats: Hotel-Spa, Ausblick aus einem Hotel (Bali), Outdoor-Spa in den
+  Alpen im Winter. Unter dem dichten Filter ist nur etwa die linke Hälfte des Fotos zu ahnen: das Motiv
+  per Ausschnitt dorthin holen (Reformer, Pool mit Liegen, Liegen am Außenpool), sonst sieht man nur
+  Wand oder Fassade. Filter, Verlauf und Farben bleiben exakt wie in der Vorlage.
 
 ## 6. Video und Ads
 
@@ -353,6 +367,11 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
 - **Fragen nur auf Wunsch.** Wenn der Gründer Fragen will, gezielte Fragen stellen (z. B.
   „5 Fragen, überleg dir gut, welche“) (09.12.).
 - **Endversionen auflisten,** damit er sie herunterladen kann (11.12.).
+- **Texte in einer fertigen PDF tauschen (v11.0, 14.12.):** Zeile über ihren Text finden, Schrift,
+  Größe, Farbe, Deckung (auch die der Gruppe) und Sperrung messen, nur Tj/TJ entfernen und die neue
+  Zeile mit denselben Schriftdateien an Kante und Grundlinie setzen (`bearbeite_nischen_v110.py`).
+  Nie mehr Zeilen als vorher, keine einzelnen Wörter allein in der letzten Zeile, nicht breiter als die
+  Spalte (sonst kürzer formulieren, z. B. „woanders“ statt „bei einem anderen Partner“).
 - **Keine Belehrungen.** Kurze, direkte Antworten (28.11.).
 
 ## 11. Was gut ankam
@@ -393,5 +412,7 @@ Geh vor jeder Lunora-Abgabe durch:
 - [ ] Ist das Design edel, ruhig und ohne Pink, ohne Logo und gut lesbar?
 - [ ] PDF: Funktioniert die Vorschau, gibt es keine grauen Ränder und keine überlaufenden Texte?
       Ist die Zahl der `/SMask` in der ganzen Datei 0?
+- [ ] Nischenfassung: Ist im ganzen Text nach Branchenwörtern gesucht (Studio, Besuch, Friseur,
+      Pilates, Hair, Termin) und jedes Vorkommen bewusst behalten oder angepasst?
 - [ ] Wurde an die KI-Kennzeichnung erinnert, wenn KI-Bilder dabei sind?
 - [ ] Neue Version als neue Datei? Lernprotokoll ergänzt?

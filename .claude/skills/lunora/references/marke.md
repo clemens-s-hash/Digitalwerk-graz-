@@ -166,9 +166,14 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   Titel-Linien auf Seite 3 und 11 (aus `muster_linien_v62.json`, 24 von 34 Linien), neuer Verlauf der
   4 Linien auf Seite 10. v10.3 mit `bearbeite_friseur_v103.py`: neue Stempelkarten auf Seite 2 (gesetzt
   mit Chromium, Jost), auf Seite 11 nur die Domain verlinkt. v10.4 mit
-  `bearbeite_friseur_v104.py`: Seite 2 ohne Foto, einheitlich #EEE8E2, 4 leichte Linien. **Aktuell v10.5**
+  `bearbeite_friseur_v104.py`: Seite 2 ohne Foto, einheitlich #EEE8E2, 4 leichte Linien. v10.5
   mit `bearbeite_friseur_v105.py`: Kartenschatten auf Seite 2 als Volltonlagen statt Softmasken, die Datei
-  enthält keine Softmaske mehr. KI-Bilder nur
+  enthält keine Softmaske mehr. **Aktuell v11.0 (14.12.): drei Nischenfassungen aus der v10.5** mit
+  `bearbeite_nischen_v110.py` und `filterbilder_v110.py`: `Nubo_Broschuere_Beauty_v11.0_…` (= v10.5),
+  `Nubo_Broschuere_Sport_Recovery_v11.0_…` (Bilder Pilates, Kältekammer, Rotlichtliege),
+  `Nubo_Broschuere_Hotels_Retreats_v11.0_…` (Bilder Hotel-Spa, Bali, Alpen im Winter), je `_Druck.pdf`,
+  `_Lackform.pdf` (= v10.5) und `_Vorschau.png`. Die Texte jeder Nische stehen als Listen im Skript.
+  Weitere Nischen: dort eine Liste ergänzen. Beschreibung der v10.5: KI-Bilder nur
   noch auf Seite 4, 6 und 8. Dateien: `Nubo_Broschuere_01_Friseur_v10.5_Druck.pdf`, `…_Lackform.pdf` (12 Seiten, Lack nur Seite 1, identisch
   mit v10.1), `…_Vorschau.png` (Doppelseiten). Aufbau: 1 Titel, 2/3 Warum jetzt + Die Idee,
   4/5 Für Studios + Das Programm, 6/7 Dein Vorteil + Im Alltag, 8/9 Abrechnung + Angebote (Pflaume),
@@ -233,3 +238,8 @@ Lernprotokoll vermerken.
     `lunora/broschueren/design/Nubo_Broschuere_01_Friseur_v7.0_Lackpruefung.png`.
     Mit der Druckerei klären: Mattfolie oder Soft-Touch unter dem Lack, Mindeststärke (unsere Linien
     mindestens 0,35 mm), Passer, Datenformat (eigenes Lack-PDF oder Sonderfarbe im Druck-PDF), Lackmuster.
+12. Hotel-Broschüre v11.0 (14.12.): Auf Seite 5 steht „Hotels und Retreats“ wie in der v10-Vorlage unter
+    „Bald“. Starten Hotels schon zum Start, kommt die Kachel in „Zum Start“ (dafür reicht der Platz nur,
+    wenn die Zeile umgebaut wird). Der Gründer hat dazu noch nichts gesagt.
+13. Rotlichtliege (14.12.): Das angekündigte Vorbild („Bild 1“) kam nicht an. Die Liege ist nach der
+    Beschreibung gebaut (moderne LED-Liege mit Klappdeckel). Mit dem Bild ggf. neu erzeugen.
