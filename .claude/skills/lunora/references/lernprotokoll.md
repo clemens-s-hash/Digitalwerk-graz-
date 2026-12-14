@@ -455,3 +455,20 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   und wirkte wie ein Trennstrich). Karten, Schatten und Texte unverändert.
   Geprüft: kleinster Abstand Linie–Text 8,8 mm, Linie–Karte über 9 mm; Seiten 1, 3–12 pixelgleich mit
   v10.3; Text und Wortlage auf allen Seiten gleich; Lackform identisch. KI-Bilder jetzt nur Seite 4, 6, 8.
+
+## 2026-12-14 · v10.5: grauer Rand um die Stempelkarten (WhatsApp, Vorschau)
+- Gesagt: „Um die Stempelkarten ist wieder der graue Rand zu sehen, wenn ich sie auf WhatsApp teile und
+  in der Vorschau öffne.“
+- Ursache: Die Kartenschatten stammen aus der v10-Vorlage (Canva/Skia) und waren Softmasken: je ein
+  Rechteck in Pflaume mit 10,2 % Deckkraft, geformt durch ein unscharfes Graustufenbild. Apple PDFKit
+  zeichnet die Maske nicht, also bleibt das ganze Rechteck als grauer Kasten stehen. Auf dem Foto bis
+  v10.3 fiel das kaum auf, auf dem einheitlichen Grund seit v10.4 schon. Der Scan nach `/SMask` fehlte
+  in der Abgabe-Prüfung von v10.1–v10.4.
+- Regel: `kritik.md`, Farbe/PDF: auch Vorlagen des Gründers nach Softmasken durchsuchen, `/SMask` = 0
+  vor jeder Abgabe; überlagerte Volltonschatten mischen. Checkliste ergänzt.
+- Umgesetzt: Friseur v10.5 (`bearbeite_friseur_v105.py`, Eingang v10.4). Profil aus den Masken gemessen
+  (alle vier gleich: 2 px nach unten, σ 5,1 px ≈ 1,35 mm, Deckkraft 0,102, Farbe (60, 30, 40)), je
+  Schatten 47 Volltonlagen ohne Transparenz; Überlappung Massage/Spa in Mischfarben. Geprüft: keine
+  Softmaske mehr in der Datei; Seite 2 weicht von v10.4 höchstens um 5 Farbstufen ab (fast überall 1–2),
+  ohne Masken gerendert identisch; Seiten 1, 3–12 pixelgleich; Text, Link und Lackform unverändert.
+

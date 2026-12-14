@@ -284,7 +284,10 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Muster sind die Höhenlinien (siehe Cover-Muster, 12.12.).
 - **PDF:** Die Vorschau muss funktionieren (09.12.). Keine grauen Ränder in Apple Vorschau oder
   WhatsApp, also keine weichen CSS-Schatten oder Soft-Masks; Schatten als Volltonflächen
-  (12.12.).
+  (12.12.). Gilt auch für Vorlagen des Gründers (Canva, v10): Deren Schatten sind oft Softmasken,
+  die nur auf einem Foto nicht auffallen. Vor jeder Abgabe die ganze Datei nach `/SMask` durchsuchen
+  (Ergebnis muss 0 sein) und die Seite einmal ohne Masken rendern (14.12., v10.5). Überlagern sich zwei
+  Volltonschatten, bekommt die Schnittfläche die Mischfarbe, sonst schneidet einer den anderen ab.
 - **Website-Look (Partner):** hell, weiß, ruhig, warme neutrale Flächen. Die Handy-Darstellung mit
   den Punkten gefällt dem Gründer (09.12.).
 - **Beige und Weiß sind der Markenkern.** Dazu kommt genau eine Akzentfarbe, nur für Buttons und
@@ -389,5 +392,6 @@ Geh vor jeder Lunora-Abgabe durch:
       Geste?
 - [ ] Ist das Design edel, ruhig und ohne Pink, ohne Logo und gut lesbar?
 - [ ] PDF: Funktioniert die Vorschau, gibt es keine grauen Ränder und keine überlaufenden Texte?
+      Ist die Zahl der `/SMask` in der ganzen Datei 0?
 - [ ] Wurde an die KI-Kennzeichnung erinnert, wenn KI-Bilder dabei sind?
 - [ ] Neue Version als neue Datei? Lernprotokoll ergänzt?
