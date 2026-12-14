@@ -208,3 +208,10 @@ Lernprotokoll vermerken.
 10. Provisionssystem (12.12.). Vorgeschlagen ist der Lunora-Kreislauf. Vor dem Start brauchen
     der Netzwerk-Teil (UWG, § 168a StGB) und das Auszahlen der Punkte (ZaDiG, FMA) eine
     rechtliche Prüfung.
+11. Lack über Schrift (14.12.): In der Lackform (bis v7.0) laufen die Glanzlinien auf Seite 1 durch NUBO
+    und „Deine persönliche Einladung“, auf Seite 8 durch alle Textblöcke. In der Farbe liegt die Schrift
+    über den Linien, im Lack nicht. Vorschlag: Lack hinter der Schrift knapp aussparen, damit die Linie
+    hinter den Buchstaben weiterzulaufen scheint (nicht kappen, Regel vom 12.12.). Prüfbild:
+    `lunora/broschueren/design/Nubo_Broschuere_01_Friseur_v7.0_Lackpruefung.png`.
+    Mit der Druckerei klären: Mattfolie oder Soft-Touch unter dem Lack, Mindeststärke (unsere Linien
+    mindestens 0,35 mm), Passer, Datenformat (eigenes Lack-PDF oder Sonderfarbe im Druck-PDF), Lackmuster.
