@@ -196,6 +196,11 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   per Ausschnitt dorthin holen, sonst sieht man nur Wand oder Fassade. Bei Geräten lieber die Variante
   nehmen, in der das Gerät kleiner und weiter links steht. Filter, Verlauf und Farben bleiben exakt wie
   in der Vorlage.
+- **Echte Fotos des Gründers unverändert einbauen (14.12., v11.5).** „Füge sie unverändert ein“ heißt:
+  die Datei Byte für Byte übernehmen, kein Retusch, keine KI, keine Farbkorrektur. Gewählt werden nur
+  Ausschnitt und Lage; Filter, Verlauf und Farbe der Seite bleiben wie bisher. „Fokus auf X“ (z. B. das
+  Lasergerät) heißt: X liegt im sichtbaren linken Teil und etwa mittig in der Höhe. Für solche Seiten
+  entfällt die KI-Kennzeichnung (Beauty Seite 4, 6, 8 seit v11.5).
 
 ## 6. Video und Ads
 
@@ -306,10 +311,13 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   knalligen Farben (11.12.).
 - **Lesbar:** Fließtext mindestens etwa 10 pt. Tabellen groß, mit großer Schrift (11.12.).
 - **Kein Logo,** solange es keines gibt. Auch nicht klein vor Überschriften (11.12.).
-- **QR-Code (12.12., ersetzt lunoracare.com):** führt zu https://nubobalance.com und trägt den
-  Schriftzug NUBO in der Mitte (Pflaume, auf hellem Feld). Dafür Fehlerkorrektur H und nach dem
-  Einbau per Decoder prüfen. Er sitzt im Design der Karte
-  bzw. des Musters, nicht in einem „lahmen“ Quadrat (10.–11.12.).
+- **QR-Code (14.12., v11.5, ersetzt die Regel vom 12.12.):** führt zu https://nubocare.com/partner
+  (ganze URL in Kleinbuchstaben, Byte-Modus, Fehlerkorrektur H). „Cooler“ und edel: Module im
+  Pflaumeton der Karte an dieser Stelle (#392025) auf weißem Feld, Ecken-Augen als abgerundete
+  Quadrate, Datenmodule als Punkte, Logo „nubo“ (Inter Tight SemiBold wie oben auf der Karte) groß in der
+  Mitte. Freie Fläche unter dem Logo höchstens etwa 11 %, Fläche des QR wie vorher. Nach dem Einbau in der
+  4c-Datei mit zwei Decodern prüfen (ZXing und ZBar, MuPDF und Poppler); OpenCV liest Punkt-QR-Codes
+  nicht, das ist kein Fehler. Er sitzt im Design der Karte, nicht in einem „lahmen“ Quadrat (10.–11.12.).
 - **Seite 7 (12.12., ersetzt „ruhige Fläche ohne Muster“ vom 11.12.):** im Look des
   Karten-Hintergrunds: dunkles Pflaume als waagrechter Verlauf (links #3D2329 wie Seite 6, damit
   die Doppelseite am Falz nahtlos ist, rechts #4C2C33), darauf die Titel-Linien Ton in Ton
@@ -450,6 +458,8 @@ Geh vor jeder Lunora-Abgabe durch:
       kein RGB mehr, Profil als OutputIntent, Wortlaut und Rahmen unverändert, Veredelung als Extradatei? Keine Platzhalter mehr (E-MAIL, @KANAL,
       [ ])? Lackform nur Seite 1, nur 100 % K, kein Lack auf Buchstaben, alle Titellinien bis zum Rand
       (auch die in Hintergrundfarbe)? Druckerei an Proof erinnert (RGB-Datei, feine Linien)?
+- [ ] QR-Code: richtiges Ziel (seit v11.5 https://nubocare.com/partner), in der 4c-Datei von ZXing und
+      ZBar gelesen? Passen Domain im Text und Link auf Seite 11 dazu, oder ist der Unterschied angesprochen?
 - [ ] Wurde an die KI-Kennzeichnung erinnert, wenn KI-Bilder dabei sind? (In der Broschüre selbst
       kein Hinweis, der Gründer kennzeichnet selbst.)
 - [ ] Neue Version als neue Datei? Lernprotokoll ergänzt?

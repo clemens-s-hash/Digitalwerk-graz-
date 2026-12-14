@@ -570,3 +570,22 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   RGB, Rahmen und Wortlaut wie v11.3, Schriften eingebettet, Farbauftrag max. 283 %, QR und Link lesbar,
   Prägung deckungsgleich mit der Lackform. Pflaume (L* 20) wird auf ungestrichenem Papier heller (tiefstes
   Schwarz L* 29).
+
+
+## 2026-12-14 · v11.5: echte Fotos in Beauty, neuer QR-Code in allen drei
+- Gesagt: „Verwende auf Seite 4 Bild 3, auf Seite 6 das zweite Bild, Fokus auf das Lasergerät, und auf Seite 8
+  das Bild 1 … Diese Bilder sind frei verwendbar, ohne Lizenz. Füge sie unverändert ein.“ Danach: „Ändere den
+  QR-Code, er soll an diese Domain weiterleiten: nubocare.com/partner. Diesen auf allen 3 Broschüren ändern.“
+  „Mach den QR-Code außerdem noch ein bisschen cooler. Logo größer, wenn möglich.“ „QR-Code im gleichen
+  Pflaumefarbton wie die Karte auf weißem Hintergrund, schwarze Felder im gleichen Pflaumeton.“
+- Regel: `kritik.md` Abschnitt 5 (echte Fotos unverändert, nur Ausschnitt und Lage, Filter wie bisher,
+  „Fokus auf X“), Abschnitt 7 QR-Code (ersetzt 12.12.), Checkliste QR. `marke.md`: QR-Ziel, aktuelle v11.5.
+- Umgesetzt: `filterbilder_v115.py` (Fotos als `img_raum/b{4,6,8}_…_v115.jpg`, Byte für Byte), `bearbeite_v115.py`
+  (Bildtausch nur Beauty; QR auf Seite 7 in allen drei: alter Pfad, Logofeld und Logotext neutralisiert, neuer QR
+  im selben Raster, Feld weiß), `druck_cmyk_v115.py` (4c wie v11.4). Fotos wurden nur auf das Bildfeld
+  zugeschnitten (Seite 6: Gerät mit Kopf und Hautkontakt links in der Mitte).
+- Geprüft: sichtbar geändert nur Seite 7 (alle) und 4, 6, 8 (Beauty); Text gleich bis auf das „nubo“ im QR (jetzt
+  Fläche); kein RGB, Rahmen wie v11.4, FOGRA52, Schriften eingebettet, Farbauftrag max. 283 %; QR aus der 4c-Datei
+  mit ZXing und ZBar gelesen (MuPDF 150–600 dpi, Poppler 300 dpi). Unter starker Unschärfe etwas empfindlicher
+  als der alte (längere URL → 33 statt 29 Module auf gleicher Fläche); größer geht nur mit kleinerer Ruhezone.
+- Offen: Text und Link auf Seite 11 nennen noch nubobalance.com; laut Notiz vom 12.12. war nubocare.com vergeben.

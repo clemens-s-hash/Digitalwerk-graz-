@@ -5,7 +5,8 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
 ## Name und Auftritt
 
 - **Nubo (seit 12.12. wieder).** Domain: nubobalance.com (am 12.12. als frei geprüft). QR-Codes
-  führen zu https://nubobalance.com. Im Text „Nubo“, auf Titel, Karte und Aufsteller „NUBO“.
+  führen seit v11.5 (14.12.) zu https://nubocare.com/partner; Text und Link auf Seite 11 nennen noch
+  nubobalance.com (offen, siehe unten). Im Text „Nubo“, auf Titel, Karte und Aufsteller „NUBO“.
 - **Zwischendurch:** Lunora bzw. „lunoracare“ (08.–12.12., Domain www.lunoracare.com). Davor Nubo
   bzw. „nubo health“. Alte Dateien tragen noch die alten Namen und bleiben unverändert.
 - **Kein Logo** bis auf Weiteres. Das Logo entsteht später.
@@ -131,8 +132,10 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   sichtbar, nach links verblassend (`topo_fenster` in `muster_linien.py`).
 - Rückseite (v6.4): die Titel-Linien gespiegelt, reines Pflaume am Rücken (rechts) bis 28 mm,
   sichtbar bis etwa 50–70 mm vom Rand, danach in der Grundfarbe und nur glänzend. Aufgeklappt laufen die Linien über den Falz.
-- QR-Code: `img/qr_nubobalance.svg` (Fehlerkorrektur H, 29 × 29 Module) mit NUBO in der Mitte
-  (Feld 13 × 5 Module), per Decoder geprüft.
+- QR-Code bis v11.4: `img/qr_nubobalance.svg` (Fehlerkorrektur H, 29 × 29 Module) mit NUBO in der Mitte
+  (Feld 13 × 5 Module). Seit v11.5: https://nubocare.com/partner, Version 4 (33 × 33 Module), Stufe H,
+  Pflaume #392025 auf Weiß (4c: C60 M81 Y37 K72 auf Papierweiß), abgerundete Augen, Punkte, Logo „nubo“
+  14,5 × 5 Module (gut 7,5 mm breit), freie Fläche 10,9 % (`bearbeite_v115.py`).
 - Titel (Stand v6.2): Hintergrund #F1EDE6 wie bisher. Höhenlinien 1:1 aus der Vorlage des
   Gründers, um 90 Grad im Uhrzeigersinn gedreht (`muster_linien.py`, `stil='v62'`, Daten
   `muster_linien_v62.json`). Vier Linien, die in der Vorlage im Schatten enden, laufen bis zum
@@ -189,7 +192,13 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   `Nubo_Broschuere_{…}_v11.4_220x180_Druck_4c_FOGRA52.pdf` (CMYK, PSO Uncoated v3 FOGRA52, ungestrichenes
   Papier) und `Nubo_Broschueren_v11.4_220x180_Titel_Blindpraegung.pdf` (Vollton „Blindpraegung“,
   Ersatzfarbe Magenta, für alle drei gleich) mit `druck_cmyk_v114.py`. Die Druckerei plant Blindprägung
-  statt UV-Lack auf den Titellinien. Beschreibung der v10.5: KI-Bilder nur
+  statt UV-Lack auf den Titellinien. **Aktuell v11.5 (14.12.):** alle drei mit neuem QR-Code auf Seite 7
+  (https://nubocare.com/partner, Pflaume auf Weiß, Logo größer), Beauty zusätzlich mit echten Fotos des
+  Gründers auf Seite 4 (Gesichtsbehandlung mit Gerät), 6 (Lasergerät) und 8 (Goldmaske), also ohne
+  KI-Bilder; Sport und Hotels haben auf 4, 6, 8 weiter KI-Bilder. `bearbeite_v115.py`,
+  `filterbilder_v115.py`, `druck_cmyk_v115.py`: `Nubo_Broschuere_{…}_v11.5_220x180_Druck.pdf` (RGB),
+  `…_Druck_4c_FOGRA52.pdf`, `…_Lackform.pdf`, `…_Vorschau.png`. Die Blindprägung der v11.4 gilt weiter.
+  Beschreibung der v10.5: KI-Bilder nur
   noch auf Seite 4, 6 und 8. Dateien: `Nubo_Broschuere_01_Friseur_v10.5_Druck.pdf`, `…_Lackform.pdf` (12 Seiten, Lack nur Seite 1, identisch
   mit v10.1), `…_Vorschau.png` (Doppelseiten). Aufbau: 1 Titel, 2/3 Warum jetzt + Die Idee,
   4/5 Für Studios + Das Programm, 6/7 Dein Vorteil + Im Alltag, 8/9 Abrechnung + Angebote (Pflaume),
