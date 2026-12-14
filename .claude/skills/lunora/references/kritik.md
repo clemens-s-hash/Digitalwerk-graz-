@@ -201,6 +201,11 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Ausschnitt und Lage; Filter, Verlauf und Farbe der Seite bleiben wie bisher. „Fokus auf X“ (z. B. das
   Lasergerät) heißt: X liegt im sichtbaren linken Teil und etwa mittig in der Höhe. Für solche Seiten
   entfällt die KI-Kennzeichnung (Beauty Seite 4, 6, 8 seit v11.5).
+- **Über echten Fotos ist der Filter leichter (14.12., v11.6).** „Mach den Farbfilter über die neuen Bilder
+  … etwas transparenter, sodass man etwas besser erkennen kann, was es im Hintergrund ist.“ Echte Fotos
+  sollen erkennbar sein: am linken Rand a0 0,64 auf hellen Seiten, 0,72 auf dunklen (statt 0,82 / 0,86),
+  Verlauf, Farbe, Unschärfe und deckend ab 198 mm bleiben, die Textspalten liegen weiter auf ruhigem Grund.
+  Nur der Filter ändert sich, Ausschnitt und Lage bleiben. KI-Bilder behalten den dichten Filter.
 
 ## 6. Video und Ads
 
@@ -260,6 +265,12 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
     entscheiden lassen. Gestrichenes, mattes Papier hält das Pflaume fast wie im Original. „So dunkel wie
     möglich“ ohne Tiefenkompensierung hilft auf ungestrichenem Papier kaum und schluckt Linien, Schrift und
     das Foto auf Seite 8.
+  - **Pflaume wie im Original (14.12., v11.6):** „ich will das es in der pdf die farbe hat die es ursprünglich
+    hatte“. Dann auf PSO Coated v3 (FOGRA51, gestrichen) umrechnen, relativ farbmetrisch OHNE
+    Tiefenkompensierung (`druck_cmyk_v116.py`): Abweichung zum Original ΔE ≤ 1,3, Farbauftrag ≤ 300 %. Dazu
+    immer sagen: Die Datei hält das Pflaume nur auf gestrichenem Papier; die Druckerei muss gestrichen matt
+    drucken. Prüfen: MuPDF rechnet CMYK-Pixmaps über den OutputIntent um, rohe Werte nur mit
+    `fitz.TOOLS.set_icc(False)`; uint8-Werte vor dem Rechnen in int wandeln.
   - **Neues Endformat = neu anordnen, nicht verzerren (14.12., v11.3):** Bei anderem Seitenverhältnis
     alles gleichmäßig verkleinern, bis die Höhe passt, Spalten enger setzen, Ränder gleich halten.
     Hintergrund (Fotos, Linien) als Ganzes verkleinern und beschneiden, die Lage der Linien zum Text
@@ -308,7 +319,7 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   dichter Filter in der Farbe der Seite, schon am linken Rand etwa 82–86 % Deckung (v7.0: 0,82 auf
   hellen Seiten, 0,86 auf dunklen; 50–60 % und danach 70 % waren dem Gründer zu wenig). Die Seite
   wirkt in ihrer Farbe gehalten, der Salon ist nur noch als Stimmung zu ahnen. Im Zweifel dichter,
-  nicht lichter. Der Verlauf zieht sich lang und weich bis ins rechte Drittel (deckend ab 198 mm) und
+  nicht lichter (Ausnahme: echte Fotos des Gründers, siehe Abschnitt 5, v11.6). Der Verlauf zieht sich lang und weich bis ins rechte Drittel (deckend ab 198 mm) und
   wechselt nie abrupt in der Mitte. Ablenkendes im Bild (Pflanze, Fenster) wegzoomen statt
   stehen lassen. Gilt für Seite 2, 4 und 6 (umgesetzt in Friseur v6.4, dichter in v6.9, noch dichter in v7.0).
   Ab v10.4 ist Seite 2 keine Bildseite mehr (siehe „Seite mit Stempelkarten“).
@@ -460,7 +471,8 @@ Geh vor jeder Lunora-Abgabe durch:
 - [ ] Nischenfassung: Ist im ganzen Text nach Branchenwörtern gesucht (Studio, Besuch, Friseur,
       Pilates, Hair, Termin) und jedes Vorkommen bewusst behalten oder angepasst?
 - [ ] Druckdaten: TrimBox im aktuellen Endformat (seit v11.3: 220 × 180 mm), BleedBox = MediaBox?
-      Für die Druckerei (seit v11.4): 4c CMYK mit ihrem Profil (Medienfabrik: PSO Uncoated v3 FOGRA52),
+      Für die Druckerei (seit v11.4): 4c CMYK mit passendem Profil (seit v11.6: PSO Coated v3 FOGRA51 ohne
+      Tiefenkompensierung, damit das Pflaume bleibt; Papier gestrichen matt mit der Druckerei geklärt?),
       kein RGB mehr, Profil als OutputIntent, Wortlaut und Rahmen unverändert, Veredelung als Extradatei? Keine Platzhalter mehr (E-MAIL, @KANAL,
       [ ])? Lackform nur Seite 1, nur 100 % K, kein Lack auf Buchstaben, alle Titellinien bis zum Rand
       (auch die in Hintergrundfarbe)? Druckerei an Proof erinnert (RGB-Datei, feine Linien)?

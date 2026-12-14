@@ -198,6 +198,10 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   KI-Bilder; Sport und Hotels haben auf 4, 6, 8 weiter KI-Bilder. `bearbeite_v115.py`,
   `filterbilder_v115.py`, `druck_cmyk_v115.py`: `Nubo_Broschuere_{…}_v11.5_220x180_Druck.pdf` (RGB),
   `…_Druck_4c_FOGRA52.pdf`, `…_Lackform.pdf`, `…_Vorschau.png`. Die Blindprägung der v11.4 gilt weiter.
+  **Aktuell v11.6 (14.12.):** Beauty mit leichterem Filter über den echten Fotos (a0 0,64 / 0,64 / 0,72,
+  `filterbilder_v116.py`, `bearbeite_v116.py`), Sport und Hotels gleich wie v11.5. 4c-Dateien jetzt
+  `Nubo_Broschuere_{…}_v11.6_220x180_Druck_4c_FOGRA51_gestrichen.pdf` (PSO Coated v3 ohne
+  Tiefenkompensierung, Pflaume wie im Original, `druck_cmyk_v116.py`), nur für gestrichenes Papier.
   Beschreibung der v10.5: KI-Bilder nur
   noch auf Seite 4, 6 und 8. Dateien: `Nubo_Broschuere_01_Friseur_v10.5_Druck.pdf`, `…_Lackform.pdf` (12 Seiten, Lack nur Seite 1, identisch
   mit v10.1), `…_Vorschau.png` (Doppelseiten). Aufbau: 1 Titel, 2/3 Warum jetzt + Die Idee,

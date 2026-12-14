@@ -601,3 +601,19 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Papierwahl entscheiden lassen, statt nur zu warnen.
 - Offen: Entscheidung Papier (gestrichen matt oder ungestrichen); bei gestrichen das Profil der Medienfabrik holen
   und die 4c-Dateien neu rechnen.
+
+
+## 2026-12-14 · v11.6: Pflaume wie im Original, Filter über echten Fotos leichter
+- Gesagt: „ich will das es in der pdf die farbe hat die es ursprünglich hatte“ und „Mach den Farbfilter über die
+  neuen Bilder der Beauty-Broschüre auch etwas transparenter, sodass man etwas besser erkennen kann, was es im
+  Hintergrund ist.“
+- Regel: `kritik.md` Abschnitt 5 (Filter über echten Fotos leichter, a0 0,64 hell / 0,72 dunkel; Ausnahme zur
+  Regel „im Zweifel dichter“), Abschnitt 7 „Pflaume wie im Original“ (FOGRA51 ohne Tiefenkompensierung, nur für
+  gestrichenes Papier; Prüfen mit `set_icc(False)`). `marke.md`: aktuelle v11.6.
+- Umgesetzt: `filterbilder_v116.py`, `bearbeite_v116.py` (nur Beauty S. 4, 6, 8 neu gebacken; Sport und Hotels
+  Byte für Byte wie v11.5), `druck_cmyk_v116.py` mit PSO Coated v3 (ECI, nicht im Repo). Erster Versuch a0 0,70 /
+  0,76 war im Vergleich kaum sichtbar, darum 0,64 / 0,72.
+- Geprüft: sichtbar geändert nur Beauty S. 4, 6, 8; Text gleich; kein RGB, Rahmen gleich, OutputIntent FOGRA51,
+  Schriften eingebettet; ΔE Median je Seite 0,0–1,3 gegen die RGB-Datei (rohe CMYK-Werte über PSO Coated v3
+  zurückgerechnet); Farbauftrag max. 299 %; QR mit ZXing und ZBar gelesen.
+- Offen: Papier bei der Medienfabrik auf gestrichen matt festlegen; Text/Link S. 11 noch nubobalance.com.
