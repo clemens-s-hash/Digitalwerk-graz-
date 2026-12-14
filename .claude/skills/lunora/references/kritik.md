@@ -118,7 +118,9 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
 - „Das Studio bekommt 2 % vom Hotelwochenende“ (08.12.).
 - Ein Lunora-Logo, solange es keines gibt (11.12.).
 - Ein Kontaktformular zum Ausfüllen (Name, Telefon, E-Mail mit Linien). Auf der letzten Seite stehen
-  nur Website, E-Mail und Instagram, ohne Kasten (12.12.).
+  nur Website, E-Mail und Instagram, ohne Kasten (12.12.). **Verlinkt ist nur die Domain**
+  nubobalance.com (echter Link in der PDF); E-Mail und Instagram stehen als schlichter Text, ohne
+  Link und ohne Link-Unterstreichung (14.12., v10.3).
 
 ## 4. Angebote, Fallbeispiele, Comics und Dialoge
 
@@ -228,6 +230,13 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   (24 Linien). Schlanke 4-Linien-Bündel auf Textseiten haben auf jeder Seite einen eigenen Verlauf und
   wiederholen nie den einer anderen Seite (v10.2: Seite 9 von oben im Bogen zur Außenkante rechts,
   Seite 10 von unten im weiten Bogen zur Außenkante links).
+- **Stempelkarten (14.12., nach einer Instagram-Vorlage):** Look einer digitalen Stempelkarte: Bereich
+  als Titel oben links in Versalien, darunter eine kurze Zeile, oben rechts „Stempel x / 10“, darunter
+  zwei Reihen mit je fünf runden Stempeln, offene Stempel blass. Farben nie aus der Vorlage (dort Pink),
+  sondern Nubo: Karte beige mit leichtem Verlauf, Stempel weiß, Symbol und Titel Pflaume. Jeder Bereich
+  hat sein eigenes Stempelsymbol (v10.3: Figur im Ausfallschritt, Serum-Flasche, Hand, Lotus). Kein
+  Geld auf der Karte („Belohnung beim 10. Besuch“ statt „10. … gratis“). Kein Barbershop, sondern
+  die Bereiche der Broschüre.
 - **Farben der ganzen Broschüre (12.12.):** Umbau auf den Website-Vorschlag 03 Pflaume (Akzent
   #4C2C33, Schrift #0A0A0A und #4A4846, Beige als Grund). Erst die Titelseite, nach der Freigabe
   die ganze Broschüre (umgesetzt in Friseur v6.3): Pflaume statt Gold für alle Akzente, auf

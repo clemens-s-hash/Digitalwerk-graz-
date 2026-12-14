@@ -162,10 +162,11 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   Quellskript (neues Logo „nubo“ in Kleinbuchstaben, Text „nubobalance“). Ablage:
   `lunora/broschueren/design/Nubo_Broschuere_01_Friseur_v10.0_Druck.pdf`. v10.1 bearbeitet direkt in
   der PDF mit `bearbeite_friseur_v101.py` (+ `render_overlay.js`): Seite 10 beige, Seite 9 neuer Punkt,
-  Lack nur Seite 1 (`…_v10.1_Lackpruefung.png`). **Aktuell v10.2** aus v10.1 mit
-  `bearbeite_friseur_v102.py`: zarte Titel-Linien auf Seite 3 und 11 (aus `muster_linien_v62.json`,
-  24 von 34 Linien), neuer Verlauf der 4 Linien auf Seite 10. Dateien:
-  `Nubo_Broschuere_01_Friseur_v10.2_Druck.pdf`, `…_Lackform.pdf` (12 Seiten, Lack nur Seite 1, identisch
+  Lack nur Seite 1 (`…_v10.1_Lackpruefung.png`). v10.2 mit `bearbeite_friseur_v102.py`: zarte
+  Titel-Linien auf Seite 3 und 11 (aus `muster_linien_v62.json`, 24 von 34 Linien), neuer Verlauf der
+  4 Linien auf Seite 10. **Aktuell v10.3** aus v10.2 mit `bearbeite_friseur_v103.py`: neue Stempelkarten
+  auf Seite 2 (gesetzt mit Chromium, Jost), auf Seite 11 nur die Domain verlinkt. Dateien:
+  `Nubo_Broschuere_01_Friseur_v10.3_Druck.pdf`, `…_Lackform.pdf` (12 Seiten, Lack nur Seite 1, identisch
   mit v10.1), `…_Vorschau.png` (Doppelseiten). Aufbau: 1 Titel, 2/3 Warum jetzt + Die Idee,
   4/5 Für Studios + Das Programm, 6/7 Dein Vorteil + Im Alltag, 8/9 Abrechnung + Angebote (Pflaume),
   10/11 Gründungspartner + So geht es weiter, 12 Rückseite. Für weitere Änderungen ein Quell-HTML von v10

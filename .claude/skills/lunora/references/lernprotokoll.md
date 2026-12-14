@@ -423,3 +423,22 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Geprüft: Linien aus der JSON decken sich mit dem v10-Titel; Seiten 1, 2, 4–9, 12 pixelgleich mit v10.1;
   Text und Wortlage auf allen 12 Seiten unverändert; Seite 10 mindestens 24,6 mm Abstand Linie–Text;
   Lackform identisch mit v10.1.
+
+## 2026-12-14 · Inspiration: Stempelkarte von Instagram · v10.3 auch Seite 11 nur Domain verlinkt
+- Gesagt: „Ändere das Design, sodass die Stempelkarten aussehen wie diese … Farbe soll trotzdem nicht
+  übernommen werden, sondern zu der Nubo-Broschüre passen. Beige, weiß. … keine Stempelkarte von einem
+  Barbershop, sondern die Nischen … beibehalten. Lediglich die Symbole der Stempel … anpassen an die
+  jeweilige Nische.“ Und: „auf Seite 11 nur die Domain nubobalance.com, E-Mail und Instagram-Kanal nicht
+  verlinken.“
+- Vorlage (Screenshot, Reel): pinke Karte „Dein Barbershop“, „Belohnung: 10. Schnitt gratis“, oben rechts
+  „Stempel 9 / 10“, 2 × 5 weiße Kreise mit Schere, der zehnte blass. Übernommen: Aufbau und Zähler.
+  Nicht übernommen: Pink, „gratis“, Barbershop, fette Schrift.
+- Regel: `kritik.md`, Design: „Stempelkarten“; Abschnitt 3: nur die Domain verlinkt.
+- Umgesetzt: Friseur v10.3 (`bearbeite_friseur_v103.py`, Eingang v10.2). Lage, Größe (200 × 112 px),
+  Drehung und Schatten der vier Karten unverändert, ebenso der Stand (3, 5, 2, 1 Stempel), jetzt von 10.
+  Karte beige mit Verlauf, Stempel weiß mit Pflaume-Symbol, offene blass. Symbol Bewegung: Figur im
+  Ausfallschritt (Kettlebell sah aus wie ein Schloss, Baumhaltung zu abstrakt, Strichmännchen wie das
+  Barrierefrei-Zeichen). Seite 11: 44 punktierte Unterstreichungen unter E-MAIL und @KANAL entfernt,
+  Link auf https://nubobalance.com gesetzt. Geprüft: Seiten 1, 3–10, 12 pixelgleich mit v10.2, Seite 11
+  nur im Bereich der Unterstreichungen anders, Text überall gleich außer den neuen Kartentexten,
+  Lackform identisch.
