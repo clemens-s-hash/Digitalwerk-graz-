@@ -207,6 +207,8 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
 - **Bild-Prompts:** `lunora/broschueren/higgsfield/`.
 - **Partnerlisten, Route, Hormozi und Gesprächsskripte:** `nubo/`.
 - **Strategie (Provisionen):** `lunora/strategie/`.
+- **Druckereien (14.12.):** `lunora/druck/Nubo_Druckereien_Graz_v1.md` mit Rangliste (1 Medienfabrik Graz,
+  2 Klampfer, 3 Druckhaus Thalerhof, 4 Dorrong) und fertigem Anfragetext.
 
 ## Offene Entscheidungen
 
@@ -239,7 +241,8 @@ Lernprotokoll vermerken.
 11. (entschieden 14.12.: Lack nur auf dem Titel, hinter Logo „nubo“ und Einladungszeile 0,5 mm
     ausgespart, Lücken unter 3 mm ohne Lack. Umgesetzt in v11.2, Prüfbild
     `lunora/broschueren/design/Nubo_Broschueren_v11.2_Titel_Lackpruefung.png`.)
-    Noch mit der Druckerei klären: Mattfolie oder Soft-Touch unter dem Lack, Mindeststärke (unsere Linien
+    Noch mit der Druckerei klären (Kandidaten und Anfragetext: `lunora/druck/Nubo_Druckereien_Graz_v1.md`):
+    Mattfolie oder Soft-Touch unter dem Lack, Mindeststärke (unsere Linien
     mindestens 0,35 mm), Passer, Datenformat (eigenes Lack-PDF oder Sonderfarbe im Druck-PDF), Lackmuster,
     Proof (die Dateien sind RGB, Pflaume und Beige werden umgerechnet; zarte 0,21-mm-Linien auf Seite 3
     und 11), Beschnitt oben und unten nur 2,95 mm (Canva-Format 215,9 mm hoch).

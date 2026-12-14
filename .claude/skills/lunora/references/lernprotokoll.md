@@ -537,3 +537,13 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Poppler gleich MuPDF. Prüfbild `Nubo_Broschueren_v11.2_Titel_Lackpruefung.png`.
 - Für die Druckerei offen: Proof (RGB-Datei), Mindeststärke Lack (Linien ab 0,35 mm), zarte 0,21-mm-Linien
   innen, Beschnitt oben/unten 2,95 mm, weiße 0,09-mm-Haarlinie ganz außen im Beschnitt (fällt weg).
+
+
+## 2026-12-14 · Druckereien in Graz für v11.2
+- Gesagt: „Suche mir Druckereien in Graz, die das von mir gewünschte Ergebnis perfekt umsetzen können.“
+- Umgesetzt: Websites der Grazer Druckereien aus der WKO-Liste „Gedruckt in der Steiermark“ und weiterer
+  Betriebe geprüft. Rangliste in `lunora/druck/Nubo_Druckereien_Graz_v1.md`: 1 Medienfabrik Graz
+  (partieller UV-Lack, Soft-Touch, Klammerheftung, Musterraum, digitale Spot-/Relieflackierung in Wien),
+  2 Klampfer, 3 Druckhaus Thalerhof (gleiche Website wie Klampfer), 4 Dorrong. Khil und RehaDruck
+  veredeln über Partner. Keine Website nennt Mindeststärke oder Passer für Lack auf Folie, darum
+  Lackmuster der Titelseite vor der Auflage verlangen. Anfragetext mit allen technischen Fragen im Dokument.
