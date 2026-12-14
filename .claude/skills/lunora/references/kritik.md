@@ -123,10 +123,11 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Sie zuerst.“ (09.12.).
 - „Das Studio bekommt 2 % vom Hotelwochenende“ (08.12.).
 - Ein Lunora-Logo, solange es keines gibt (11.12.).
-- Ein Kontaktformular zum Ausfüllen (Name, Telefon, E-Mail mit Linien). Auf der letzten Seite stehen
-  nur Website, E-Mail und Instagram, ohne Kasten (12.12.). **Verlinkt ist nur die Domain**
-  nubobalance.com (echter Link in der PDF); E-Mail und Instagram stehen als schlichter Text, ohne
-  Link und ohne Link-Unterstreichung (14.12., v10.3).
+- Ein Kontaktformular zum Ausfüllen (Name, Telefon, E-Mail mit Linien). Auf der letzten Seite steht
+  als Kontakt **nur die Domain nubobalance.com**, verlinkt (echter Link in der PDF), ohne Kasten
+  (12.12., v10.3). Die Platzhalter „E-MAIL“ und „Instagram @KANAL“ sind entfernt (14.12., v11.2).
+  Keine Platzhalter in Druckdaten: Gibt es noch keine Adresse oder keinen Kanal, die Zeile weglassen.
+- Kein Hinweis „Symbolbilder, KI-generiert“ in der Broschüre. Der Gründer kennzeichnet selbst (14.12.).
 
 ## 4. Angebote, Fallbeispiele, Comics und Dialoge
 
@@ -243,6 +244,17 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   und alle Innenseiten ohne Lack. Auf dem Titel bekommen alle Höhenlinien Lack, auch die in
   Hintergrundfarbe gedruckten. Immer eine deckungsgleiche Lackform mitliefern (nur Linien, keine Schrift,
   keine Striche, keine ungenutzten Schriften in der Datei).
+  - **Lack hinter Schrift ausgespart (14.12., v11.2):** Um Logo und Textzeilen auf dem Titel ist der Lack
+    0,5 mm ausgespart. Lücken zwischen Buchstaben unter 3 mm bekommen keinen Lack (sonst Glanzkrümel),
+    große Innenräume wie im „o“ behalten die Glanzlinie, damit sie hinter der Schrift weiterzulaufen
+    scheint.
+  - **Lackform druckfertig:** 100 % K (CMYK 0/0/0/100), keine weißen Flächen, keine Schrift, gleiche
+    Seitenzahl wie das Druck-PDF, Lack nur auf Seite 1.
+  - **Seitenboxen:** TrimBox = Endformat 297 × 210 mm mittig, BleedBox = MediaBox (Canva liefert
+    303 × 216 mm mit TrimBox = MediaBox, das würde die Druckerei als Endformat lesen). Gleiche Boxen in
+    Druck-PDF und Lackform.
+  - **Innenseiten und Rückseite:** Die zarten Linien dort sind nur Farbe, ohne Lack. Linien in
+    Hintergrundfarbe auf der Rückseite sind damit im Druck unsichtbar, genau wie in der PDF.
 - **Nur eine Doppelseite in Pflaume (14.12.):** Ganz in Pflaume steht genau eine Doppelseite (in v10:
   Seite 8 und 9). Alle anderen Seiten im beigen Design wie Seite 11: Grund #EEE8E2, Überschrift #0A0A0A,
   Akzent und Kleinzeilen #4C2C33, Fließtext #4A4846, Linien #4C2C33 mit 30 % Deckung, Fußzeile #6F6D6B.
@@ -423,5 +435,9 @@ Geh vor jeder Lunora-Abgabe durch:
       Ist die Zahl der `/SMask` in der ganzen Datei 0?
 - [ ] Nischenfassung: Ist im ganzen Text nach Branchenwörtern gesucht (Studio, Besuch, Friseur,
       Pilates, Hair, Termin) und jedes Vorkommen bewusst behalten oder angepasst?
-- [ ] Wurde an die KI-Kennzeichnung erinnert, wenn KI-Bilder dabei sind?
+- [ ] Druckdaten: TrimBox 297 × 210 mm, BleedBox = MediaBox? Keine Platzhalter mehr (E-MAIL, @KANAL,
+      [ ])? Lackform nur Seite 1, nur 100 % K, kein Lack auf Buchstaben, alle Titellinien bis zum Rand
+      (auch die in Hintergrundfarbe)? Druckerei an Proof erinnert (RGB-Datei, feine Linien)?
+- [ ] Wurde an die KI-Kennzeichnung erinnert, wenn KI-Bilder dabei sind? (In der Broschüre selbst
+      kein Hinweis, der Gründer kennzeichnet selbst.)
 - [ ] Neue Version als neue Datei? Lernprotokoll ergänzt?

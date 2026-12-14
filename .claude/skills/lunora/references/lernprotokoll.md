@@ -510,3 +510,30 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   den Bildstrom /X82. Geprüft: `/SMask` 0, 12 Seiten, Text aller Seiten gleich, Seiten 1–7 und 9–12
   pixelgleich mit v11.0, nur Link auf Seite 11, Schriften eingebettet, Poppler gleich MuPDF.
 
+
+
+## 2026-12-14 · v11.2: Druck-Check vor dem Druck
+- Gesagt: „Ich lasse die Broschüren bald drucken, überprüfe nochmal alles. Die Linien sollen nur auf der
+  Titelseite glänzen, die feinen Linien auf den danach folgenden Seiten sollen nicht glänzen … Überprüfe
+  außerdem, ob die Linien nun auch wirklich auf der Titelseite in Hintergrundfarbe weiter verlaufen und
+  ebenfalls glänzen.“ Entscheidungen: Lack hinter Schrift aussparen; auf Seite 11 beide Zeilen
+  (E-MAIL, Instagram @KANAL) entfernen; kein KI-Hinweis in der Broschüre („ich kennzeichne selbst“).
+- Regel: `kritik.md` Abschnitt 3 (nur die Domain als Kontakt, keine Platzhalter, kein KI-Hinweis),
+  Abschnitt 7 „Druck-Veredelung“ (Aussparung 0,5 mm, Lücken unter 3 mm ohne Lack, Lackform 100 % K,
+  TrimBox/BleedBox, Innenseiten ohne Lack), Checkliste „Druckdaten“. `marke.md` Punkte 6, 7, 11 entschieden.
+- Geprüft an v11.0/v11.1: Lackform nur Seite 1 (34 Linienflächen), Seiten 2–12 ohne Lack. Druck-PDFs ohne
+  Sonderfarbe, ohne Überdrucken, nur Normal-Modus, also glänzt innen nichts. Titellinien: Lack deckt jede
+  Linie bis an alle Ränder (0–302,9 × 0–215,9 mm), auch die rechten Teile ab etwa 240 mm, die ganz in
+  Hintergrundfarbe #EDE7E2 gedruckt sind; keine Linie heller als der Grund. Bilder 300 ppi, Text mindestens
+  9,8 mm vom Beschnitt, Schriften eingebettet, QR Seite 7 und Link Seite 11 auf https://nubobalance.com.
+  Gefunden: Lack lief über „nubo“ und die Einladungszeile, TrimBox = MediaBox (303 × 216 mm), Platzhalter
+  auf Seite 11, Lackform in RGB-Schwarz.
+- Umgesetzt: `druckfertig_v112.py`. Druck: Seite 11 Textoperatoren der zwei Zeilen entfernt (beide
+  Blöcke der Instagram-Zeile), TrimBox 297 × 210 mm mittig, BleedBox = MediaBox. Lackform: Glyphen aus den
+  eingebetteten Schriften als Flächen (fontTools, shapely), geschlossen mit 1,5 mm und auf 0,5 mm Abstand
+  gebracht, als Even-Odd-Clip um den alten Lackinhalt; Farbe 0/0/0/100 K, weiße Fläche weg.
+  Geprüft (alle drei): nur Seite 11 geändert, alle anderen Seiten pixelgleich; `/SMask` 0; Lack auf
+  Buchstaben 0 px (vorher 1838), kein Lack neu dazu; Lackform nur Seite 1, nur K, ohne Schriften;
+  Poppler gleich MuPDF. Prüfbild `Nubo_Broschueren_v11.2_Titel_Lackpruefung.png`.
+- Für die Druckerei offen: Proof (RGB-Datei), Mindeststärke Lack (Linien ab 0,35 mm), zarte 0,21-mm-Linien
+  innen, Beschnitt oben/unten 2,95 mm, weiße 0,09-mm-Haarlinie ganz außen im Beschnitt (fällt weg).

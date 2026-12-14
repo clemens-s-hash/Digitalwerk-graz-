@@ -176,7 +176,10 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   Weitere Nischen: dort eine Liste ergänzen. **Aktuell v11.1 (14.12.):** Sport_Recovery und
   Hotels_Retreats mit neuem Bild nur auf Seite 8 (`bearbeite_nischen_v111.py`, `filterbilder_v111.py`,
   Eingang die v11.0): Rotlichtliege im Design der Trendliege ohne Logos bzw. Alpenresort mit rundem Pool.
-  Alles andere ist pixelgleich mit v11.0. Beauty bleibt v11.0. Beschreibung der v10.5: KI-Bilder nur
+  Alles andere ist pixelgleich mit v11.0. **Aktuell v11.2 (14.12., druckfertig):** alle drei Nischen
+  (`Nubo_Broschuere_{Beauty,Sport_Recovery,Hotels_Retreats}_v11.2_…`) mit `druckfertig_v112.py`
+  (Eingang Beauty v11.0, die anderen v11.1): Seite 11 ohne E-MAIL und Instagram, TrimBox 297 × 210 mm,
+  Lackform in 100 % K und hinter der Titelschrift ausgespart. Sonst pixelgleich. Beschreibung der v10.5: KI-Bilder nur
   noch auf Seite 4, 6 und 8. Dateien: `Nubo_Broschuere_01_Friseur_v10.5_Druck.pdf`, `…_Lackform.pdf` (12 Seiten, Lack nur Seite 1, identisch
   mit v10.1), `…_Vorschau.png` (Doppelseiten). Aufbau: 1 Titel, 2/3 Warum jetzt + Die Idee,
   4/5 Für Studios + Das Programm, 6/7 Dein Vorteil + Im Alltag, 8/9 Abrechnung + Angebote (Pflaume),
@@ -215,8 +218,9 @@ Lernprotokoll vermerken.
 3. (entschieden 12.12.: Der Name ist wieder Nubo, Domain nubobalance.com)
 4. 8 oder 12 Seiten.
 5. „Studio“ oder „Salon“ in der Friseur-Broschüre.
-6. Platzhalter [E-MAIL] und [@KANAL]. (Domain und QR-Ziel entschieden: nubobalance.com.)
-7. Der Hinweis „Symbolbilder, KI-generiert“ steht noch nicht in der Broschüre.
+6. (entschieden 14.12.: Beide Platzhalterzeilen „E-MAIL“ und „Instagram @KANAL“ sind entfernt; als
+   Kontakt steht nur nubobalance.com, verlinkt. Umgesetzt in v11.2.)
+7. (entschieden 14.12.: Kein KI-Hinweis in der Broschüre, der Gründer kennzeichnet selbst.)
 8. Muster: Höhenlinien auf Titel, Rückseite, Karte und Aufsteller (v6.3). Rückseite und Karte
    noch ohne Rückmeldung. Rechte an der Vorlage klären, falls sie aus Pinterest oder einer
    Bildagentur stammt.
@@ -232,15 +236,13 @@ Lernprotokoll vermerken.
 10. Provisionssystem (12.12.). Vorgeschlagen ist der Lunora-Kreislauf. Vor dem Start brauchen
     der Netzwerk-Teil (UWG, § 168a StGB) und das Auszahlen der Punkte (ZaDiG, FMA) eine
     rechtliche Prüfung.
-11. Lack über Schrift (14.12.): In der Lackform (bis v7.0) laufen die Glanzlinien auf Seite 1 durch NUBO
-    und „Deine persönliche Einladung“, auf Seite 8 durch alle Textblöcke. Entschieden: Lack nur auf
-    dem Titel (v10.1). Noch offen: Auf dem Titel von v10.1 läuft der Lack durch das Logo „nubo“ und die
-    Einladungszeile; aussparen oder so lassen? In der Farbe liegt die Schrift
-    über den Linien, im Lack nicht. Vorschlag: Lack hinter der Schrift knapp aussparen, damit die Linie
-    hinter den Buchstaben weiterzulaufen scheint (nicht kappen, Regel vom 12.12.). Prüfbild:
-    `lunora/broschueren/design/Nubo_Broschuere_01_Friseur_v7.0_Lackpruefung.png`.
-    Mit der Druckerei klären: Mattfolie oder Soft-Touch unter dem Lack, Mindeststärke (unsere Linien
-    mindestens 0,35 mm), Passer, Datenformat (eigenes Lack-PDF oder Sonderfarbe im Druck-PDF), Lackmuster.
+11. (entschieden 14.12.: Lack nur auf dem Titel, hinter Logo „nubo“ und Einladungszeile 0,5 mm
+    ausgespart, Lücken unter 3 mm ohne Lack. Umgesetzt in v11.2, Prüfbild
+    `lunora/broschueren/design/Nubo_Broschueren_v11.2_Titel_Lackpruefung.png`.)
+    Noch mit der Druckerei klären: Mattfolie oder Soft-Touch unter dem Lack, Mindeststärke (unsere Linien
+    mindestens 0,35 mm), Passer, Datenformat (eigenes Lack-PDF oder Sonderfarbe im Druck-PDF), Lackmuster,
+    Proof (die Dateien sind RGB, Pflaume und Beige werden umgerechnet; zarte 0,21-mm-Linien auf Seite 3
+    und 11), Beschnitt oben und unten nur 2,95 mm (Canva-Format 215,9 mm hoch).
 12. Hotel-Broschüre v11.0 (14.12.): Auf Seite 5 steht „Hotels und Retreats“ wie in der v10-Vorlage unter
     „Bald“. Starten Hotels schon zum Start, kommt die Kachel in „Zum Start“ (dafür reicht der Platz nur,
     wenn die Zeile umgebaut wird). Der Gründer hat dazu noch nichts gesagt.
