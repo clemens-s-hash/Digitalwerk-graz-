@@ -173,7 +173,10 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   `Nubo_Broschuere_Sport_Recovery_v11.0_…` (Bilder Pilates, Kältekammer, Rotlichtliege),
   `Nubo_Broschuere_Hotels_Retreats_v11.0_…` (Bilder Hotel-Spa, Bali, Alpen im Winter), je `_Druck.pdf`,
   `_Lackform.pdf` (= v10.5) und `_Vorschau.png`. Die Texte jeder Nische stehen als Listen im Skript.
-  Weitere Nischen: dort eine Liste ergänzen. Beschreibung der v10.5: KI-Bilder nur
+  Weitere Nischen: dort eine Liste ergänzen. **Aktuell v11.1 (14.12.):** Sport_Recovery und
+  Hotels_Retreats mit neuem Bild nur auf Seite 8 (`bearbeite_nischen_v111.py`, `filterbilder_v111.py`,
+  Eingang die v11.0): Rotlichtliege im Design der Trendliege ohne Logos bzw. Alpenresort mit rundem Pool.
+  Alles andere ist pixelgleich mit v11.0. Beauty bleibt v11.0. Beschreibung der v10.5: KI-Bilder nur
   noch auf Seite 4, 6 und 8. Dateien: `Nubo_Broschuere_01_Friseur_v10.5_Druck.pdf`, `…_Lackform.pdf` (12 Seiten, Lack nur Seite 1, identisch
   mit v10.1), `…_Vorschau.png` (Doppelseiten). Aufbau: 1 Titel, 2/3 Warum jetzt + Die Idee,
   4/5 Für Studios + Das Programm, 6/7 Dein Vorteil + Im Alltag, 8/9 Abrechnung + Angebote (Pflaume),
@@ -241,5 +244,5 @@ Lernprotokoll vermerken.
 12. Hotel-Broschüre v11.0 (14.12.): Auf Seite 5 steht „Hotels und Retreats“ wie in der v10-Vorlage unter
     „Bald“. Starten Hotels schon zum Start, kommt die Kachel in „Zum Start“ (dafür reicht der Platz nur,
     wenn die Zeile umgebaut wird). Der Gründer hat dazu noch nichts gesagt.
-13. Rotlichtliege (14.12.): Das angekündigte Vorbild („Bild 1“) kam nicht an. Die Liege ist nach der
-    Beschreibung gebaut (moderne LED-Liege mit Klappdeckel). Mit dem Bild ggf. neu erzeugen.
+13. (entschieden 14.12.: Die Rotlichtliege folgt jetzt der Vorlage des Gründers, Trendliege mit V-Dach,
+    Säule und Acrylfläche, ohne Logos. Umgesetzt in Sport_Recovery v11.1.)

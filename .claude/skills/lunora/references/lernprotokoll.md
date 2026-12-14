@@ -492,3 +492,21 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   1, 10–12 (Sport) und 1, 12 (Hotels) pixelgleich mit v10.5, Poppler zeigt dasselbe wie MuPDF.
   Offen: „Hotels und Retreats“ steht auf Seite 5 weiter unter „Bald“; „Bild 1“ (Rotlichtliege) kam
   nicht an.
+
+
+## 2026-12-14 · v11.1: Seite 8 nach Vorlagen des Gründers (Alpenresort, Rotlichtliege)
+- Gesagt: „verwende auf der Hotelbroschüre beim Hintergrund der roten Seite bzw. Pflaume dieses
+  Alpenressort … viel Berge zu sehen, Pool zu sehen … ziemlich gleich wie am ersten Bild“ und „bei der
+  Sport- und Recovery-Broschüre … eine Liege, die 1:1 aussieht wie diese am zweiten Bild … Entferne die
+  Logos … da das eine neue Trendliege ist, die die Leute kennen und wollen“.
+- Regel: `kritik.md` Abschnitt 5: Vorbilder mit „so nah wie möglich“ als bereinigte Bildreferenz nutzen;
+  Trend-Geräte im Original-Design, nie mit Logo oder Namen des Herstellers; auf Seite 8 nur das linke
+  Drittel sichtbar, das ganze Motiv dorthin holen.
+- Umgesetzt: Screenshots beschnitten, Schrift, Symbole und Logos per Inpainting entfernt, Ränder mit
+  Resten abgeschnitten. Higgsfield gpt_image_2_6, 4k, 3:4: Hotel 2 Varianten, Liege 3 Varianten (rot
+  leuchtend), 16,25 Credits. Gewählt: Hotel Variante 2 (Ausschnitt links 30 % weg, Lage 0,30), Liege
+  Variante 2 (Liege kleiner und links, Ausschnitt oben und rechts je 10 % weg). Beide in voller
+  Auflösung auf KI-Fehler, Schrift und Logos geprüft. `bearbeite_nischen_v111.py` tauscht in der v11.0 nur
+  den Bildstrom /X82. Geprüft: `/SMask` 0, 12 Seiten, Text aller Seiten gleich, Seiten 1–7 und 9–12
+  pixelgleich mit v11.0, nur Link auf Seite 11, Schriften eingebettet, Poppler gleich MuPDF.
+

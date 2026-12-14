@@ -172,6 +172,12 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
 - **Realistisch, nicht zu perfekt.** Echte Salons der Oberklasse als Vorbild, z. B. Altbau,
   gemischtes Licht, echte Bedien- und Waschplätze (12.12.).
 - **Vorbild-Fotos:** Den Look nachbauen, aber kein Pixel-für-Pixel-Nachbau fremder Fotos (12.12.).
+  Schickt der Gründer ein Vorbild mit „so nah am Original wie möglich“ (14.12., Alpenresort und
+  Rotlichtliege): den Screenshot beschneiden, Schrift, Symbole und Logos entfernen und ihn bei Higgsfield
+  als Bildreferenz geben. Das Bild wird neu erzeugt, Szene und Design bleiben so nah wie möglich.
+- **Trend-Geräte im Original-Design, ohne Marke (14.12.).** Kennen die Kundinnen ein Gerät (z. B. die
+  Rotlichtliege mit V-Dach und Acrylfläche), bleibt das Design 1:1. Logos, Namen und Schrift des
+  Herstellers kommen nie ins Bild.
 - **Wenn Menschen vorkommen:** fotorealistisch, darf als KI erkennbar sein, soll aber realistisch
   aussehen. Jung (21–28). Freundlich, aber nicht übertrieben glücklich, und keine theatralischen
   Denk-Gesten. Seriös, nie unfreundlich (10.–11.12.).
@@ -182,10 +188,13 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Personen (10.12.).
 - **Weniger KI-Frauen.** Nicht auf jeder Seite ein KI-Bild, und das Cover ohne Personen (11.12.).
 - **Hintergrundbilder je Nische (14.12.):** Sport und Recovery: Pilates-Studio (Reformer), Kältekammer,
-  Rotlichtliege. Hotels und Retreats: Hotel-Spa, Ausblick aus einem Hotel (Bali), Outdoor-Spa in den
-  Alpen im Winter. Unter dem dichten Filter ist nur etwa die linke Hälfte des Fotos zu ahnen: das Motiv
-  per Ausschnitt dorthin holen (Reformer, Pool mit Liegen, Liegen am Außenpool), sonst sieht man nur
-  Wand oder Fassade. Filter, Verlauf und Farben bleiben exakt wie in der Vorlage.
+  Rotlichtliege (seit v11.1 im Design der Trendliege aus der Vorlage des Gründers). Hotels und Retreats:
+  Hotel-Spa, Ausblick aus einem Hotel (Bali), auf Seite 8 seit v11.1 das Alpenresort mit rundem
+  Infinity-Pool und vielen Bergen nach seiner Vorlage. Unter dem dichten Filter ist nur etwa die linke
+  Hälfte des Fotos zu ahnen, auf der Pflaumen-Seite 8 nur das linke Drittel der Seite. Das ganze Motiv
+  per Ausschnitt dorthin holen, sonst sieht man nur Wand oder Fassade. Bei Geräten lieber die Variante
+  nehmen, in der das Gerät kleiner und weiter links steht. Filter, Verlauf und Farben bleiben exakt wie
+  in der Vorlage.
 
 ## 6. Video und Ads
 
