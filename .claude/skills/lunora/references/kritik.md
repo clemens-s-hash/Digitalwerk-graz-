@@ -499,7 +499,9 @@ Geh vor jeder Lunora-Abgabe durch:
 - [ ] Mail an die Druckerei: kurz, nur Anhänge (Druckdaten, Prägung) und Rechnungsadresse mit dem Satz
       „als Leistung nur ‚Broschüren‘, nicht ‚Nubo-Broschüren‘“ (Adresse steht in der Mail vom 15.12.). Keine
       langen Erklärungen zu Papier, Profil oder Änderungen in der Mail (ersetzt Regel vom 15.12.); solche
-      Hinweise nur dem Gründer in einer Zeile. Anhänge über 20 MB auf zwei Mails aufteilen.
+      Hinweise nur dem Gründer in einer Zeile. Erlaubt ist ein kurzer Farbsatz (höchstens 30 Wörter, „ihr“
+      wie in der Mail): Farben 1:1 wie im PDF, Daten für gestrichenes Papier, Frage, ob sie das lösen können
+      (15.12.). Anhänge über 20 MB auf zwei Mails aufteilen.
 - [ ] QR-Code: richtiges Ziel (seit v11.7 https://nubobalance.com/partner), in der 4c-Datei von ZXing und
       ZBar gelesen? Passen Domain im Text und Link auf Seite 11 dazu, oder ist der Unterschied angesprochen?
 - [ ] Wurde an die KI-Kennzeichnung erinnert, wenn KI-Bilder dabei sind? (In der Broschüre selbst

@@ -696,3 +696,12 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   (v11.8 #332024), MuPDF #3D232A, Poppler unverändert #331C27; Druckplatten (Ghostscript, 300 dpi) Seite 4 zu
   99,97 % gleich, Seite 8/9 nur Pflaume ±2; nur DeviceN-Farbräume, Rahmen, Text, Schriften, Link gleich, QR in
   MuPDF, PDFium und pdf.js gelesen. Fotoseiten brauchen in pdf.js ca. 9 s statt 1 s.
+
+
+## 2026-12-15 · Farbsatz in der Mail an die Druckerei
+- Gesagt: „Schreibe einen kurzen Text in die E-Mail, maximal 30 Wörter, ob sie dieses Problem lösen könnte. Mir wäre
+  nur wichtig, dass die Farbe 1:1 so dargestellt wird, wie in der PDF.“
+- Entscheidung: Der Gründer wählt das Papier nicht selbst, sondern fragt Petra, ob sie die Farbe 1:1 wie im PDF
+  hinbekommt (Daten für gestrichenes Papier, Petras Vorgabe war ungestrichen).
+- Regel: `kritik.md` Checkliste „Mail an die Druckerei“: ein Farbsatz mit höchstens 30 Wörtern ist erlaubt.
+- Umgesetzt: Satz für die Mail mit den v11.9-4c-Dateien, nur im Chat.
