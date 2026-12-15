@@ -647,3 +647,18 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Anhang sein, die Prägungsdatei plus die Rechnungsadresse …“
 - Regel: `kritik.md` Checkliste „Mail an die Druckerei“ neu gefasst (ersetzt die Fassung vom 15.12.): kurz, nur
   Anhänge und Rechnung; Papierhinweise nur an den Gründer.
+
+
+## 2026-12-15 · v11.7: QR auf nubobalance.com/partner, Pflaume am Bildschirm wie das Original
+- Gesagt: „Der QR-Code leitet an nobocare.com weiter. Der QR-Code soll an nobobalance.com/Partner weiterleiten.
+  Ich habe ihn gerade mit meinem Handy gescannt.“ und „die pflaume farbtöne sehen auch nicht aus wie ursprünglich“
+- Ursache Pflaume: Die Design-Dateien und Ansicht-PDFs haben das Original (#3D2229, #4B2B32), die 4c-Zahlen aus
+  v11.6 auch (gemessen). Aber Bildschirmprogramme rechnen CMYK mit Tiefenkompensierung (MuPDF, Acrobat) oder
+  perzeptiv (Chrome, Poppler) bzw. mit eigenem Standardprofil (Mac) → zu dunkel, violett (#310111, #260812, #350A25).
+- Regel: `kritik.md` „Pflaume wie im Original, auch am Bildschirm“ (ersetzt 14.12.) und QR-Ziel; Checkliste.
+  `marke.md`: QR-Ziel, aktuelle v11.7.
+- Umgesetzt: `bearbeite_v117.py` (QR wie v11.5 aufgebaut, Version 4, nur neue URL; Beauty-Bilder aus v11.6),
+  `druck_cmyk_v117.py` (mit Tiefenkompensierung, alle CMYK-Farben ICCBased mit dem Profil der Ausgabeabsicht).
+- Geprüft: sichtbar geändert gegenüber v11.6 nur das QR-Feld auf Seite 7; QR aus RGB, Ansicht und 4c mit ZXing
+  und ZBar gelesen; kein RGB, kein DeviceCMYK mehr, Rahmen, Text, Schriften gleich; Farbauftrag max. 283 %;
+  am Bildschirm Pflaume S. 8: MuPDF ΔE 0,0, PDFium 3,7, Poppler 5–6 (v11.6: 15 / 15–19 / 12).

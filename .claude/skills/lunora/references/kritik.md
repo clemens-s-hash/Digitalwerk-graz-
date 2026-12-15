@@ -265,12 +265,16 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
     entscheiden lassen. Gestrichenes, mattes Papier hält das Pflaume fast wie im Original. „So dunkel wie
     möglich“ ohne Tiefenkompensierung hilft auf ungestrichenem Papier kaum und schluckt Linien, Schrift und
     das Foto auf Seite 8.
-  - **Pflaume wie im Original (14.12., v11.6):** „ich will das es in der pdf die farbe hat die es ursprünglich
-    hatte“. Dann auf PSO Coated v3 (FOGRA51, gestrichen) umrechnen, relativ farbmetrisch OHNE
-    Tiefenkompensierung (`druck_cmyk_v116.py`): Abweichung zum Original ΔE ≤ 1,3, Farbauftrag ≤ 300 %. Dazu
-    immer sagen: Die Datei hält das Pflaume nur auf gestrichenem Papier; die Druckerei muss gestrichen matt
-    drucken. Prüfen: MuPDF rechnet CMYK-Pixmaps über den OutputIntent um, rohe Werte nur mit
-    `fitz.TOOLS.set_icc(False)`; uint8-Werte vor dem Rechnen in int wandeln.
+  - **Pflaume wie im Original, auch am Bildschirm (15.12., v11.7, ersetzt Regel vom 14.12.):** „ich will das es
+    in der pdf die farbe hat die es ursprünglich hatte“, dann „die pflaume farbtöne sehen auch nicht aus wie
+    ursprünglich“. Der Gründer beurteilt die 4c-PDF am Bildschirm. Darum: PSO Coated v3 (FOGRA51), relativ
+    farbmetrisch MIT Tiefenkompensierung (Standard wie Photoshop/Acrobat), und jede CMYK-Farbe als ICCBased
+    mit dem Profil der Ausgabeabsicht kennzeichnen (`druck_cmyk_v117.py`). Ohne Tiefenkompensierung (v11.6)
+    zeigen alle Programme das Pflaume zu dunkel und violett (Chrome ΔE 11–19), reines DeviceCMYK zeigt Mac
+    Vorschau mit eigenem Profil (#350A25). Prüfen mit drei Programmen gegen die RGB-Datei: MuPDF (wie
+    Acrobat) ΔE ≈ 0, PDFium (Chrome) ≈ 4, Poppler ≈ 5; Vergleichsbild zeigen. Dazu sagen: nur für
+    gestrichenes Papier, auf Papier wirkt das tiefste Pflaume etwas heller als am Bildschirm (Musterexemplar).
+    Rohe CMYK-Werte mit `fitz.TOOLS.set_icc(False)` lesen; uint8 vor dem Rechnen in int wandeln.
   - **Neues Endformat = neu anordnen, nicht verzerren (14.12., v11.3):** Bei anderem Seitenverhältnis
     alles gleichmäßig verkleinern, bis die Höhe passt, Spalten enger setzen, Ränder gleich halten.
     Hintergrund (Fotos, Linien) als Ganzes verkleinern und beschneiden, die Lage der Linien zum Text
@@ -328,8 +332,8 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   knalligen Farben (11.12.).
 - **Lesbar:** Fließtext mindestens etwa 10 pt. Tabellen groß, mit großer Schrift (11.12.).
 - **Kein Logo,** solange es keines gibt. Auch nicht klein vor Überschriften (11.12.).
-- **QR-Code (14.12., v11.5, ersetzt die Regel vom 12.12.):** führt zu https://nubocare.com/partner
-  (ganze URL in Kleinbuchstaben, Byte-Modus, Fehlerkorrektur H). „Cooler“ und edel: Module im
+- **QR-Code (15.12., v11.7, ersetzt die Ziel-URL vom 14.12.):** führt zu https://nubobalance.com/partner
+  („nobocare“/„nobobalance“ im Diktat heißt nubo…; ganze URL in Kleinbuchstaben, auch wenn „/Partner“ diktiert wird; Byte-Modus, Fehlerkorrektur H). „Cooler“ und edel: Module im
   Pflaumeton der Karte an dieser Stelle (#392025) auf weißem Feld, Ecken-Augen als abgerundete
   Quadrate, Datenmodule als Punkte, Logo „nubo“ (Inter Tight SemiBold wie oben auf der Karte) groß in der
   Mitte. Freie Fläche unter dem Logo höchstens etwa 11 %, Fläche des QR wie vorher. Nach dem Einbau in der
@@ -473,8 +477,8 @@ Geh vor jeder Lunora-Abgabe durch:
 - [ ] Nischenfassung: Ist im ganzen Text nach Branchenwörtern gesucht (Studio, Besuch, Friseur,
       Pilates, Hair, Termin) und jedes Vorkommen bewusst behalten oder angepasst?
 - [ ] Druckdaten: TrimBox im aktuellen Endformat (seit v11.3: 220 × 180 mm), BleedBox = MediaBox?
-      Für die Druckerei (seit v11.4): 4c CMYK mit passendem Profil (seit v11.6: PSO Coated v3 FOGRA51 ohne
-      Tiefenkompensierung, damit das Pflaume bleibt; Papier gestrichen matt mit der Druckerei geklärt?),
+      Für die Druckerei (seit v11.4): 4c CMYK mit passendem Profil (seit v11.7: PSO Coated v3 FOGRA51 mit
+      Tiefenkompensierung, alle Farben ICCBased; am Bildschirm in drei Programmen wie das Original?),
       kein RGB mehr, Profil als OutputIntent, Wortlaut und Rahmen unverändert, Veredelung als Extradatei? Keine Platzhalter mehr (E-MAIL, @KANAL,
       [ ])? Lackform nur Seite 1, nur 100 % K, kein Lack auf Buchstaben, alle Titellinien bis zum Rand
       (auch die in Hintergrundfarbe)? Druckerei an Proof erinnert (RGB-Datei, feine Linien)?
@@ -482,7 +486,7 @@ Geh vor jeder Lunora-Abgabe durch:
       „als Leistung nur ‚Broschüren‘, nicht ‚Nubo-Broschüren‘“ (Adresse steht in der Mail vom 15.12.). Keine
       langen Erklärungen zu Papier, Profil oder Änderungen in der Mail (ersetzt Regel vom 15.12.); solche
       Hinweise nur dem Gründer in einer Zeile. Anhänge über 20 MB auf zwei Mails aufteilen.
-- [ ] QR-Code: richtiges Ziel (seit v11.5 https://nubocare.com/partner), in der 4c-Datei von ZXing und
+- [ ] QR-Code: richtiges Ziel (seit v11.7 https://nubobalance.com/partner), in der 4c-Datei von ZXing und
       ZBar gelesen? Passen Domain im Text und Link auf Seite 11 dazu, oder ist der Unterschied angesprochen?
 - [ ] Wurde an die KI-Kennzeichnung erinnert, wenn KI-Bilder dabei sind? (In der Broschüre selbst
       kein Hinweis, der Gründer kennzeichnet selbst.)

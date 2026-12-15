@@ -5,8 +5,8 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
 ## Name und Auftritt
 
 - **Nubo (seit 12.12. wieder).** Domain: nubobalance.com (am 12.12. als frei geprüft). QR-Codes
-  führen seit v11.5 (14.12.) zu https://nubocare.com/partner; Text und Link auf Seite 11 nennen noch
-  nubobalance.com (offen, siehe unten). Im Text „Nubo“, auf Titel, Karte und Aufsteller „NUBO“.
+  führen seit v11.7 (15.12.) zu https://nubobalance.com/partner (v11.5/v11.6: nubocare.com/partner, vom
+  Gründer beim Scannen bemerkt); Text und Link auf Seite 11 nennen nubobalance.com, passt also. Im Text „Nubo“, auf Titel, Karte und Aufsteller „NUBO“.
 - **Zwischendurch:** Lunora bzw. „lunoracare“ (08.–12.12., Domain www.lunoracare.com). Davor Nubo
   bzw. „nubo health“. Alte Dateien tragen noch die alten Namen und bleiben unverändert.
 - **Kein Logo** bis auf Weiteres. Das Logo entsteht später.
@@ -133,7 +133,7 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
 - Rückseite (v6.4): die Titel-Linien gespiegelt, reines Pflaume am Rücken (rechts) bis 28 mm,
   sichtbar bis etwa 50–70 mm vom Rand, danach in der Grundfarbe und nur glänzend. Aufgeklappt laufen die Linien über den Falz.
 - QR-Code bis v11.4: `img/qr_nubobalance.svg` (Fehlerkorrektur H, 29 × 29 Module) mit NUBO in der Mitte
-  (Feld 13 × 5 Module). Seit v11.5: https://nubocare.com/partner, Version 4 (33 × 33 Module), Stufe H,
+  (Feld 13 × 5 Module). Seit v11.5 Version 4 (v11.7: https://nubobalance.com/partner), Version 4 (33 × 33 Module), Stufe H,
   Pflaume #392025 auf Weiß (4c: C60 M81 Y37 K72 auf Papierweiß), abgerundete Augen, Punkte, Logo „nubo“
   14,5 × 5 Module (gut 7,5 mm breit), freie Fläche 10,9 % (`bearbeite_v115.py`).
 - Titel (Stand v6.2): Hintergrund #F1EDE6 wie bisher. Höhenlinien 1:1 aus der Vorlage des
@@ -203,6 +203,9 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   `Nubo_Broschuere_{…}_v11.6_220x180_Druck_4c_FOGRA51_gestrichen.pdf` (PSO Coated v3 ohne
   Tiefenkompensierung, Pflaume wie im Original, `druck_cmyk_v116.py`), nur für gestrichenes Papier.
   Zum Ansehen: `Nubo_Broschuere_{…}_v11.6_220x180_Ansicht.pdf` (RGB, 220 × 180 mm, 160 dpi, je 1,2 MB).
+  **Aktuell v11.7 (15.12.):** QR-Code auf https://nubobalance.com/partner (`bearbeite_v117.py`, sonst wie v11.6),
+  4c neu mit Tiefenkompensierung und ICCBased (`druck_cmyk_v117.py`), Pflaume am Bildschirm wie das Original.
+  Dateien `Nubo_Broschuere_{…}_v11.7_220x180_{Druck,Druck_4c_FOGRA51_gestrichen,Lackform,Vorschau,Ansicht}`.
   Beschreibung der v10.5: KI-Bilder nur
   noch auf Seite 4, 6 und 8. Dateien: `Nubo_Broschuere_01_Friseur_v10.5_Druck.pdf`, `…_Lackform.pdf` (12 Seiten, Lack nur Seite 1, identisch
   mit v10.1), `…_Vorschau.png` (Doppelseiten). Aufbau: 1 Titel, 2/3 Warum jetzt + Die Idee,
