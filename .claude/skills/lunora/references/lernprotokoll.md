@@ -640,3 +640,10 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Broschüren verwenden soll und nicht Nubo-Broschüren oder Ähnliches.“
 - Regel: `kritik.md` Checkliste „Mail an die Druckerei“: Rechnung an die Firma des Gründers, Rechnungstext neutral
   „Broschüren“, kein Markenname. Die Adresse steht nur in der Mail, nicht im Repo.
+
+
+## 2026-12-15 · Mail an die Druckerei kurz
+- Gesagt: „Lösche die langen Texte heraus, es ist die erste Mail, die ich schreibe, es soll nur die Broschüren im
+  Anhang sein, die Prägungsdatei plus die Rechnungsadresse …“
+- Regel: `kritik.md` Checkliste „Mail an die Druckerei“ neu gefasst (ersetzt die Fassung vom 15.12.): kurz, nur
+  Anhänge und Rechnung; Papierhinweise nur an den Gründer.
