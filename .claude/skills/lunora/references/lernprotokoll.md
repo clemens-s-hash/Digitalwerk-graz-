@@ -677,3 +677,22 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Farbe beider Seiten RGB #3D2329 (MuPDF #3D2328), 4c roh C52,2 M72,5 Y42,7 K70,6 auf beiden; am Bildschirm je
   Programm auf beiden Seiten gleich (MuPDF #3D2329, PDFium #332024, Poppler #331C26/27); Farbauftrag 283 %,
   QR in 4c und Ansicht gelesen.
+
+
+## 2026-12-15 · v11.9: Doppelseite 8/9 in jedem Viewer exakt #3D2329, ohne Kante
+- Gesagt (mit Screenshot der v11.8-4c in der App und der alten Doppelseite als Vorlage): „Schau dir die
+  Doppelseiten auf den Bildern an, es soll genau 1:1 so aussehen. Keine Kanten, keine starken Farbwechsel,
+  aktuell nicht gut.“ und „es soll auch exakt dieser farbton sein“.
+- Ursache: Die App rechnet CMYK wie pdf.js mit einer festen Formel ohne Profil (#321C29 statt #3D2329); das Foto
+  auf Seite 8 kam in der App noch anders heraus (#423540) als die Vektorfläche, daher die Kante. Profile (ICCBased)
+  beachtet diese Formel nicht.
+- Regel: `kritik.md` „Pflaume exakt wie im Original, in jedem Viewer“ (schärft v11.7) und „Dunkle Doppelseite“
+  (keine Kante); Checkliste. `marke.md`: v11.9.
+- Umgesetzt: `druck_cmyk_v119.py` (aus der v11.8-4c): ein Farbraum DeviceN [C M Y K], Ersatz sRGB, Tabelle 17⁴ aus
+  PSO Coated v3 relativ farbmetrisch mit Tiefenkompensierung; Pflaume der Bildfläche (133/187/108/180) auf einer
+  Stützstelle = #3D2329; Vektor-Pflaume auf denselben Wert (M +2, Y −1 Stufen); sc/SC → scn/SCN.
+- Geprüft: pdf.js 2.16, 3.11, 4.10, 5.7 (auch mit ICC-Modul): alle 12 Seiten × 3 Varianten höchstens 1 Stufe vom
+  RGB-Original, Seite 8/9 #3D2329, Zeile über Seite 8 ohne Sprung; Ghostscript #3D2329, PDFium #3C2228
+  (v11.8 #332024), MuPDF #3D232A, Poppler unverändert #331C27; Druckplatten (Ghostscript, 300 dpi) Seite 4 zu
+  99,97 % gleich, Seite 8/9 nur Pflaume ±2; nur DeviceN-Farbräume, Rahmen, Text, Schriften, Link gleich, QR in
+  MuPDF, PDFium und pdf.js gelesen. Fotoseiten brauchen in pdf.js ca. 9 s statt 1 s.

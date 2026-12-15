@@ -265,16 +265,22 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
     entscheiden lassen. Gestrichenes, mattes Papier hält das Pflaume fast wie im Original. „So dunkel wie
     möglich“ ohne Tiefenkompensierung hilft auf ungestrichenem Papier kaum und schluckt Linien, Schrift und
     das Foto auf Seite 8.
-  - **Pflaume wie im Original, auch am Bildschirm (15.12., v11.7, ersetzt Regel vom 14.12.):** „ich will das es
-    in der pdf die farbe hat die es ursprünglich hatte“, dann „die pflaume farbtöne sehen auch nicht aus wie
-    ursprünglich“. Der Gründer beurteilt die 4c-PDF am Bildschirm. Darum: PSO Coated v3 (FOGRA51), relativ
-    farbmetrisch MIT Tiefenkompensierung (Standard wie Photoshop/Acrobat), und jede CMYK-Farbe als ICCBased
-    mit dem Profil der Ausgabeabsicht kennzeichnen (`druck_cmyk_v117.py`). Ohne Tiefenkompensierung (v11.6)
-    zeigen alle Programme das Pflaume zu dunkel und violett (Chrome ΔE 11–19), reines DeviceCMYK zeigt Mac
-    Vorschau mit eigenem Profil (#350A25). Prüfen mit drei Programmen gegen die RGB-Datei: MuPDF (wie
-    Acrobat) ΔE ≈ 0, PDFium (Chrome) ≈ 4, Poppler ≈ 5; Vergleichsbild zeigen. Dazu sagen: nur für
-    gestrichenes Papier, auf Papier wirkt das tiefste Pflaume etwas heller als am Bildschirm (Musterexemplar).
-    Rohe CMYK-Werte mit `fitz.TOOLS.set_icc(False)` lesen; uint8 vor dem Rechnen in int wandeln.
+  - **Pflaume exakt wie im Original, in jedem Viewer (15.12., v11.9, schärft v11.7, ersetzt Regel vom 14.12.):**
+    „die pflaume farbtöne sehen auch nicht aus wie ursprünglich“, dann zur Doppelseite 8/9 „es soll genau 1:1 so
+    aussehen. Keine Kanten, keine starken Farbwechsel“ und „es soll auch exakt dieser farbton sein“ (#3D2329).
+    Der Gründer beurteilt die 4c-PDF am Bildschirm, meist in der Claude-App. Diese rechnet CMYK wie pdf.js mit
+    einer festen Formel ohne Profil (#3D2329 wird #321C29, zu dunkel); ICCBased (v11.7) hilft dort nicht, und
+    Foto und Vektorfläche können verschieden umgerechnet werden (Kante auf Seite 8). Darum seit v11.9
+    (`druck_cmyk_v119.py`): jede Farbe und jedes Bild im Farbraum DeviceN [/Cyan /Magenta /Yellow /Black] mit
+    Ersatzfarbraum sRGB (ICCBased) und Tabelle aus PSO Coated v3 (FOGRA51, relativ farbmetrisch mit
+    Tiefenkompensierung, 17 Stützstellen je Kanal). Für die Druckerei bleiben es nur die vier Prozessfarben mit
+    denselben Werten; jeder Viewer zeigt die Tabelle. Das Pflaume liegt knapp über einer Stützstelle (+1e-4,
+    sonst rundet PDFium daneben) mit genau #3D2329. Prüfen gegen die RGB-Datei: pdf.js 2–5 (wie die App) und
+    Ghostscript exakt, PDFium (Chrome) und MuPDF höchstens 1 Stufe; Poppler rechnet Prozess-DeviceN selbst
+    (#331C27, gleichmäßig, ohne Kante). Druckplatten mit Ghostscript (tiff32nc, -dUsePDFX3Profile) gegen die
+    Vorversion vergleichen. Seiten mit Fotos brauchen in pdf.js einige Sekunden länger. Nur für gestrichenes
+    Papier; auf Papier wirkt das tiefste Pflaume etwas heller als am Bildschirm (Musterexemplar). Rohe
+    CMYK-Werte mit `fitz.TOOLS.set_icc(False)` lesen; uint8 vor dem Rechnen in int wandeln.
   - **Neues Endformat = neu anordnen, nicht verzerren (14.12., v11.3):** Bei anderem Seitenverhältnis
     alles gleichmäßig verkleinern, bis die Höhe passt, Spalten enger setzen, Ränder gleich halten.
     Hintergrund (Fotos, Linien) als Ganzes verkleinern und beschneiden, die Lage der Linien zum Text
@@ -347,8 +353,9 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   keinen Fall unterschiedlich.“ Beide Seiten in „Pflaume dunkel“ #3D2329, kein Verlauf, der eine Seite
   heller macht. Exakt heißt auch in der Druckdatei: Steht eine Fläche im Foto-JPEG und die andere als
   Vektor, die deckende Fläche über dem Bild als Vektor in derselben Farbe anlegen, dann sind auch die
-  CMYK-Werte gleich (v11.8: C52 M73 Y43 K71 auf beiden Seiten). Prüfen: häufigste Farbe beider Seiten in
-  RGB und in den rohen 4c-Werten vergleichen.
+  CMYK-Werte gleich (seit v11.9 auf beiden Seiten genau der Wert der Bildfläche, C52 M73 Y42 K71). Keine
+  Kante zwischen Foto und Fläche, in keinem Viewer (15.12., v11.9). Prüfen: häufigste Farbe beider Seiten in
+  RGB und in den rohen 4c-Werten vergleichen und eine Zeile quer über Seite 8 in pdf.js abtasten.
 - **Muster und Text (12.12., ersetzt „Linien am Text ausblenden“):** Linien laufen nie durch Schrift
   und werden am Text auch nicht abgeschnitten oder ausgeblendet. Sie führen an der Schrift vorbei,
   durchgehend und ohne sich zu kreuzen, weiche Bögen statt Ecken. Ausblenden nur als ruhiger
@@ -483,8 +490,9 @@ Geh vor jeder Lunora-Abgabe durch:
 - [ ] Nischenfassung: Ist im ganzen Text nach Branchenwörtern gesucht (Studio, Besuch, Friseur,
       Pilates, Hair, Termin) und jedes Vorkommen bewusst behalten oder angepasst?
 - [ ] Druckdaten: TrimBox im aktuellen Endformat (seit v11.3: 220 × 180 mm), BleedBox = MediaBox?
-      Für die Druckerei (seit v11.4): 4c CMYK mit passendem Profil (seit v11.7: PSO Coated v3 FOGRA51 mit
-      Tiefenkompensierung, alle Farben ICCBased; am Bildschirm in drei Programmen wie das Original?),
+      Für die Druckerei (seit v11.4): 4c CMYK mit passendem Profil (PSO Coated v3 FOGRA51 mit
+      Tiefenkompensierung; seit v11.9 alle Farben DeviceN C/M/Y/K mit sRGB-Ersatz; in pdf.js wie die App,
+      PDFium und MuPDF höchstens 1 Stufe vom Original, Pflaume genau #3D2329, Platten wie die Vorversion?),
       kein RGB mehr, Profil als OutputIntent, Wortlaut und Rahmen unverändert, Veredelung als Extradatei? Keine Platzhalter mehr (E-MAIL, @KANAL,
       [ ])? Lackform nur Seite 1, nur 100 % K, kein Lack auf Buchstaben, alle Titellinien bis zum Rand
       (auch die in Hintergrundfarbe)? Druckerei an Proof erinnert (RGB-Datei, feine Linien)?

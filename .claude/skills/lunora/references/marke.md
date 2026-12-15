@@ -209,6 +209,10 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   **Aktuell v11.8 (15.12.):** Seite 8 und 9 exakt gleich in „Pflaume dunkel“ #3D2329 (Seite 9 ohne Verlauf,
   Seite 8 deckende Fläche als Vektor), sonst wie v11.7. `bearbeite_v118.py`, `druck_cmyk_v118.py`, Dateien
   `Nubo_Broschuere_{…}_v11.8_220x180_{Druck,Druck_4c_FOGRA51_gestrichen,Lackform,Vorschau,Ansicht}`.
+  **Aktuell v11.9 (15.12.):** nur neue 4c-Dateien `Nubo_Broschuere_{…}_v11.9_220x180_Druck_4c_FOGRA51_gestrichen.pdf`
+  (`druck_cmyk_v119.py`, aus der v11.8-4c): alle Farben DeviceN C/M/Y/K mit sRGB-Ersatz, damit jeder Viewer das
+  Original zeigt (Pflaume genau #3D2329, Seite 8 ohne Kante). Druck (RGB), Lackform, Vorschau und Ansicht bleiben
+  v11.8, die Blindprägung v11.4. An die Druckerei gehen die drei v11.9-4c-Dateien und die Blindprägung.
   Beschreibung der v10.5: KI-Bilder nur
   noch auf Seite 4, 6 und 8. Dateien: `Nubo_Broschuere_01_Friseur_v10.5_Druck.pdf`, `…_Lackform.pdf` (12 Seiten, Lack nur Seite 1, identisch
   mit v10.1), `…_Vorschau.png` (Doppelseiten). Aufbau: 1 Titel, 2/3 Warum jetzt + Die Idee,
