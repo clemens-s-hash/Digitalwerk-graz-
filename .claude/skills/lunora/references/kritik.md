@@ -339,10 +339,16 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Mitte. Freie Fläche unter dem Logo höchstens etwa 11 %, Fläche des QR wie vorher. Nach dem Einbau in der
   4c-Datei mit zwei Decodern prüfen (ZXing und ZBar, MuPDF und Poppler); OpenCV liest Punkt-QR-Codes
   nicht, das ist kein Fehler. Er sitzt im Design der Karte, nicht in einem „lahmen“ Quadrat (10.–11.12.).
-- **Seite 7 (12.12., ersetzt „ruhige Fläche ohne Muster“ vom 11.12.):** im Look des
-  Karten-Hintergrunds: dunkles Pflaume als waagrechter Verlauf (links #3D2329 wie Seite 6, damit
-  die Doppelseite am Falz nahtlos ist, rechts #4C2C33), darauf die Titel-Linien Ton in Ton
-  (#7C5F63), rechts sichtbar, nach links verblassend. Schrift hell wie auf Seite 6.
+- **Seite 7 (12.12., ersetzt „ruhige Fläche ohne Muster“ vom 11.12.; heute Seite 9):** im Look des
+  Karten-Hintergrunds, darauf die Titel-Linien Ton in Ton (#7C5F63), rechts sichtbar, nach links
+  verblassend. Schrift hell wie auf Seite 6 (heute 8).
+- **Dunkle Doppelseite exakt einfarbig (15.12., v11.8, ersetzt den Verlauf #3D2329 → #4C2C33 vom 12.12.):**
+  „Seite 8 und Seite 9 sollen die exakt gleiche Hintergrundfarbe haben … wie ursprünglich besprochen … auf
+  keinen Fall unterschiedlich.“ Beide Seiten in „Pflaume dunkel“ #3D2329, kein Verlauf, der eine Seite
+  heller macht. Exakt heißt auch in der Druckdatei: Steht eine Fläche im Foto-JPEG und die andere als
+  Vektor, die deckende Fläche über dem Bild als Vektor in derselben Farbe anlegen, dann sind auch die
+  CMYK-Werte gleich (v11.8: C52 M73 Y43 K71 auf beiden Seiten). Prüfen: häufigste Farbe beider Seiten in
+  RGB und in den rohen 4c-Werten vergleichen.
 - **Muster und Text (12.12., ersetzt „Linien am Text ausblenden“):** Linien laufen nie durch Schrift
   und werden am Text auch nicht abgeschnitten oder ausgeblendet. Sie führen an der Schrift vorbei,
   durchgehend und ohne sich zu kreuzen, weiche Bögen statt Ecken. Ausblenden nur als ruhiger

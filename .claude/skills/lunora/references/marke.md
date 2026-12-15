@@ -206,6 +206,9 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   **Aktuell v11.7 (15.12.):** QR-Code auf https://nubobalance.com/partner (`bearbeite_v117.py`, sonst wie v11.6),
   4c neu mit Tiefenkompensierung und ICCBased (`druck_cmyk_v117.py`), Pflaume am Bildschirm wie das Original.
   Dateien `Nubo_Broschuere_{…}_v11.7_220x180_{Druck,Druck_4c_FOGRA51_gestrichen,Lackform,Vorschau,Ansicht}`.
+  **Aktuell v11.8 (15.12.):** Seite 8 und 9 exakt gleich in „Pflaume dunkel“ #3D2329 (Seite 9 ohne Verlauf,
+  Seite 8 deckende Fläche als Vektor), sonst wie v11.7. `bearbeite_v118.py`, `druck_cmyk_v118.py`, Dateien
+  `Nubo_Broschuere_{…}_v11.8_220x180_{Druck,Druck_4c_FOGRA51_gestrichen,Lackform,Vorschau,Ansicht}`.
   Beschreibung der v10.5: KI-Bilder nur
   noch auf Seite 4, 6 und 8. Dateien: `Nubo_Broschuere_01_Friseur_v10.5_Druck.pdf`, `…_Lackform.pdf` (12 Seiten, Lack nur Seite 1, identisch
   mit v10.1), `…_Vorschau.png` (Doppelseiten). Aufbau: 1 Titel, 2/3 Warum jetzt + Die Idee,

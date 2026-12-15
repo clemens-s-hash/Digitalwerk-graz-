@@ -662,3 +662,18 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
 - Geprüft: sichtbar geändert gegenüber v11.6 nur das QR-Feld auf Seite 7; QR aus RGB, Ansicht und 4c mit ZXing
   und ZBar gelesen; kein RGB, kein DeviceCMYK mehr, Rahmen, Text, Schriften gleich; Farbauftrag max. 283 %;
   am Bildschirm Pflaume S. 8: MuPDF ΔE 0,0, PDFium 3,7, Poppler 5–6 (v11.6: 15 / 15–19 / 12).
+
+
+## 2026-12-15 · v11.8: Seite 8 und 9 exakt gleiches Pflaume
+- Gesagt: „Warum sehen Seite 8 und Seite 9 unterschiedlich aus von der Hintergrundfarbe her?“ und dann „Seite 8 und
+  Seite 9 sollen die exakt gleiche Hintergrundfarbe haben. Den Pflaumeton wie ursprünglich besprochen, wie in den
+  alten Dateien. Auf keinen Fall unterschiedlich sein.“
+- Ursache: Seite 9 hatte seit v6.5/v10 einen Verlauf #3D2329 → #4C2C33 (zum Außenrand heller), Seite 8 deckend
+  #3D2329 im Foto-JPEG (dekodiert #3D2229).
+- Regel: `kritik.md` „Dunkle Doppelseite exakt einfarbig“ (ersetzt den Verlauf vom 12.12.). `marke.md`: v11.8.
+- Umgesetzt: `bearbeite_v118.py` (Pflaume-Verlauf /P96 in 8 Formularen auf Seite 9 flach #3D2329; Seite 8 nach dem
+  Hintergrundbild Vektorfläche #3D2329 ab Bildspalte 2374 = x1 198 mm), `druck_cmyk_v118.py`.
+- Geprüft: geändert nur Seite 8 und 9, Text gleich; Seite 8 gegenüber v11.7 höchstens 1 Stufe anders; häufigste
+  Farbe beider Seiten RGB #3D2329 (MuPDF #3D2328), 4c roh C52,2 M72,5 Y42,7 K70,6 auf beiden; am Bildschirm je
+  Programm auf beiden Seiten gleich (MuPDF #3D2329, PDFium #332024, Poppler #331C26/27); Farbauftrag 283 %,
+  QR in 4c und Ansicht gelesen.
