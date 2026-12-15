@@ -625,3 +625,11 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
 - Regel: `kritik.md` Checkliste PDF: zu Druckdateien immer eine leichte Ansicht-PDF mitschicken.
 - Umgesetzt: `Nubo_Broschuere_{Beauty,Sport_Recovery,Hotels_Retreats}_v11.6_220x180_Ansicht.pdf` aus der RGB-Druckdatei
   v11.6 (auf Endformat beschnitten, 160 dpi, JPEG, Link auf Seite 11 erhalten, QR gelesen).
+
+
+## 2026-12-15 · Mail an die Medienfabrik mit v11.6
+- Gesagt: „Mail an Petra schreiben“
+- Regel: `kritik.md` Checkliste „Mail an die Druckerei“ (neue Dateien ersetzen alte, Papier und Profil, Musterexemplar,
+  Anhänge aufteilen).
+- Umgesetzt: Antwort auf 23.118/2026 mit den drei `…_v11.6_220x180_Druck_4c_FOGRA51_gestrichen.pdf` und der
+  Blindprägung v11.4, Bitte um gestrichenes mattes Papier und Musterexemplar; nur im Chat, nicht im Repo.

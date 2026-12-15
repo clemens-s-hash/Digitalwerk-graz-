@@ -478,6 +478,9 @@ Geh vor jeder Lunora-Abgabe durch:
       kein RGB mehr, Profil als OutputIntent, Wortlaut und Rahmen unverändert, Veredelung als Extradatei? Keine Platzhalter mehr (E-MAIL, @KANAL,
       [ ])? Lackform nur Seite 1, nur 100 % K, kein Lack auf Buchstaben, alle Titellinien bis zum Rand
       (auch die in Hintergrundfarbe)? Druckerei an Proof erinnert (RGB-Datei, feine Linien)?
+- [ ] Mail an die Druckerei: Steht drin, dass die neuen Dateien die alten ersetzen, welches Papier und
+      Profil gelten (seit v11.6 gestrichen matt, FOGRA51) und dass ein Musterexemplar auf genau diesem
+      Papier kommt? Anhänge über 20 MB auf zwei Mails aufteilen.
 - [ ] QR-Code: richtiges Ziel (seit v11.5 https://nubocare.com/partner), in der 4c-Datei von ZXing und
       ZBar gelesen? Passen Domain im Text und Link auf Seite 11 dazu, oder ist der Unterschied angesprochen?
 - [ ] Wurde an die KI-Kennzeichnung erinnert, wenn KI-Bilder dabei sind? (In der Broschüre selbst
