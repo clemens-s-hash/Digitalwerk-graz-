@@ -633,3 +633,10 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Anhänge aufteilen).
 - Umgesetzt: Antwort auf 23.118/2026 mit den drei `…_v11.6_220x180_Druck_4c_FOGRA51_gestrichen.pdf` und der
   Blindprägung v11.4, Bitte um gestrichenes mattes Papier und Musterexemplar; nur im Chat, nicht im Repo.
+
+
+## 2026-12-15 · Rechnung der Druckerei
+- Gesagt: „…dass die Rechnung an diese Firmenadresse gehen soll und dass sie auf der Rechnung nur den Begriff
+  Broschüren verwenden soll und nicht Nubo-Broschüren oder Ähnliches.“
+- Regel: `kritik.md` Checkliste „Mail an die Druckerei“: Rechnung an die Firma des Gründers, Rechnungstext neutral
+  „Broschüren“, kein Markenname. Die Adresse steht nur in der Mail, nicht im Repo.

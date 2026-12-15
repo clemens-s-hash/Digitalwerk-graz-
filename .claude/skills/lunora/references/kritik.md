@@ -481,6 +481,8 @@ Geh vor jeder Lunora-Abgabe durch:
 - [ ] Mail an die Druckerei: Steht drin, dass die neuen Dateien die alten ersetzen, welches Papier und
       Profil gelten (seit v11.6 gestrichen matt, FOGRA51) und dass ein Musterexemplar auf genau diesem
       Papier kommt? Anhänge über 20 MB auf zwei Mails aufteilen.
+      Rechnung an die Firma des Gründers (Adresse steht in der Mail vom 15.12.), Rechnungstext nur
+      „Broschüren“, nie „Nubo-Broschüren“ oder ein anderer Markenname (15.12.)?
 - [ ] QR-Code: richtiges Ziel (seit v11.5 https://nubocare.com/partner), in der 4c-Datei von ZXing und
       ZBar gelesen? Passen Domain im Text und Link auf Seite 11 dazu, oder ist der Unterschied angesprochen?
 - [ ] Wurde an die KI-Kennzeichnung erinnert, wenn KI-Bilder dabei sind? (In der Broschüre selbst
