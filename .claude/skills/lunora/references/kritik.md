@@ -47,6 +47,11 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Mitglieder erst in der App. Versprochen werden **Zugang** (ein Kreis, auf Einladung, nur für Mitglieder) und
   **Auswahl** (persönlich ausgewählte Locations, handverlesen). „Locations“ ist erwünscht. (Bio v1 mit „Punkte
   sammeln, einlösen“ und „eine Stufe höher“ verworfen.)
+- **Instagram auf Englisch, mit Überbegriff (16.12., Bio v3):** „es soll englisch sein und nicht direkt wellness spa
+  beauty ansprechen, eher einen Überbegriff“. Profil und Bio auf Englisch. Keine Branchen aufzählen (Beauty, Spa,
+  Wellness, Salons, Hotels, Facial), sondern ein Überbegriff: „Self-Care“ (auch Suchwort im Namen), dazu „places“.
+  Kein „Wellbeing“ (klingt nach Wellness). Gewinn-Wörter auch auf Englisch nie (points, rewards, tiers, perks,
+  offers, priority).
 - **App-Erlebnis betonen.** Mitglieder fühlen sich verstanden und sehen nur Studios, Leistungen
   und Produkte, die wirklich zu ihnen passen (09.12.).
 - **So einfach wie möglich.** Teilnehmen soll fürs Studio so wenig Überwindung wie möglich

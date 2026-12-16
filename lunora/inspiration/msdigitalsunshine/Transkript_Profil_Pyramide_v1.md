@@ -28,9 +28,9 @@ Transkript lokal mit Whisper (medium) erstellt, Bildschirmtexte aus Einzelbilder
 
 ## Was Nubo übernimmt
 
-Umsetzung: `lunora/instagram/Nubo_Instagram_Bio_v2.md` (fünf Bio-Varianten, Highlights, angepinnte Beiträge) und
-`lunora/instagram/Nubo_Instagram_Bio_v2_Vorschau.png`. v1 (mit Punkten und Stufen) ist verworfen: nach außen nie
-gewinnorientiert, nur Zugang und Auswahl. Das Profilbild ist bereits v2 (Schriftzug auf den Linien).
+Umsetzung: `lunora/instagram/Nubo_Instagram_Bio_v3.md` (fünf Bio-Varianten auf Englisch, Highlights, angepinnte
+Beiträge) und `lunora/instagram/Nubo_Instagram_Bio_v3_Vorschau.png`. Verworfen: v1 (Punkte und Stufen, nach außen nie
+gewinnorientiert) und v2 (Deutsch, Branchen beim Namen genannt). Das Profilbild ist bereits v2.
 
 - **Übernehmen:** Suchwort im Namen, Bio in drei Teilen (Was und für wen, Beleg, ein nächster Schritt mit Link),
   vier Highlights in fester Reihenfolge, angepinnt nach Aufgabe statt nach Aufrufen.

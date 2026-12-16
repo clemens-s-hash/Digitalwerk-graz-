@@ -751,3 +751,12 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
 - Geprüft: Bio 128–146 von 150 Zeichen, Name 29–40 von 64, jede Zeile höchstens 50 Zeichen (am Handy einzeilig),
   Wortliste ohne Gewinn-Wörter per Skript; Vorschau am Handy mit Profilbild v2.
 
+## 2026-12-16 · Instagram-Bio v3: Englisch, Überbegriff statt Branchen
+- Gesagt (zu v2): „es soll englisch sein und nicht direkt wellness spa beauty ansprechen eher einen überbegriff“
+- Regel: `kritik.md` Abschnitt 1 „Instagram auf Englisch, mit Überbegriff“. `marke.md`: aktuell v3.
+- Umgesetzt: `lunora/instagram/bio_v3.py`, `Nubo_Instagram_Bio_v3.md`, `…_v3_Vorschau.png`. Fünf Varianten (Access,
+  Circle, Why, Made for you, Guest list), Überbegriff „Self-Care“ im Namen, „places“ statt Branchen; Highlights Why
+  Nubo, Places, Voices, Invitation; angepinnt Our Places, A visit to …, Why Nubo Exists.
+- Geprüft: Bio 97–139 von 150 Zeichen, Name 24–29 von 64, Zeilen höchstens 50 Zeichen; Wortprüfung per Skript ohne
+  Gewinn-Wörter und ohne Branchen (wellness, spa, beauty, salon, studio, hotel, facial).
+
