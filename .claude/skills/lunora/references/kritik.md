@@ -233,6 +233,13 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
 - **Stimmen:** Version 1 hat gefallen. Sloane, Sienna und Romy wurden gewählt (10.12.).
 - **Erst Vorschläge, dann bauen.** Zuerst 3–5 Ideen für Szenen und Stile. Der Gründer wählt,
   dann wird produziert (10.12.).
+- **Instagram-Posts (16.12., Vorschläge v1):** Vorbild sind Aman, Aesop, Soho House, Six Senses und Alo:
+  ruhige Karussells 4:5 mit 5–8 Slides, erste Slide Linienfeld oder Raum, ein englischer Satz je Textslide,
+  keine Schrift auf Fotos außer einer kleinen Ortszeile unten links („Vienna · Hotel spa“), nie ein Gesicht
+  frontal in die Kamera, keine Call-to-Action-Grafik. Text nur in der ruhigen Lücke des Linienfelds, keine
+  Linie durch Schrift. KI nur für Räume, Material und Licht (gekennzeichnet); Besuche, Stimmen und die
+  Gründergeschichte nur mit echten Fotos. Im Raster höchstens eine Textkachel je Dreierreihe, Pflaume-Kacheln
+  nie nebeneinander. KI/echt steht in der Vorschau-Beschriftung, nie auf der Kachel.
 
 ## 7. Design und Layout
 

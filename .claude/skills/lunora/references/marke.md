@@ -253,6 +253,11 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   über die Kontenübersicht (Meta-Konto → Profile → Name), nicht im Feld „Bio“. Vorlage: Reel von @msdigitalsunshine, Transkript in
   `lunora/inspiration/msdigitalsunshine/Transkript_Profil_Pyramide_v1.md`. Noch offen: welche Variante, und ob
   nubobalance.com eine Seite zum Einladung-Anfragen hat (aus der Cloud nicht erreichbar).
+- **Instagram-Posts (16.12.):** `lunora/instagram/Nubo_Instagram_Posts_v1.md` (Vorbild-Marken mit Quellen,
+  Regeln, zehn Post-Vorschläge, Vier-Wochen-Reihenfolge), Vorschauen `Nubo_Instagram_Posts_v1_Feed.jpg` (Raster
+  3 × 4) und `…_Karussell.jpg` (Post 1, sechs Slides), gebaut mit `posts_v1.py` aus den Raumbildern der
+  Broschüren (`lunora/broschueren/design/img_raum/`) und dem Linienfeld der Beauty-v11.8-Druckdatei. Noch offen:
+  welche Posts zuerst gebaut werden; Post 4 und 5 brauchen neue KI-Bilder (Higgsfield, Kosten vorher schätzen).
 - **Druckereien (14.12.):** `lunora/druck/Nubo_Druckereien_Graz_v1.md` mit Rangliste (1 Medienfabrik Graz,
   2 Klampfer, 3 Druckhaus Thalerhof, 4 Dorrong) und fertigem Anfragetext.
 

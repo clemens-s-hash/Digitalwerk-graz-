@@ -765,3 +765,19 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Im Screenshot stand „Nubo | Self-Care Club“ im Feld „Bio“.
 - Entscheidung: Nutzername nubobalance, Name „Nubo | Self-Care Club“ (`marke.md`). Erklärt, wo der Name geändert wird.
 
+## 2026-12-16 · Inspiration: große Marken, zehn Post-Vorschläge v1
+- Gesagt: „wie könnten cooler bilder slideshows für nubo aussehen teilweise ai, schau dir die größten brands der
+  welt an … nur die brands die die gleiche zielgruppe und nischen ansprechen wollen wie wir gib mir dann 10
+  vorschläge für posts“
+- Analyse: Aman (Negativraum, kein Text im Bild, kein CTA), Aesop (Zurückhaltung, Serie „The Ledger“), Soho House
+  (Räume als stille Empfehlung, Mitglieder-FOMO), Six Senses („The Edit“), Alo (Stores als Beweis für Geschmack,
+  Club als Trichter), Rhode (Photo Dumps), Equinox (Haltungssatz; die Anti-KI-Kampagne 2026 bekam Gegenwind, also
+  KI nur für Räume und ehrlich gekennzeichnet). Karussells haben die höchste Interaktion, die erste Slide
+  entscheidet, Instagram zeigt Slide 2 ein zweites Mal aus.
+- Regel: `kritik.md` Abschnitt 6 „Instagram-Posts“. `marke.md`: Dateien.
+- Umgesetzt: `lunora/instagram/Nubo_Instagram_Posts_v1.md` (zehn Posts: Places worth knowing, A visit to …, Time
+  for yourself is the new luxury, Inside, One room one day, Members only, Before you go in, Voices, The edit, Why
+  Nubo exists; Vier-Wochen-Plan), `posts_v1.py`, Vorschauen `…_Feed.jpg` und `…_Karussell.jpg`.
+- Geprüft: beide Vorschauen angesehen; keine Linie durch Schrift (Text in der ruhigen Lücke wie am Profilbild),
+  KI/echt nur in der Beschriftung, keine Gewinn-Wörter, Ortszeilen ohne Branchenname im Markennamen.
+
