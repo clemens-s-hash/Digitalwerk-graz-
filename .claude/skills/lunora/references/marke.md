@@ -245,6 +245,11 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   `…_Vorschau.png`, gebaut mit `lunora/instagram/profilbild_v1.py` aus Seite 1 der Beauty-v11.8-Druckdatei.
   **Aktuell v2** (`Nubo_Instagram_Profilbild_v2.png`, `profilbild_v2.py`): wie v1, Linienverlauf wie am Cover
   bis in den Grund.
+- **Instagram-Bio (16.12.):** aktuell `lunora/instagram/Nubo_Instagram_Bio_v2.md` (fünf Varianten, Highlights,
+  angepinnte Beiträge, mit Zeichenzahl) und `…_v2_Vorschau.png`, gebaut mit `bio_v2.py`. v1 (Punkte, Stufen)
+  verworfen. Vorlage: Reel von @msdigitalsunshine, Transkript in
+  `lunora/inspiration/msdigitalsunshine/Transkript_Profil_Pyramide_v1.md`. Noch offen: welche Variante, und ob
+  nubobalance.com eine Seite zum Einladung-Anfragen hat (aus der Cloud nicht erreichbar).
 - **Druckereien (14.12.):** `lunora/druck/Nubo_Druckereien_Graz_v1.md` mit Rangliste (1 Medienfabrik Graz,
   2 Klampfer, 3 Druckhaus Thalerhof, 4 Dorrong) und fertigem Anfragetext.
 

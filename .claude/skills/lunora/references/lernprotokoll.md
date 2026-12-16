@@ -730,3 +730,24 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   keine Linie kräftiger als in v1; Linienkontrast rechtes Drittel 317 → 184 (Summe RGB-Abstand zum Grund).
   Kreis-Vorschau 520, 110 und 40 px.
 
+## 2026-12-16 · Inspiration: Reel @msdigitalsunshine (Profil-Pyramide)
+- Gesagt: „schau dir dieses video an, erstelle ein transkript und erstelle nach diesen kriterien und tips 5 varianten
+  für instagram nach diesem video für nubo … diese Biografien perfekt für unsere nutzer gestalten“
+- Inhalt: Profilbild sauber (80 %), Name mit Suchwort (50 %), Bio mit „I help“, etwas Social Proof und CTA in die
+  Mitte des Funnels (30 %), Highlights Story, Erfolge, Stimmen, Angebot (20 %), angepinnt Angebot, Kundengeschichten,
+  eigene Story statt meistgesehener Videos (10 %).
+- Umgesetzt: Transkript (Reel mit yt-dlp, Ton lokal mit Whisper medium, Bildschirmtext aus 1 Bild je Sekunde) in
+  `lunora/inspiration/msdigitalsunshine/Transkript_Profil_Pyramide_v1.md`. Nicht übernommen: Geldzahlen als Beleg,
+  laute Grafik, Emojis.
+
+## 2026-12-16 · Instagram-Bio v1 verworfen, v2: Zugang und Auswahl statt Gewinn
+- Gesagt (zu v1): „es soll auf keinen fall gewinnorientiert wirken sondern so das endkonsumenten denken sie bekommen
+  exklusiven zugriff und ausgewählte locations“
+- Regel: `kritik.md` Abschnitt 1 „Für Endkundinnen nie gewinnorientiert“, Checkliste ergänzt. `marke.md`: Dateien.
+- Umgesetzt: `lunora/instagram/bio_v2.py`, `Nubo_Instagram_Bio_v2.md`, `…_v2_Vorschau.png`. Fünf Varianten (Zugang,
+  Kreis, Warum, Passt zu dir, Gästeliste), ohne Punkte, Stufen, Einlösen, Angebote, Vorrang; CTA „Einladung
+  anfragen“, „Zugang anfragen“ oder „Auf die Gästeliste“. Highlights „Partner“ → „Locations“, angepinnt „So
+  funktioniert Nubo“ → „Unsere Locations“.
+- Geprüft: Bio 128–146 von 150 Zeichen, Name 29–40 von 64, jede Zeile höchstens 50 Zeichen (am Handy einzeilig),
+  Wortliste ohne Gewinn-Wörter per Skript; Vorschau am Handy mit Profilbild v2.
+

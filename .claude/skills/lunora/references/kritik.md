@@ -41,6 +41,12 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   bestanden“, „Sie sind ein ausgewählter Salon von Lunora“, „Sie sind unsere erste Wahl“ (09.12.).
 - **Exklusiv, aber nicht aggressiv.** „Nicht jeder Salon bekommt diese Broschüre“ ist zu aggressiv
   gegen andere Salons. Besser: „Wir stellen uns vor“ und wofür wir stehen (09.12.).
+- **Für Endkundinnen nie gewinnorientiert (16.12., Instagram-Bio v2):** „Es soll auf keinen Fall gewinnorientiert
+  wirken, sondern so, dass Endkonsumenten denken, sie bekommen exklusiven Zugriff und ausgewählte Locations.“ Nach
+  außen (Profil, Bio, Posts, Ads) keine Punkte, Stufen, Einlösen, Angebote, Vorteile oder Vorrang; das erleben
+  Mitglieder erst in der App. Versprochen werden **Zugang** (ein Kreis, auf Einladung, nur für Mitglieder) und
+  **Auswahl** (persönlich ausgewählte Locations, handverlesen). „Locations“ ist erwünscht. (Bio v1 mit „Punkte
+  sammeln, einlösen“ und „eine Stufe höher“ verworfen.)
 - **App-Erlebnis betonen.** Mitglieder fühlen sich verstanden und sehen nur Studios, Leistungen
   und Produkte, die wirklich zu ihnen passen (09.12.).
 - **So einfach wie möglich.** Teilnehmen soll fürs Studio so wenig Überwindung wie möglich
@@ -485,6 +491,8 @@ Geh vor jeder Lunora-Abgabe durch:
 - [ ] Ist der Text so kurz wie möglich, ohne dass Information fehlt?
 - [ ] Gibt es kein Geld, keinen Punktwert, keine Konditionen und keine Partnerzahlen?
 - [ ] Ist die Zielgruppe nur indirekt genannt („Kundinnen und Kunden“, nie „Frauen“)?
+- [ ] Texte für Endkundinnen (Instagram, Ads): nur Zugang und Auswahl, kein Wort zu Punkten, Stufen, Einlösen,
+      Angeboten oder Vorteilen?
 - [ ] Ist der Ton exklusiv und einladend, aber ohne Spitze gegen andere?
 - [ ] Gibt es keine Dachzeilen, und ist jede Überschrift ohne Erklärung verständlich?
 - [ ] Bonus/Rabatt: Entscheidet das Studio, und ist der Bonus nur als Empfehlung genannt?
