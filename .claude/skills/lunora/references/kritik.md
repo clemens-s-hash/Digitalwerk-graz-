@@ -254,6 +254,10 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Farben, Grund und Schrift 1:1 aus dem Cover (Vektor). Für den kleinen Kreis (110 px, 40 px) den Ausschnitt
   näher ans Linienfeld holen, sonst verschwinden die feinen Linien; der Name steht in einer ruhigen Lücke,
   keine Linie berührt ihn (v1: 73 px Abstand bei 1080 px). Immer eine Kreis-Vorschau groß und klein zeigen.
+  **Verlauf wie am Cover (16.12., v2):** Auch im engen Ausschnitt laufen die Linien sichtbar von links Pflaume
+  nach rechts in den Grund aus; nicht nur den dunklen Anfang des Coververlaufs zeigen („Farbverlauf etwas
+  deutlicher, sodass sie nicht so stark zu sehen sind, gleich wie am Cover“). Den Coververlauf dafür auf die
+  Bildbreite verdichten (v2: Faktor 1,6), Linienform, Farben und Name bleiben gleich.
 - **Druck-Veredelung (12.12., geschärft 14.12.):** Die Linien glänzend und glatt (partieller UV-Lack),
   die Fläche matt, der ganze Hintergrund matt. **Lack nur auf der Titelseite** (Seite 1), die Rückseite
   und alle Innenseiten ohne Lack. Auf dem Titel bekommen alle Höhenlinien Lack, auch die in

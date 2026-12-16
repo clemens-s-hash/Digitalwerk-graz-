@@ -718,3 +718,15 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
 - Geprüft: Ausschnitte im ganzen Cover verglichen; mit dem Name rechts wie auf dem Cover waren die Linien im
   110-px-Kreis kaum zu sehen, darum näher. Abstand Name–Linie 73 px bei 1080 px; Grund #EEE8E2 wie im Cover;
   Vorschau im Kreis bei 520, 110 und 40 px.
+
+## 2026-12-16 · Instagram-Profilbild v2: Linienverlauf wie am Cover
+- Gesagt: „Macht den Farbverlauf auf den Linien etwas deutlicher, sodass sie nicht so stark zu sehen sind, gleich
+  wie am Cover.“
+- Regel: `kritik.md` „Instagram-Profilbild“, Zusatz „Verlauf wie am Cover“. `marke.md`: aktuell v2.
+- Umgesetzt: `lunora/instagram/profilbild_v2.py`: Ausschnitt, Name und Linienform wie v1; der Coververlauf
+  (Pflaume ab ca. 18 pt, im Grund bei ca. 315 pt Seitenbreite) wird auf die Quadratbreite verdichtet (Faktor 1,6),
+  links bleibt Pflaume, rechts laufen die Linien ganz in den Grund aus.
+- Geprüft: Varianten 1,0 / 1,3 / 1,45 / 1,6 / 1,8 im Vergleich, 1,6 am nächsten am Cover. Name pixelgleich mit v1,
+  keine Linie kräftiger als in v1; Linienkontrast rechtes Drittel 317 → 184 (Summe RGB-Abstand zum Grund).
+  Kreis-Vorschau 520, 110 und 40 px.
+
