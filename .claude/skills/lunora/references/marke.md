@@ -247,7 +247,10 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   bis in den Grund.
 - **Instagram-Bio (16.12.):** aktuell `lunora/instagram/Nubo_Instagram_Bio_v3.md` (fünf Varianten auf Englisch,
   Überbegriff „Self-Care“, Highlights, angepinnte Beiträge, mit Zeichenzahl) und `…_v3_Vorschau.png`, gebaut mit
-  `bio_v3.py`. Verworfen: v1 (Punkte, Stufen), v2 (Deutsch, Branchen genannt). Vorlage: Reel von @msdigitalsunshine, Transkript in
+  `bio_v3.py`. Verworfen: v1 (Punkte, Stufen), v2 (Deutsch, Branchen genannt).
+  Konto (16.12.): Nutzername **nubobalance** bleibt; als Name (Feld unter dem Nutzername) hat der Gründer
+  „Nubo | Self-Care Club“ gewählt. Der Name wird in der App unter „Profil bearbeiten“ → „Name“ geändert, im Browser
+  über die Kontenübersicht (Meta-Konto → Profile → Name), nicht im Feld „Bio“. Vorlage: Reel von @msdigitalsunshine, Transkript in
   `lunora/inspiration/msdigitalsunshine/Transkript_Profil_Pyramide_v1.md`. Noch offen: welche Variante, und ob
   nubobalance.com eine Seite zum Einladung-Anfragen hat (aus der Cloud nicht erreichbar).
 - **Druckereien (14.12.):** `lunora/druck/Nubo_Druckereien_Graz_v1.md` mit Rangliste (1 Medienfabrik Graz,

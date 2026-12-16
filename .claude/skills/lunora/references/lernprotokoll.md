@@ -760,3 +760,8 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
 - Geprüft: Bio 97–139 von 150 Zeichen, Name 24–29 von 64, Zeilen höchstens 50 Zeichen; Wortprüfung per Skript ohne
   Gewinn-Wörter und ohne Branchen (wellness, spa, beauty, salon, studio, hotel, facial).
 
+## 2026-12-16 · Instagram-Name
+- Gesagt: „Der Name Nubo Balance soll bleiben als Nutzername, darunter steht nur Nubo. Das würde ich gerne ändern.“
+  Im Screenshot stand „Nubo | Self-Care Club“ im Feld „Bio“.
+- Entscheidung: Nutzername nubobalance, Name „Nubo | Self-Care Club“ (`marke.md`). Erklärt, wo der Name geändert wird.
+
