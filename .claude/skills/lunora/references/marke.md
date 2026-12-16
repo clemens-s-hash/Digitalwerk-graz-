@@ -241,6 +241,8 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
 - **Bild-Prompts:** `lunora/broschueren/higgsfield/`.
 - **Partnerlisten, Route, Hormozi und Gesprächsskripte:** `nubo/`.
 - **Strategie (Provisionen):** `lunora/strategie/`.
+- **Instagram-Profilbild (16.12.):** `lunora/instagram/Nubo_Instagram_Profilbild_v1.png` (1080 × 1080) und
+  `…_Vorschau.png`, gebaut mit `lunora/instagram/profilbild_v1.py` aus Seite 1 der Beauty-v11.8-Druckdatei.
 - **Druckereien (14.12.):** `lunora/druck/Nubo_Druckereien_Graz_v1.md` mit Rangliste (1 Medienfabrik Graz,
   2 Klampfer, 3 Druckhaus Thalerhof, 4 Dorrong) und fertigem Anfragetext.
 

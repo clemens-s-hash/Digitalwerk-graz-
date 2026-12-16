@@ -705,3 +705,16 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   hinbekommt (Daten für gestrichenes Papier, Petras Vorgabe war ungestrichen).
 - Regel: `kritik.md` Checkliste „Mail an die Druckerei“: ein Farbsatz mit höchstens 30 Wörtern ist erlaubt.
 - Umgesetzt: Satz für die Mail mit den v11.9-4c-Dateien, nur im Chat.
+
+
+## 2026-12-16 · Instagram-Profilbild v1
+- Gesagt: „Erstelle ein Profilbild für Instagram, das im Prinzip gleich aussieht wie das Cover der Broschüre. Der
+  Name soll nur etwas mehr in die Mitte gerückt werden, der Name Nubo, damit das Liniendesign im Hintergrund auch
+  am Instagram-Profilbild gut zu sehen ist. Entferne den Strich unter dem Namen, sodass wirklich nur der Name frei
+  dasteht, und mache den Schriftzug auch etwas größer.“
+- Regel: `kritik.md` „Instagram-Profilbild“. `marke.md`: Datei und Skript.
+- Umgesetzt: `lunora/instagram/profilbild_v1.py`: Cover-Vektor ohne Name, Striche und Einladungszeile, Ausschnitt
+  210 × 210 pt (links unten im Linienfeld), Name in derselben Schrift und Laufweite mittig (52 % / 50 %), 40 % breit.
+- Geprüft: Ausschnitte im ganzen Cover verglichen; mit dem Name rechts wie auf dem Cover waren die Linien im
+  110-px-Kreis kaum zu sehen, darum näher. Abstand Name–Linie 73 px bei 1080 px; Grund #EEE8E2 wie im Cover;
+  Vorschau im Kreis bei 520, 110 und 40 px.

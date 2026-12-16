@@ -249,6 +249,11 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
     Linie hat ihren eigenen Verlauf**, manche zeigen Pflaume weiter nach rechts als andere.
   - **Keine Linie hört mitten im Bild auf** (12.12.). Wo die Vorlage eine Linie im Schatten
     verliert, wird sie zwischen ihren Nachbarn bis zum Rand weitergeführt.
+- **Instagram-Profilbild (16.12., v1):** „im Prinzip gleich wie das Cover“, aber der Name „nubo“ mittig und
+  größer (40 % der Bildbreite), ohne Strich darunter und ohne Einladungszeile, nur der Name frei. Linien,
+  Farben, Grund und Schrift 1:1 aus dem Cover (Vektor). Für den kleinen Kreis (110 px, 40 px) den Ausschnitt
+  näher ans Linienfeld holen, sonst verschwinden die feinen Linien; der Name steht in einer ruhigen Lücke,
+  keine Linie berührt ihn (v1: 73 px Abstand bei 1080 px). Immer eine Kreis-Vorschau groß und klein zeigen.
 - **Druck-Veredelung (12.12., geschärft 14.12.):** Die Linien glänzend und glatt (partieller UV-Lack),
   die Fläche matt, der ganze Hintergrund matt. **Lack nur auf der Titelseite** (Seite 1), die Rückseite
   und alle Innenseiten ohne Lack. Auf dem Titel bekommen alle Höhenlinien Lack, auch die in
