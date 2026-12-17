@@ -248,12 +248,12 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   1080 breit), kurze Zeilen mit bewusstem Umbruch. Linienfeld eher herausgezoomt (feine Linien), kein Bogenrest an
   den Rändern. Immer eine Rastervorschau mitliefern (hochgeladen als 4:5 und als 1:1) und dem Gründer sagen: beim
   Hochladen 4:5 bzw. „Original“ wählen.
-- **Linienfeld für Instagram: ungefähr wie Seite 12, dezent, Schrift mittig (17.12., Post 1 v4; ersetzt v3 vom
-  selben Tag):** „Linien dezenter, nur ungefähr das gleiche Design wie auf Seite 12, muss nicht 1:1 sein. Der
-  Schriftzug soll mittig platziert sein.“ Linien von Seite 12 (Rückseite) so legen, dass deren ruhige Fläche in der
-  Bildmitte liegt und die Höhenlinien rechts auslaufen; links den Grund nahtlos verlängern (Grundton exakt
-  #EEE8E2, sonst sieht man eine Kante). Linien nur mit 60 % ihres Kontrasts zum Grund. Schriftzug mittig, nie oben
-  links in eine Ecke gedrängt. Keine Schleife nur als Rest am Rand.
+- **Linienfeld für Instagram: wie Seite 12, volle Farbe, Schriftzug mittig und frei (17.12., Post 1 v5; ersetzt
+  v3 und v4 vom selben Tag):** v3 (dichtes Feld, Text oben links) war zu kräftig, v4 (Kontrast 60 %, wenige Linien
+  am Rand) „zu dezent“. Gewollt: „sie sollen nur nicht den Schriftzug stören und ähnlich aussehen wie auf Seite 12“.
+  Darum: Linien von Seite 12 in voller Farbe und Broschüren-Strichstärke (etwa 3–3,5 px bei 1080 breit; beim
+  Hineinzoomen verdünnen), der Schriftzug mittig in einer freien Stelle des Linienfelds, um die die Linien in Bögen
+  laufen, mit mindestens 64 px Luft. Nicht abschwächen, nicht den Text an den Rand schieben. Grundton exakt #EEE8E2.
 
 ## 7. Design und Layout
 

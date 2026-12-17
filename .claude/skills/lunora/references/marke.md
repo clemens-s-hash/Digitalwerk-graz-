@@ -263,9 +263,10 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   **Aktuell v2** (17.12.): `…_Post1_Places_worth_knowing_v2.png`, `…_Post3_Time_for_yourself_v2.png` und die
   Rastervorschau `Nubo_Instagram_Post_Bilder_v2_Raster.jpg`, gebaut mit `post_bilder_v2.py` (sichere Mitte, kleinere
   Schrift). v1 war im Profil abgeschnitten, weil 1:1 hochgeladen wurde.
-  **Post 1 aktuell v4** (17.12.): `Nubo_Instagram_Post1_Places_worth_knowing_v4.png`, Linien von Seite 12 dezent
-  (60 %), Schrift mittig, Rastervorschau `Nubo_Instagram_Post_Bilder_v4_Raster.jpg`, gebaut mit `post_bilder_v4.py`.
-  Verworfen: v3 (Linien zu kräftig, Text oben links). Post 3 bleibt v2.
+  **Post 1 aktuell v5** (17.12.): `Nubo_Instagram_Post1_Places_worth_knowing_v5.png`, Linien von Seite 12 in voller
+  Farbe, verdünnt auf Broschürenstärke, Schriftzug mittig mit 68 px Luft, Rastervorschau
+  `Nubo_Instagram_Post_Bilder_v5_Raster.jpg`, gebaut mit `post_bilder_v5.py`. Verworfen: v3 (zu kräftig, Text oben
+  links), v4 (zu dezent). Post 3 bleibt v2.
 - **Druckereien (14.12.):** `lunora/druck/Nubo_Druckereien_Graz_v1.md` mit Rangliste (1 Medienfabrik Graz,
   2 Klampfer, 3 Druckhaus Thalerhof, 4 Dorrong) und fertigem Anfragetext.
 

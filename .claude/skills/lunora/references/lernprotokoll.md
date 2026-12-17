@@ -827,3 +827,15 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
 - Geprüft per Skript: keine Linie näher als 24 px an der Schrift, alles in der sicheren Mitte, links vom Text
   durchgehend #EEE8E2 (erst gab es eine Kante, weil der Seitengrund 1–2 Stufen abwich). Rastervorschau angesehen.
 
+## 2026-12-17 · Instagram Post 1 v5: Linien wieder kräftig, Schriftzug frei in der Mitte
+- Gesagt (zu v4): „Die Linien sind zu dezent, sie sollen nur nicht den Schriftzug stören und ähnlich aussehen wie auf
+  Seite 12.“
+- Regel: `kritik.md` Abschnitt 6 „Linienfeld für Instagram: wie Seite 12, volle Farbe, Schriftzug mittig und frei“
+  (ersetzt die Regeln zu v3 und v4). `marke.md`: Post 1 aktuell v5.
+- Umgesetzt: `lunora/instagram/post_bilder_v5.py`, `Nubo_Instagram_Post1_Places_worth_knowing_v5.png`,
+  `Nubo_Instagram_Post_Bilder_v5_Raster.jpg`. Suche über Zoom und Lage auf Seite 12 nach einer freien Stelle mitten im
+  Linienfeld mit mindestens 64 px Luft: Zoom 2,5 (gegenüber 150 dpi), Mitte bei 1067/645 Seitenpixeln. Striche per
+  Graustufen-Erosion von 6,75 auf etwa 3,5 px verdünnt (v3: 3 px). Volle Farbe, Schrift wie v2 mittig.
+- Geprüft per Skript: 68 px Luft um den Schriftzug, Text in der sicheren Mitte, Grundton #EEE8E2, keine Schleife als
+  Rest am Rand. Rastervorschau 4:5 und 1:1 angesehen.
+
