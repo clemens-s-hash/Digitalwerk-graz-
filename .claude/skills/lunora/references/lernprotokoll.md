@@ -803,3 +803,15 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
 - Geprüft per Skript: alle Textrahmen mindestens 40 px innerhalb der sicheren Mitte, keine Linie näher als 24 px an
   der Schrift, Pflaume #3D2329; Rastervorschau 4:5 und 1:1 angesehen.
 
+## 2026-12-17 · Instagram Post 1 v3: Linien wie auf Seite 12
+- Gesagt: „Das Linienmuster am Bild Places worth knowing soll anders verlaufen. Ähnlich wie das auf Seite 12 der
+  Broschüre.“
+- Regel: `kritik.md` Abschnitt 6 „Linienfeld für Instagram wie Seite 12“. `marke.md`: Post 1 aktuell v3.
+- Umgesetzt: `lunora/instagram/post_bilder_v3.py`, `Nubo_Instagram_Post1_Places_worth_knowing_v3.png`,
+  `Nubo_Instagram_Post_Bilder_v3_Raster.jpg`. Seite 12 der Beauty-v11.8-Druckdatei ohne Schrift und Striche, 4:5 über
+  die volle beschnittene Höhe, linker Rand 135,8 pt. Nur das Linienfeld geändert; Schrift und Größe wie v2. Text nach
+  oben links (190/199 px), weil dort die einzige ruhige Fläche ist, die bei dichtem Linienfeld frei bleibt.
+- Geprüft per Skript: Ausschnitt und Textlage gemeinsam gesucht (dichtestes Linienfeld mit freier Schrift), keine
+  Linie näher als 24 px an der Schrift, Text in der sicheren Mitte, Schleife am rechten Rand ganz außerhalb
+  (erster Entwurf mit 153,6 pt zeigte einen Rest). Rastervorschau 4:5 und 1:1 angesehen.
+

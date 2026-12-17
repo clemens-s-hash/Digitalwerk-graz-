@@ -248,6 +248,11 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   1080 breit), kurze Zeilen mit bewusstem Umbruch. Linienfeld eher herausgezoomt (feine Linien), kein Bogenrest an
   den Rändern. Immer eine Rastervorschau mitliefern (hochgeladen als 4:5 und als 1:1) und dem Gründer sagen: beim
   Hochladen 4:5 bzw. „Original“ wählen.
+- **Linienfeld für Instagram wie Seite 12 (17.12., Post 1 v3):** „Das Linienmuster soll anders verlaufen. Ähnlich
+  wie das auf Seite 12 der Broschüre.“ Für Textkacheln mit Linien den Verlauf der Rückseite nehmen: dichte
+  Höhenlinien rechts und unten, die nach links in den Grund auslaufen, Text oben links in der ruhigen Fläche (linker
+  Rand 190 px wie bei Post 3). Linien 1:1 als Vektor aus Seite 12, ohne Schrift und Striche, Verlauf nicht
+  nachträglich ändern. Ausschnitt so wählen, dass keine Schleife nur als Rest am Rand hängt.
 
 ## 7. Design und Layout
 
