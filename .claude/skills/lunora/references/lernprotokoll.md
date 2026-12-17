@@ -815,3 +815,15 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   Linie näher als 24 px an der Schrift, Text in der sicheren Mitte, Schleife am rechten Rand ganz außerhalb
   (erster Entwurf mit 153,6 pt zeigte einen Rest). Rastervorschau 4:5 und 1:1 angesehen.
 
+## 2026-12-17 · Instagram Post 1 v4: Linien dezenter, Schrift mittig
+- Gesagt (zu v3): „Linien dezenter, nur ungefähr das gleiche Design wie auf Seite 12, muss nicht 1:1 sein. Der
+  Schriftzug soll mittig platziert sein.“
+- Regel: `kritik.md` Abschnitt 6 „Linienfeld für Instagram: ungefähr wie Seite 12, dezent, Schrift mittig“ (ersetzt
+  die v3-Regel mit Text oben links). `marke.md`: Post 1 aktuell v4.
+- Umgesetzt: `lunora/instagram/post_bilder_v4.py`, `Nubo_Instagram_Post1_Places_worth_knowing_v4.png`,
+  `Nubo_Instagram_Post_Bilder_v4_Raster.jpg`. Seite 12 auf volle Bildhöhe, linke Seitenkante bei 36 px (per Suche:
+  meiste Linien bei freier Mitte), links mit Grund verlängert, Kontrast der Linien × 0,6. Schrift wie v2, mittig.
+  Verworfen auf dem Weg: eigenes Wellen- und Geländefeld (wirkte wie Muster bzw. Landkarte, nicht wie Seite 12).
+- Geprüft per Skript: keine Linie näher als 24 px an der Schrift, alles in der sicheren Mitte, links vom Text
+  durchgehend #EEE8E2 (erst gab es eine Kante, weil der Seitengrund 1–2 Stufen abwich). Rastervorschau angesehen.
+

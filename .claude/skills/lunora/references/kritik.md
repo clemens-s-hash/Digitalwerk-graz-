@@ -248,11 +248,12 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   1080 breit), kurze Zeilen mit bewusstem Umbruch. Linienfeld eher herausgezoomt (feine Linien), kein Bogenrest an
   den Rändern. Immer eine Rastervorschau mitliefern (hochgeladen als 4:5 und als 1:1) und dem Gründer sagen: beim
   Hochladen 4:5 bzw. „Original“ wählen.
-- **Linienfeld für Instagram wie Seite 12 (17.12., Post 1 v3):** „Das Linienmuster soll anders verlaufen. Ähnlich
-  wie das auf Seite 12 der Broschüre.“ Für Textkacheln mit Linien den Verlauf der Rückseite nehmen: dichte
-  Höhenlinien rechts und unten, die nach links in den Grund auslaufen, Text oben links in der ruhigen Fläche (linker
-  Rand 190 px wie bei Post 3). Linien 1:1 als Vektor aus Seite 12, ohne Schrift und Striche, Verlauf nicht
-  nachträglich ändern. Ausschnitt so wählen, dass keine Schleife nur als Rest am Rand hängt.
+- **Linienfeld für Instagram: ungefähr wie Seite 12, dezent, Schrift mittig (17.12., Post 1 v4; ersetzt v3 vom
+  selben Tag):** „Linien dezenter, nur ungefähr das gleiche Design wie auf Seite 12, muss nicht 1:1 sein. Der
+  Schriftzug soll mittig platziert sein.“ Linien von Seite 12 (Rückseite) so legen, dass deren ruhige Fläche in der
+  Bildmitte liegt und die Höhenlinien rechts auslaufen; links den Grund nahtlos verlängern (Grundton exakt
+  #EEE8E2, sonst sieht man eine Kante). Linien nur mit 60 % ihres Kontrasts zum Grund. Schriftzug mittig, nie oben
+  links in eine Ecke gedrängt. Keine Schleife nur als Rest am Rand.
 
 ## 7. Design und Layout
 
