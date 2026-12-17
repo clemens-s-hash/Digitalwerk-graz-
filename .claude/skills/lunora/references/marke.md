@@ -258,6 +258,8 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   3 × 4) und `…_Karussell.jpg` (Post 1, sechs Slides), gebaut mit `posts_v1.py` aus den Raumbildern der
   Broschüren (`lunora/broschueren/design/img_raum/`) und dem Linienfeld der Beauty-v11.8-Druckdatei. Noch offen:
   welche Posts zuerst gebaut werden; Post 4 und 5 brauchen neue KI-Bilder (Higgsfield, Kosten vorher schätzen).
+  Fertig zum Hochladen (17.12.): `Nubo_Instagram_Post1_Places_worth_knowing_v1.png` und
+  `Nubo_Instagram_Post3_Time_for_yourself_v1.png`, je 1080 × 1350 (4:5), gebaut mit `post_bilder_v1.py`.
 - **Druckereien (14.12.):** `lunora/druck/Nubo_Druckereien_Graz_v1.md` mit Rangliste (1 Medienfabrik Graz,
   2 Klampfer, 3 Druckhaus Thalerhof, 4 Dorrong) und fertigem Anfragetext.
 

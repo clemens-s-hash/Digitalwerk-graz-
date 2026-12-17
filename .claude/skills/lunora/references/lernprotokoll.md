@@ -781,3 +781,12 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
 - Geprüft: beide Vorschauen angesehen; keine Linie durch Schrift (Text in der ruhigen Lücke wie am Profilbild),
   KI/echt nur in der Beschriftung, keine Gewinn-Wörter, Ortszeilen ohne Branchenname im Markennamen.
 
+## 2026-12-17 · Instagram: zwei Posts als Einzelbilder
+- Gesagt: „Gib mir nur das erste Bild mit Places Worth Knowing zum Herunterladen. Und das Time for yourself is the
+  new luxury Bild.“
+- Entscheidung: Post 1 (Slide 1) und Post 3 gehen zuerst raus. Einzelbilder immer in 1080 × 1350 (4:5) liefern,
+  1:1 wie in der Vorschau; Text bleibt im mittleren 3:4-Bereich, damit das Profilraster nichts abschneidet.
+- Umgesetzt: `lunora/instagram/post_bilder_v1.py`, `Nubo_Instagram_Post1_Places_worth_knowing_v1.png`,
+  `Nubo_Instagram_Post3_Time_for_yourself_v1.png`. Geprüft: Größe, Pflaume #3D2329, Grund #EEE8E2, keine Linie
+  durch Schrift.
+
