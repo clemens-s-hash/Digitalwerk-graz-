@@ -240,6 +240,14 @@ gehen älteren vor. Beispiele in Klammern zeigen, was gemeint war; die Regel gil
   Linie durch Schrift. KI nur für Räume, Material und Licht (gekennzeichnet); Besuche, Stimmen und die
   Gründergeschichte nur mit echten Fotos. Im Raster höchstens eine Textkachel je Dreierreihe, Pflaume-Kacheln
   nie nebeneinander. KI/echt steht in der Vorschau-Beschriftung, nie auf der Kachel.
+- **Jeder Beitrag muss im Profilraster ganz wirken (17.12., Post-Bilder v2):** „Wenn ich den Account ansehe, ohne
+  das Bild zu öffnen, ist die Hälfte abgeschnitten. Es soll ein ästhetisches Bild ergeben. Merke dir das für alle
+  weiteren Beiträge.“ Das Raster zeigt nur die Mitte 3:4; wird 1:1 hochgeladen, bleibt von 1080 × 1350 nur
+  x 135–945, y 135–1215 sichtbar. Darum: Datei immer 1080 × 1350, **Schrift, „nubo“ und jedes wichtige Element mit
+  mindestens 40 px Abstand in dieser Mitte**. Schrift kleiner als in v1: Satz etwa 60 px, „nubo“ etwa 34 px (bei
+  1080 breit), kurze Zeilen mit bewusstem Umbruch. Linienfeld eher herausgezoomt (feine Linien), kein Bogenrest an
+  den Rändern. Immer eine Rastervorschau mitliefern (hochgeladen als 4:5 und als 1:1) und dem Gründer sagen: beim
+  Hochladen 4:5 bzw. „Original“ wählen.
 
 ## 7. Design und Layout
 
@@ -503,6 +511,8 @@ Geh vor jeder Lunora-Abgabe durch:
 - [ ] Ist der Text so kurz wie möglich, ohne dass Information fehlt?
 - [ ] Gibt es kein Geld, keinen Punktwert, keine Konditionen und keine Partnerzahlen?
 - [ ] Ist die Zielgruppe nur indirekt genannt („Kundinnen und Kunden“, nie „Frauen“)?
+- [ ] Instagram-Beitrag: Schrift und Zeichen in der sicheren Mitte (x 135–945, y 135–1215 bei 1080 × 1350),
+  Rastervorschau 4:5 und 1:1 angesehen?
 - [ ] Texte für Endkundinnen (Instagram, Ads): nur Zugang und Auswahl, kein Wort zu Punkten, Stufen, Einlösen,
       Angeboten oder Vorteilen?
 - [ ] Ist der Ton exklusiv und einladend, aber ohne Spitze gegen andere?

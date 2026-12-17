@@ -790,3 +790,16 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   `Nubo_Instagram_Post3_Time_for_yourself_v1.png`. Geprüft: Größe, Pflaume #3D2329, Grund #EEE8E2, keine Linie
   durch Schrift.
 
+## 2026-12-17 · Instagram: Beiträge müssen im Profilraster ganz wirken
+- Gesagt (Screenshot vom Profil mit Post 3 v1): „die Schriften und alles etwas kleiner. Wenn ich Instagram öffne,
+  den Account ansehe, ohne das Bild zu öffnen, ist die Hälfte abgeschnitten. Es soll, wenn ich den Account ansehe,
+  ein ästhetisches Bild ergeben. Merke dir das auch für alle weiteren Beiträge, die wir erstellen.“
+- Befund: Der Beitrag wurde 1:1 hochgeladen; das Raster zeigte davon 3:4, also nur etwa 810 × 1080 der Datei
+  („Time“ ohne T, „nubo“ ohne n).
+- Regel: `kritik.md` Abschnitt 6 „Jeder Beitrag muss im Profilraster ganz wirken“ und Checkliste. `marke.md`: v2.
+- Umgesetzt: `lunora/instagram/post_bilder_v2.py`, `Nubo_Instagram_Post1_Places_worth_knowing_v2.png`,
+  `Nubo_Instagram_Post3_Time_for_yourself_v2.png`, `Nubo_Instagram_Post_Bilder_v2_Raster.jpg`. Schrift 108/84 px →
+  62/58 px, „nubo“ 59 → 34 px, Linienfeld 15 % herausgezoomt und 11 pt nach rechts (kein Bogenrest oben links).
+- Geprüft per Skript: alle Textrahmen mindestens 40 px innerhalb der sicheren Mitte, keine Linie näher als 24 px an
+  der Schrift, Pflaume #3D2329; Rastervorschau 4:5 und 1:1 angesehen.
+

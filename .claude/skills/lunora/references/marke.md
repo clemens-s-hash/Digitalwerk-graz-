@@ -260,6 +260,9 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   welche Posts zuerst gebaut werden; Post 4 und 5 brauchen neue KI-Bilder (Higgsfield, Kosten vorher schätzen).
   Fertig zum Hochladen (17.12.): `Nubo_Instagram_Post1_Places_worth_knowing_v1.png` und
   `Nubo_Instagram_Post3_Time_for_yourself_v1.png`, je 1080 × 1350 (4:5), gebaut mit `post_bilder_v1.py`.
+  **Aktuell v2** (17.12.): `…_Post1_Places_worth_knowing_v2.png`, `…_Post3_Time_for_yourself_v2.png` und die
+  Rastervorschau `Nubo_Instagram_Post_Bilder_v2_Raster.jpg`, gebaut mit `post_bilder_v2.py` (sichere Mitte, kleinere
+  Schrift). v1 war im Profil abgeschnitten, weil 1:1 hochgeladen wurde.
 - **Druckereien (14.12.):** `lunora/druck/Nubo_Druckereien_Graz_v1.md` mit Rangliste (1 Medienfabrik Graz,
   2 Klampfer, 3 Druckhaus Thalerhof, 4 Dorrong) und fertigem Anfragetext.
 
