@@ -46,6 +46,9 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
 | 4 | Onyx | **Noir** (kein Stoff) | 6.000 oder auf Einladung |
 
 - Eine neue Stufe gilt sofort und bleibt zwölf Monate.
+- **In der Broschüre v10/v11 (vom Gründer in Canva gesetzt, bemerkt 23.12.):** Satin · Ivoire · Ambre · Noir
+  (Seite 5 und 9, „ab Ivoire“). Ob das die endgültigen Namen sind, hat der Gründer nicht ausdrücklich gesagt;
+  vor neuem Material bestätigen lassen.
 - **Umsetzung offen:** Die neuen Namen stehen noch nicht in den Broschüren. Betroffen sind
   Seite 3 (Farbkreise und Karte „Noch 60 bis …“), `nischen.py` (02–09) und die
   Higgsfield-Prompts.
@@ -275,6 +278,11 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
   Die ZIP enthält `lunora/` mit SKILL.md und references/ (ohne evals/) und wird mit `lunora/skill/pack_skill.py`
   gebaut. Ein Stop-Hook (`.claude/settings.json`) blockiert das Turn-Ende, solange die ZIP nicht zum Skill passt.
   Fester Dateiname ohne Versionsnummer, damit der Link gleich bleibt; alte Stände liegen in der Git-Historie.
+
+- **Claude-Projekt (23.12.):** `lunora/projekt/Nubo_Projektwissen_v1.md` (alles bisher in einer Datei: Marke,
+  Modell, Design, Ergebnisse, Broschürentext v11.8, Regeln, offene Punkte, Pfade) und
+  `lunora/projekt/Nubo_Projekt_Anweisungen_v1.md` (Text für das Feld „Anweisungen“). Projektdateien lernen nicht
+  von selbst: neue Regeln aus dem Projekt holt der Gründer mit „Regeln sammeln“ und bringt sie hierher.
 
 ## Offene Entscheidungen
 

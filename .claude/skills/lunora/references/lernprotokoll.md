@@ -848,3 +848,12 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
   (prüft mit `--check`, blockiert bei veralteter ZIP), SKILL.md Mitlernen Schritt 7, `marke.md` unter „Dateien im
   Repo“. Bewusst kein Versionsnummer-Dateiname (sonst ändert sich der Link).
 
+## 2026-12-23 · Zusammenfassung für ein Claude-Projekt
+- Gesagt: „ich möchte ein projekt in claude anlegen für nubo, gib mir von allem, was wir über nubo bis jetzt gemacht
+  haben, eine zusammenfassung, die ich im projekt hochladen kann; ich will dort einfach gleich weiterarbeiten.“
+- Regel: Für Arbeit außerhalb von Claude Code gibt es eine eigenständige Wissensdatei mit allem Nötigen (auch dem
+  Wortlaut der aktuellen Broschüre), dazu kurze Projekt-Anweisungen. Neue Fassung als neue Version, wenn sich viel
+  geändert hat. Keine privaten Kontaktdaten darin (Repo ist öffentlich).
+- Umgesetzt: `lunora/projekt/Nubo_Projektwissen_v1.md`, `lunora/projekt/Nubo_Projekt_Anweisungen_v1.md`.
+- Bemerkt: Die Broschüre v10/v11 zeigt die Stufen Satin, Ivoire, Ambre, Noir (in `marke.md` ergänzt, als offen
+  markiert). Gesprächsskripte Hotelier und Ärzte nennen noch Sand bis Onyx und alte Konditionen.
