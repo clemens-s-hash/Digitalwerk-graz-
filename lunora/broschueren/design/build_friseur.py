@@ -1,0 +1,398 @@
+#!/usr/bin/env python3
+"""Lunora – gestaltete Broschüre Friseur, Version 3 (8 Seiten A4) im Design der lunoracare-Website
+(Design-Plan „nubo health“: Inter Tight, Creme/Sand/Onyx, Materialstufen, Wallet-Handy).
+
+Leitidee: wenig Text, viel Bild – jede Seite trägt genau eine Botschaft und lässt sich in Sekunden erfassen.
+  1 Einladung        Nicht jeder Salon bekommt diese Broschüre.
+  2 Warum Sie        Seite für die Salons: ausgewählt, Wunschkundinnen, Sie prägen Lunora (alle 9 Nischen)
+  3 Ihre Kundinnen   Seite für die Endkundinnen: Wellness-Feld aus v3.3, App in 3 Schritten neben dem Handy, 71 %
+  4 Beispiel Julia   Ihre Stammkundin bucht mehr (Comic, Gedanken unverändert aus v2)
+  5 Beispiel Mira    Eine neue Kundin kommt und bleibt (Comic, Gedanken unverändert aus v2)
+  6 Statt Werbung    Lunora im Vergleich mit Anzeigen und UGC-Videos
+  7 Gut für alle     Kundinnen, Salons und Studios + Bonus oder Rabatt (Sie entscheiden)
+  8 Start            3 Schritte, Versprechen, Gespräch
+
+Das genaue Angebot (Provision, Pakete, Preise) steht bewusst nicht in der Broschüre – es kommt ins Erstgespräch.
+Bilder: design/img (Higgsfield, Nano Banana Pro) – Regeln in higgsfield/01_Friseur_Bildprompts.md.
+Aufruf aus lunora/broschueren:  python3 design/build_friseur.py && node design/render.js"""
+import html, os, re
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+NAME = 'Lunora_Broschuere_01_Friseur_v4.0'   # v2 bis v3.9 bleiben als eigene PDFs erhalten
+BILDER = 'img_foto_jung'   # v3.9: Fotos mit Frauen von 21–28 (v3.8: img_foto/, v3.7 und älter: img/)
+SALON = 'Salon Muster'          # Beispielname für die Test-Broschüre
+STADT = 'Graz'
+KAPITEL = ['Einladung', 'Warum Sie', 'Ihre Kundinnen', 'Beispiel Julia', 'Beispiel Mira', 'Statt Werbung', 'Gut für alle', 'Start']
+
+
+def t(s):
+    """Text → HTML: Platzhalter füllen, geschützte Leerzeichen, [Platzhalter] markieren."""
+    s = s.replace('[Name des Betriebs]', SALON).replace('[Stadt]', STADT)
+    s = html.escape(s, quote=False)
+    s = re.sub(r'\[([^\]]*)\]', r'<span class="ph">\1</span>', s)
+    s = re.sub(r'(\d) (€|%|Min\.|Minuten|Sekunden|Punkte|Punkten|Wochen|Tagen|Farbterminen|Farbtermine)', '\\1\u00a0\\2', s)
+    s = s.replace('z. B.', 'z.\u00a0B.').replace(' – ', '\u00a0– ')
+    return s
+
+
+# ----------------------------------------------------------------------------- Comic-Texte
+# Panel: Titel, Ort, Bild, Bildausschnitt, Bildtext, Gedanke, Denkblase (Stil, Punkte), Lunora-Karte
+JULIA = [
+    dict(titel='Die Einladung', ort='Zu Hause', img='j1.jpg', pos='50% 50%',
+         text='Julia ist auf eine Hochzeit eingeladen – und hat zwei Wünsche.',
+         denkt='Bis zur Hochzeit will ich frische Farbe – und schöne Augenbrauen.',
+         bub=('left:3mm;top:3mm;width:37mm', ('right:-3.2mm;top:7mm', 'right:-6mm;top:10.5mm'))),
+    dict(titel='Sie sieht Ihr Angebot', ort='Auf Lunora', img='j2.jpg', pos='50% 35%',
+         text='Die Farbe bucht sie sowieso – mit Glossing gibt es auf Lunora 70 Punkte.',
+         denkt='Glossing wollte ich schon lange probieren. Mit Punkten erst recht!',
+         bub=('left:3mm;top:3mm;width:27mm', ('right:-3.2mm;top:7mm', 'right:-5.4mm;top:10.2mm')),
+         karte=dict(c1=SALON, c2='Farbe + Glossing', pills=[('Bringt 70 Punkte', 'creme')], style='right:3mm;top:3mm')),
+    dict(titel='Sie findet ein zweites Angebot', ort='Auf Lunora', img='j3.jpg', pos='50% 50%',
+         text='Im alten Studio ist sie nur eine Nummer. Auf Lunora findet sie ein neues.',
+         denkt='Brow-Lifting zum Preis vom Zupfen? Perfekt für die Hochzeit!',
+         bub=('left:3mm;top:3mm;width:36mm', ('right:-3.2mm;top:7mm', 'right:-6mm;top:10.5mm')),
+         karte=dict(c1='Kosmetikstudio ums Eck', c2='Brow-Lifting statt Zupfen', pills=[('Mit deinen Punkten', 'black')],
+                    style='left:3mm;bottom:3mm')),
+    dict(titel='Sie kommt zu Ihnen', ort='Bei Ihnen', img='j4.jpg', pos='50% 50%',
+         text='Julia nimmt das Glossing zum vollen Preis dazu. Ihr Team scannt – fertig.',
+         denkt='Dieser Glanz! Das Glossing nehme ich ab jetzt jedes Mal.',
+         bub=('left:3mm;top:3mm;width:33mm', ('right:-3.2mm;top:9mm', 'right:-6mm;top:12.5mm')),
+         karte=dict(big='+70 Punkte', c2=f'{SALON} · gutgeschrieben', pills=[], style='left:3mm;bottom:3mm')),
+    dict(titel='Sie geht zum Brow-Lifting', ort='Kosmetikstudio', img='j5.jpg', pos='50% 20%',
+         text='Im neuen Studio zahlt sie nur das Zupfen – das Brow-Lifting zahlen die Punkte.',
+         denkt='Hier nimmt sich endlich jemand Zeit für mich.',
+         bub=('left:3mm;top:3mm;width:30mm', ('right:-3.2mm;top:9mm', 'right:-6mm;top:12.5mm')),
+         karte=dict(c1='Punkte eingelöst', c2='Brow-Lifting statt Zupfen', pills=[], check=True, style='left:3mm;bottom:3mm')),
+    dict(titel='Sie bucht gleich wieder', ort='Kosmetikstudio', img='j6.jpg', pos='50% 50%',
+         text='Jetzt weiß Julia: Glossing und Brow-Lifting tun ihr wirklich gut.',
+         denkt='Hier komme ich auf jeden Fall wieder!',
+         bub=('left:3mm;top:3mm;width:24.5mm', ('right:-3mm;top:6mm', 'right:-5.4mm;top:9mm')),
+         karte=dict(c1='Nächster Termin', c2='in 6 Wochen · gebucht', pills=[], check=True, style='left:3mm;bottom:3mm')),
+]
+
+MIRA = [
+    dict(titel='Sie sieht Ihr Angebot', ort='Auf Lunora', img='m1.jpg', pos='50% 50%',
+         text='Auf Lunora entdeckt Mira Ihren Salon – das Upgrade gibt es für ihre Punkte.',
+         denkt='Glossing und Kopfmassage zum Schnitt? Das probiere ich!',
+         bub=('left:2.5mm;top:3mm;width:33mm', ('right:-3.2mm;top:10mm', 'right:-6mm;top:13.5mm')),
+         karte=dict(c1=SALON, c2='Schnitt + Glossing + Kopfmassage', pills=[('Mit deinen Punkten', 'black')],
+                    style='left:2.5mm;bottom:2.5mm;width:31mm')),
+    dict(titel='Sie kommt zu Ihnen', ort='Bei Ihnen', img='m2.jpg', pos='50% 30%',
+         text='Mira zahlt den Schnitt, das Upgrade übernehmen ihre Punkte. Lunora schreibt sie Ihnen gut.',
+         denkt='So viel Zeit hat sich lange niemand für mich genommen.',
+         bub=('left:2.5mm;bottom:2.5mm;width:40mm', ('right:15mm;top:-3.2mm', 'right:13mm;top:-6mm'))),
+    dict(titel='Sie bucht wieder', ort='Bei Ihnen', img='m3.jpg', pos='40% 50%',
+         text='Der nächste Termin: Farbe mit Glossing, zum vollen Preis. Mira ist Ihre neue Stammkundin.',
+         denkt='Die nächste Farbe mache ich hier.',
+         bub=('right:2.5mm;bottom:2.5mm;width:30mm', ('left:5mm;top:-3.2mm', 'left:2mm;top:-6mm')),
+         karte=dict(c1='Nächster Termin gebucht', c2='Farbe + Glossing · in 7 Wochen', pills=[], check=True,
+                    style='right:2.5mm;top:2.5mm')),
+]
+
+
+# ----------------------------------------------------------------------------- Texte der übrigen Seiten
+VERGLEICH = [   # Zeile, Anzeigen, UGC-Video, Lunora
+    ('Sie zahlen', 'für Klicks, auch ohne Kundin', 'fürs Video, auch ohne Kundin', 'nur bei Erfolg'),
+    ('Ihr Video läuft', 'solange Sie zahlen', 'bei Ihnen', 'bei Ihnen und allen Lunora-Kanälen'),
+    ('Wer spricht', 'Anzeige', 'Creatorin', 'Creatorinnen aus Ihrer Zielgruppe'),
+    ('Danach', 'Klick – und weg', 'Video – und vorbei', 'Punkte bringen sie wieder'),
+]
+
+FUER_ALLE = [   # Bild, Bildausschnitt, Titel, Text
+    ('m2.jpg', '50% 25%', 'Kundinnen',
+     'Fühlen sich verstanden, steigen auf. Gratis oder Premium.'),
+    ('j4.jpg', '85% 30%', 'Salons und Studios',
+     'Stammkundinnen buchen mehr, neue kommen dazu.'),
+]
+
+START = [
+    ('Wir übernehmen Profil und Beratung', '15 Minuten, samt Fotos und Scan.'),
+    ('Sie wählen Ihr Angebot', 'Bonus, Rabatt oder 10er-Block – wir zeigen, was wirkt.'),
+    ('Ihr Team scannt', '30 Sekunden pro Besuch. Fertig.'),
+]
+
+VERSPRECHEN = ['Keine Fixkosten', 'Bezahlung nur bei Erfolg', 'Monatlich kündbar', 'Stammkundinnen geschützt']
+
+NISCHEN = ['Friseur', 'Beauty & Kosmetik', 'Pilates & Yoga', 'Ästhetik & Privatmedizin', 'Hotels',
+           'Spa- & Wellnessresorts', 'Medical Retreats', 'Day-Spa & Thermen', 'Weingüter & Manufakturen']
+
+
+# ----------------------------------------------------------------------------- Bausteine
+def pill(txt, kind='creme'):
+    return f'<span class="pill {kind}">{t(txt)}</span>'
+
+
+CHECK = ('<svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/>'
+         '<path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
+
+def top(n):
+    dots = ''.join(f'<i class="{"on" if i == n else ""}"></i>' for i in range(1, len(KAPITEL) + 1))
+    return (f'<header class="top"><div class="logo">lunoracare</div>'
+            f'<div class="prog"><span>{KAPITEL[n - 1]}</span><span class="dots">{dots}</span></div></header>')
+
+
+def foot(n):
+    return (f'<div class="foot"><span><b>lunoracare</b></span>'
+            f'<span>{n} / {len(KAPITEL)}</span></div>')
+
+
+def wallet():
+    rows = [(SALON, 'Farbe & Glossing', '+70'), ('Kosmetikstudio', 'Augenbrauen', '+25')]
+    zuletzt = ''.join(f'<div class="wrow"><div><b>{a}</b><span>{b}</span></div><em>{c}</em></div>' for a, b, c in rows)
+    return f'''
+<div class="phone"><div class="screen">
+  <div class="sbar"><span>9:41</span><span class="isl"></span><span>●●●</span></div>
+  <div class="wtitle">Wallet</div>
+  <div class="wcard">
+    <div class="wtop"><span>lunoracare</span><span>Travertin</span></div>
+    <div class="wpts">2.440</div><div class="wsub">Punkte</div>
+    <div class="wbar"><i style="width:97.6%"></i></div>
+    <div class="wnext">Noch 60 bis Marmor</div>
+  </div>
+  <div class="wtip"><b>{SALON}: Farbe + Glossing</b>{pill('Bringt 70 Punkte')}</div>
+  <div class="wlab">Zuletzt</div>{zuletzt}
+</div></div>'''
+
+
+def bubble(name, text, spec):
+    style, (d1, d2) = spec
+    return (f'<div class="bub" style="{style}"><div class="bl">{name} denkt</div><p>{t(text)}</p>'
+            f'<i class="d1" style="{d1}"></i><i class="d2" style="{d2}"></i></div>')
+
+
+def karte(k):
+    if not k:
+        return ''
+    kopf = f'<div class="ct">lunoracare</div>'
+    if 'big' in k:
+        inner = f'<div class="cbig">{CHECK}{t(k["big"])}</div><div class="c2">{t(k["c2"])}</div>'
+    else:
+        ck = CHECK if k.get('check') else ''
+        inner = f'<div class="c1">{ck}{t(k["c1"])}</div><div class="c2">{t(k["c2"])}</div>'
+    pills = ''.join(pill(a, b) for a, b in k['pills'])
+    return f'<div class="chip" style="{k["style"]}">{kopf}{inner}<div class="cp">{pills}</div></div>'
+
+
+def panel(i, p, name, h):
+    return (f'<figure class="pan"><div class="phd"><span class="n">{i}</span><b>{t(p["titel"])}</b><em>{t(p["ort"])}</em></div>'
+            f'<div class="pimg" style="height:{h}"><img src="{BILDER}/{p["img"]}" style="object-position:{p["pos"]}">'
+            f'{bubble(name, p["denkt"], p["bub"])}{karte(p.get("karte"))}</div>'
+            f'<figcaption>{t(p["text"])}</figcaption></figure>')
+
+
+def figur(k, name, rolle):
+    return f'<div class="fig"><img src="{BILDER}/fig_{k}.jpg"><span><b>{name}</b>{rolle}</span></div>'
+
+
+def stats(titel, rows, notiz, extra=''):
+    cells = ''.join(f'<div class="st"><b>{t(a)}</b><span>{t(b)}</span></div>' for a, b in rows)
+    return (f'<div class="gainbox"><div class="gh"><div class="lab">{titel}</div>'
+            f'<small>{t(notiz)}</small></div><div class="sts">{cells}</div>{extra}</div>')
+
+
+# ----------------------------------------------------------------------------- Seiten
+def seite1():
+    return f'''
+<section class="page p1">
+  <header class="top"><div class="logo">lunoracare</div></header>
+  <h1 class="mega">Das ist Lunora.</h1>
+  <p class="sub">Wofür wir stehen – und warum es Ihnen<br>eine einzigartige Möglichkeit bietet.</p>
+  <div class="cvis"><img src="{BILDER}/cover.jpg">
+    <div class="invite"><b>Persönliche Einladung</b>
+      <span class="is">Sie sind ein ausgewählter Salon.</span></div>
+  </div>
+</section>'''
+
+
+def seite2():
+    duo = [('Ausgewählte Salons', 'Nur wenige bestehen unser Auswahlverfahren.'),
+           ('Ihre Wunschkundinnen', 'Kundinnen, wie Sie sie sich wünschen.')]
+    duo = ''.join(f'<div><span class="tn">0{i + 1}</span><h3>{t(a)}</h3><p>{t(b)}</p></div>' for i, (a, b) in enumerate(duo))
+    nischen = ' <i>·</i> '.join(f'<span>{t(n)}</span>' for n in NISCHEN)
+    return f'''
+<section class="page p2">
+  {top(2)}
+  <h2 class="big">Unsere Mitglieder sind wählerisch.<br>Darum sind wir es auch.</h2>
+  <div class="wide"><img src="{BILDER}/zielgruppe.jpg"></div>
+  <div class="trio">{duo}
+    <div class="t3"><span class="tn">03</span><h3>Sie prägen Lunora</h3>
+      <p>{t('Sie zeigen, wofür wir stehen – mit Partnern aus neun Bereichen:')}</p>
+      <p class="nl">{nischen}</p></div>
+  </div>
+  {foot(2)}
+</section>'''
+
+
+def seite3():
+    swatch = ''.join(f'<span class="sw {c}"><i></i>{n}</span>' for n, c in
+                     [('Sand', 'sand'), ('Travertin', 'trav'), ('Marmor', 'marm'), ('Onyx', 'onyx')])
+    schritte = [('Ihre Kundin zahlt wie immer.', 'Ihr Team scannt ihren Code.', ''),
+                ('Sie sammelt Punkte.', 'Bei allen Partnern – und steigt auf:', f'<div class="sws">{swatch}</div>'),
+                ('Sie gönnt sich ein Upgrade.', 'Lunora schreibt dem Partner die Punkte gut.', '')]
+    schritte = ''.join(f'<div class="ls"><span class="bn">{i + 1}</span><div><h3>{t(a)}</h3><p>{t(b)}</p>{x}</div></div>'
+                       for i, (a, b, x) in enumerate(schritte))
+    chip = karte(dict(c1='Passt zu dir', c2=f'{SALON} · Balayage', pills=[], check=True, style='left:4mm;bottom:22mm'))
+    return f'''
+<section class="page p3">
+  {top(3)}
+  <div class="kgrid">
+    <div class="kleft">
+      <div class="kintro">
+        <h2 class="big">Seinem Körper etwas Gutes zu tun, wird immer beliebter.</h2>
+        <p class="src">Wellness wird Teil der Identität. McKinsey, Future of Wellness</p>
+        <div class="body"><p>{t('Gesundheit ist das schönste Geschenk: Zeit für Pflege, Bewegung und sich selbst.')}</p>
+          <p>{t('Dafür suchen Frauen Adressen ihres Vertrauens – Lunora bringt sie zu Ihnen.')}</p></div>
+      </div>
+      <div class="lsteps">{schritte}</div>
+    </div>
+    <div class="stage">{wallet()}{chip}</div>
+  </div>
+  <div class="exp">
+    <b class="hero">71&nbsp;%</b>
+    <div class="bigstat"><span><b>{t('erwarten persönliche Angebote.')}</b><br>{t('76 % ärgern sich, wenn sie fehlen.')}</span>
+      <small>McKinsey, Next in Personalization 2021</small></div>
+  </div>
+  {foot(3)}
+</section>'''
+
+
+def seite4():
+    pans = ''.join(panel(i + 1, p, 'Julia', '48.2mm') for i, p in enumerate(JULIA))
+    box = stats('Das bringt Ihnen Julia', [
+        ('+245 €', 'jährlich, nur durchs Glossing'),
+        ('30 Sekunden', 'Aufwand pro Besuch'),
+        ('0 € Werbung', 'Lunora zeigt das Extra'),
+    ], 'Beispielrechnung: 7 Farbtermine, Glossing à 35 €',
+        '<div class="next">Umgekehrt kommen Kundinnen anderer Partner zu Ihnen. <b>→</b></div>')
+    return f'''
+<section class="page p4">
+  {top(4)}
+  <div class="chead">
+    <div>
+      <h2 class="big">Ihre Stammkundin Julia bucht mehr.</h2>
+      <p class="intro">{t('Seit zwei Jahren alle sieben Wochen zur Farbe.')}</p></div>
+    <div class="figs">{figur('julia', 'Julia, 25', 'Ihre Stammkundin')}{figur('daniel', 'Daniel', 'Ihr Salon')}</div>
+  </div>
+  <div class="grid2">{pans}</div>
+  {box}
+  {foot(4)}
+</section>'''
+
+
+def seite5():
+    pans = ''.join(panel(i + 1, p, 'Mira', '125mm') for i, p in enumerate(MIRA))
+    box = stats('Das bringt Ihnen Mira', [
+        ('+1.960 €', 'Erstes Jahr: 7 Farbtermine mit Glossing'),
+        ('Nur bei Erfolg', 'nur für Neukundinnen'),
+        ('0 € fürs Upgrade', 'Lunora schreibt die Punkte gut'),
+    ], 'Beispielrechnung')
+    return f'''
+<section class="page p5">
+  {top(5)}
+  <div class="chead">
+    <div>
+      <h2 class="big">Mira wird Ihre neue Kundin – und bleibt.</h2>
+      <p class="intro">{t('Stammkundin im Kosmetikstudio ums Eck – mit ihrem Friseur unzufrieden.')}</p></div>
+    <div class="figs">{figur('mira', 'Mira, 27', 'Neue Kundin')}{figur('daniel', 'Daniel', 'Ihr Salon')}</div>
+  </div>
+  <div class="grid3">{pans}</div>
+  {box}
+  <div class="band"><b>+2.205&nbsp;€</b><p><strong>Julia und Mira im ersten Jahr.</strong><br>
+    {t('Ohne Werbekosten.')}<small>Beispielrechnung, Seite 4–5</small></p></div>
+  {foot(5)}
+</section>'''
+
+
+def seite6():
+    kopf = ('<div class="c h"></div><div class="c h">Anzeigen</div><div class="c h">UGC-Video</div>'
+            '<div class="c h lu first">lunoracare</div>')
+    zeilen = ''
+    for i, (z, a, u, l) in enumerate(VERGLEICH):
+        last = ' last' if i == len(VERGLEICH) - 1 else ''
+        zeilen += (f'<div class="c rl">{t(z)}</div><div class="c">{t(a)}</div><div class="c">{t(u)}</div>'
+                   f'<div class="c lu{last}">{CHECK}<span>{t(l)}</span></div>')
+    return f'''
+<section class="page p6 dark">
+  {top(6)}
+  <h2 class="big">Werbung wird weggewischt.<br>Empfehlungen nicht.</h2>
+  <div class="adtop">
+    <div class="adimg"><img src="{BILDER}/creator.jpg"></div>
+    <div class="bigstat"><b>83&nbsp;%</b><span>{t('vertrauen Empfehlungen aus ihrem Umfeld.')}</span>
+      <small>Nielsen, Global Trust in Advertising 2015</small></div>
+  </div>
+  <div class="cmp">{kopf}{zeilen}</div>
+  <p class="note">{t('Video und Creatorinnen: im Marketingpaket.')}</p>
+  {foot(6)}
+</section>'''
+
+
+def seite7():
+    vorteile = ''.join(f'<li>{CHECK}<span>{t(v)}</span></li>' for v in [
+        'Ihre Arbeit behält ihren Wert.',
+        'Keiner wartet auf Aktionen.',
+        'Beschenkt statt rabattiert.',
+        'Neues entdecken – und wieder buchen.'])
+    who = ''.join(f'<div class="wc"><img src="{BILDER}/{img}" style="object-position:{pos}"><div><h3>{t(a)}</h3><p>{t(b)}</p></div></div>'
+                  for img, pos, a, b in FUER_ALLE)
+    return f'''
+<section class="page p7">
+  {top(7)}
+  <h2 class="big">Alle gewinnen.<br>Darum funktioniert es.</h2>
+  <div class="who">{who}</div>
+  <div class="bonus">
+    <div class="bhead"><h3 class="xl">Ihr Angebot bestimmen Sie.</h3>
+      <p class="klein">{t('Kombinierbar: großer Bonus plus exklusiver Rabatt.')}</p>
+      <div class="lab vt">Was ein Bonus bringt</div>
+      <ul class="vorteile">{vorteile}</ul></div>
+    <div class="vs">
+      <div class="rab"><div class="lab">Rabatt</div><h4>{t('Balayage 196 € statt 245 €')}</h4>
+        <p>{t('Im Kopf: 196 €.')}</p></div>
+      <div class="bon"><div class="lab">Bonus</div><h4>{t('Balayage 245 € + Glossing gratis')}</h4>
+        <p>{t('Im Kopf: 245 €.')}</p></div>
+    </div>
+  </div>
+  {foot(7)}
+</section>'''
+
+
+def seite8():
+    steps = ''.join(f'<div class="step"><span class="bn">{i + 1}</span><div><h3>{t(a)}</h3><p>{t(b)}</p></div></div>'
+                    for i, (a, b) in enumerate(START))
+    proms = ''.join(f'<span class="prom">{CHECK}{t(v)}</span>' for v in VERSPRECHEN)
+    return f'''
+<section class="page p8">
+  {top(8)}
+  <div class="sgrid">
+    <div>
+      <h2 class="big">Drei Schritte.<br>Den Rest machen wir.</h2>
+      <div class="steps">{steps}</div></div>
+    <div class="simg"><img src="{BILDER}/m3.jpg"></div>
+  </div>
+  <div class="proms">{proms}</div>
+  <div class="close mitqr">
+    <h2>{t('Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für [Name des Betriebs] aussieht?')}</h2>
+    <p>{t('Geschenkt, auch ohne Teilnahme: Ihre Leerstands-Rechnung – was leere Termine kosten.')}</p>
+    <div class="cfoot"><span class="btn light">Gespräch vereinbaren</span>
+      <span class="contact">{t('[Ihr Ansprechpartner] · [Telefon] · [E-Mail]')}</span></div>
+    <img class="qr" src="img/qr_lunoracare.svg" alt="QR-Code: www.lunoracare.com">
+  </div>
+  {foot(8)}
+</section>'''
+
+
+CSS = open(os.path.join(HERE, 'broschuere.css')).read()
+
+
+def main():
+    seiten = [seite1, seite2, seite3, seite4, seite5, seite6, seite7, seite8]
+    doc = (f'<!doctype html><html lang="de"><head><meta charset="utf-8">'
+           f'<title>Lunora – Einladung für Friseursalons</title><style>{CSS}</style></head><body>'
+           f'{"".join(s() for s in seiten)}</body></html>')
+    out = os.path.join(HERE, NAME + '.html')
+    open(out, 'w').write(doc)
+    print(out)
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/lunora/skill/pack_skill.py\" --check",
+            "timeout": 30,
+            "statusMessage": "Prüfe Nubo-Skill-ZIP"
+          }
+        ]
+      }
+    ]
+  }
+}
