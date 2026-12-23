@@ -839,3 +839,12 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
 - Geprüft per Skript: 68 px Luft um den Schriftzug, Text in der sicheren Mitte, Grundton #EEE8E2, keine Schleife als
   Rest am Rand. Rastervorschau 4:5 und 1:1 angesehen.
 
+## 2026-12-23 · Skill weitergeben, immer aktuell
+- Gesagt: „ich möchte diesen Skill weitersenden, gib mir einen Link dafür“ und „der, der ihn benutzt, soll immer die
+  aktuelle Version davon haben, da dieser ständig lernt“.
+- Regel: Den Skill nach jeder Änderung neu packen (`python3 lunora/skill/pack_skill.py`) und die ZIP mitcommitten.
+  Der Link bleibt gleich: https://github.com/clemens-s-hash/Digitalwerk-graz-/raw/claude/wizardly-cannon-rsjw3k/lunora/skill/Nubo_Skill.zip
+- Umgesetzt: `lunora/skill/pack_skill.py`, `lunora/skill/Nubo_Skill.zip`, Stop-Hook in `.claude/settings.json`
+  (prüft mit `--check`, blockiert bei veralteter ZIP), SKILL.md Mitlernen Schritt 7, `marke.md` unter „Dateien im
+  Repo“. Bewusst kein Versionsnummer-Dateiname (sonst ändert sich der Link).
+

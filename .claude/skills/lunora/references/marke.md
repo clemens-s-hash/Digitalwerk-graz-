@@ -270,6 +270,12 @@ Stand 12.12.2026. Wenn sich hier etwas ändert, aktualisieren und im Lernprotoko
 - **Druckereien (14.12.):** `lunora/druck/Nubo_Druckereien_Graz_v1.md` mit Rangliste (1 Medienfabrik Graz,
   2 Klampfer, 3 Druckhaus Thalerhof, 4 Dorrong) und fertigem Anfragetext.
 
+- **Skill weitergeben (23.12.):** Link für Empfänger, immer der neueste Stand:
+  https://github.com/clemens-s-hash/Digitalwerk-graz-/raw/claude/wizardly-cannon-rsjw3k/lunora/skill/Nubo_Skill.zip
+  Die ZIP enthält `lunora/` mit SKILL.md und references/ (ohne evals/) und wird mit `lunora/skill/pack_skill.py`
+  gebaut. Ein Stop-Hook (`.claude/settings.json`) blockiert das Turn-Ende, solange die ZIP nicht zum Skill passt.
+  Fester Dateiname ohne Versionsnummer, damit der Link gleich bleibt; alte Stände liegen in der Git-Historie.
+
 ## Offene Entscheidungen
 
 Wenn eine davon entschieden ist: hier löschen, in `kritik.md` oder oben eintragen und im

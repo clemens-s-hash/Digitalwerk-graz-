@@ -118,7 +118,9 @@ Sie-Form) oder ein neues Bild bzw. einen neuen Account als Vorbild zeigt.
    so. Trag das unter „Was gut ankam“ in `kritik.md` ein.
 6. Sag dem Gründer am Ende in einer Zeile: „Gelernt: …“.
 7. Committe die Skill-Dateien mit den übrigen Änderungen und pushe sie, damit die nächste
-   Sitzung den neuen Stand hat.
+   Sitzung den neuen Stand hat. Vorher `python3 lunora/skill/pack_skill.py` ausführen und
+   `lunora/skill/Nubo_Skill.zip` mitcommitten: Über diese ZIP bekommen Weitergabe-Empfänger
+   immer den neuesten Stand. Ein Stop-Hook in `.claude/settings.json` erinnert daran.
 
 Halte `kritik.md` lesbar: Regeln kurz, gruppiert und ohne Dubletten. Das Protokoll darf lang
 werden, die Regeln nicht.
