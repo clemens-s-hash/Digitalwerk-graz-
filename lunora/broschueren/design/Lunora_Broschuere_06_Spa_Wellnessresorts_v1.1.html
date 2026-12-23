@@ -1,0 +1,449 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Lunora – Einladung für Spa- und Wellnessresorts</title><style>/* Lunora – Broschüre v3 im Design der lunoracare-Website (Design-Plan „nubo health“) */
+@font-face{font-family:'Inter Tight';font-weight:400;src:url(fonts/inter-tight-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter Tight';font-weight:500;src:url(fonts/inter-tight-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter Tight';font-weight:600;src:url(fonts/inter-tight-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter Tight';font-weight:400;font-style:italic;src:url(fonts/inter-tight-latin-400-italic.woff2) format('woff2')}
+
+:root{
+  --bg:#FFFFFF; --ink:#0A0A0A; --ink2:#4A4846; --ink3:#6F6D6B; --line:rgba(10,10,10,.12);
+  --creme:#F7F2EE; --sand:#EADFD7; --t1:#F1E6DF; --t2:#EADFD2; --t3:#E2DDD5; --t4:#EEE9E1; --t5:#DDD5CA;
+  --onyx:#171614; --wl:rgba(255,255,255,.14);
+}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg)}
+body{font-family:'Inter Tight','Inter',system-ui,sans-serif;color:var(--ink2);font-size:8.4pt;line-height:1.42;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;font-feature-settings:"ss01","cv11"}
+b,h1,h2,h3,h4{color:var(--ink);font-weight:600}
+img{display:block}
+.page{width:210mm;height:297mm;padding:10mm 13mm 0;position:relative;overflow:hidden;page-break-after:always;background:var(--bg)}
+.page:last-child{page-break-after:auto}
+.foot{position:absolute;left:13mm;right:13mm;bottom:7mm;display:flex;justify-content:space-between;font-size:6.6pt;color:var(--ink3);
+  border-top:.25mm solid var(--line);padding-top:2mm}
+.foot b{font-weight:600;color:var(--ink)}
+.lab{font-size:6.6pt;font-weight:500;text-transform:uppercase;letter-spacing:.12em;color:var(--ink3);margin-bottom:1.8mm}
+.lab.first{margin-top:12mm}
+.top + h2.big{margin-top:13mm}
+.ph{background:var(--t1);color:var(--ink);border-radius:2px;padding:0 1mm}
+h2.big{font-size:26pt;line-height:1.03;letter-spacing:-.032em}
+h3{font-size:10pt;letter-spacing:-.012em;line-height:1.2}
+h3.xl{font-size:17pt;line-height:1.1;letter-spacing:-.024em}
+h4{font-size:8.6pt;letter-spacing:-.005em;line-height:1.25}
+.pill{display:inline-flex;align-items:center;border-radius:999px;padding:.7mm 2.4mm;font-size:6.6pt;font-weight:500;white-space:nowrap;line-height:1.3}
+.pill.creme{background:var(--creme);color:var(--ink);border:.2mm solid var(--line)}
+.pill.black{background:var(--ink);color:#fff}
+.pill.sand{background:var(--sand);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;background:var(--ink);color:#fff;border-radius:999px;padding:2.4mm 5.4mm;font-size:8.4pt;font-weight:500}
+.btn.light{background:#fff;color:var(--ink)}
+.bn{display:inline-flex;align-items:center;justify-content:center;width:6.4mm;height:6.4mm;border-radius:999px;background:var(--ink);color:#fff;
+  font-size:8pt;font-weight:600}
+.ck{width:3.6mm;height:3.6mm;fill:var(--ink);flex:none}
+
+/* ---------------------------------------------------------------- Kopf mit Fortschritt */
+.top{display:flex;justify-content:space-between;align-items:center;padding-bottom:2.8mm;border-bottom:.25mm solid var(--line)}
+.logo{font-size:13pt;font-weight:600;color:var(--ink);letter-spacing:-.03em}
+.prog{display:flex;align-items:center;gap:2.6mm;font-size:6.4pt;font-weight:500;text-transform:uppercase;letter-spacing:.12em;color:var(--ink3)}
+.dots{display:flex;gap:1mm;align-items:center}
+.dots i{display:block;width:1.5mm;height:1.5mm;border-radius:999px;background:rgba(10,10,10,.16)}
+.dots i.on{width:5mm;background:var(--ink)}
+
+/* ---------------------------------------------------------------- dunkle Seite */
+.page.dark{background:var(--onyx);color:rgba(255,255,255,.72)}
+.dark b,.dark h2,.dark h3,.dark h4,.dark .logo{color:#fff}
+.dark .lab{color:rgba(255,255,255,.55)}
+.dark .top{border-color:var(--wl)}
+.dark .prog{color:rgba(255,255,255,.55)}
+.dark .dots i{background:rgba(255,255,255,.22)}
+.dark .dots i.on{background:#fff}
+.dark .foot{border-color:var(--wl);color:rgba(255,255,255,.5)}
+.dark .foot b{color:#fff}
+
+/* ---------------------------------------------------------------- 1 Einladung */
+.p1{background:var(--creme)}
+.p1 .top{border-bottom:none}
+h1.mega{font-size:40pt;line-height:.98;letter-spacing:-.04em;margin-top:13mm;max-width:178mm}
+.sub{font-size:13pt;color:var(--ink);margin-top:5mm;font-style:italic;letter-spacing:-.01em}
+.cvis{position:absolute;left:13mm;right:13mm;top:70.5mm;bottom:13mm;border-radius:16px;overflow:hidden}
+.cvis img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.invite{position:absolute;right:6mm;bottom:6mm;width:70mm;border-radius:4mm;padding:5mm 5.4mm;color:rgba(255,255,255,.75);
+  background:var(--onyx) url(img/tex_onyx.jpg) center/cover;box-shadow:0 14px 34px rgba(23,22,20,.35),0 3px 8px rgba(23,22,20,.2)}
+.invite .it{display:block;font-size:6.2pt;text-transform:uppercase;letter-spacing:.14em;font-weight:500}
+.invite b{display:block;color:#fff;font-size:17pt;letter-spacing:-.025em;line-height:1.1;margin:0 0 1.6mm}
+.invite .is{display:block;font-size:7pt}
+
+/* ---------------------------------------------------------------- 2 Warum Sie */
+.wide{margin-top:8mm;height:119mm;border-radius:16px;overflow:hidden}
+.wide img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:9mm;margin-top:9mm}
+.state b{display:block;font-size:23pt;line-height:1.04;letter-spacing:-.032em}
+.state small{display:block;margin-top:2.6mm;font-size:6.6pt;color:var(--ink3);line-height:1.35}
+.body p{font-size:10.6pt;line-height:1.45;color:var(--ink2)}
+.body p+p{margin-top:2.2mm}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:11mm}
+.trio>div{background:var(--creme);border-radius:14px;padding:5.4mm 5.4mm 6.4mm}
+.tn{font-size:7pt;font-weight:600;color:var(--ink3);letter-spacing:.06em}
+.trio h3{margin:2.4mm 0 1.4mm;font-size:12.5pt}
+.trio p{font-size:9.4pt;line-height:1.42}
+
+/* ---------------------------------------------------------------- 3 Lunora */
+.lgrid{display:grid;grid-template-columns:1fr 88mm;gap:10mm;margin-top:9mm}
+.lsteps{display:flex;flex-direction:column;justify-content:center;gap:10mm}
+.ls{display:grid;grid-template-columns:10mm 1fr;border-top:.3mm solid var(--ink);padding-top:3.4mm}
+.ls h3{font-size:14.5pt;letter-spacing:-.022em}
+.ls p{font-size:10.2pt;margin-top:1.4mm}
+.sws{display:flex;gap:2.6mm;margin-top:2.2mm}
+.sw{display:flex;align-items:center;gap:1.1mm;font-size:7pt;color:var(--ink)}
+.sw i{width:4.8mm;height:4.8mm;border-radius:3px;background-size:cover;box-shadow:inset 0 0 0 .2mm rgba(10,10,10,.12)}
+.sw.sand i{background-image:url(img/tex_sand.jpg)}
+.sw.trav i{background-image:url(img/tex_travertin.jpg)}
+.sw.marm i{background-image:url(img/tex_marmor.jpg)}
+.sw.onyx i{background-image:url(img/tex_onyx.jpg)}
+.stage{position:relative;height:150mm;border-radius:16px;background:url(img/tex_travertin.jpg) center/cover;overflow:hidden}
+.stage .chip{z-index:2}
+/* Wallet-Handy wie auf der Website */
+.phone{position:absolute;left:50%;top:50%;width:41mm;height:84mm;transform:translate(-50%,-50%) scale(1.5);background:#0E0D0C;border-radius:7.5mm;padding:1.3mm;
+  box-shadow:0 10px 26px rgba(23,22,20,.28),0 2px 6px rgba(23,22,20,.18)}
+.screen{width:100%;height:100%;background:#FBF8F5;border-radius:6.3mm;overflow:hidden;padding:2.2mm 2.4mm;position:relative}
+.sbar{display:flex;justify-content:space-between;align-items:center;font-size:5pt;font-weight:600;color:var(--ink);height:3.4mm}
+.isl{width:9mm;height:2.6mm;background:#0E0D0C;border-radius:999px}
+.sbar span:last-child{font-size:3.4pt;letter-spacing:.2mm}
+.wtitle{font-size:8.6pt;font-weight:600;color:var(--ink);letter-spacing:-.02em;margin:1.6mm 0 1.6mm}
+.wcard{background:var(--onyx) url(img/tex_onyx.jpg) center/cover;border-radius:3mm;padding:2.4mm 2.6mm;color:#fff}
+.wtop{display:flex;justify-content:space-between;font-size:4.8pt;opacity:.85;font-weight:500}
+.wpts{font-size:15pt;font-weight:600;letter-spacing:-.03em;margin-top:2.4mm;line-height:1;color:#fff}
+.wsub{font-size:4.8pt;opacity:.75}
+.wbar{height:.9mm;background:rgba(255,255,255,.22);border-radius:999px;margin-top:2mm;overflow:hidden}
+.wbar i{display:block;height:100%;background:#fff;border-radius:999px}
+.wnext{font-size:4.8pt;margin-top:1.2mm;opacity:.9}
+.wtip{margin-top:1.8mm;background:#fff;border:.2mm solid var(--line);border-radius:2.4mm;padding:1.6mm 1.8mm;font-size:5pt;line-height:1.3}
+.wtip b{display:block;margin-bottom:1mm;font-size:5.2pt}
+.wtip .pill{font-size:4.4pt;padding:.4mm 1.4mm}
+.wlab{font-size:4.6pt;text-transform:uppercase;letter-spacing:.08em;color:var(--ink3);margin:2mm 0 .6mm}
+.wrow{display:flex;justify-content:space-between;align-items:center;padding:1.1mm 0;border-top:.2mm solid var(--line);font-size:5pt;line-height:1.2}
+.wrow b{display:block;font-size:5pt}
+.wrow span{color:var(--ink3);font-size:4.6pt}
+.wrow em{font-style:normal;font-weight:600;color:var(--ink)}
+.exp{display:grid;grid-template-columns:auto 1fr;gap:12mm;margin-top:13mm;background:var(--creme);border-radius:16px;padding:13mm 12mm;align-items:center}
+.exp .hero{display:block;font-size:108pt;font-weight:600;letter-spacing:-.05em;line-height:.9}
+.exp .bigstat span{font-size:15.5pt;line-height:1.35;margin-top:0;color:var(--ink2)}
+.exp .bigstat span b{display:inline;font-size:inherit;letter-spacing:-.01em;line-height:inherit;font-weight:500;color:var(--ink)}
+.exp .bigstat small{font-size:7.4pt;margin-top:3.2mm}
+.exp p{font-size:10.2pt;margin-top:2.8mm}
+.bigstat b{display:block;font-size:50pt;letter-spacing:-.045em;line-height:.95}
+.bigstat span{display:block;font-size:9.6pt;line-height:1.38;margin-top:2mm;color:var(--ink)}
+.bigstat small{display:block;font-size:6.4pt;color:var(--ink3);margin-top:1.8mm}
+
+/* ---------------------------------------------------------------- 4, 5 Comic-Seiten */
+.chead{display:grid;grid-template-columns:1fr 40mm;gap:8mm;align-items:end;margin-top:7mm}
+.chead h2.big{font-size:21pt}
+.intro{font-size:9.2pt;margin-top:2.2mm;color:var(--ink2)}
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:2mm}
+.fig img{width:100%;height:17mm;object-fit:cover;object-position:50% 12%;border-radius:8px}
+.fig span{display:block;font-size:5.8pt;line-height:1.25;margin-top:1mm;color:var(--ink3)}
+.fig b{display:block;font-size:6.6pt}
+.grid2{display:grid;grid-template-columns:1fr 1fr;column-gap:5mm;row-gap:3.2mm;margin-top:4.6mm}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:5mm}
+.pan{margin:0}
+.phd{display:flex;align-items:center;gap:1.8mm;margin-bottom:1.5mm}
+.phd .n{display:inline-flex;align-items:center;justify-content:center;width:4.8mm;height:4.8mm;border-radius:999px;background:var(--ink);
+  color:#fff;font-size:6.8pt;font-weight:600;flex:none}
+.phd b{font-size:8.6pt;letter-spacing:-.01em}
+.phd em{margin-left:auto;font-style:normal;font-size:5.8pt;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--ink2);
+  background:var(--creme);border-radius:999px;padding:.5mm 2mm;white-space:nowrap}
+.pimg{position:relative;border-radius:12px;overflow:hidden;background:var(--t1)}
+.pimg img{width:100%;height:100%;object-fit:cover}
+figcaption{font-size:7.5pt;line-height:1.38;margin-top:1.5mm;color:var(--ink2)}
+/* Denkblase */
+.bub{position:absolute;background:rgba(255,255,255,.96);border-radius:14px;padding:2mm 2.6mm 2.2mm;color:var(--ink);font-size:7.2pt;line-height:1.33;
+  box-shadow:0 4px 14px rgba(23,22,20,.14),0 1px 3px rgba(23,22,20,.08);letter-spacing:-.003em}
+.bl{font-size:5.4pt;text-transform:uppercase;letter-spacing:.1em;color:var(--ink3);font-weight:500;margin-bottom:.7mm}
+.bub i{position:absolute;background:rgba(255,255,255,.96);border-radius:999px;box-shadow:0 2px 6px rgba(23,22,20,.12)}
+.bub .d1{width:2.6mm;height:2.6mm}
+.bub .d2{width:1.6mm;height:1.6mm}
+/* Lunora-Karte wie in der App */
+.chip{position:absolute;background:rgba(255,255,255,.97);border-radius:9px;padding:1.5mm 2.3mm 1.7mm;font-size:6.4pt;line-height:1.3;color:var(--ink2);
+  box-shadow:0 4px 12px rgba(23,22,20,.18)}
+.chip .ct{font-size:4.8pt;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--ink3);margin-bottom:.5mm}
+.chip .c1{display:flex;align-items:center;gap:1mm;font-weight:600;color:var(--ink);font-size:7pt}
+.chip .c1 .ck{width:3mm;height:3mm}
+.chip .cbig{display:flex;align-items:center;gap:1.2mm;font-weight:600;color:var(--ink);font-size:10pt;letter-spacing:-.02em;line-height:1.1}
+.chip .cp{display:flex;gap:1mm;margin-top:.9mm}
+.chip .cp:empty{display:none}
+.chip .pill{font-size:5.6pt;padding:.4mm 1.8mm}
+.stage .chip{padding:2.2mm 3.2mm 2.4mm;border-radius:11px}
+.stage .chip .c1{font-size:8.6pt}
+.stage .chip .c1 .ck{width:3.6mm;height:3.6mm}
+.stage .chip .c2{font-size:7.4pt}
+/* Ergebnis-Box */
+.gainbox{margin-top:5mm;background:var(--creme);border-radius:14px;padding:3.8mm 5mm 4mm}
+.gh{display:flex;justify-content:space-between;align-items:baseline}
+.gh small{font-size:6.4pt;color:var(--ink3)}
+.sts{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:.8mm}
+.st b{display:block;font-size:16pt;letter-spacing:-.028em;line-height:1.1}
+.st span{display:block;font-size:7.6pt;margin-top:.7mm}
+.next{margin-top:2.8mm;padding-top:2.4mm;border-top:.25mm solid var(--line);font-size:8pt;color:var(--ink)}
+
+/* ---------------------------------------------------------------- 6 Statt Werbung */
+.adtop{position:relative;margin-top:9mm}
+.adtop .bigstat{position:absolute;left:6mm;top:6mm;width:60mm;background:rgba(255,255,255,.94);border-radius:14px;padding:4.6mm 5.2mm 5mm;
+  box-shadow:0 8px 22px rgba(23,22,20,.22)}
+.adtop .bigstat b{color:var(--ink);font-size:42pt}
+.adtop .bigstat span{font-size:9pt}
+.adimg{height:103mm;border-radius:16px;overflow:hidden}
+.adimg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.cmp{display:grid;grid-template-columns:28mm 1fr 1fr 1.3fr;margin-top:11mm;font-size:9.4pt;line-height:1.36}
+.cmp .c{padding:4mm 3.6mm;border-top:.25mm solid var(--wl)}
+.cmp .h{border-top:none;padding-top:0;padding-bottom:2.6mm;font-size:6.6pt;font-weight:500;text-transform:uppercase;letter-spacing:.12em;
+  color:rgba(255,255,255,.55)}
+.cmp .rl{padding-left:0;font-size:8.2pt;color:rgba(255,255,255,.55)}
+.cmp .lu{background:#fff;color:var(--ink);font-weight:600;border-top-color:var(--line);display:flex;gap:1.8mm;align-items:flex-start}
+.cmp .lu .ck{margin-top:.3mm}
+.cmp .h.lu{padding-top:3.6mm;border-radius:12px 12px 0 0;color:var(--ink);font-size:10pt;font-weight:600;text-transform:none;letter-spacing:-.02em}
+.cmp .lu.last{border-radius:0 0 12px 12px;padding-bottom:3.6mm}
+.note{margin-top:9mm;font-size:9.2pt;color:rgba(255,255,255,.7);padding-left:2.8mm;border-left:.5mm solid rgba(255,255,255,.5)}
+
+/* ---------------------------------------------------------------- 7 Gut für alle */
+.who{display:grid;grid-template-columns:repeat(2,1fr);gap:5mm;margin-top:9mm}
+.wc{background:var(--creme);border-radius:16px;overflow:hidden}
+.wc img{width:100%;height:94mm;object-fit:cover}
+.wc div{padding:5mm 5mm 6mm}
+.wc h3{font-size:13.5pt;margin-bottom:1.2mm;letter-spacing:-.02em}
+.wc p{font-size:9.6pt;line-height:1.42}
+.bonus{display:grid;grid-template-columns:1fr 1fr;gap:9mm;margin-top:12mm;padding-top:8mm;border-top:.3mm solid var(--ink)}
+.bhead p.klein{font-size:8.6pt;color:var(--ink3);margin-top:2.6mm;line-height:1.45}
+.lab.vt{margin-top:4.4mm}
+.vorteile{list-style:none;display:flex;flex-direction:column;gap:1.8mm}
+.vorteile li{display:flex;gap:2mm;align-items:flex-start;font-size:9.6pt;color:var(--ink)}
+.vorteile .ck{margin-top:.5mm}
+.vs{display:flex;flex-direction:column;gap:3.6mm}
+.rab,.bon{border-radius:14px;padding:5.4mm 5.6mm}
+.rab{background:var(--t3)}
+.rab h4{text-decoration:line-through;text-decoration-thickness:.25mm;color:var(--ink2);font-size:11pt}
+.bon{background:var(--onyx);color:rgba(255,255,255,.78)}
+.bon h4{color:#fff;font-size:11pt}
+.bon .lab{color:rgba(255,255,255,.6)}
+.rab p,.bon p{margin-top:1.4mm;font-size:9.2pt}
+
+/* ---------------------------------------------------------------- 8 Start */
+.p8{background:var(--creme)}
+.band{margin-top:6mm;background:var(--onyx) url(img/tex_onyx.jpg) center/cover;border-radius:16px;padding:8mm 9mm;display:grid;grid-template-columns:auto 1fr;gap:9mm;align-items:center;color:rgba(255,255,255,.75)}
+.band b{display:block;color:#fff;font-size:44pt;letter-spacing:-.045em;line-height:.95}
+.band p{font-size:10.6pt;line-height:1.4}
+.band p strong{color:#fff;font-weight:600}
+.band small{display:block;margin-top:1.8mm;font-size:6.6pt;color:rgba(255,255,255,.5)}
+.sgrid{display:grid;grid-template-columns:1fr 64mm;gap:9mm}
+.steps{display:flex;flex-direction:column;gap:8mm;margin-top:10mm}
+.step{display:grid;grid-template-columns:10mm 1fr;border-top:.3mm solid var(--ink);padding-top:3.2mm}
+.step h3{font-size:14pt;letter-spacing:-.02em}
+.step p{font-size:10pt;margin-top:1.2mm}
+.simg{margin-top:12mm;border-radius:16px;overflow:hidden;height:146mm}
+.simg img{width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.proms{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:2.4mm;margin-top:10mm}
+.prom{display:inline-flex;align-items:center;gap:1.6mm;background:#fff;border-radius:999px;padding:1.8mm 3.6mm 1.8mm 2mm;font-size:8.4pt;
+  font-weight:500;color:var(--ink);box-shadow:0 1px 3px rgba(23,22,20,.06)}
+.close{margin-top:13mm;background:var(--onyx);border-radius:16px;padding:9mm 9mm;color:rgba(255,255,255,.75)}
+.close h2{color:#fff;font-size:18pt;line-height:1.12;letter-spacing:-.024em;max-width:160mm}
+.close p{margin-top:3.6mm;font-size:9.8pt;max-width:150mm}
+.cfoot{display:flex;align-items:center;gap:4mm;margin-top:5mm;padding-top:4mm;border-top:.25mm solid rgba(255,255,255,.16);font-size:7.6pt}
+.cfoot .frei{margin-left:auto;font-style:italic;color:rgba(255,255,255,.7)}
+.close .ph{background:rgba(255,255,255,.12);color:#fff}
+/* v4.0: QR-Code zu www.lunoracare.com unten rechts im Abschlussfeld (oben bündig mit dem Absatz, unten mit der Button-Zeile) */
+.close.mitqr{position:relative}
+.close.mitqr .cfoot{margin-right:29.2mm}
+.close .qr{position:absolute;right:9mm;bottom:9mm;width:23.2mm;height:23.2mm;box-sizing:border-box;padding:2.2mm;background:#fff;border-radius:2.4mm}
+.ps{margin-top:10mm;font-size:9.6pt;color:var(--ink);font-style:italic;padding-left:2.8mm;border-left:.5mm solid var(--ink)}
+
+/* v3.4: Seite 2 nur Salons, Seite 3 Endkundinnen */
+.p2 h2.big{font-size:34pt}
+.p2 .wide{height:104mm;margin-top:10mm}
+.p2 .trio{margin-top:9mm;grid-template-columns:repeat(2,minmax(0,1fr));gap:5mm}
+.p2 .trio>div{padding:6.4mm 7mm 7.2mm}
+.p2 .trio h3{font-size:15pt;line-height:1.08;margin:2.6mm 0 2.2mm}
+.p2 .trio p{font-size:10.6pt}
+.p2 .trio .t3{grid-column:1/-1}
+.p2 .trio .t3 .nl{color:var(--ink);font-weight:500;font-size:10.6pt;line-height:1.7;margin-top:3mm;padding-top:3mm;border-top:.25mm solid rgba(10,10,10,.12)}
+.p2 .nl span{white-space:nowrap}
+.p2 .nl i{font-style:normal;color:var(--ink3);font-weight:400;padding:0 .8mm}
+.p6 .adimg{height:114mm}
+.p7 .wc img{height:105mm}
+/* v3.5: Seite 3 – Wellness-Feld und Schritte links, Handy rechts über die ganze Höhe */
+.kgrid{display:grid;grid-template-columns:1fr 86mm;gap:11mm;margin-top:12mm}
+.kleft{display:flex;flex-direction:column;justify-content:space-between;gap:10mm}
+.p3 .kintro h2.big{font-size:28pt;line-height:1.03}
+.p3 .src{font-size:6.6pt;color:var(--ink3);margin-top:3mm;line-height:1.35}
+.p3 .body{margin-top:7mm}
+.p3 .body p{font-size:11pt;line-height:1.48}
+.p3 .lsteps{gap:7.5mm;justify-content:flex-end}
+.p3 .ls h3{font-size:14pt}
+.p3 .ls p{font-size:10.2pt}
+.p3 .stage{height:180mm}
+.p3 .phone{transform:translate(-50%,-50%) scale(1.6)}
+.p3 .exp{margin-top:11mm;padding:10mm 12mm}
+/* v3.7: nach 20 % Textkürzung Seiten neu ausbalanciert */
+.p2 .wide{height:109mm}
+.p3 .body{margin-top:9mm}
+.p3 .body p{font-size:12.4pt;line-height:1.45}
+.p3 .body p+p{margin-top:2.5mm}
+.p5 .gainbox{margin-top:8mm}
+.p5 .band{margin-top:9mm;padding:10.5mm 11mm}
+.p5 .band b{font-size:52pt}
+.p5 .band p{font-size:11.6pt}
+.p7 .wc img{height:110mm}
+.p8 .steps{gap:13mm;margin-top:13mm}
+.p8 .step h3{font-size:16.5pt}
+.p8 .step p{font-size:11.2pt;margin-top:1.8mm}
+.p8 .simg{height:156mm}
+/* Zusatz für die Nischen-Broschüren 02–09 (gleiches Design wie Friseur v4.0, wird nach broschuere.css geladen).
+   Neu: Vergleichskarte – drei Anbieter mit Sternen und Preis; in Lunora leuchtet einer mit seinem Angebot hervor. */
+.vgl{position:absolute;background:rgba(255,255,255,.97);border-radius:9px;padding:1.4mm 1.8mm 1.5mm;font-size:6pt;line-height:1.25;
+  color:var(--ink2);box-shadow:0 4px 12px rgba(23,22,20,.18)}
+.vgl .ct{display:flex;align-items:center;gap:.9mm;font-size:4.8pt;font-weight:600;text-transform:uppercase;letter-spacing:.12em;
+  color:var(--ink3);margin:0 0 .7mm .4mm}
+.vgl .ct svg{width:2.1mm;height:2.1mm}
+.vgl .vr{display:grid;grid-template-columns:1fr auto auto;column-gap:1.8mm;align-items:center;padding:.75mm 1mm;border-radius:5px}
+.vgl .vr+.vr{border-top:.2mm solid var(--line)}
+.vgl .vr b{font-size:6.1pt;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vgl .sr{display:inline-flex;align-items:center;gap:.4mm;color:var(--ink3);font-size:5.6pt}
+.vgl .sr svg{width:1.9mm;height:1.9mm;fill:#C29B4E}
+.vgl .vr em{font-style:normal;font-weight:600;color:var(--ink);font-size:6.1pt;white-space:nowrap}
+.vgl .vr em s{font-weight:400;color:var(--ink3);margin-right:.7mm}
+/* Lunora-Ansicht: die anderen treten zurück, Ihr Angebot leuchtet */
+.vgl.lu .vr{opacity:.4}
+.vgl.lu .vr.on{opacity:1;background:var(--creme);box-shadow:inset 0 0 0 .3mm var(--ink);margin:.5mm 0;row-gap:.5mm}
+.vgl .vr.on+.vr,.vgl .vr+.vr.on{border-top-color:transparent}
+.vgl .vo{grid-column:1/-1;font-size:6.3pt;font-weight:600;color:var(--ink);letter-spacing:-.005em}
+.vgl .vp{grid-column:1/-1;display:flex;gap:1mm;margin-top:.2mm}
+.vgl .pill{font-size:5.3pt;padding:.35mm 1.6mm}
+
+/* Seite 5 mit vier Panels (2 × 2): der Vergleich braucht Platz */
+.p5 .grid2{margin-top:5mm;row-gap:3.4mm}
+.p5 .intro b{font-weight:600;color:var(--ink)}
+</style></head><body>
+<section class="page p1">
+  <header class="top"><div class="logo">lunoracare</div></header>
+  <h1 class="mega">Das ist Lunora.</h1>
+  <p class="sub">Wofür wir stehen – und warum es Ihnen<br>eine einzigartige Möglichkeit bietet.</p>
+  <div class="cvis"><img src="img_spa/cover.jpg">
+    <div class="invite"><b>Persönliche Einladung</b>
+      <span class="is">Sie sind ein ausgewähltes Resort.</span></div>
+  </div>
+</section>
+<section class="page p2">
+  <header class="top"><div class="logo">lunoracare</div><div class="prog"><span>Warum Sie</span><span class="dots"><i class=""></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></div></header>
+  <h2 class="big">Unsere Mitglieder sind wählerisch.<br>Darum sind wir es auch.</h2>
+  <div class="wide"><img src="img_spa/zielgruppe.jpg"></div>
+  <div class="trio"><div><span class="tn">01</span><h3>Ausgewählte Resorts</h3><p>Nur wenige bestehen unser Auswahlverfahren.</p></div><div><span class="tn">02</span><h3>Ihre Wunschgäste</h3><p>Gäste, wie Sie sie sich wünschen.</p></div>
+    <div class="t3"><span class="tn">03</span><h3>Sie prägen Lunora</h3>
+      <p>Sie zeigen, wofür wir stehen – mit Partnern aus neun Bereichen:</p>
+      <p class="nl"><span>Friseur</span> <i>·</i> <span>Beauty &amp; Kosmetik</span> <i>·</i> <span>Pilates &amp; Yoga</span> <i>·</i> <span>Ästhetik &amp; Privatmedizin</span> <i>·</i> <span>Hotels</span> <i>·</i> <span>Spa- &amp; Wellnessresorts</span> <i>·</i> <span>Medical Retreats</span> <i>·</i> <span>Day-Spa &amp; Thermen</span> <i>·</i> <span>Weingüter &amp; Manufakturen</span></p></div>
+  </div>
+  <div class="foot"><span><b>lunoracare</b></span><span>2 / 8</span></div>
+</section>
+<section class="page p3">
+  <header class="top"><div class="logo">lunoracare</div><div class="prog"><span>Ihre Gäste</span><span class="dots"><i class=""></i><i class=""></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></div></header>
+  <div class="kgrid">
+    <div class="kleft">
+      <div class="kintro">
+        <h2 class="big">Seinem Körper etwas Gutes zu tun, wird immer beliebter.</h2>
+        <p class="src">Wellness wird Teil der Identität. McKinsey, Future of Wellness</p>
+        <div class="body"><p>Gesundheit ist das schönste Geschenk: Zeit für Pflege, Bewegung und sich selbst.</p>
+          <p>Dafür suchen Frauen Adressen ihres Vertrauens – Lunora bringt sie zu Ihnen.</p></div>
+      </div>
+      <div class="lsteps"><div class="ls"><span class="bn">1</span><div><h3>Ihr Gast zahlt wie immer.</h3><p>Die Rezeption scannt den Code.</p></div></div><div class="ls"><span class="bn">2</span><div><h3>Sie sammelt Punkte.</h3><p>Bei allen Partnern – und steigt auf:</p><div class="sws"><span class="sw sand"><i></i>Sand</span><span class="sw trav"><i></i>Travertin</span><span class="sw marm"><i></i>Marmor</span><span class="sw onyx"><i></i>Onyx</span></div></div></div><div class="ls"><span class="bn">3</span><div><h3>Sie gönnt sich ein Upgrade.</h3><p>Lunora schreibt dem Partner die Punkte gut.</p></div></div></div>
+    </div>
+    <div class="stage">
+<div class="phone"><div class="screen">
+  <div class="sbar"><span>9:41</span><span class="isl"></span><span>●●●</span></div>
+  <div class="wtitle">Wallet</div>
+  <div class="wcard">
+    <div class="wtop"><span>lunoracare</span><span>Travertin</span></div>
+    <div class="wpts">2.440</div><div class="wsub">Punkte</div>
+    <div class="wbar"><i style="width:97.6%"></i></div>
+    <div class="wnext">Noch 60 bis Marmor</div>
+  </div>
+  <div class="wtip"><b>Resort Muster: ab 4 Nächten</b><span class="pill creme">Bringt 400 Punkte</span></div>
+  <div class="wlab">Zuletzt</div><div class="wrow"><div><b>Day-Spa</b><span>Massage 30 Min.</span></div><em>+30</em></div><div class="wrow"><div><b>Pilates-Studio</b><span>Reformer-Stunde</span></div><em>+25</em></div>
+</div></div><div class="chip" style="left:4mm;bottom:22mm"><div class="ct">lunoracare</div><div class="c1"><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Passt zu dir</div><div class="c2">Resort Muster · Suite zum Preis vom DZ</div><div class="cp"></div></div></div>
+  </div>
+  <div class="exp">
+    <b class="hero">71&nbsp;%</b>
+    <div class="bigstat"><span><b>erwarten persönliche Angebote.</b><br>76 % ärgern sich, wenn sie fehlen.</span>
+      <small>McKinsey, Next in Personalization 2021</small></div>
+  </div>
+  <div class="foot"><span><b>lunoracare</b></span><span>3 / 8</span></div>
+</section>
+<section class="page p4">
+  <header class="top"><div class="logo">lunoracare</div><div class="prog"><span>Beispiel Katharina</span><span class="dots"><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></div></header>
+  <div class="chead">
+    <div>
+      <h2 class="big">Ihr Stammgast Katharina bleibt länger.</h2>
+      <p class="intro">Jeden Winter drei Nächte bei Ihnen – mit ihrem Freund Jonas.</p></div>
+    <div class="figs"><div class="fig"><img src="img_spa/fig_katharina.jpg"><span><b>Katharina, 27</b>Ihr Stammgast</span></div><div class="fig"><img src="img_spa/fig_jonas.jpg"><span><b>Jonas</b>Katharinas Freund</span></div></div>
+  </div>
+  <div class="grid2"><figure class="pan"><div class="phd"><span class="n">1</span><b>Die Trauzeugin</b><em>Zu Hause</em></div><div class="pimg" style="height:48.2mm"><img src="img_spa/k1.jpg" style="object-position:50% 40%"><div class="bub" style="left:3mm;top:3mm;width:30mm"><div class="bl">Katharina denkt</div><p>Frisur und Make-up müssen perfekt sitzen.</p><i class="d1" style="right:-3.2mm;top:6mm"></i><i class="d2" style="right:-5.6mm;top:9mm"></i></div></div><figcaption>Im März heiratet Katharinas beste Freundin – Katharina ist Trauzeugin.</figcaption></figure><figure class="pan"><div class="phd"><span class="n">2</span><b>Sie vergleicht</b><em>Auf dem Sofa</em></div><div class="pimg" style="height:48.2mm"><img src="img_spa/k2.jpg" style="object-position:50% 35%"><div class="bub" style="left:3mm;top:3mm;width:29mm"><div class="bl">Katharina denkt</div><p>Wem vertraue ich so einen Tag an?</p><i class="d1" style="right:-3.2mm;top:5mm"></i><i class="d2" style="right:-5.6mm;top:8mm"></i></div><div class="vgl" style="left:3mm;bottom:3mm;width:41mm"><div class="ct"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="5" cy="5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M7.7 7.7l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Hochsteckfrisur · in der Nähe</div><div class="vr"><b>Salon Linde</b><span class="sr"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8l1.6 3.3 3.6.5-2.6 2.5.6 3.6L6 9l-3.2 1.7.6-3.6L.8 4.6l3.6-.5z"/></svg>4,8</span><em>89 €</em></div><div class="vr"><b>Haarwerk</b><span class="sr"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8l1.6 3.3 3.6.5-2.6 2.5.6 3.6L6 9l-3.2 1.7.6-3.6L.8 4.6l3.6-.5z"/></svg>4,7</span><em>85 €</em></div><div class="vr"><b>Studio Belle</b><span class="sr"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8l1.6 3.3 3.6.5-2.6 2.5.6 3.6L6 9l-3.2 1.7.6-3.6L.8 4.6l3.6-.5z"/></svg>4,9</span><em>95 €</em></div></div></div><figcaption>Drei Salons, alle gut bewertet, alle ähnlich teuer.</figcaption></figure><figure class="pan"><div class="phd"><span class="n">3</span><b>Sie checkt Lunora</b><em>Auf Lunora</em></div><div class="pimg" style="height:48.2mm"><img src="img_spa/k3.jpg" style="object-position:50% 35%"><div class="bub" style="left:3mm;top:2.3mm;width:31mm"><div class="bl">Katharina denkt</div><p>Frisur und Make-up in einem? Genau das.</p><i class="d1" style="right:-3.2mm;top:6mm"></i><i class="d2" style="right:-5.6mm;top:9mm"></i></div><div class="vgl lu" style="left:3mm;bottom:2.3mm;width:43mm"><div class="ct">lunoracare · Friseur</div><div class="vr"><b>Salon Linde</b><span class="sr"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8l1.6 3.3 3.6.5-2.6 2.5.6 3.6L6 9l-3.2 1.7.6-3.6L.8 4.6l3.6-.5z"/></svg>4,8</span><em>89 €</em></div><div class="vr"><b>Haarwerk</b><span class="sr"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8l1.6 3.3 3.6.5-2.6 2.5.6 3.6L6 9l-3.2 1.7.6-3.6L.8 4.6l3.6-.5z"/></svg>4,7</span><em>85 €</em></div><div class="vr on"><b>Studio Belle</b><span class="sr"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8l1.6 3.3 3.6.5-2.6 2.5.6 3.6L6 9l-3.2 1.7.6-3.6L.8 4.6l3.6-.5z"/></svg>4,9</span><em>95 €</em><div class="vo">Hochsteckfrisur + Make-up</div><div class="vp"><span class="pill black">Mit deinen Punkten</span><span class="pill creme">Noch 300 Punkte</span></div></div></div></div><figcaption>Auf Lunora hat einer der drei ein Angebot. Ihr fehlen noch 300 Punkte.</figcaption></figure><figure class="pan"><div class="phd"><span class="n">4</span><b>Sie bucht bei Ihnen</b><em>Am Laptop</em></div><div class="pimg" style="height:48.2mm"><img src="img_spa/k4.jpg" style="object-position:50% 35%"><div class="bub" style="left:3mm;top:3mm;width:34mm"><div class="bl">Katharina denkt</div><p>Eine Nacht mehr – und wir steigen auf. Dann warten noch bessere Angebote.</p><i class="d1" style="right:-3mm;top:3.6mm"></i><i class="d2" style="right:-4.8mm;top:5.6mm"></i></div><div class="chip" style="left:3mm;bottom:3mm"><div class="ct">lunoracare</div><div class="c1">Resort Muster</div><div class="c2">Winterurlaub · ab 4 Nächten</div><div class="cp"><span class="pill creme">Bringt 400 Punkte</span></div></div></div><figcaption>Statt drei Nächten bei Ihnen nehmen sie vier – das bringt 400 Punkte.</figcaption></figure><figure class="pan"><div class="phd"><span class="n">5</span><b>Die vierte Nacht</b><em>Im Spa</em></div><div class="pimg" style="height:48.2mm"><img src="img_spa/k5.jpg" style="object-position:50% 40%"><div class="bub" style="left:3mm;top:3mm;width:30mm"><div class="bl">Katharina denkt</div><p>Erst am vierten Tag kommen wir richtig an.</p><i class="d1" style="right:-3.2mm;top:6mm"></i><i class="d2" style="right:-5.6mm;top:9mm"></i></div><div class="chip" style="left:3mm;bottom:3mm"><div class="ct">lunoracare</div><div class="c1"><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>400 Punkte gesammelt</div><div class="c2">Vierte Nacht · 380 €</div><div class="cp"></div></div></div><figcaption>Die vierte Nacht zahlen sie zum vollen Preis – und sie ist die schönste.</figcaption></figure><figure class="pan"><div class="phd"><span class="n">6</span><b>Die Hochzeit</b><em>Bei der Feier</em></div><div class="pimg" style="height:48.2mm"><img src="img_spa/k6.jpg" style="object-position:50% 40%"><div class="bub" style="left:3mm;top:3mm;width:25mm"><div class="bl">Katharina denkt</div><p>Heute sitzt einfach alles.</p><i class="d1" style="right:-3.2mm;top:5mm"></i><i class="d2" style="right:-5.6mm;top:8mm"></i></div><div class="chip" style="left:3mm;bottom:3mm"><div class="ct">lunoracare</div><div class="c1"><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Nächster Urlaub gebucht</div><div class="c2">4 Nächte · Februar</div><div class="cp"></div></div></div><figcaption>Frisur und Make-up sitzen. Der nächste Winter bei Ihnen ist schon gebucht.</figcaption></figure></div>
+  <div class="gainbox"><div class="gh"><div class="lab">Das bringt Ihnen Katharina</div><small>Beispielrechnung: vierte Nacht 380 € + Bar und Spa 60 € − Kosten ca. 85 €</small></div><div class="sts"><div class="st"><b>+355 €</b><span>bleiben für eine Nacht mehr – nach Kosten</span></div><div class="st"><b>Nächster Winter</b><span>schon gebucht – wieder vier Nächte</span></div><div class="st"><b>0 € Provision</b><span>Katharina ist Ihr Stammgast</span></div></div><div class="next">Und neue Gäste vergleichen – auf Lunora gewinnt Ihr Angebot. <b>→</b></div></div>
+  <div class="foot"><span><b>lunoracare</b></span><span>4 / 8</span></div>
+</section>
+<section class="page p5">
+  <header class="top"><div class="logo">lunoracare</div><div class="prog"><span>Beispiel Pia</span><span class="dots"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></div></header>
+  <div class="chead">
+    <div>
+      <h2 class="big">Pia wählt Ihr Resort – und kommt wieder.</h2>
+      <p class="intro"><b>Gäste vergleichen. Auf Lunora gewinnt Ihr Angebot.</b><br>
+        Aus Wien. Im November will sie mit ihrer besten Freundin raus aus dem Grau.</p></div>
+    <div class="figs"><div class="fig"><img src="img_spa/fig_pia.jpg"><span><b>Pia, 24</b>Neuer Gast</span></div><div class="fig"><img src="img_spa/fig_lena.jpg"><span><b>Lena</b>Ihre Rezeption</span></div></div>
+  </div>
+  <div class="grid2"><figure class="pan"><div class="phd"><span class="n">1</span><b>Sie vergleicht</b><em>Im Regen</em></div><div class="pimg" style="height:57mm"><img src="img_spa/p1.jpg" style="object-position:50% 35%"><div class="bub" style="left:3mm;top:3mm;width:27mm"><div class="bl">Pia denkt</div><p>Hauptsache raus aus dem Grau.</p><i class="d1" style="right:-3.2mm;top:5mm"></i><i class="d2" style="right:-5.6mm;top:8mm"></i></div><div class="vgl" style="left:3mm;bottom:3mm;width:42mm"><div class="ct"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="5" cy="5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M7.7 7.7l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Tirol · DZ mit Halbpension</div><div class="vr"><b>Talblick Resort</b><span class="sr"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8l1.6 3.3 3.6.5-2.6 2.5.6 3.6L6 9l-3.2 1.7.6-3.6L.8 4.6l3.6-.5z"/></svg>4,8</span><em>340 €</em></div><div class="vr"><b>Almlicht Spa</b><span class="sr"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8l1.6 3.3 3.6.5-2.6 2.5.6 3.6L6 9l-3.2 1.7.6-3.6L.8 4.6l3.6-.5z"/></svg>4,7</span><em>320 €</em></div><div class="vr"><b>Resort Muster</b><span class="sr"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8l1.6 3.3 3.6.5-2.6 2.5.6 3.6L6 9l-3.2 1.7.6-3.6L.8 4.6l3.6-.5z"/></svg>4,8</span><em>330 €</em></div></div></div><figcaption>Drei Wellnesshotels in Tirol, alle traumhaft, alle ähnlich teuer.</figcaption></figure><figure class="pan"><div class="phd"><span class="n">2</span><b>Sie checkt Lunora</b><em>Auf Lunora</em></div><div class="pimg" style="height:57mm"><img src="img_spa/p2.jpg" style="object-position:50% 35%"><div class="bub" style="left:3mm;top:3mm;width:28mm"><div class="bl">Pia denkt</div><p>Eine Suite für uns zwei? Entschieden.</p><i class="d1" style="right:-3.2mm;top:6mm"></i><i class="d2" style="right:-5.6mm;top:9mm"></i></div><div class="vgl lu" style="left:3mm;bottom:3mm;width:42mm"><div class="ct">lunoracare · Tirol</div><div class="vr"><b>Talblick Resort</b><span class="sr"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8l1.6 3.3 3.6.5-2.6 2.5.6 3.6L6 9l-3.2 1.7.6-3.6L.8 4.6l3.6-.5z"/></svg>4,8</span><em>340 €</em></div><div class="vr"><b>Almlicht Spa</b><span class="sr"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8l1.6 3.3 3.6.5-2.6 2.5.6 3.6L6 9l-3.2 1.7.6-3.6L.8 4.6l3.6-.5z"/></svg>4,7</span><em>320 €</em></div><div class="vr on"><b>Resort Muster</b><span class="sr"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8l1.6 3.3 3.6.5-2.6 2.5.6 3.6L6 9l-3.2 1.7.6-3.6L.8 4.6l3.6-.5z"/></svg>4,8</span><em>330 €</em><div class="vo">November: Suite zum Preis vom DZ</div><div class="vp"><span class="pill black">Mit deinen Punkten</span></div></div></div></div><figcaption>Bei Ihnen gibt es im November die Suite zum Preis vom Doppelzimmer.</figcaption></figure><figure class="pan"><div class="phd"><span class="n">3</span><b>November</b><em>In der Suite</em></div><div class="pimg" style="height:57mm"><img src="img_spa/p3.jpg" style="object-position:50% 40%"><div class="bub" style="left:3mm;top:3mm;width:29mm"><div class="bl">Pia denkt</div><p>Draußen Nebel, drinnen Ruhe – perfekt.</p><i class="d1" style="right:-3.2mm;top:6mm"></i><i class="d2" style="right:-5.6mm;top:9mm"></i></div><div class="chip" style="left:3mm;bottom:3mm"><div class="ct">lunoracare</div><div class="c1"><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Zwei Behandlungen gebucht</div><div class="c2">voller Preis · 190 €</div><div class="cp"></div></div></div><figcaption>Die Suite übernehmen ihre Punkte. Dazu buchen beide eine Behandlung.</figcaption></figure><figure class="pan"><div class="phd"><span class="n">4</span><b>Sie kommt wieder</b><em>Rezeption</em></div><div class="pimg" style="height:57mm"><img src="img_spa/p4.jpg" style="object-position:25% 40%"><div class="bub" style="left:3mm;top:3mm;width:26mm"><div class="bl">Pia denkt</div><p>Die Nebensaison ist ab jetzt unsere Saison.</p><i class="d1" style="right:-3.2mm;top:6mm"></i><i class="d2" style="right:-5.6mm;top:9mm"></i></div><div class="chip" style="left:3mm;bottom:3mm"><div class="ct">lunoracare</div><div class="c1"><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Nächster Aufenthalt gebucht</div><div class="c2">April · 3 Nächte</div><div class="cp"></div></div></div><figcaption>Für April bucht Pia gleich wieder – zum vollen Preis, mit ihrem Freund.</figcaption></figure></div>
+  <div class="gainbox"><div class="gh"><div class="lab">Das bringt Ihnen Pia</div><small>Beispielrechnung: 3 Nächte 990 € + Behandlungen 190 € − Kosten ca. 205 €</small></div><div class="sts"><div class="st"><b>+833 €</b><span>bleiben – nach Kosten und Provision</span></div><div class="st"><b>Nur bei Erfolg</b><span>12 % Provision, nur im 1. Jahr</span></div><div class="st"><b>0 € Upgrade</b><span>Lunora schreibt Ihnen die Punkte gut</span></div></div></div>
+  <div class="band"><b>+1.188&nbsp;€</b><p><strong>bleiben Ihnen – Katharina und Pia.</strong><br>
+    Ohne Werbekosten, ohne Folgebuchungen.<small>Beispielrechnung, Seite 4–5</small></p></div>
+  <div class="foot"><span><b>lunoracare</b></span><span>5 / 8</span></div>
+</section>
+<section class="page p6 dark">
+  <header class="top"><div class="logo">lunoracare</div><div class="prog"><span>Statt Werbung</span><span class="dots"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class=""></i><i class=""></i></span></div></header>
+  <h2 class="big">Werbung wird weggewischt.<br>Empfehlungen nicht.</h2>
+  <div class="adtop">
+    <div class="adimg"><img src="img_spa/creator.jpg"></div>
+    <div class="bigstat"><b>83&nbsp;%</b><span>vertrauen Empfehlungen aus ihrem Umfeld.</span>
+      <small>Nielsen, Global Trust in Advertising 2015</small></div>
+  </div>
+  <div class="cmp"><div class="c h"></div><div class="c h">Anzeigen</div><div class="c h">UGC-Video</div><div class="c h lu first">lunoracare</div><div class="c rl">Sie zahlen</div><div class="c">für Klicks, auch ohne Gast</div><div class="c">fürs Video, auch ohne Gast</div><div class="c lu"><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>nur bei Erfolg</span></div><div class="c rl">Ihr Video läuft</div><div class="c">solange Sie zahlen</div><div class="c">bei Ihnen</div><div class="c lu"><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>bei Ihnen und allen Lunora-Kanälen</span></div><div class="c rl">Wer spricht</div><div class="c">Anzeige</div><div class="c">Creatorin</div><div class="c lu"><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Creatorinnen aus Ihrer Zielgruppe</span></div><div class="c rl">Danach</div><div class="c">Klick – und weg</div><div class="c">Video – und vorbei</div><div class="c lu last"><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Punkte bringen sie wieder</span></div></div>
+  <p class="note">Video und Creatorinnen: im Marketingpaket.</p>
+  <div class="foot"><span><b>lunoracare</b></span><span>6 / 8</span></div>
+</section>
+<section class="page p7">
+  <header class="top"><div class="logo">lunoracare</div><div class="prog"><span>Gut für alle</span><span class="dots"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class=""></i></span></div></header>
+  <h2 class="big">Alle gewinnen.<br>Darum funktioniert es.</h2>
+  <div class="who"><div class="wc"><img src="img_spa/p3.jpg" style="object-position:38% 30%"><div><h3>Gäste</h3><p>Fühlen sich verwöhnt, steigen auf. Gratis oder Premium.</p></div></div><div class="wc"><img src="img_spa/k5.jpg" style="object-position:83% 30%"><div><h3>Resorts</h3><p>Stammgäste bleiben länger, neue Gäste füllen die Nebensaison.</p></div></div></div>
+  <div class="bonus">
+    <div class="bhead"><h3 class="xl">Ihr Angebot bestimmen Sie.</h3>
+      <p class="klein">Kombinierbar: großer Bonus plus exklusiver Rabatt.</p>
+      <div class="lab vt">Was ein Bonus bringt</div>
+      <ul class="vorteile"><li><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ihre Arbeit behält ihren Wert.</span></li><li><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Keiner wartet auf Aktionen.</span></li><li><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Beschenkt statt rabattiert.</span></li><li><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Neues entdecken – und wieder buchen.</span></li></ul></div>
+    <div class="vs">
+      <div class="rab"><div class="lab">Rabatt</div><h4>4 Nächte 1.216 € statt 1.520 €</h4>
+        <p>Im Kopf: 1.216 €.</p></div>
+      <div class="bon"><div class="lab">Bonus</div><h4>4 Nächte 1.520 € + Suite-Upgrade gratis</h4>
+        <p>Im Kopf: 1.520 €.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span><b>lunoracare</b></span><span>7 / 8</span></div>
+</section>
+<section class="page p8">
+  <header class="top"><div class="logo">lunoracare</div><div class="prog"><span>Start</span><span class="dots"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i></span></div></header>
+  <div class="sgrid">
+    <div>
+      <h2 class="big">Drei Schritte.<br>Den Rest machen wir.</h2>
+      <div class="steps"><div class="step"><span class="bn">1</span><div><h3>Wir übernehmen Profil und Beratung</h3><p>15 Minuten, samt Fotos und Scan.</p></div></div><div class="step"><span class="bn">2</span><div><h3>Sie wählen Ihr Angebot</h3><p>Bonus, Rabatt oder Geschenk – wir zeigen, was wirkt.</p></div></div><div class="step"><span class="bn">3</span><div><h3>Ihre Rezeption scannt</h3><p>30 Sekunden beim Check-out. Fertig.</p></div></div></div></div>
+    <div class="simg"><img src="img_spa/abschluss.jpg" style="object-position:45% 50%"></div>
+  </div>
+  <div class="proms"><span class="prom"><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Keine Fixkosten</span><span class="prom"><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Bezahlung nur bei Erfolg</span><span class="prom"><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Monatlich kündbar</span><span class="prom"><svg class="ck" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="6"/><path d="M3.4 6.2l1.8 1.8 3.5-3.7" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Stammgäste geschützt</span></div>
+  <div class="close mitqr">
+    <h2>Spricht etwas dagegen, dass wir Ihnen in 15 Minuten zeigen, wie das für Resort Muster aussieht?</h2>
+    <p>Geschenkt, auch ohne Teilnahme: Ihre Leerstands-Rechnung – was leere Zimmer kosten.</p>
+    <div class="cfoot"><span class="btn light">Gespräch vereinbaren</span>
+      <span class="contact"><span class="ph">Ihr Ansprechpartner</span> · <span class="ph">Telefon</span> · <span class="ph">E-Mail</span></span></div>
+    <img class="qr" src="img/qr_lunoracare.svg" alt="QR-Code: www.lunoracare.com">
+  </div>
+  <div class="foot"><span><b>lunoracare</b></span><span>8 / 8</span></div>
+</section></body></html>

@@ -857,3 +857,11 @@ Neuere Einträge gehen älteren vor. Die Regeln selbst stehen zusammengefasst in
 - Umgesetzt: `lunora/projekt/Nubo_Projektwissen_v1.md`, `lunora/projekt/Nubo_Projekt_Anweisungen_v1.md`.
 - Bemerkt: Die Broschüre v10/v11 zeigt die Stufen Satin, Ivoire, Ambre, Noir (in `marke.md` ergänzt, als offen
   markiert). Gesprächsskripte Hotelier und Ärzte nennen noch Sand bis Onyx und alte Konditionen.
+
+## 2026-12-23 · Skill mit allen Inhalten auf dem Standard-Branch
+- Gesagt: „wenn der skill insalliert ist mit allen inhalten“ (Auftrag für Partner-Strategie und Gesprächsskript).
+- Regel: Gepflegt wird der Skill auf dem Standard-Branch `claude/compassionate-hawking-d1h293`, zusammen mit
+  `lunora/`, `nubo/` und dem Stop-Hook. Der Weitergabe-Link zeigt jetzt dorthin (ersetzt den Link im Eintrag „Skill
+  weitergeben“ vom selben Tag):
+  https://github.com/clemens-s-hash/Digitalwerk-graz-/raw/claude/compassionate-hawking-d1h293/lunora/skill/Nubo_Skill.zip
+- Umgesetzt: `marke.md` unter „Dateien im Repo“, `lunora/skill/Nubo_Skill.zip` neu gebaut.

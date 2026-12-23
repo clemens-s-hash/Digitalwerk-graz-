@@ -1,0 +1,48 @@
+Nr;Name;Len;Gruppe;Bedeutung;Status;Anmerkung
+1;Seta;4;Luxus 4;ital. Seide;A;Material-Luxus, sofort verstaendlich
+2;Vair;4;Luxus 4;heraldisches Adelspelzwerk (Feh);A;obskur und aristokratisch - Top-Pick
+3;Ozio;4;Luxus 4;edler Musseggang (lat. otium);A;das roem. Adelsideal der kultivierten Musse
+4;Lume;4;Luxus 4;ital. Licht, Leuchte;A;warm, gastlich
+5;Oste;4;Luxus 4;ital. der Wirt, Gastgeber;A;Bedeutung punktgenau
+6;Nido;4;Luxus 4;ital. das Nest;A;geschuetzt, intim
+7;Orma;4;Luxus 4;ital. Spur, Abdruck;A;
+8;Fior;4;Luxus 4;ital. Bluete (fiore);A;
+9;Rara;4;Luxus 4;die Seltene;A;
+10;Raro;4;Luxus 4;selten (rarus);A;
+11;Ecru;4;Luxus 4;Rohseidenfarbe;A;Mode-Luxus-Code, aber generisch
+12;Oree;4;Luxus 4;franz. l orée - Waldsaum;A;
+13;Soie;4;Luxus 4;franz. Seide;A;ACHTUNG Aussprache swah fuer AT schwer
+14;Keva;4;Luxus 4;Kunstwort, weich;A;
+15;Nacre;5;Luxus 5;franz. Perlmutt;B;Maison Nacre Concept Store existiert
+16;Opale;5;Luxus 5;Opal;A;
+17;Moire;5;Luxus 5;Moiree - gewaesserte Seide;A;
+18;Ambre;5;Luxus 5;franz. Amber, Bernstein;B;Ambre et Louise (Schmuck) nah
+19;Niveo;5;Luxus 5;schneeweiss (niveus);A;
+20;Nitor;5;Luxus 5;Glanz, Strahlen (lat.);A;
+21;Lares;5;Luxus 5;roem. Hausgoetter, Hueter des Hauses;B;LARES Blechwarenfabrikation GmbH
+22;Vanto;5;Luxus 5;ital. Stolz, Auszeichnung;A;
+23;Fasto;5;Luxus 5;ital. Prunk, Glanz;A;
+24;Pregi;5;Luxus 5;ital. Kostbarkeiten, Vorzuege;A;
+25;Siora;5;Luxus 5;venez. die Dame;A;passt zum Beauty-Fokus
+26;Doreo;5;Luxus 5;verguldet (dorato);A;
+27;Aurio;5;Luxus 5;Gold (aurum);A;
+28;Albio;5;Luxus 5;weiss, klar (albus);A;
+29;Lecta;5;Luxus 5;die Ausgelesene;A;
+30;Isora;5;Luxus 5;ital. isola - die Insel;A;
+31;Ivora;5;Luxus 5;franz. ivoire - Elfenbein;A;
+32;Aurata;6;Luxus 6;die Verguldete;A;
+33;Lucera;6;Luxus 6;leuchten (lucere);A;
+34;Velara;6;Luxus 6;verhuellen (velare) - Diskretion;A;
+35;Aurelo;6;Luxus 6;golden (aureus);A;
+36;Vespro;6;Luxus 6;Vesper - die goldene Stunde;A;
+37;Nitida;6;Luxus 6;glaenzend, gepflegt;A;
+38;Ombria;6;Luxus 6;ital. ombra - Schatten, Kuehle;A;
+39;Luvera;6;Luxus 6;Kunstwort mit lux-Anklang;A;
+40;Livo;4;schwaecher;Kunstwort;A;klanglich duenn
+41;Sivo;4;schwaecher;Kunstwort;A;klanglich duenn
+42;Ruva;4;schwaecher;Kunstwort;A;klanglich duenn
+43;Hova;4;schwaecher;Kunstwort;A;klanglich duenn
+44;Lovo;4;schwaecher;Kunstwort;B;LOVOKA (Spirituosen) nah
+45;Niva;4;schwaecher;Kunstwort;B;NYVA LLC (Kosmetik) nah
+46;Neva;4;schwaecher;Kunstwort;B;The Neva Shop LLC
+47;Nuva;4;schwaecher;Kunstwort;B;mehrere Marken (Matten, Supplements)

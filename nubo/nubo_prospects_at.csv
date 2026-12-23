@@ -1,0 +1,101 @@
+Nr;Name;Region;Ort;Kategorie;Typ;Website (zu verifizieren);Instagram (UNGEPRÜFT);Prioritaet
+1;Hotel Sacher Wien;Wien;Wien;Hotel;Inhabergefuehrt;sacher.com;@sacherhotels;A
+2;Park Hyatt Vienna;Wien;Wien;Hotel;Kette;hyatt.com;@parkhyattvienna;C
+3;Hotel Imperial;Wien;Wien;Hotel;Kette (Marriott);imperialvienna.com;@hotelimperialvienna;C
+4;Hotel Bristol Wien;Wien;Wien;Hotel;Kette (Marriott);bristolvienna.com;@hotelbristolvienna;C
+5;Rosewood Vienna;Wien;Wien;Hotel;Kette;rosewoodhotels.com;@rosewoodvienna;C
+6;Almanac Palais Vienna;Wien;Wien;Hotel;Kette;almanachotels.com;@almanacpalaisvienna;B
+7;Hotel Sans Souci Wien;Wien;Wien;Hotel;Inhabergefuehrt;sanssouci-wien.com;@sanssouciwien;A
+8;Grand Ferdinand;Wien;Wien;Hotel;Inhabergefuehrt;grandferdinand.com;@grandferdinand;A
+9;Palais Hansen Kempinski;Wien;Wien;Hotel;Kette;kempinski.com;@kempinskivienna;C
+10;The Amauris Vienna;Wien;Wien;Hotel;Inhabergefuehrt;theamaurisvienna.com;@theamaurisvienna;A
+11;The Guesthouse Vienna;Wien;Wien;Hotel;Inhabergefuehrt;theguesthouse.at;@theguesthousevienna;A
+12;Hotel Altstadt Vienna;Wien;Wien;Hotel;Inhabergefuehrt;altstadt.at;@altstadtvienna;A
+13;Das Triest;Wien;Wien;Hotel;Inhabergefuehrt;dastriest.at;@hoteldastriest;A
+14;The Leo Grand;Wien;Wien;Hotel;Inhabergefuehrt;theleogrand.com;@theleogrand;A
+15;Grand Hotel Wien;Wien;Wien;Hotel;Inhabergefuehrt;grandhotelwien.com;@grandhotelwien;B
+16;Hotel Koenig von Ungarn;Wien;Wien;Hotel;Inhabergefuehrt;kvu.at;@koenigvonungarn;B
+17;Andaz Vienna Am Belvedere;Wien;Wien;Hotel;Kette;hyatt.com;@andazvienna;C
+18;Hotel Motto;Wien;Wien;Hotel;Inhabergefuehrt;hotelmotto.at;@hotelmotto;A
+19;Hotel Stanglwirt;Tirol;Going am Wilden Kaiser;Hotel+Spa;Inhabergefuehrt;stanglwirt.com;@stanglwirt;A
+20;Hotel Kitzhof Mountain Design Resort;Tirol;Kitzbuehel;Hotel;Inhabergefuehrt;hotel-kitzhof.com;@hotelkitzhof;A
+21;Grand Tirolia Kitzbuehel;Tirol;Kitzbuehel;Hotel;Kette (Hommage);grandtirolia.com;@grandtirolia;B
+22;Tennerhof Gourmet & Spa de Charme;Tirol;Kitzbuehel;Hotel;Inhabergefuehrt;tennerhof.com;@tennerhof;A
+23;Hotel Schwarzer Adler Kitzbuehel;Tirol;Kitzbuehel;Hotel;Inhabergefuehrt;adlerkitz.at;@schwarzeradlerkitzbuehel;A
+24;A-ROSA Kitzbuehel;Tirol;Kitzbuehel;Hotel;Kette;a-rosa.de;@arosakitzbuehel;C
+25;Hotel Jagdhof;Tirol;Neustift im Stubaital;Hotel+Spa;Inhabergefuehrt;hotel-jagdhof.at;@relaischateaux.jagdhof;A
+26;Interalpen-Hotel Tyrol;Tirol;Telfs-Buchen;Hotel+Spa;Inhabergefuehrt;interalpen.com;@interalpenhoteltyrol;A
+27;Astoria Resort Seefeld;Tirol;Seefeld;Hotel+Spa;Inhabergefuehrt;astoria-seefeld.com;@astoriaresort;A
+28;Hotel Klosterbraeu Seefeld;Tirol;Seefeld;Hotel+Spa;Inhabergefuehrt;klosterbraeu.com;@klosterbraeu;A
+29;Alpenresort Schwarz;Tirol;Mieming;Hotel+Spa;Inhabergefuehrt;schwarz.at;@alpenresortschwarz;A
+30;Das Central Soelden;Tirol;Soelden;Hotel+Spa;Inhabergefuehrt;central-soelden.at;@dascentralsoelden;A
+31;Die Krone Soelden;Tirol;Soelden;Hotel;Inhabergefuehrt;krone-soelden.at;@diekronesoelden;B
+32;Bergland Design- und Wellnesshotel;Tirol;Soelden;Hotel+Spa;Inhabergefuehrt;bergland-soelden.at;@berglandsoelden;B
+33;Aqua Dome Laengenfeld;Tirol;Laengenfeld;Spa;Inhabergefuehrt;aqua-dome.at;@aquadometirol;B
+34;Nala Individuellhotel;Tirol;Innsbruck;Hotel;Inhabergefuehrt;nala-hotel.at;@nalahotel;A
+35;aDLERS Hotel Innsbruck;Tirol;Innsbruck;Hotel;Inhabergefuehrt;adlers-innsbruck.com;@adlershotel;B
+36;Schlosshotel Igls;Tirol;Igls;Hotel;Inhabergefuehrt;schlosshotel-igls.com;@schlosshoteligls;A
+37;Hotel Post Lermoos;Tirol;Lermoos;Hotel+Spa;Inhabergefuehrt;post-lermoos.at;@hotelpostlermoos;B
+38;Hotel Almhof Schneider;Vorarlberg;Lech am Arlberg;Hotel;Inhabergefuehrt;almhof.at;@almhofschneider;A
+39;Aurelio Lech;Vorarlberg;Lech am Arlberg;Hotel+Spa;Inhabergefuehrt;aureliolech.com;@aureliolech;A
+40;Hotel Arlberg Lech;Vorarlberg;Lech am Arlberg;Hotel;Inhabergefuehrt;arlberghotel.at;@hotelarlberglech;A
+41;Burg Vital Resort Oberlech;Vorarlberg;Oberlech;Hotel+Spa;Inhabergefuehrt;burgvitalresort.com;@burgvitalresort;A
+42;Severins The Alpine Retreat;Vorarlberg;Lech am Arlberg;Hotel+Spa;Inhabergefuehrt;severins-lech.at;@severins_lech;A
+43;Hotel Sonnenburg Oberlech;Vorarlberg;Oberlech;Hotel;Inhabergefuehrt;sonnenburg.at;@hotelsonnenburg;B
+44;Thurnhers Alpenhof;Vorarlberg;Zuers am Arlberg;Hotel+Spa;Inhabergefuehrt;thurnhers-alpenhof.com;@thurnhersalpenhof;A
+45;Hotel Zuerserhof;Vorarlberg;Zuers am Arlberg;Hotel+Spa;Inhabergefuehrt;zuerserhof.at;@zuerserhof;A
+46;Hotel Rote Wand;Vorarlberg;Lech-Zug;Hotel;Inhabergefuehrt;rotewand.com;@rotewand;A
+47;Gasthof Post Lech;Vorarlberg;Lech am Arlberg;Hotel;Inhabergefuehrt;postlech.com;@gasthofpostlech;A
+48;Hotel Goldener Berg;Vorarlberg;Oberlech;Hotel;Inhabergefuehrt;goldenerberg.at;@hotelgoldenerberg;A
+49;Hotel Krone Lech;Vorarlberg;Lech am Arlberg;Hotel;Inhabergefuehrt;kronelech.at;@hotelkronelech;B
+50;Hotel Sacher Salzburg;Salzburg;Salzburg;Hotel;Inhabergefuehrt;sacher.com;@sacherhotels;A
+51;Hotel Goldener Hirsch;Salzburg;Salzburg;Hotel;Kette (Marriott);goldenerhirschsalzburg.com;@goldenerhirschsalzburg;C
+52;Schloss Fuschl Resort & Spa;Salzburg;Hof bei Salzburg;Hotel+Spa;Kette (Rosewood);schlossfuschlsalzburg.com;@schlossfuschl;C
+53;Schloss Leopoldskron;Salzburg;Salzburg;Hotel;Inhabergefuehrt;schloss-leopoldskron.com;@schlossleopoldskron;A
+54;Hotel Schloss Moenchstein;Salzburg;Salzburg;Hotel+Spa;Inhabergefuehrt;monchstein.at;@schlossmoenchstein;A
+55;Hotel Bristol Salzburg;Salzburg;Salzburg;Hotel;Inhabergefuehrt;bristol-salzburg.at;@hotelbristolsalzburg;B
+56;Arthotel Blaue Gans;Salzburg;Salzburg;Hotel;Inhabergefuehrt;blauegans.at;@blauegans;A
+57;Hotel Stein;Salzburg;Salzburg;Hotel;Inhabergefuehrt;hotelstein.at;@hotelsteinsalzburg;A
+58;Ebners Waldhof am See;Salzburg;Fuschl am See;Hotel+Spa;Inhabergefuehrt;ebners-waldhof.at;@ebnerswaldhof;B
+59;Forsthofgut;Salzburg;Leogang;Hotel+Spa;Inhabergefuehrt;forsthofgut.at;@forsthofgut;A
+60;Krallerhof;Salzburg;Leogang;Hotel+Spa;Inhabergefuehrt;krallerhof.com;@krallerhof;A
+61;Puradies;Salzburg;Leogang;Hotel+Spa;Inhabergefuehrt;puradies.com;@puradies;A
+62;Hotel Salzburgerhof;Salzburg;Zell am See;Hotel+Spa;Inhabergefuehrt;salzburgerhof.at;@hotelsalzburgerhof;A
+63;Schloss Prielau;Salzburg;Zell am See;Hotel;Inhabergefuehrt;prielau.at;@schlossprielau;A
+64;Hotel Edelweiss Grossarl;Salzburg;Grossarl;Hotel+Spa;Inhabergefuehrt;edelweiss-grossarl.com;@edelweissgrossarl;B
+65;Gut Brandlhof;Salzburg;Saalfelden;Hotel+Spa;Inhabergefuehrt;brandlhof.com;@gutbrandlhof;B
+66;Rogner Bad Blumau;Steiermark;Bad Blumau;Spa;Inhabergefuehrt;blumau.com;@rognerbadblumau;B
+67;Schloss Pichlarn;Steiermark;Aigen im Ennstal;Hotel+Spa;Inhabergefuehrt;schlosspichlarn.at;@schlosspichlarn;A
+68;Vivamayr Altaussee;Steiermark;Altaussee;Med-Spa;Inhabergefuehrt;vivamayr.com;@vivamayr;A
+69;Narzissen Vital Resort;Steiermark;Bad Aussee;Spa;Inhabergefuehrt;narzissen-vital.at;@narzissenvitalresort;C
+70;Hotel Das Weitzer;Steiermark;Graz;Hotel;Inhabergefuehrt;weitzer.com;@hotelweitzer;B
+71;Grand Hotel Wiesler;Steiermark;Graz;Hotel;Inhabergefuehrt;hotelwiesler.com;@grandhotelwiesler;A
+72;Schlossberghotel Graz;Steiermark;Graz;Hotel;Inhabergefuehrt;schlossberghotel.at;@schlossberghotelgraz;A
+73;Loisium Wine & Spa Suedsteiermark;Steiermark;Ehrenhausen;Hotel+Spa;Kette (Loisium);loisium.com;@loisium;B
+74;Falkensteiner Schlosshotel Velden;Kaernten;Velden am Woerthersee;Hotel+Spa;Kette;falkensteiner.com;@schlosshotelvelden;C
+75;Seeschloessl Velden;Kaernten;Velden am Woerthersee;Hotel;Inhabergefuehrt;seeschloessl.at;@seeschloesslvelden;A
+76;Hotel Schloss Seefels;Kaernten;Poertschach;Hotel+Spa;Inhabergefuehrt;seefels.at;@schlossseefels;A
+77;Werzers Hotel Resort;Kaernten;Poertschach;Hotel+Spa;Inhabergefuehrt;werzers.at;@werzers;B
+78;Hotel Hochschober;Kaernten;Turracher Hoehe;Hotel+Spa;Inhabergefuehrt;hochschober.com;@hotelhochschober;A
+79;Almdorf Seinerzeit;Kaernten;Patergassen;Hotel;Inhabergefuehrt;almdorf.com;@almdorfseinerzeit;A
+80;Vivamayr Maria Woerth;Kaernten;Maria Woerth;Med-Spa;Inhabergefuehrt;vivamayr.com;@vivamayr;A
+81;Original FX Mayr;Kaernten;Dellach am Woerthersee;Med-Spa;Inhabergefuehrt;originalfxmayr.com;@originalfxmayr;A
+82;St Martins Therme & Lodge;Burgenland;Frauenkirchen;Spa;Kette (VAMED);stmartins.at;@stmartinstherme;C
+83;Hotel & Spa Larimar;Burgenland;Stegersbach;Spa;Inhabergefuehrt;larimarhotel.at;@hotellarimar;B
+84;Reiters Reserve Finest Family;Burgenland;Bad Tatzmannsdorf;Hotel+Spa;Inhabergefuehrt;reitersreserve.com;@reitersreserve;A
+85;Avita Resort;Burgenland;Bad Tatzmannsdorf;Spa;Inhabergefuehrt;avita.at;@avitaresort;C
+86;Loisium Wine & Spa Langenlois;Niederoesterreich;Langenlois;Hotel+Spa;Kette (Loisium);loisium.com;@loisium;B
+87;Schloss Duernstein;Niederoesterreich;Duernstein;Hotel;Inhabergefuehrt;schloss.at;@schlossduernstein;A
+88;Villa Seilern Vital Resort;Oberoesterreich;Bad Ischl;Hotel+Spa;Inhabergefuehrt;villaseilern.at;@villaseilern;A
+89;Lanserhof Lans;Tirol;Lans;Med-Spa;Inhabergefuehrt;lanserhof.com;@lanserhof;A
+90;Park Igls Medical Spa Resort;Tirol;Igls;Med-Spa;Inhabergefuehrt;park-igls.at;@parkigls;A
+91;Beauty Embassy;Wien;Wien 1010 Spiegelgasse;Beauty;Inhabergefuehrt;beauty-embassy.at;@beautyembassy;B
+92;Saint Charles Hideaway;Wien;Wien 1060;Beauty+Spa;Inhabergefuehrt;saint-charles.eu;@saintcharlesapothecary;B
+93;Carola Claudia Staudinger Hair Spa;Wien;Wien 1010;Friseur;Inhabergefuehrt;carolastaudinger.at;@carolaclaudiastaudinger;B
+94;1st Beauty SPA;Wien;Wien 1010;Beauty;Inhabergefuehrt;firstbeautyspa.at;@1stbeautyspa;C
+95;Individual Beauty;Wien;Wien 1010 + 1170;Beauty;Inhabergefuehrt;individualbeauty.at;@individualbeauty;C
+96;Manju Beauty Vienna;Wien;Wien 1030;Beauty;Inhabergefuehrt;manjubeautyvienna.at;@manjubeauty;C
+97;HAIRBYPETER;Wien;Wien 1010;Friseur;Inhabergefuehrt;hairbypeter.com;@hairbypeter;C
+98;Bundy Bundy;Wien;Wien mehrere Standorte;Friseur;Inhabergefuehrt;bundybundy.com;@bundybundy;B
+99;KASA Academy;Wien;Wien 1090;Friseur;Inhabergefuehrt;kasaacademy.at;@kasaacademy;C
+100;BABOR Beauty Spa Wien;Wien;Wien;Beauty;Franchise;babor.com;@baborofficial;C

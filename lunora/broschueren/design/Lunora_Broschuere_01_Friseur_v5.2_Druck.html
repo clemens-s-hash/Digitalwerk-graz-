@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<title>lunoracare – Deine persönliche Einladung · Friseur</title>
+<link rel="stylesheet" href="quer.css">
+<style>:root{--b:3mm}
+@page{size:303mm 216mm;margin:0}
+html,body{width:303mm}
+.sand{--bg:#ECE3D8} .leinen{--bg:#EEE5D9} .mokka{--bg:#3A2C23}
+
+/* Titel */
+.titelblock{position:absolute;left:143mm;right:0;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:2mm}
+.titel h1{font:400 40pt/1 var(--serif);letter-spacing:.36em;margin-right:-.36em;color:var(--ink)}
+.titelregel{width:13mm;height:.3mm;background:var(--gold);margin-top:7.5mm}
+.einladung{position:absolute;right:20mm;bottom:19mm;text-align:right}
+.einl-regel{width:9mm;height:.3mm;background:var(--gold);margin:0 0 4.2mm auto}
+.einladung p{font:italic 400 19pt/1.2 var(--serif);color:var(--ink2);letter-spacing:.005em}
+
+/* allgemein */
+.hgbild{position:absolute;left:0;top:0;width:100%;height:100%}
+.hgbild img{display:block;width:100%;height:100%}
+.inhalt.fill > .mitte{margin-top:auto}
+.kick{display:block}
+.regel.kurz{width:12mm;background:var(--gold);height:.3mm;margin-bottom:5mm}
+.notizen{display:grid;grid-template-columns:1fr 1fr;gap:8mm}
+.notizen.drei{grid-template-columns:repeat(3,1fr);gap:6mm}
+.notizen > div{border-top:.25mm solid var(--linie);padding-top:3.4mm}
+.notizen .caps{margin-bottom:1.6mm}
+.notizen .tx{font-size:7.9pt;line-height:1.55}
+
+/* Seite 2 */
+.s2 h2.auftakt{font-size:38pt;line-height:1.04;margin-top:7mm}
+.s2 .lead{margin-top:7mm;font-size:13pt;max-width:96mm}
+.s2 .motto .zitat{font-size:15pt;color:var(--gold-tief)}
+.s2 .motto .klein{margin-top:2mm}
+
+/* Seite 3 */
+.s3 h2{font-size:37pt}
+.s3 .absatz{margin-top:6mm;max-width:100mm;font-size:8.8pt}
+.heisst{border-top:.25mm solid var(--linie);padding-top:5.5mm}
+.heisst .caps{margin-bottom:3mm}
+.heisst .zitat{font-size:17pt;line-height:1.28;max-width:104mm}
+.s3 .rechts3{top:20mm;height:168mm}
+.s3 .block{border-top:.25mm solid var(--linie);padding:5mm 0 6mm}
+.s3 .block:nth-child(2){border-bottom:.25mm solid var(--linie)}
+.s3 .block > .caps{margin-bottom:4mm}
+.bereiche{display:grid;grid-template-columns:19mm 1fr;align-items:baseline;margin-top:2.2mm}
+.bereiche .bl{font:500 5.8pt/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--ink3)}
+.bereiche .bw{display:flex;flex-wrap:nowrap;gap:0;white-space:nowrap}
+.bereiche .bw span{font:400 13pt/1.3 var(--serif);color:var(--ink);padding-right:3.2mm;margin-right:3.2mm;border-right:.25mm solid var(--linie)}
+.bereiche .bw span:last-child{border-right:0;margin-right:0;padding-right:0}
+.bereiche.bald .bw span{font-style:italic;color:var(--ink3)}
+.stufen{display:flex;gap:6mm;margin:1mm 0 4mm}
+.stufe{display:flex;align-items:center;gap:2mm;font:500 5.9pt/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--ink2)}
+.stufe i{width:6.4mm;height:6.4mm;border-radius:50%;box-shadow:inset 0 0 0 .2mm rgba(0,0,0,.08)}
+.stufe .sand{background:radial-gradient(circle at 35% 30%,#F1E5CF,#D8C3A0)}
+.stufe .trav{background:linear-gradient(170deg,#E8DAC3 0 30%,#D9C6A6 30% 34%,#E4D4BA 34% 62%,#CFBA98 62% 66%,#E2D1B5 66%)}
+.stufe .marm{background:linear-gradient(135deg,#F7F5F1 0 40%,#C9C3BA 41%,#F2EFEA 43% 70%,#D5CFC6 71%,#F4F1EC 73%)}
+.stufe .onyx{background:radial-gradient(circle at 35% 30%,#4A403A,#1E1916)}
+.kartenzeile{display:flex;align-items:flex-end;gap:6mm}
+.karte{position:relative;flex:none;width:92mm;height:58mm;border-radius:3.2mm;background:linear-gradient(150deg,#352B25,#211A16);
+  color:#F3ECE2;padding:5mm 5.5mm;overflow:hidden;box-shadow:0 2.5mm 6mm rgba(42,34,30,.22)}
+.km{position:absolute;inset:0}
+.km .muster{left:0;top:0;width:100%;height:100%}
+.k-kopf{position:relative;display:flex;justify-content:space-between;font:500 6pt/1 var(--sans);letter-spacing:.38em;color:var(--gold-hell)}
+.k-stufe{letter-spacing:.24em;text-transform:uppercase}
+.k-punkte{position:relative;margin-top:6mm;display:flex;align-items:baseline;gap:2mm}
+.k-punkte b{font:300 27pt/1 var(--serif);color:#F6EFE6}
+.k-punkte span{font:400 6.5pt/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:rgba(243,236,226,.7)}
+.k-balken{position:relative;margin-top:2.6mm;width:46mm;height:.5mm;background:rgba(243,236,226,.2)}
+.k-balken i{position:absolute;left:0;top:0;bottom:0;width:86%;background:var(--gold-hell)}
+.k-ziel{position:relative;margin-top:1.6mm;font:400 6pt/1 var(--sans);color:rgba(243,236,226,.7);letter-spacing:.04em}
+.k-zeilen{position:absolute;left:5.5mm;right:5.5mm;bottom:4.6mm;font:400 6pt/1 var(--sans);color:rgba(243,236,226,.85)}
+.k-zeilen div{display:flex;justify-content:space-between;padding:1.5mm 0;border-top:.2mm solid rgba(215,190,139,.28)}
+.k-zeilen b{font-weight:500;color:var(--gold-hell)}
+.kartenzeile .klein{padding-bottom:1mm}
+
+/* Seite 4 */
+.s4 h2{font-size:34pt}
+.vorteile{display:grid;grid-template-columns:1fr 1fr;gap:9mm 8mm;margin-top:11mm}
+.vt h3{font-size:15.5pt;line-height:1.15;margin-bottom:2.2mm}
+.vt .tx{font-size:8pt;line-height:1.6}
+
+/* Seite 5 */
+.s5 .lead{max-width:120mm}
+.s5 .schritte{margin-top:8mm;border-top:.25mm solid var(--linie)}
+.schritt{display:grid;grid-template-columns:11mm 1fr;padding:5mm 0 5.4mm;border-bottom:.25mm solid var(--linie);align-items:baseline}
+.schritt .nr{font-size:15pt}
+.schritt h3{font-size:17pt;margin-bottom:1.2mm}
+.aufbau{position:absolute;left:186mm;top:42mm;width:74mm;display:flex;flex-direction:column;align-items:center;gap:5mm}
+.aufsteller{position:relative;width:74mm;height:104mm;border-radius:2.6mm;background:linear-gradient(155deg,#362C26,#1F1915);
+  color:#F3ECE2;overflow:hidden;box-shadow:0 3mm 8mm rgba(42,34,30,.26),0 .6mm 1.4mm rgba(42,34,30,.16);padding:7mm 6.5mm}
+.a-kopf{position:relative;font:500 6.2pt/1 var(--sans);letter-spacing:.4em;color:var(--gold-hell)}
+.a-satz{position:relative;margin-top:7mm;font:300 17pt/1.2 var(--serif);color:#F6EFE6;max-width:46mm}
+.a-qr{position:absolute;left:6.5mm;bottom:15mm;width:31mm;height:31mm;background:#FBF8F3;border-radius:1.4mm;padding:3mm}
+.a-qr svg{width:100%;height:100%;display:block}
+.a-fuss{position:absolute;left:6.5mm;right:6.5mm;bottom:7mm;font:500 5pt/1.3 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:rgba(215,190,139,.9)}
+.aufbau .klein{text-align:center}
+
+/* Seite 6 */
+.s6 h2{font-size:34pt}
+.abrechnung{width:100%;border-collapse:collapse;margin-top:10mm}
+.abrechnung th,.abrechnung td{text-align:left;vertical-align:baseline;padding:5.6mm 0;border-bottom:.25mm solid rgba(215,190,139,.22)}
+.abrechnung tr:first-child th,.abrechnung tr:first-child td{border-top:.25mm solid rgba(215,190,139,.45)}
+.abrechnung th{width:39mm;font:500 6.6pt/1.4 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-hell);padding-right:4mm}
+.abrechnung td{font:400 9.6pt/1.55 var(--sans);color:rgba(243,236,226,.82)}
+.konditionen{border-left:.35mm solid var(--gold-hell);padding:1mm 0 1mm 6mm}
+.konditionen h3{font-size:17pt;color:#F6EFE6;margin-bottom:1.6mm}
+.konditionen .tx{color:rgba(243,236,226,.7)}
+
+/* Seite 7 */
+.s7 h2{font-size:29pt}
+.s7 .intro{margin-top:5mm}
+.trenner{position:absolute;left:148.5mm;top:19mm;height:169mm;width:.25mm;background:var(--linie)}
+.angebote{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin-top:8mm}
+.ang{background:rgba(255,255,255,.55);border:.25mm solid rgba(140,107,58,.28);padding:4.6mm 4.6mm 5mm}
+.etikett{display:inline-block;font:500 5.6pt/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-tief);
+  border:.25mm solid var(--gold);border-radius:4mm;padding:1.3mm 2.6mm 1.2mm}
+.ang h3{font-size:14.5pt;line-height:1.15;margin:3.4mm 0 1.6mm}
+.ang .tx{font-size:7.8pt;line-height:1.55}
+.listen{display:grid;grid-template-columns:1fr 1fr;gap:7mm;margin-top:8mm}
+.listen .caps{margin-bottom:2mm}
+.liste{list-style:none}
+.liste li{font:400 8pt/1.5 var(--sans);color:var(--ink2);padding:1.5mm 0 1.5mm 5.5mm;position:relative}
+.liste li::before{content:'';position:absolute;left:0;top:3.4mm;width:3mm;height:.25mm;background:var(--gold)}
+.pool{border-top:.25mm solid var(--gold);padding-top:4.6mm}
+.pool h3{font-size:15pt;margin-bottom:1.6mm}
+
+/* Seite 8 */
+.start{display:grid;grid-template-columns:repeat(4,1fr);gap:7mm;margin-top:10mm}
+.st{border-top:.25mm solid var(--linie);padding-top:3.4mm}
+.st .nr{margin-bottom:2.2mm;font-size:14pt}
+.st h3{font-size:16pt;margin-bottom:1.6mm}
+.abschluss{display:grid;grid-template-columns:1fr 84mm;gap:12mm;align-items:end}
+.mitbringen .liste{margin-top:1mm}
+.motto8{margin-top:7mm;font-size:16pt;color:var(--gold-tief)}
+.kontakt{border:.3mm solid var(--gold);background:#FCFAF6;padding:5.4mm 6mm 5.6mm}
+.k-titel{font:400 15pt/1 var(--serif);color:var(--ink);margin-bottom:3mm}
+.feld{font:400 6pt/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);border-bottom:.25mm solid var(--linie);padding:4.6mm 0 1.3mm}
+.k-daten{margin-top:4.4mm;font:400 7.4pt/1.7 var(--sans);color:var(--ink2)}
+
+/* Versalziffern überall (Cormorant hat sonst Mediävalziffern) */
+body *{font-variant-numeric:lining-nums proportional-nums!important}
+</style>
+</head><body>
+<section class="page weiss titel"><div class="trim"><svg class="muster" id="t" viewBox="-3.00 -3.00 303.00 216.00" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="tc"><rect x="-3.00" y="-3.00" width="303.00" height="216.00"/></clipPath></defs><g clip-path="url(#tc)"><g fill="#F1EDE6" fill-opacity="1.0"><polygon points="0.28,-98.78 10.72,-107.35 10.72,-65.95 0.28,-74.52"/><polygon points="22.27,-98.78 32.73,-107.35 32.73,-65.95 22.27,-74.52"/><polygon points="44.27,-98.78 54.73,-107.35 54.73,-65.95 44.27,-74.52"/><polygon points="66.28,-98.78 76.72,-107.35 76.72,-65.95 66.28,-74.52"/><polygon points="88.28,-98.78 98.72,-107.35 98.72,-65.95 88.28,-74.52"/><polygon points="110.28,-98.78 120.72,-107.35 120.72,-65.95 110.28,-74.52"/><polygon points="132.28,-98.78 142.72,-107.35 142.72,-65.95 132.28,-74.52"/><polygon points="-10.72,-65.23 -0.28,-73.80 -0.28,-32.40 -10.72,-40.97"/><polygon points="11.28,-65.23 21.73,-73.80 21.73,-32.40 11.28,-40.97"/><polygon points="33.27,-65.23 43.73,-73.80 43.73,-32.40 33.27,-40.97"/><polygon points="55.27,-65.23 65.72,-73.80 65.72,-32.40 55.27,-40.97"/><polygon points="77.28,-65.23 87.72,-73.80 87.72,-32.40 77.28,-40.97"/><polygon points="99.28,-65.23 109.72,-73.80 109.72,-32.40 99.28,-40.97"/><polygon points="121.28,-65.23 131.72,-73.80 131.72,-32.40 121.28,-40.97"/><polygon points="0.28,-31.68 10.72,-40.25 10.72,1.15 0.28,-7.42"/><polygon points="22.27,-31.68 32.73,-40.25 32.73,1.15 22.27,-7.42"/><polygon points="44.27,-31.68 54.73,-40.25 54.73,1.15 44.27,-7.42"/><polygon points="66.28,-31.68 76.72,-40.25 76.72,1.15 66.28,-7.42"/><polygon points="88.28,-31.68 98.72,-40.25 98.72,1.15 88.28,-7.42"/><polygon points="110.28,-31.68 120.72,-40.25 120.72,1.15 110.28,-7.42"/><polygon points="132.28,-31.68 142.72,-40.25 142.72,1.15 132.28,-7.42"/><polygon points="-10.72,1.87 -0.28,-6.70 -0.28,34.70 -10.72,26.13"/><polygon points="11.28,1.87 21.73,-6.70 21.73,34.70 11.28,26.13"/><polygon points="33.27,1.87 43.73,-6.70 43.73,34.70 33.27,26.13"/><polygon points="55.27,1.87 65.72,-6.70 65.72,34.70 55.27,26.13"/><polygon points="77.28,1.87 87.72,-6.70 87.72,34.70 77.28,26.13"/><polygon points="99.28,1.87 109.72,-6.70 109.72,34.70 99.28,26.13"/><polygon points="121.28,1.87 131.72,-6.70 131.72,34.70 121.28,26.13"/><polygon points="0.28,35.42 10.72,26.85 10.72,68.25 0.28,59.68"/><polygon points="22.27,35.42 32.73,26.85 32.73,68.25 22.27,59.68"/><polygon points="44.27,35.42 54.73,26.85 54.73,68.25 44.27,59.68"/><polygon points="66.28,35.42 76.72,26.85 76.72,68.25 66.28,59.68"/><polygon points="88.28,35.42 98.72,26.85 98.72,68.25 88.28,59.68"/><polygon points="110.28,35.42 120.72,26.85 120.72,68.25 110.28,59.68"/><polygon points="132.28,35.42 142.72,26.85 142.72,68.25 132.28,59.68"/><polygon points="-10.72,68.97 -0.28,60.40 -0.28,101.80 -10.72,93.23"/><polygon points="11.28,68.97 21.73,60.40 21.73,101.80 11.28,93.23"/><polygon points="33.27,68.97 43.73,60.40 43.73,101.80 33.27,93.23"/><polygon points="55.27,68.97 65.72,60.40 65.72,101.80 55.27,93.23"/><polygon points="77.28,68.97 87.72,60.40 87.72,101.80 77.28,93.23"/><polygon points="99.28,68.97 109.72,60.40 109.72,101.80 99.28,93.23"/><polygon points="121.28,68.97 131.72,60.40 131.72,101.80 121.28,93.23"/><polygon points="0.28,102.52 10.72,93.95 10.72,135.35 0.28,126.78"/><polygon points="22.27,102.52 32.73,93.95 32.73,135.35 22.27,126.78"/><polygon points="44.27,102.52 54.73,93.95 54.73,135.35 44.27,126.78"/><polygon points="66.28,102.52 76.72,93.95 76.72,135.35 66.28,126.78"/><polygon points="88.28,102.52 98.72,93.95 98.72,135.35 88.28,126.78"/><polygon points="110.28,102.52 120.72,93.95 120.72,135.35 110.28,126.78"/><polygon points="132.28,102.52 142.72,93.95 142.72,135.35 132.28,126.78"/><polygon points="-10.72,136.07 -0.28,127.50 -0.28,168.90 -10.72,160.33"/><polygon points="11.28,136.07 21.73,127.50 21.73,168.90 11.28,160.33"/><polygon points="33.27,136.07 43.73,127.50 43.73,168.90 33.27,160.33"/><polygon points="55.27,136.07 65.72,127.50 65.72,168.90 55.27,160.33"/><polygon points="77.28,136.07 87.72,127.50 87.72,168.90 77.28,160.33"/><polygon points="99.28,136.07 109.72,127.50 109.72,168.90 99.28,160.33"/><polygon points="121.28,136.07 131.72,127.50 131.72,168.90 121.28,160.33"/><polygon points="0.28,169.62 10.72,161.05 10.72,202.45 0.28,193.88"/><polygon points="22.27,169.62 32.73,161.05 32.73,202.45 22.27,193.88"/><polygon points="44.27,169.62 54.73,161.05 54.73,202.45 44.27,193.88"/><polygon points="66.28,169.62 76.72,161.05 76.72,202.45 66.28,193.88"/><polygon points="88.28,169.62 98.72,161.05 98.72,202.45 88.28,193.88"/><polygon points="110.28,169.62 120.72,161.05 120.72,202.45 110.28,193.88"/><polygon points="132.28,169.62 142.72,161.05 142.72,202.45 132.28,193.88"/><polygon points="-10.72,203.17 -0.28,194.60 -0.28,236.00 -10.72,227.43"/><polygon points="11.28,203.17 21.73,194.60 21.73,236.00 11.28,227.43"/><polygon points="33.27,203.17 43.73,194.60 43.73,236.00 33.27,227.43"/><polygon points="55.27,203.17 65.72,194.60 65.72,236.00 55.27,227.43"/><polygon points="77.28,203.17 87.72,194.60 87.72,236.00 77.28,227.43"/><polygon points="99.28,203.17 109.72,194.60 109.72,236.00 99.28,227.43"/><polygon points="121.28,203.17 131.72,194.60 131.72,236.00 121.28,227.43"/><polygon points="0.28,236.72 10.72,228.15 10.72,269.55 0.28,260.98"/><polygon points="22.27,236.72 32.73,228.15 32.73,269.55 22.27,260.98"/><polygon points="44.27,236.72 54.73,228.15 54.73,269.55 44.27,260.98"/><polygon points="66.28,236.72 76.72,228.15 76.72,269.55 66.28,260.98"/><polygon points="88.28,236.72 98.72,228.15 98.72,269.55 88.28,260.98"/><polygon points="110.28,236.72 120.72,228.15 120.72,269.55 110.28,260.98"/><polygon points="132.28,236.72 142.72,228.15 142.72,269.55 132.28,260.98"/><polygon points="-10.72,270.27 -0.28,261.70 -0.28,303.10 -10.72,294.53"/><polygon points="11.28,270.27 21.73,261.70 21.73,303.10 11.28,294.53"/><polygon points="33.27,270.27 43.73,261.70 43.73,303.10 33.27,294.53"/><polygon points="55.27,270.27 65.72,261.70 65.72,303.10 55.27,294.53"/><polygon points="77.28,270.27 87.72,261.70 87.72,303.10 77.28,294.53"/><polygon points="99.28,270.27 109.72,261.70 109.72,303.10 99.28,294.53"/><polygon points="121.28,270.27 131.72,261.70 131.72,303.10 121.28,294.53"/></g><g fill="#CDA472" fill-opacity="1.0"><polygon points="-10.72,-107.35 -0.28,-98.78 -0.28,-74.52 -10.72,-65.95"/><polygon points="11.28,-107.35 21.73,-98.78 21.73,-74.52 11.28,-65.95"/><polygon points="33.27,-107.35 43.73,-98.78 43.73,-74.52 33.27,-65.95"/><polygon points="55.27,-107.35 65.72,-98.78 65.72,-74.52 55.27,-65.95"/><polygon points="77.28,-107.35 87.72,-98.78 87.72,-74.52 77.28,-65.95"/><polygon points="99.28,-107.35 109.72,-98.78 109.72,-74.52 99.28,-65.95"/><polygon points="121.28,-107.35 131.72,-98.78 131.72,-74.52 121.28,-65.95"/><polygon points="0.28,-73.80 10.72,-65.23 10.72,-40.97 0.28,-32.40"/><polygon points="22.27,-73.80 32.73,-65.23 32.73,-40.97 22.27,-32.40"/><polygon points="44.27,-73.80 54.73,-65.23 54.73,-40.97 44.27,-32.40"/><polygon points="66.28,-73.80 76.72,-65.23 76.72,-40.97 66.28,-32.40"/><polygon points="88.28,-73.80 98.72,-65.23 98.72,-40.97 88.28,-32.40"/><polygon points="110.28,-73.80 120.72,-65.23 120.72,-40.97 110.28,-32.40"/><polygon points="132.28,-73.80 142.72,-65.23 142.72,-40.97 132.28,-32.40"/><polygon points="-10.72,-40.25 -0.28,-31.68 -0.28,-7.42 -10.72,1.15"/><polygon points="11.28,-40.25 21.73,-31.68 21.73,-7.42 11.28,1.15"/><polygon points="33.27,-40.25 43.73,-31.68 43.73,-7.42 33.27,1.15"/><polygon points="55.27,-40.25 65.72,-31.68 65.72,-7.42 55.27,1.15"/><polygon points="77.28,-40.25 87.72,-31.68 87.72,-7.42 77.28,1.15"/><polygon points="99.28,-40.25 109.72,-31.68 109.72,-7.42 99.28,1.15"/><polygon points="121.28,-40.25 131.72,-31.68 131.72,-7.42 121.28,1.15"/><polygon points="0.28,-6.70 10.72,1.87 10.72,26.13 0.28,34.70"/><polygon points="22.27,-6.70 32.73,1.87 32.73,26.13 22.27,34.70"/><polygon points="44.27,-6.70 54.73,1.87 54.73,26.13 44.27,34.70"/><polygon points="66.28,-6.70 76.72,1.87 76.72,26.13 66.28,34.70"/><polygon points="88.28,-6.70 98.72,1.87 98.72,26.13 88.28,34.70"/><polygon points="110.28,-6.70 120.72,1.87 120.72,26.13 110.28,34.70"/><polygon points="132.28,-6.70 142.72,1.87 142.72,26.13 132.28,34.70"/><polygon points="-10.72,26.85 -0.28,35.42 -0.28,59.68 -10.72,68.25"/><polygon points="11.28,26.85 21.73,35.42 21.73,59.68 11.28,68.25"/><polygon points="33.27,26.85 43.73,35.42 43.73,59.68 33.27,68.25"/><polygon points="55.27,26.85 65.72,35.42 65.72,59.68 55.27,68.25"/><polygon points="77.28,26.85 87.72,35.42 87.72,59.68 77.28,68.25"/><polygon points="99.28,26.85 109.72,35.42 109.72,59.68 99.28,68.25"/><polygon points="121.28,26.85 131.72,35.42 131.72,59.68 121.28,68.25"/><polygon points="0.28,60.40 10.72,68.97 10.72,93.23 0.28,101.80"/><polygon points="22.27,60.40 32.73,68.97 32.73,93.23 22.27,101.80"/><polygon points="44.27,60.40 54.73,68.97 54.73,93.23 44.27,101.80"/><polygon points="66.28,60.40 76.72,68.97 76.72,93.23 66.28,101.80"/><polygon points="88.28,60.40 98.72,68.97 98.72,93.23 88.28,101.80"/><polygon points="110.28,60.40 120.72,68.97 120.72,93.23 110.28,101.80"/><polygon points="132.28,60.40 142.72,68.97 142.72,93.23 132.28,101.80"/><polygon points="-10.72,93.95 -0.28,102.52 -0.28,126.78 -10.72,135.35"/><polygon points="11.28,93.95 21.73,102.52 21.73,126.78 11.28,135.35"/><polygon points="33.27,93.95 43.73,102.52 43.73,126.78 33.27,135.35"/><polygon points="55.27,93.95 65.72,102.52 65.72,126.78 55.27,135.35"/><polygon points="77.28,93.95 87.72,102.52 87.72,126.78 77.28,135.35"/><polygon points="99.28,93.95 109.72,102.52 109.72,126.78 99.28,135.35"/><polygon points="121.28,93.95 131.72,102.52 131.72,126.78 121.28,135.35"/><polygon points="0.28,127.50 10.72,136.07 10.72,160.33 0.28,168.90"/><polygon points="22.27,127.50 32.73,136.07 32.73,160.33 22.27,168.90"/><polygon points="44.27,127.50 54.73,136.07 54.73,160.33 44.27,168.90"/><polygon points="66.28,127.50 76.72,136.07 76.72,160.33 66.28,168.90"/><polygon points="88.28,127.50 98.72,136.07 98.72,160.33 88.28,168.90"/><polygon points="110.28,127.50 120.72,136.07 120.72,160.33 110.28,168.90"/><polygon points="132.28,127.50 142.72,136.07 142.72,160.33 132.28,168.90"/><polygon points="-10.72,161.05 -0.28,169.62 -0.28,193.88 -10.72,202.45"/><polygon points="11.28,161.05 21.73,169.62 21.73,193.88 11.28,202.45"/><polygon points="33.27,161.05 43.73,169.62 43.73,193.88 33.27,202.45"/><polygon points="55.27,161.05 65.72,169.62 65.72,193.88 55.27,202.45"/><polygon points="77.28,161.05 87.72,169.62 87.72,193.88 77.28,202.45"/><polygon points="99.28,161.05 109.72,169.62 109.72,193.88 99.28,202.45"/><polygon points="121.28,161.05 131.72,169.62 131.72,193.88 121.28,202.45"/><polygon points="0.28,194.60 10.72,203.17 10.72,227.43 0.28,236.00"/><polygon points="22.27,194.60 32.73,203.17 32.73,227.43 22.27,236.00"/><polygon points="44.27,194.60 54.73,203.17 54.73,227.43 44.27,236.00"/><polygon points="66.28,194.60 76.72,203.17 76.72,227.43 66.28,236.00"/><polygon points="88.28,194.60 98.72,203.17 98.72,227.43 88.28,236.00"/><polygon points="110.28,194.60 120.72,203.17 120.72,227.43 110.28,236.00"/><polygon points="132.28,194.60 142.72,203.17 142.72,227.43 132.28,236.00"/><polygon points="-10.72,228.15 -0.28,236.72 -0.28,260.98 -10.72,269.55"/><polygon points="11.28,228.15 21.73,236.72 21.73,260.98 11.28,269.55"/><polygon points="33.27,228.15 43.73,236.72 43.73,260.98 33.27,269.55"/><polygon points="55.27,228.15 65.72,236.72 65.72,260.98 55.27,269.55"/><polygon points="77.28,228.15 87.72,236.72 87.72,260.98 77.28,269.55"/><polygon points="99.28,228.15 109.72,236.72 109.72,260.98 99.28,269.55"/><polygon points="121.28,228.15 131.72,236.72 131.72,260.98 121.28,269.55"/><polygon points="0.28,261.70 10.72,270.27 10.72,294.53 0.28,303.10"/><polygon points="22.27,261.70 32.73,270.27 32.73,294.53 22.27,303.10"/><polygon points="44.27,261.70 54.73,270.27 54.73,294.53 44.27,303.10"/><polygon points="66.28,261.70 76.72,270.27 76.72,294.53 66.28,303.10"/><polygon points="88.28,261.70 98.72,270.27 98.72,294.53 88.28,303.10"/><polygon points="110.28,261.70 120.72,270.27 120.72,294.53 110.28,303.10"/><polygon points="132.28,261.70 142.72,270.27 142.72,294.53 132.28,303.10"/></g></g></svg>
+  <div class="titelblock">
+    <h1>LUNORA</h1>
+    <div class="titelregel"></div>
+  </div>
+  <div class="einladung"><div class="einl-regel"></div><p>Deine persönliche Einladung</p></div>
+</div></section><section class="page sand s2">
+<div class="hgbild"><img src="img_raum/filter/s2_druck.jpg" alt=""></div>
+<div class="trim">
+  <div class="inhalt fill" style="left:172mm;width:105mm">
+    <div class="kick">Für Studios</div>
+    <h2 class="auftakt">Gäste, die wiederkommen. <em>Und neue dazu.</em></h2>
+    <p class="lead">lunoracare ist das Programm für Body Care. Diese Broschüre zeigt, was es für dein Studio bedeutet.</p>
+    <div class="unten motto"><div class="regel kurz"></div>
+      <p class="zitat">Zeit für deinen Körper ist der neue Luxus.</p>
+      <p class="klein"><span class="ph">DOMAIN</span></p></div>
+  </div>
+  <div class="folio" style="right:20mm"><b>02</b><i></i><span>Das Programm für Body Care</span></div>
+</div></section><section class="page rose s3"><div class="trim">
+  <div class="inhalt fill" style="left:20mm;width:112mm">
+    <div class="kick">Das Programm</div>
+    <h2>Zeit für deinen Körper <em>ist der neue Luxus.</em></h2>
+    <p class="tx absatz">lunoracare ist das Programm für Body Care. Es verbindet Pflege, Erholung, Bewegung
+      und Longevity. Mitglieder sammeln bei jedem Besuch Punkte, steigen in Stufen auf und entdecken dabei neue Studios.</p>
+    <div class="heisst unten">
+      <div class="caps">Für dein Studio heißt das</div>
+      <p class="zitat">Deine Gäste haben einen Grund wiederzukommen. Und Mitglieder aus anderen Bereichen entdecken dich.</p>
+    </div>
+  </div>
+  <div class="inhalt fill rechts3" style="left:150mm;width:127mm">
+    <div class="block">
+      <div class="caps">Sechs Bereiche</div>
+      <div class="bereiche"><span class="bl">Zum Start</span><div class="bw"><span>Haut, Haare, Nägel</span><span>Wohlfühlen</span><span>Bewegung und Sport</span></div></div>
+      <div class="bereiche bald"><span class="bl">Bald</span><div class="bw"><span>Body Detox</span><span>Longevity</span><span>Retreats</span></div></div>
+    </div>
+    <div class="block">
+      <div class="caps">Vier Stufen</div>
+      <div class="stufen"><div class="stufe"><i class="sand"></i><span>Sand</span></div><div class="stufe"><i class="trav"></i><span>Travertin</span></div><div class="stufe"><i class="marm"></i><span>Marmor</span></div><div class="stufe"><i class="onyx"></i><span>Onyx</span></div></div>
+      <p class="tx">Wer öfter kommt, steigt auf. Mit jeder Stufe stehen mehr Angebote offen.</p>
+    </div>
+    <div class="kartenzeile unten"><div class="karte">
+  <div class="km"><svg class="muster" id="k" viewBox="-0.00 -0.00 92.00 58.00" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="kc"><rect x="-0.00" y="-0.00" width="92.00" height="58.00"/></clipPath></defs><g clip-path="url(#kc)"><g fill="#F3ECE2" fill-opacity="0.06"><polygon points="58.16,-30.83 61.24,-33.35 61.24,-20.87 58.16,-23.39"/><polygon points="64.96,-30.83 68.04,-33.35 68.04,-20.87 64.96,-23.39"/><polygon points="71.76,-30.83 74.84,-33.35 74.84,-20.87 71.76,-23.39"/><polygon points="78.56,-30.83 81.64,-33.35 81.64,-20.87 78.56,-23.39"/><polygon points="85.36,-30.83 88.44,-33.35 88.44,-20.87 85.36,-23.39"/><polygon points="61.56,-20.46 64.64,-22.98 64.64,-10.50 61.56,-13.02"/><polygon points="68.36,-20.46 71.44,-22.98 71.44,-10.50 68.36,-13.02"/><polygon points="75.16,-20.46 78.24,-22.98 78.24,-10.50 75.16,-13.02"/><polygon points="81.96,-20.46 85.04,-22.98 85.04,-10.50 81.96,-13.02"/><polygon points="88.76,-20.46 91.84,-22.98 91.84,-10.50 88.76,-13.02"/><polygon points="58.16,-10.09 61.24,-12.61 61.24,-0.13 58.16,-2.65"/><polygon points="64.96,-10.09 68.04,-12.61 68.04,-0.13 64.96,-2.65"/><polygon points="71.76,-10.09 74.84,-12.61 74.84,-0.13 71.76,-2.65"/><polygon points="78.56,-10.09 81.64,-12.61 81.64,-0.13 78.56,-2.65"/><polygon points="85.36,-10.09 88.44,-12.61 88.44,-0.13 85.36,-2.65"/><polygon points="61.56,0.28 64.64,-2.24 64.64,10.24 61.56,7.72"/><polygon points="68.36,0.28 71.44,-2.24 71.44,10.24 68.36,7.72"/><polygon points="75.16,0.28 78.24,-2.24 78.24,10.24 75.16,7.72"/><polygon points="81.96,0.28 85.04,-2.24 85.04,10.24 81.96,7.72"/><polygon points="88.76,0.28 91.84,-2.24 91.84,10.24 88.76,7.72"/><polygon points="58.16,10.65 61.24,8.13 61.24,20.61 58.16,18.09"/><polygon points="64.96,10.65 68.04,8.13 68.04,20.61 64.96,18.09"/><polygon points="71.76,10.65 74.84,8.13 74.84,20.61 71.76,18.09"/><polygon points="78.56,10.65 81.64,8.13 81.64,20.61 78.56,18.09"/><polygon points="85.36,10.65 88.44,8.13 88.44,20.61 85.36,18.09"/><polygon points="61.56,21.02 64.64,18.50 64.64,30.98 61.56,28.46"/><polygon points="68.36,21.02 71.44,18.50 71.44,30.98 68.36,28.46"/><polygon points="75.16,21.02 78.24,18.50 78.24,30.98 75.16,28.46"/><polygon points="81.96,21.02 85.04,18.50 85.04,30.98 81.96,28.46"/><polygon points="88.76,21.02 91.84,18.50 91.84,30.98 88.76,28.46"/><polygon points="58.16,31.39 61.24,28.87 61.24,41.35 58.16,38.83"/><polygon points="64.96,31.39 68.04,28.87 68.04,41.35 64.96,38.83"/><polygon points="71.76,31.39 74.84,28.87 74.84,41.35 71.76,38.83"/><polygon points="78.56,31.39 81.64,28.87 81.64,41.35 78.56,38.83"/><polygon points="85.36,31.39 88.44,28.87 88.44,41.35 85.36,38.83"/><polygon points="61.56,41.76 64.64,39.24 64.64,51.72 61.56,49.20"/><polygon points="68.36,41.76 71.44,39.24 71.44,51.72 68.36,49.20"/><polygon points="75.16,41.76 78.24,39.24 78.24,51.72 75.16,49.20"/><polygon points="81.96,41.76 85.04,39.24 85.04,51.72 81.96,49.20"/><polygon points="88.76,41.76 91.84,39.24 91.84,51.72 88.76,49.20"/><polygon points="58.16,52.13 61.24,49.61 61.24,62.09 58.16,59.57"/><polygon points="64.96,52.13 68.04,49.61 68.04,62.09 64.96,59.57"/><polygon points="71.76,52.13 74.84,49.61 74.84,62.09 71.76,59.57"/><polygon points="78.56,52.13 81.64,49.61 81.64,62.09 78.56,59.57"/><polygon points="85.36,52.13 88.44,49.61 88.44,62.09 85.36,59.57"/><polygon points="61.56,62.50 64.64,59.98 64.64,72.46 61.56,69.94"/><polygon points="68.36,62.50 71.44,59.98 71.44,72.46 68.36,69.94"/><polygon points="75.16,62.50 78.24,59.98 78.24,72.46 75.16,69.94"/><polygon points="81.96,62.50 85.04,59.98 85.04,72.46 81.96,69.94"/><polygon points="88.76,62.50 91.84,59.98 91.84,72.46 88.76,69.94"/><polygon points="58.16,72.87 61.24,70.35 61.24,82.83 58.16,80.31"/><polygon points="64.96,72.87 68.04,70.35 68.04,82.83 64.96,80.31"/><polygon points="71.76,72.87 74.84,70.35 74.84,82.83 71.76,80.31"/><polygon points="78.56,72.87 81.64,70.35 81.64,82.83 78.56,80.31"/><polygon points="85.36,72.87 88.44,70.35 88.44,82.83 85.36,80.31"/><polygon points="61.56,83.24 64.64,80.72 64.64,93.20 61.56,90.68"/><polygon points="68.36,83.24 71.44,80.72 71.44,93.20 68.36,90.68"/><polygon points="75.16,83.24 78.24,80.72 78.24,93.20 75.16,90.68"/><polygon points="81.96,83.24 85.04,80.72 85.04,93.20 81.96,90.68"/><polygon points="88.76,83.24 91.84,80.72 91.84,93.20 88.76,90.68"/></g><g fill="#D7BE8B" fill-opacity="0.34"><polygon points="61.56,-33.35 64.64,-30.83 64.64,-23.39 61.56,-20.87"/><polygon points="68.36,-33.35 71.44,-30.83 71.44,-23.39 68.36,-20.87"/><polygon points="75.16,-33.35 78.24,-30.83 78.24,-23.39 75.16,-20.87"/><polygon points="81.96,-33.35 85.04,-30.83 85.04,-23.39 81.96,-20.87"/><polygon points="88.76,-33.35 91.84,-30.83 91.84,-23.39 88.76,-20.87"/><polygon points="58.16,-22.98 61.24,-20.46 61.24,-13.02 58.16,-10.50"/><polygon points="64.96,-22.98 68.04,-20.46 68.04,-13.02 64.96,-10.50"/><polygon points="71.76,-22.98 74.84,-20.46 74.84,-13.02 71.76,-10.50"/><polygon points="78.56,-22.98 81.64,-20.46 81.64,-13.02 78.56,-10.50"/><polygon points="85.36,-22.98 88.44,-20.46 88.44,-13.02 85.36,-10.50"/><polygon points="61.56,-12.61 64.64,-10.09 64.64,-2.65 61.56,-0.13"/><polygon points="68.36,-12.61 71.44,-10.09 71.44,-2.65 68.36,-0.13"/><polygon points="75.16,-12.61 78.24,-10.09 78.24,-2.65 75.16,-0.13"/><polygon points="81.96,-12.61 85.04,-10.09 85.04,-2.65 81.96,-0.13"/><polygon points="88.76,-12.61 91.84,-10.09 91.84,-2.65 88.76,-0.13"/><polygon points="58.16,-2.24 61.24,0.28 61.24,7.72 58.16,10.24"/><polygon points="64.96,-2.24 68.04,0.28 68.04,7.72 64.96,10.24"/><polygon points="71.76,-2.24 74.84,0.28 74.84,7.72 71.76,10.24"/><polygon points="78.56,-2.24 81.64,0.28 81.64,7.72 78.56,10.24"/><polygon points="85.36,-2.24 88.44,0.28 88.44,7.72 85.36,10.24"/><polygon points="61.56,8.13 64.64,10.65 64.64,18.09 61.56,20.61"/><polygon points="68.36,8.13 71.44,10.65 71.44,18.09 68.36,20.61"/><polygon points="75.16,8.13 78.24,10.65 78.24,18.09 75.16,20.61"/><polygon points="81.96,8.13 85.04,10.65 85.04,18.09 81.96,20.61"/><polygon points="88.76,8.13 91.84,10.65 91.84,18.09 88.76,20.61"/><polygon points="58.16,18.50 61.24,21.02 61.24,28.46 58.16,30.98"/><polygon points="64.96,18.50 68.04,21.02 68.04,28.46 64.96,30.98"/><polygon points="71.76,18.50 74.84,21.02 74.84,28.46 71.76,30.98"/><polygon points="78.56,18.50 81.64,21.02 81.64,28.46 78.56,30.98"/><polygon points="85.36,18.50 88.44,21.02 88.44,28.46 85.36,30.98"/><polygon points="61.56,28.87 64.64,31.39 64.64,38.83 61.56,41.35"/><polygon points="68.36,28.87 71.44,31.39 71.44,38.83 68.36,41.35"/><polygon points="75.16,28.87 78.24,31.39 78.24,38.83 75.16,41.35"/><polygon points="81.96,28.87 85.04,31.39 85.04,38.83 81.96,41.35"/><polygon points="88.76,28.87 91.84,31.39 91.84,38.83 88.76,41.35"/><polygon points="58.16,39.24 61.24,41.76 61.24,49.20 58.16,51.72"/><polygon points="64.96,39.24 68.04,41.76 68.04,49.20 64.96,51.72"/><polygon points="71.76,39.24 74.84,41.76 74.84,49.20 71.76,51.72"/><polygon points="78.56,39.24 81.64,41.76 81.64,49.20 78.56,51.72"/><polygon points="85.36,39.24 88.44,41.76 88.44,49.20 85.36,51.72"/><polygon points="61.56,49.61 64.64,52.13 64.64,59.57 61.56,62.09"/><polygon points="68.36,49.61 71.44,52.13 71.44,59.57 68.36,62.09"/><polygon points="75.16,49.61 78.24,52.13 78.24,59.57 75.16,62.09"/><polygon points="81.96,49.61 85.04,52.13 85.04,59.57 81.96,62.09"/><polygon points="88.76,49.61 91.84,52.13 91.84,59.57 88.76,62.09"/><polygon points="58.16,59.98 61.24,62.50 61.24,69.94 58.16,72.46"/><polygon points="64.96,59.98 68.04,62.50 68.04,69.94 64.96,72.46"/><polygon points="71.76,59.98 74.84,62.50 74.84,69.94 71.76,72.46"/><polygon points="78.56,59.98 81.64,62.50 81.64,69.94 78.56,72.46"/><polygon points="85.36,59.98 88.44,62.50 88.44,69.94 85.36,72.46"/><polygon points="61.56,70.35 64.64,72.87 64.64,80.31 61.56,82.83"/><polygon points="68.36,70.35 71.44,72.87 71.44,80.31 68.36,82.83"/><polygon points="75.16,70.35 78.24,72.87 78.24,80.31 75.16,82.83"/><polygon points="81.96,70.35 85.04,72.87 85.04,80.31 81.96,82.83"/><polygon points="88.76,70.35 91.84,72.87 91.84,80.31 88.76,82.83"/><polygon points="58.16,80.72 61.24,83.24 61.24,90.68 58.16,93.20"/><polygon points="64.96,80.72 68.04,83.24 68.04,90.68 64.96,93.20"/><polygon points="71.76,80.72 74.84,83.24 74.84,90.68 71.76,93.20"/><polygon points="78.56,80.72 81.64,83.24 81.64,90.68 78.56,93.20"/><polygon points="85.36,80.72 88.44,83.24 88.44,90.68 85.36,93.20"/></g></g></svg></div>
+  <div class="k-kopf"><span>LUNORA</span><span class="k-stufe">Travertin</span></div>
+  <div class="k-punkte"><b>2.440</b><span>Punkte</span></div>
+  <div class="k-balken"><i></i></div>
+  <div class="k-ziel">Noch 60 bis Marmor</div>
+  <div class="k-zeilen">
+    <div><span>Salon Muster · Farbe &amp; Glossing</span><b>+70</b></div>
+    <div><span>Kosmetikstudio · Augenbrauen</span><b>+25</b></div>
+  </div>
+</div><p class="klein">So sehen Mitglieder<br>ihre Punkte und ihre Stufe.</p></div>
+  </div>
+  <div class="folio" style="right:20mm"><b>03</b><i></i><span>Das Programm für Body Care</span></div>
+</div></section><section class="page leinen s4">
+<div class="hgbild"><img src="img_raum/filter/s4_druck.jpg" alt=""></div>
+<div class="trim">
+  <div class="inhalt fill" style="left:168mm;width:109mm">
+    <div class="kick">Dein Vorteil</div>
+    <h2>Was dein Studio<br><em>davon hat</em></h2>
+    <div class="vorteile mitte"><div class="vt"><h3>Stammgäste bleiben</h3><div class="tx">Deine Gäste sammeln bei jedem Besuch Punkte. Das gibt ihnen einen Grund, wiederzukommen.</div></div><div class="vt"><h3>Neue Gäste finden dich</h3><div class="tx">Mitglieder aus anderen Bereichen entdecken dein Studio in der App und auf der Website.</div></div><div class="vt"><h3>Angebote, die mehr verkaufen</h3><div class="tx">Mit eigenen Angeboten gibst du Mitgliedern einen Anlass, mehr bei dir zu buchen.</div></div><div class="vt"><h3>Wenig Aufwand</h3><div class="tx">Du brauchst kein neues Gerät und keinen Umbau. lunoracare läuft am Handy mit.</div></div></div>
+    <div class="unten"><div class="notizen "><div><div class="caps">Du bestimmst</div><div class="tx">Leistungen, Preise und Termine legst du fest wie bisher.</div></div><div><div class="caps">In guter Gesellschaft</div><div class="tx">Aufgenommen werden Studios, die zum Programm passen.</div></div></div></div>
+  </div>
+  <div class="folio" style="right:20mm"><b>04</b><i></i><span>Das Programm für Body Care</span></div>
+</div></section><section class="page elfenbein s5"><div class="trim">
+  <div class="inhalt fill" style="left:20mm;width:142mm">
+    <div class="kick">Im Alltag</div>
+    <h2>Einladen, bestätigen, <em>fertig.</em></h2>
+    <p class="lead">Im Studio ändert sich wenig. Bezahlt wird wie bisher bei dir, lunoracare läuft am Handy mit.</p>
+    <div class="schritte mitte"><div class="schritt"><div class="nr">1</div><div><h3>Einladen</h3><div class="tx">Du lädst deine Gäste im Studio ein. Die Anmeldung dauert nur einen Moment.</div></div></div><div class="schritt"><div class="nr">2</div><div><h3>Bestätigen</h3><div class="tx">Nach dem Besuch bestätigst du ihn am Handy. Dein Gast bekommt seine Punkte.</div></div></div><div class="schritt"><div class="nr">3</div><div><h3>Fertig</h3><div class="tx">Alles Weitere läuft von selbst. Den Überblick behältst du in deinem Dashboard.</div></div></div></div>
+    <div class="unten"><div class="notizen "><div><div class="caps">Kein neues Gerät</div><div class="tx">Ein Handy oder Tablet reicht.</div></div><div><div class="caps">Wir sind für dich da</div><div class="tx">Bei der Einrichtung und danach, wenn du Fragen hast.</div></div></div></div>
+  </div>
+  <div class="aufbau"><div class="aufsteller">
+  <div class="km"><svg class="muster" id="a" viewBox="-0.00 -0.00 74.00 104.00" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="ac"><rect x="-0.00" y="-0.00" width="74.00" height="104.00"/></clipPath></defs><g clip-path="url(#ac)"><g fill="#F3ECE2" fill-opacity="0.06"><polygon points="53.76,-28.83 56.84,-31.35 56.84,-18.87 53.76,-21.39"/><polygon points="60.56,-28.83 63.64,-31.35 63.64,-18.87 60.56,-21.39"/><polygon points="67.36,-28.83 70.44,-31.35 70.44,-18.87 67.36,-21.39"/><polygon points="57.16,-18.46 60.24,-20.98 60.24,-8.50 57.16,-11.02"/><polygon points="63.96,-18.46 67.04,-20.98 67.04,-8.50 63.96,-11.02"/><polygon points="70.76,-18.46 73.84,-20.98 73.84,-8.50 70.76,-11.02"/><polygon points="53.76,-8.09 56.84,-10.61 56.84,1.87 53.76,-0.65"/><polygon points="60.56,-8.09 63.64,-10.61 63.64,1.87 60.56,-0.65"/><polygon points="67.36,-8.09 70.44,-10.61 70.44,1.87 67.36,-0.65"/><polygon points="57.16,2.28 60.24,-0.24 60.24,12.24 57.16,9.72"/><polygon points="63.96,2.28 67.04,-0.24 67.04,12.24 63.96,9.72"/><polygon points="70.76,2.28 73.84,-0.24 73.84,12.24 70.76,9.72"/><polygon points="53.76,12.65 56.84,10.13 56.84,22.61 53.76,20.09"/><polygon points="60.56,12.65 63.64,10.13 63.64,22.61 60.56,20.09"/><polygon points="67.36,12.65 70.44,10.13 70.44,22.61 67.36,20.09"/><polygon points="57.16,23.02 60.24,20.50 60.24,32.98 57.16,30.46"/><polygon points="63.96,23.02 67.04,20.50 67.04,32.98 63.96,30.46"/><polygon points="70.76,23.02 73.84,20.50 73.84,32.98 70.76,30.46"/><polygon points="53.76,33.39 56.84,30.87 56.84,43.35 53.76,40.83"/><polygon points="60.56,33.39 63.64,30.87 63.64,43.35 60.56,40.83"/><polygon points="67.36,33.39 70.44,30.87 70.44,43.35 67.36,40.83"/><polygon points="57.16,43.76 60.24,41.24 60.24,53.72 57.16,51.20"/><polygon points="63.96,43.76 67.04,41.24 67.04,53.72 63.96,51.20"/><polygon points="70.76,43.76 73.84,41.24 73.84,53.72 70.76,51.20"/><polygon points="53.76,54.13 56.84,51.61 56.84,64.09 53.76,61.57"/><polygon points="60.56,54.13 63.64,51.61 63.64,64.09 60.56,61.57"/><polygon points="67.36,54.13 70.44,51.61 70.44,64.09 67.36,61.57"/><polygon points="57.16,64.50 60.24,61.98 60.24,74.46 57.16,71.94"/><polygon points="63.96,64.50 67.04,61.98 67.04,74.46 63.96,71.94"/><polygon points="70.76,64.50 73.84,61.98 73.84,74.46 70.76,71.94"/><polygon points="53.76,74.87 56.84,72.35 56.84,84.83 53.76,82.31"/><polygon points="60.56,74.87 63.64,72.35 63.64,84.83 60.56,82.31"/><polygon points="67.36,74.87 70.44,72.35 70.44,84.83 67.36,82.31"/><polygon points="57.16,85.24 60.24,82.72 60.24,95.20 57.16,92.68"/><polygon points="63.96,85.24 67.04,82.72 67.04,95.20 63.96,92.68"/><polygon points="70.76,85.24 73.84,82.72 73.84,95.20 70.76,92.68"/><polygon points="53.76,95.61 56.84,93.09 56.84,105.57 53.76,103.05"/><polygon points="60.56,95.61 63.64,93.09 63.64,105.57 60.56,103.05"/><polygon points="67.36,95.61 70.44,93.09 70.44,105.57 67.36,103.05"/><polygon points="57.16,105.98 60.24,103.46 60.24,115.94 57.16,113.42"/><polygon points="63.96,105.98 67.04,103.46 67.04,115.94 63.96,113.42"/><polygon points="70.76,105.98 73.84,103.46 73.84,115.94 70.76,113.42"/><polygon points="53.76,116.35 56.84,113.83 56.84,126.31 53.76,123.79"/><polygon points="60.56,116.35 63.64,113.83 63.64,126.31 60.56,123.79"/><polygon points="67.36,116.35 70.44,113.83 70.44,126.31 67.36,123.79"/><polygon points="57.16,126.72 60.24,124.20 60.24,136.68 57.16,134.16"/><polygon points="63.96,126.72 67.04,124.20 67.04,136.68 63.96,134.16"/><polygon points="70.76,126.72 73.84,124.20 73.84,136.68 70.76,134.16"/></g><g fill="#D7BE8B" fill-opacity="0.34"><polygon points="57.16,-31.35 60.24,-28.83 60.24,-21.39 57.16,-18.87"/><polygon points="63.96,-31.35 67.04,-28.83 67.04,-21.39 63.96,-18.87"/><polygon points="70.76,-31.35 73.84,-28.83 73.84,-21.39 70.76,-18.87"/><polygon points="53.76,-20.98 56.84,-18.46 56.84,-11.02 53.76,-8.50"/><polygon points="60.56,-20.98 63.64,-18.46 63.64,-11.02 60.56,-8.50"/><polygon points="67.36,-20.98 70.44,-18.46 70.44,-11.02 67.36,-8.50"/><polygon points="57.16,-10.61 60.24,-8.09 60.24,-0.65 57.16,1.87"/><polygon points="63.96,-10.61 67.04,-8.09 67.04,-0.65 63.96,1.87"/><polygon points="70.76,-10.61 73.84,-8.09 73.84,-0.65 70.76,1.87"/><polygon points="53.76,-0.24 56.84,2.28 56.84,9.72 53.76,12.24"/><polygon points="60.56,-0.24 63.64,2.28 63.64,9.72 60.56,12.24"/><polygon points="67.36,-0.24 70.44,2.28 70.44,9.72 67.36,12.24"/><polygon points="57.16,10.13 60.24,12.65 60.24,20.09 57.16,22.61"/><polygon points="63.96,10.13 67.04,12.65 67.04,20.09 63.96,22.61"/><polygon points="70.76,10.13 73.84,12.65 73.84,20.09 70.76,22.61"/><polygon points="53.76,20.50 56.84,23.02 56.84,30.46 53.76,32.98"/><polygon points="60.56,20.50 63.64,23.02 63.64,30.46 60.56,32.98"/><polygon points="67.36,20.50 70.44,23.02 70.44,30.46 67.36,32.98"/><polygon points="57.16,30.87 60.24,33.39 60.24,40.83 57.16,43.35"/><polygon points="63.96,30.87 67.04,33.39 67.04,40.83 63.96,43.35"/><polygon points="70.76,30.87 73.84,33.39 73.84,40.83 70.76,43.35"/><polygon points="53.76,41.24 56.84,43.76 56.84,51.20 53.76,53.72"/><polygon points="60.56,41.24 63.64,43.76 63.64,51.20 60.56,53.72"/><polygon points="67.36,41.24 70.44,43.76 70.44,51.20 67.36,53.72"/><polygon points="57.16,51.61 60.24,54.13 60.24,61.57 57.16,64.09"/><polygon points="63.96,51.61 67.04,54.13 67.04,61.57 63.96,64.09"/><polygon points="70.76,51.61 73.84,54.13 73.84,61.57 70.76,64.09"/><polygon points="53.76,61.98 56.84,64.50 56.84,71.94 53.76,74.46"/><polygon points="60.56,61.98 63.64,64.50 63.64,71.94 60.56,74.46"/><polygon points="67.36,61.98 70.44,64.50 70.44,71.94 67.36,74.46"/><polygon points="57.16,72.35 60.24,74.87 60.24,82.31 57.16,84.83"/><polygon points="63.96,72.35 67.04,74.87 67.04,82.31 63.96,84.83"/><polygon points="70.76,72.35 73.84,74.87 73.84,82.31 70.76,84.83"/><polygon points="53.76,82.72 56.84,85.24 56.84,92.68 53.76,95.20"/><polygon points="60.56,82.72 63.64,85.24 63.64,92.68 60.56,95.20"/><polygon points="67.36,82.72 70.44,85.24 70.44,92.68 67.36,95.20"/><polygon points="57.16,93.09 60.24,95.61 60.24,103.05 57.16,105.57"/><polygon points="63.96,93.09 67.04,95.61 67.04,103.05 63.96,105.57"/><polygon points="70.76,93.09 73.84,95.61 73.84,103.05 70.76,105.57"/><polygon points="53.76,103.46 56.84,105.98 56.84,113.42 53.76,115.94"/><polygon points="60.56,103.46 63.64,105.98 63.64,113.42 60.56,115.94"/><polygon points="67.36,103.46 70.44,105.98 70.44,113.42 67.36,115.94"/><polygon points="57.16,113.83 60.24,116.35 60.24,123.79 57.16,126.31"/><polygon points="63.96,113.83 67.04,116.35 67.04,123.79 63.96,126.31"/><polygon points="70.76,113.83 73.84,116.35 73.84,123.79 70.76,126.31"/><polygon points="53.76,124.20 56.84,126.72 56.84,134.16 53.76,136.68"/><polygon points="60.56,124.20 63.64,126.72 63.64,134.16 60.56,136.68"/><polygon points="67.36,124.20 70.44,126.72 70.44,134.16 67.36,136.68"/></g></g></svg></div>
+  <div class="a-kopf">LUNORA</div>
+  <p class="a-satz">Hier sammelst du Punkte bei jedem Besuch.</p>
+  <div class="a-qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 25" class="segno"><title>QR-Code: www.lunoracare.com</title><path class="qrline" stroke="#171614" d="M0 0.5h7m1 0h1m2 0h1m1 0h2m3 0h7m-25 1h1m5 0h1m1 0h2m1 0h4m3 0h1m5 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m2 0h4m1 0h1m1 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m2 0h2m1 0h2m4 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m5 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-25 1h1m5 0h1m2 0h5m4 0h1m5 0h1m-25 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-14 1h1m1 0h1m1 0h2m-17 1h1m2 0h8m1 0h1m1 0h1m1 0h2m2 0h1m1 0h3m-23 1h1m1 0h2m2 0h1m1 0h1m3 0h2m1 0h1m1 0h5m-24 1h7m1 0h1m1 0h1m1 0h1m1 0h2m2 0h2m1 0h1m2 0h1m-25 1h1m3 0h2m1 0h1m1 0h1m4 0h2m3 0h1m1 0h4m-22 1h7m1 0h2m3 0h1m1 0h1m5 0h1m-25 1h4m1 0h1m2 0h1m1 0h1m1 0h2m1 0h3m2 0h1m2 0h1m-24 1h2m3 0h2m2 0h2m4 0h1m1 0h2m1 0h5m-25 1h1m2 0h1m1 0h1m1 0h2m5 0h1m2 0h1m1 0h1m1 0h2m1 0h1m-25 1h1m1 0h6m2 0h1m1 0h2m1 0h6m1 0h2m-16 1h2m5 0h2m3 0h1m1 0h2m-24 1h7m1 0h4m1 0h1m2 0h1m1 0h1m1 0h1m3 0h1m-25 1h1m5 0h1m1 0h2m1 0h1m1 0h1m1 0h2m3 0h1m-21 1h1m1 0h3m1 0h1m1 0h2m1 0h2m2 0h6m-21 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m4 0h2m-25 1h1m1 0h3m1 0h1m2 0h3m1 0h1m2 0h2m2 0h5m-25 1h1m5 0h1m2 0h2m1 0h1m6 0h2m1 0h3m-25 1h7m1 0h2m1 0h2m3 0h2m3 0h1m2 0h1"/></svg></div>
+  <div class="a-fuss">Dein Studio ist Partner<br>von lunoracare</div>
+</div><p class="klein">Der Aufsteller für dein Studio</p></div>
+  <div class="folio" style="left:20mm"><b>05</b><i></i><span>Das Programm für Body Care</span></div>
+</div></section><section class="page espresso mokka s6">
+<div class="hgbild"><img src="img_raum/filter/s6_druck.jpg" alt=""></div>
+<div class="trim">
+  <div class="inhalt fill" style="left:158mm;width:119mm">
+    <div class="kick">Abrechnung</div>
+    <h2>Abgerechnet wird<br><em>je Buchung.</em></h2>
+    <table class="abrechnung"><tbody><tr><th>Nach Buchungen</th><td>Du zahlst einen Anteil an dem, was Mitglieder bei dir buchen.</td></tr><tr><th>Fair verteilt</th><td>Für Gäste, die du schon hast, ist der Anteil kleiner als für Gäste, die neu über lunoracare zu dir finden.</td></tr><tr><th>Automatisch</th><td>Die Abrechnung läuft von selbst. Du bekommst eine übersichtliche Rechnung.</td></tr><tr><th>Ohne lange Bindung</th><td>Du kannst pausieren oder aufhören. Die Punkte deiner Gäste bleiben.</td></tr></tbody></table>
+    <div class="unten konditionen">
+      <h3>Die Konditionen besprechen wir persönlich</h3>
+      <div class="tx">Vor deiner Zusage bekommst du sie schriftlich, passend zu deinem Studio.</div>
+    </div>
+  </div>
+  <div class="folio" style="right:20mm"><b>06</b><i></i><span>Das Programm für Body Care</span></div>
+</div></section><section class="page champagner s7"><div class="trim">
+  <div class="inhalt fill" style="left:20mm;width:118mm">
+    <div class="kick">Angebote</div>
+    <h2>Zwei Angebote <em>zum Start.</em></h2>
+    <p class="tx intro">Mitglieder lösen ihre Punkte für Angebote ein. Jedes Studio bringt deshalb zwei eigene mit.
+      Ein Angebot kann ein Extra sein, kein Nachlass. Den Inhalt bestimmst du.</p>
+    <div class="angebote mitte"><div class="ang"><span class="etikett">Für Punkte</span><h3>Ein Angebot mit Punkten</h3><div class="tx">Mitglieder lösen dafür ihre Punkte ein. Das kann ein Extra zu einer Leistung sein oder etwas zum Kennenlernen.</div></div><div class="ang"><span class="etikett">Ab Travertin</span><h3>Ein Angebot ab einer Stufe</h3><div class="tx">Es steht Mitgliedern ab einer bestimmten Stufe offen. Das kann ein Vorzug sein, den es sonst nicht gibt.</div></div></div>
+    <div class="unten"><div class="notizen drei"><div><div class="caps">Dein Inhalt</div><div class="tx">Was du anbietest, legst du selbst fest.</div></div><div><div class="caps">Dein Tempo</div><div class="tx">Zum Start reichen zwei. Weitere kommen dazu, wenn du möchtest.</div></div><div><div class="caps">Auch gemeinsam</div><div class="tx">Auf Wunsch zusammen mit Studios aus anderen Bereichen.</div></div></div></div>
+  </div>
+  <div class="trenner"></div>
+  <div class="inhalt fill" style="left:159mm;width:118mm">
+    <div class="kick">Gründungspartner</div>
+    <h2>Von Anfang an <em>dabei.</em></h2>
+    <p class="tx intro">Die ersten Studios in jedem Gebiet starten als Gründungspartner. Die Plätze sind begrenzt.</p>
+    <div class="listen mitte">
+      <div><div class="caps">Was du bekommst</div><ul class="liste"><li>das Kennzeichen Gründungspartner</li><li>einen Platz in unserer Startkampagne</li><li>Sichtbarkeit im Magazin und auf unseren Kanälen</li><li>mehr Punkte für deine Gäste in der Gründungsphase</li></ul></div>
+      <div><div class="caps">Was du zusagst</div><ul class="liste"><li>deine Zusage als Gründungspartner</li><li>zwei Angebote zum Start</li><li>die Einladung an deine Gäste</li></ul></div>
+    </div>
+    <div class="unten pool">
+      <h3>Auf Wunsch: der Marketing-Pool</h3>
+      <div class="tx">Zusätzliche Sichtbarkeit für dein Studio, mit Inhalten für unsere Kanäle und für deine. Freiwillig und eigens vereinbart.</div>
+    </div>
+  </div>
+  <div class="folio" style="right:20mm"><b>07</b><i></i><span>Das Programm für Body Care</span></div>
+</div></section><section class="page weiss s8"><div class="trim"><svg class="muster" id="r" viewBox="-3.00 -3.00 303.00 216.00" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="rc"><rect x="-3.00" y="-3.00" width="303.00" height="216.00"/></clipPath></defs><g clip-path="url(#rc)"><g fill="#F1EDE6" fill-opacity="1.0"><polygon points="253.28,-98.78 263.73,-107.35 263.73,-65.95 253.28,-74.52"/><polygon points="275.27,-98.78 285.73,-107.35 285.73,-65.95 275.27,-74.52"/><polygon points="297.27,-98.78 307.73,-107.35 307.73,-65.95 297.27,-74.52"/><polygon points="242.28,-65.23 252.72,-73.80 252.72,-32.40 242.28,-40.97"/><polygon points="264.27,-65.23 274.73,-73.80 274.73,-32.40 264.27,-40.97"/><polygon points="286.27,-65.23 296.73,-73.80 296.73,-32.40 286.27,-40.97"/><polygon points="253.28,-31.68 263.73,-40.25 263.73,1.15 253.28,-7.42"/><polygon points="275.27,-31.68 285.73,-40.25 285.73,1.15 275.27,-7.42"/><polygon points="297.27,-31.68 307.73,-40.25 307.73,1.15 297.27,-7.42"/><polygon points="242.28,1.87 252.72,-6.70 252.72,34.70 242.28,26.13"/><polygon points="264.27,1.87 274.73,-6.70 274.73,34.70 264.27,26.13"/><polygon points="286.27,1.87 296.73,-6.70 296.73,34.70 286.27,26.13"/><polygon points="253.28,35.42 263.73,26.85 263.73,68.25 253.28,59.68"/><polygon points="275.27,35.42 285.73,26.85 285.73,68.25 275.27,59.68"/><polygon points="297.27,35.42 307.73,26.85 307.73,68.25 297.27,59.68"/><polygon points="242.28,68.97 252.72,60.40 252.72,101.80 242.28,93.23"/><polygon points="264.27,68.97 274.73,60.40 274.73,101.80 264.27,93.23"/><polygon points="286.27,68.97 296.73,60.40 296.73,101.80 286.27,93.23"/><polygon points="253.28,102.52 263.73,93.95 263.73,135.35 253.28,126.78"/><polygon points="275.27,102.52 285.73,93.95 285.73,135.35 275.27,126.78"/><polygon points="297.27,102.52 307.73,93.95 307.73,135.35 297.27,126.78"/><polygon points="242.28,136.07 252.72,127.50 252.72,168.90 242.28,160.33"/><polygon points="264.27,136.07 274.73,127.50 274.73,168.90 264.27,160.33"/><polygon points="286.27,136.07 296.73,127.50 296.73,168.90 286.27,160.33"/><polygon points="253.28,169.62 263.73,161.05 263.73,202.45 253.28,193.88"/><polygon points="275.27,169.62 285.73,161.05 285.73,202.45 275.27,193.88"/><polygon points="297.27,169.62 307.73,161.05 307.73,202.45 297.27,193.88"/><polygon points="242.28,203.17 252.72,194.60 252.72,236.00 242.28,227.43"/><polygon points="264.27,203.17 274.73,194.60 274.73,236.00 264.27,227.43"/><polygon points="286.27,203.17 296.73,194.60 296.73,236.00 286.27,227.43"/><polygon points="253.28,236.72 263.73,228.15 263.73,269.55 253.28,260.98"/><polygon points="275.27,236.72 285.73,228.15 285.73,269.55 275.27,260.98"/><polygon points="297.27,236.72 307.73,228.15 307.73,269.55 297.27,260.98"/><polygon points="242.28,270.27 252.72,261.70 252.72,303.10 242.28,294.53"/><polygon points="264.27,270.27 274.73,261.70 274.73,303.10 264.27,294.53"/><polygon points="286.27,270.27 296.73,261.70 296.73,303.10 286.27,294.53"/></g><g fill="#CDA472" fill-opacity="1.0"><polygon points="242.28,-107.35 252.72,-98.78 252.72,-74.52 242.28,-65.95"/><polygon points="264.27,-107.35 274.73,-98.78 274.73,-74.52 264.27,-65.95"/><polygon points="286.27,-107.35 296.73,-98.78 296.73,-74.52 286.27,-65.95"/><polygon points="253.28,-73.80 263.73,-65.23 263.73,-40.97 253.28,-32.40"/><polygon points="275.27,-73.80 285.73,-65.23 285.73,-40.97 275.27,-32.40"/><polygon points="297.27,-73.80 307.73,-65.23 307.73,-40.97 297.27,-32.40"/><polygon points="242.28,-40.25 252.72,-31.68 252.72,-7.42 242.28,1.15"/><polygon points="264.27,-40.25 274.73,-31.68 274.73,-7.42 264.27,1.15"/><polygon points="286.27,-40.25 296.73,-31.68 296.73,-7.42 286.27,1.15"/><polygon points="253.28,-6.70 263.73,1.87 263.73,26.13 253.28,34.70"/><polygon points="275.27,-6.70 285.73,1.87 285.73,26.13 275.27,34.70"/><polygon points="297.27,-6.70 307.73,1.87 307.73,26.13 297.27,34.70"/><polygon points="242.28,26.85 252.72,35.42 252.72,59.68 242.28,68.25"/><polygon points="264.27,26.85 274.73,35.42 274.73,59.68 264.27,68.25"/><polygon points="286.27,26.85 296.73,35.42 296.73,59.68 286.27,68.25"/><polygon points="253.28,60.40 263.73,68.97 263.73,93.23 253.28,101.80"/><polygon points="275.27,60.40 285.73,68.97 285.73,93.23 275.27,101.80"/><polygon points="297.27,60.40 307.73,68.97 307.73,93.23 297.27,101.80"/><polygon points="242.28,93.95 252.72,102.52 252.72,126.78 242.28,135.35"/><polygon points="264.27,93.95 274.73,102.52 274.73,126.78 264.27,135.35"/><polygon points="286.27,93.95 296.73,102.52 296.73,126.78 286.27,135.35"/><polygon points="253.28,127.50 263.73,136.07 263.73,160.33 253.28,168.90"/><polygon points="275.27,127.50 285.73,136.07 285.73,160.33 275.27,168.90"/><polygon points="297.27,127.50 307.73,136.07 307.73,160.33 297.27,168.90"/><polygon points="242.28,161.05 252.72,169.62 252.72,193.88 242.28,202.45"/><polygon points="264.27,161.05 274.73,169.62 274.73,193.88 264.27,202.45"/><polygon points="286.27,161.05 296.73,169.62 296.73,193.88 286.27,202.45"/><polygon points="253.28,194.60 263.73,203.17 263.73,227.43 253.28,236.00"/><polygon points="275.27,194.60 285.73,203.17 285.73,227.43 275.27,236.00"/><polygon points="297.27,194.60 307.73,203.17 307.73,227.43 297.27,236.00"/><polygon points="242.28,228.15 252.72,236.72 252.72,260.98 242.28,269.55"/><polygon points="264.27,228.15 274.73,236.72 274.73,260.98 264.27,269.55"/><polygon points="286.27,228.15 296.73,236.72 296.73,260.98 286.27,269.55"/><polygon points="253.28,261.70 263.73,270.27 263.73,294.53 253.28,303.10"/><polygon points="275.27,261.70 285.73,270.27 285.73,294.53 275.27,303.10"/><polygon points="297.27,261.70 307.73,270.27 307.73,294.53 297.27,303.10"/></g></g></svg>
+  <div class="inhalt fill" style="left:20mm;width:206mm">
+    <div class="kick">So geht es weiter</div>
+    <h2>In vier Schritten <em>dabei.</em></h2>
+    <div class="start mitte"><div class="st"><div class="nr">1</div><h3>Gespräch</h3><div class="tx">Wir kommen zu dir ins Studio und zeigen dir, wie lunoracare aussieht.</div></div><div class="st"><div class="nr">2</div><h3>Zusage</h3><div class="tx">Du bekommst die Konditionen schriftlich. Passt es für dich, sagst du zu.</div></div><div class="st"><div class="nr">3</div><h3>Einrichtung</h3><div class="tx">Du richtest dein Studio Schritt für Schritt ein, in deinem Tempo. Wir helfen dabei.</div></div><div class="st"><div class="nr">4</div><h3>Start</h3><div class="tx">Dein Studio ist dabei, sobald lunoracare in deinem Gebiet startet.</div></div></div>
+    <div class="abschluss unten">
+      <div class="mitbringen"><div class="caps">Was du mitbringst</div><ul class="liste"><li>deine Leistungen</li><li>zwei Angebote für Mitglieder</li><li>ein paar Bilder und die Eckdaten deines Studios</li><li>etwas Zeit für die Einrichtung</li></ul>
+        <p class="zitat motto8">Zeit für deinen Körper ist der neue Luxus.</p></div>
+      <div class="kontakt">
+        <div class="k-titel">Dein Kontakt</div>
+        <div class="feld">Name</div><div class="feld">Telefon</div><div class="feld">E-Mail</div>
+        <div class="k-daten"><span class="ph">E-MAIL</span><br><span class="ph">DOMAIN</span>/partner<br>Instagram <span class="ph">@KANAL</span></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+</body></html>
